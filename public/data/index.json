@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T08:05:53.835Z",
+  "updated_at": "2026-11-28T23:41:31.932Z",
   "reports": [
+    {
+      "date": "2026-11-29",
+      "slot": "AM",
+      "file": "2026-11-29-AM.json",
+      "count": 17,
+      "status": "partial"
+    },
     {
       "date": "2026-11-28",
       "slot": "PM",
