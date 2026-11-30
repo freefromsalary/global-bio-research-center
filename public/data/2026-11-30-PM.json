@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-11-30",
+  "slot": "PM",
+  "window": {
+    "start": "2026-11-29T23:00:00Z",
+    "end": "2026-11-30T07:00:00Z"
+  },
+  "items": [],
+  "coverage": [
+    {
+      "source": "서버 오후 수집 보고서",
+      "section": "news",
+      "status": "failed",
+      "checked_at": "2026-11-30T08:01:57Z",
+      "reason": "검토 시 main의 2026-11-30-PM.json은 404였고 최근 workflow 목록에도 오후 실행이 확인되지 않았습니다. 별도 웹 검토 회차를 생성했으며 서버 원천 수집 완료를 의미하지 않습니다."
+    },
+    {
+      "source": "11/30 PM 별도 일반 웹·기업별 검색",
+      "section": "news",
+      "status": "partial",
+      "checked_at": "2026-11-30T08:01:57Z",
+      "count": 0,
+      "reason": "기업 미지정 바이오·제약 및 Novo/Lilly/Roche/Pfizer/GSK/Sanofi 기업 묶음 검색, 실적·규제·계약·컨콜 탐색. Addex 공식 11/25 결과는 재발행 제외. Summit/Bioxodes 컨콜은 16시 이후 예정으로 결과 미확인. 과거 승인과 캘린더 목표일을 새 승인으로 취급하지 않음."
+    },
+    {
+      "source": "질환별 임상 웹 후보 검토",
+      "section": "clinical",
+      "status": "partial",
+      "checked_at": "2026-11-30T08:01:57Z",
+      "count": 0,
+      "reason": "비만/MASH/심혈관/신장/안과 검색. 예정 시작·완료일, 비관련 자료, 설문·생활습관 자료 제외. 신규 공개일 증거·실질 변경 비교 미확보. 서버 이번 회차 데이터와 국가별 등록처 전수 검증 미완료."
+    },
+    {
+      "source": "공식 채용·공개 소셜 후보 조사",
+      "section": "social",
+      "status": "partial",
+      "checked_at": "2026-11-30T08:01:57Z",
+      "count": 0,
+      "reason": "등록 기업의 여러 그룹 검색: Lilly/Pfizer/Roche/BMS/GSK/Novo/Genentech, Alnylam/Ionis/Merck/Altimmune/Boehringer, AstraZeneca/Novartis/Sanofi/Amgen/Gilead/Regeneron/Vertex/Johnson. Alnylam 공식 채용 목록 열람, Altimmune 동적 목록 상세 미확보. LinkedIn 검색 후보 본문·시각 검증 미완료, X 날짜 검색 발행 가능 원문 미확보. 전체 기업 개별 공고 전수 조사 아님. 기존 공고 재발행 안 함."
+    }
+  ],
+  "updated_at": "2026-11-30T08:01:57Z",
+  "status": "partial",
+  "section_status": {
+    "news": {
+      "message": "이번 오후 구간에서 원문 검증해 추가한 신규 뉴스는 없습니다. 여러 기업별·일반 검색을 수행했으나 과거 보도와 예정 컨콜·심사일만 확인된 후보는 새 사건으로 발행하지 않았습니다. 서버 오후 수집 보고서가 확인되지 않아 수집 누락 가능성이 있습니다."
+    },
+    "clinical": {
+      "message": "대사·심혈관·신장·안과 후보 검색에서 신규 등록 또는 중요 변경으로 증명해 추가한 항목은 없습니다. 예정 시작·완료일을 신규 등록으로 취급하지 않았습니다. 이번 회차 등록처 수집·스냅샷 비교 및 국제 등록처 전수 검증은 미완료입니다."
+    },
+    "social": {
+      "message": "공식 채용과 LinkedIn·X 후보를 검색했으나 새로 검증해 발행한 공고는 없습니다. 오전에 소개한 노보 공고와 기존 Arrowhead 공고는 재발행하지 않습니다. 동적 페이지 미확인은 실제 채용 없음과 다릅니다."
+    }
+  }
+}
