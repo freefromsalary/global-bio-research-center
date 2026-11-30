@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-01",
+  "slot": "AM",
+  "window": {
+    "start": "2026-11-30T07:00:00Z",
+    "end": "2026-11-30T23:00:00Z"
+  },
+  "items": [
+    {
+      "report_date": "2026-12-01",
+      "slot": "AM",
+      "collected_at": "2026-11-30T23:24:26Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-30T23:24:26Z"
+      },
+      "nct": "",
+      "id": "summit-harmoni3-squamous-20261130",
+      "event_key": "summit:harmoni3:squamous-topline:20261130",
+      "section": "news",
+      "kind": "clinical_results",
+      "title": "서밋, HARMONi-3 편평상피 폐암 코호트서 PFS 개선…OS는 추적 중",
+      "summary": "[사실] 603명 편평상피 코호트에서 ivonescimab+항암화학요법은 pembrolizumab+항암화학요법 대비 무진행생존기간(PFS) 위험비 0.70, 중앙값 4개월 개선을 보였다. 전체생존(OS)은 중간분석에서 유리한 경향이며 추가 추적한다. 관련 중대한 이상사건은 30.6% 대 23.1%, 관련 사망 이상사건은 5.1% 대 4.1%였다. [해석] 글로벌 직접 비교 PFS 근거가 진전됐지만 OS 우월성·미국 허가 확정과는 구분해야 한다. 비편평 코호트 결과로 확대 해석하지 않는다.",
+      "highlight": "PFS 위험비 0.70 · OS 확정 아님 · 안전성 수치 함께 검토",
+      "company": "Summit Therapeutics",
+      "drug": "ivonescimab",
+      "tags": [
+        "종양",
+        "글로벌 3상",
+        "HARMONi-3",
+        "PFS",
+        "OS 추적"
+      ],
+      "sources": [
+        {
+          "label": "Summit 공식 결과 발표",
+          "url": "https://smmttx.com/news/press-releases/news-details/2026/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant--Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30--Improving-Median-PFS-by-4-0-Months/default.aspx"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "content_hash": "582a99a8",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-12-01",
+      "slot": "AM",
+      "collected_at": "2026-11-30T23:24:26Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-30T23:24:26Z"
+      },
+      "nct": "",
+      "id": "solgel-patidegib-phase3-20261130",
+      "event_key": "solgel:sgt610:phase3-topline:20261130",
+      "section": "news",
+      "kind": "clinical_results",
+      "title": "솔젤, Gorlin 증후군 patidegib 3상 1차 지표 충족…수술 대상 병변 지표는 미충족",
+      "summary": "[사실] SGT-610 2% 겔은 12개월 신규 얼굴 기저세포암 발생률을 기제 대비 53% 낮췄다(ITT, 환자당 0.76 대 1.61건, p=0.0135). 수술 대상 신규 병변의 2차 지표는 유의하지 않았다(p=0.1542). 회사는 2027년 2분기 NDA 제출을 계획한다. [해석] 예방 효과의 1차 지표는 긍정적이나 실제 수술 부담 감소의 확정 근거로 확대하지 않는다. 허가 시점은 회사 전망이다.",
+      "highlight": "1차 지표 성공과 유의하지 않은 2차 지표를 분리",
+      "company": "Sol-Gel Technologies",
+      "drug": "patidegib gel 2% (SGT-610)",
+      "tags": [
+        "피부질환",
+        "Gorlin",
+        "3상",
+        "기저세포암"
+      ],
+      "sources": [
+        {
+          "label": "Sol-Gel 공식 배포문",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411801/0/en/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome.html"
+        }
+      ],
+      "published_at": "2026-11-30T12:00:00Z",
+      "content_hash": "76f49904",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-12-01",
+      "slot": "AM",
+      "collected_at": "2026-11-30T23:24:26Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-30T23:24:26Z"
+      },
+      "nct": "NCT07491458",
+      "id": "rivus-amplify-enrollment-20261130",
+      "event_key": "rivus:amplify:enrollment-complete:20261130",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "리버스, MASH AMPLIFY 2상 166명 등록 완료…2027년 3분기 결과 예정",
+      "summary": "[사실] Rivus는 dinifedriton(HU6)의 F2/F3 MASH AMPLIFY 2상 등록 완료를 발표했다. 166명 무작위·이중눈가림·위약대조 시험으로 6개월 투여 후 MRI-PDFF 간지방 변화가 주요 효능 지표다. 2027년 3분기 톱라인을 예상한다. [해석] 결과 발표까지의 진행 단계이며 효과 입증이나 신규 임상 등록을 뜻하지 않는다. 등록처 변경 비교가 아닌 회사 공식 진행 발표로 분류했다.",
+      "highlight": "회사: Rivus · F2/F3 MASH · HU6 2상 등록 완료 · 결과 아직 없음",
+      "company": "Rivus Pharmaceuticals",
+      "drug": "dinifedriton (HU6)",
+      "tags": [
+        "MASH",
+        "대사",
+        "2상",
+        "등록 완료",
+        "신규 등록 아님"
+      ],
+      "clinical": {
+        "sponsor": "Rivus Pharmaceuticals",
+        "conditions": [
+          "F2/F3 MASH"
+        ],
+        "phase": "Phase 2",
+        "enrollment": 166,
+        "status": "등록 완료(회사 발표)",
+        "primary_endpoint": "6개월 MRI-PDFF 간지방 변화",
+        "design": "무작위·이중눈가림·위약대조"
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 공식 환자 등록 완료 발표. 신규 등록·스냅샷 중요 변경으로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Rivus 공식 발표",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411878/0/en/rivus-pharmaceuticals-announces-completion-of-patient-enrollment-in-amplify-phase-2-trial-for-dinifedriton-hu6-in-mash.html"
+        }
+      ],
+      "published_at": "2026-11-30T13:00:00Z",
+      "content_hash": "7e50ab3c",
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "실적·컨콜",
+        "priority": 75
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "12/1 AM 별도 원문 웹 조사",
+      "section": "news",
+      "status": "partial",
+      "checked_at": "2026-11-30T23:24:26Z",
+      "count": 2,
+      "reason": "일반 바이오·제약 및 Novo/Lilly/Roche/Pfizer/GSK/Sanofi 등 기업 묶음 검색. Summit 공식 본문, Sol-Gel 공식 배포문 검증. SEC 일부 본문 열기 실패 시 회사 합법 원문 사용. 과거 승인·목표 심사일 제외. 컨콜 전체 Q&A 미확인."
+    },
+    {
+      "source": "대사·심혈관·신장·안과 웹 조사",
+      "section": "clinical",
+      "status": "partial",
+      "checked_at": "2026-11-30T23:24:26Z",
+      "count": 1,
+      "reason": "질환별 결과·진행 발표 검색. Rivus 공식 AMPLIFY 등록 완료 직접 확인. NCT는 공식 배포문 등록처 연결의 목적지 확인. 등록처 본문·전체 스냅샷 비교 미완료. 신규 임상 등록으로 집계하지 않음."
+    },
+    {
+      "source": "공식 채용·공개 소셜 검색",
+      "section": "social",
+      "status": "partial",
+      "checked_at": "2026-11-30T23:24:26Z",
+      "count": 0,
+      "reason": "Lilly/Pfizer/Roche/BMS/GSK/Novo/Genentech, Alnylam/Ionis/Merck/Altimmune/Boehringer/Madrigal, AstraZeneca/Novartis/Sanofi/Amgen/Gilead/Regeneron/Vertex/Johnson 그룹 검색. LinkedIn·X 공개 검색에서 발행 가능한 검증 원문 미확보. Altimmune 동적 본문 미확보. 전체 회사 개별 공고 전수 조사 아님."
+    }
+  ],
+  "updated_at": "2026-11-30T23:24:26Z",
+  "status": "partial",
+  "section_status": {
+    "news": {
+      "message": "11/30 미국 발표 2건을 12/1 오전에 한국어 검토. Summit PFS·OS·안전성과 Sol-Gel 1차·2차 지표를 구분했습니다. 정확한 발행 시각 미확인인 Summit은 날짜만 기록했습니다. 컨콜 Q&A 전체 검증은 미완료입니다."
+    },
+    "clinical": {
+      "message": "MASH AMPLIFY 2상 등록 완료를 회사 공식 진행 발표로 선별했습니다. 신규 등록이나 등록처 중요 변경 건수가 아닙니다. 국제 등록처 전수·이전 스냅샷 비교는 미완료입니다."
+    },
+    "social": {
+      "message": "여러 기업별·공개 소셜 후보를 검색했으나 새로 검증해 추가한 채용은 없습니다. 오전에 소개한 노보 및 반복 Arrowhead 공고는 재발행하지 않습니다. 일부 동적 페이지 본문과 X·LinkedIn 검증은 미완료입니다."
+    }
+  }
+}
