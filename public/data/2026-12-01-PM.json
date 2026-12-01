@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-01",
+  "slot": "PM",
+  "window": {
+    "start": "2026-11-30T23:00:00Z",
+    "end": "2026-12-01T07:00:00Z"
+  },
+  "items": [
+    {
+      "id": "regeneron-job-R51640",
+      "event_key": "job:regeneron:R51640",
+      "report_date": "2026-12-01",
+      "slot": "PM",
+      "section": "social",
+      "kind": "job",
+      "title": "리제네론, 세포·유전자치료 CMC 규제 매니저 채용 · 글로벌 허가자료 전문가",
+      "summary": "[사실] 공식 공고 R51640은 세포·유전자치료 및 합성 올리고뉴클레오타이드 제품의 CMC 규제 전략, 임상시험·판매허가 제출자료와 시판 후 변경을 담당한다. 학사+6년 이상 또는 고급학위+3년 이상 관련 경력, CMC 규제업무 2~4년 경험을 요구한다. 근무지는 미국 Warren·Tarrytown·Rensselaer다. [해석] 제조·품질·허가를 연결하는 전문직 채용이다. 특정 임상 성공이나 신규 조직 확대의 증거는 아니다. 최초 게시일은 확인되지 않아 현재 공고·당일 신규 아님으로 표시한다.",
+      "highlight": "회사: Regeneron · 분야: CMC 규제 · 전문가: 세포·유전자치료 허가자료·글로벌 규제",
+      "company": "Regeneron",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "CMC",
+        "세포·유전자치료",
+        "규제",
+        "현재 공고",
+        "당일 신규 아님"
+      ],
+      "sources": [
+        {
+          "label": "Regeneron 공식 채용",
+          "url": "https://careers.regeneron.com/en/jobs/r51640/mgr-cmc-regulatory-affairs/"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-01T07:29:48Z",
+      "infographic": null,
+      "job": {
+        "id": "R51640",
+        "field": "세포·유전자치료·올리고뉴클레오타이드 CMC 규제",
+        "expertise": "글로벌 CMC 규제 전략 및 CTA/IND·판매허가·시판 후 제출 경험",
+        "first_posted_at": null,
+        "first_seen_at": "2026-12-01T07:29:48Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-01T07:29:48Z"
+      },
+      "content_hash": "e5173ca0",
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "12/1 PM 별도 웹 뉴스 조사",
+      "section": "news",
+      "status": "partial",
+      "checked_at": "2026-12-01T07:29:48Z",
+      "count": 0,
+      "reason": "기업 미지정 바이오·제약 및 Novo/Lilly/Roche/Pfizer/GSK/Sanofi, Novartis/AstraZeneca/Merck/Takeda/Boehringer 묶음 검색. 새 사건으로 원문 검증한 추가 항목 없음. 목표 심사일·일정·과거 승인 재소개 제외. 검토 시작 시 서버 회차 보고서 404, 서버 수집 완료를 의미하지 않음."
+    },
+    {
+      "source": "질환별 임상 후보 검색",
+      "section": "clinical",
+      "status": "partial",
+      "checked_at": "2026-12-01T07:29:48Z",
+      "count": 0,
+      "reason": "MASH/비만/심혈관/신장/안과 검색. 예정 시작·완료일만 확인한 후보는 신규 임상으로 발행하지 않음. 등록처 신규 공개일·이전 스냅샷 실제 변경 검증 및 국제 등록처 전수 확인 미완료."
+    },
+    {
+      "source": "채용·공개 소셜 후보 조사",
+      "section": "social",
+      "status": "partial",
+      "checked_at": "2026-12-01T07:29:48Z",
+      "count": 1,
+      "reason": "등록 기업을 여러 그룹으로 검색: Lilly/Pfizer/Roche/BMS/GSK/Novo/Genentech, Alnylam/Ionis/Merck/Altimmune/Boehringer/Madrigal, AstraZeneca/Novartis/Sanofi/Amgen/Gilead/Regeneron/Vertex/Johnson. Regeneron R51640 공식 본문·자격 검증. 아카이브 읽기 실패 없이 570개 사회·채용 기록 ID·URL 대조. LinkedIn/X 검색에서 발행 가능한 추가 원문 미확보. Altimmune 동적 상세 미확보. 모든 기업 개별 공고 전수 검증 아님."
+    }
+  ],
+  "updated_at": "2026-12-01T07:29:48Z",
+  "status": "partial",
+  "section_status": {
+    "news": {
+      "message": "12/1 오후 구간의 신규 사건으로 원문 검증해 추가한 뉴스는 없습니다. 일반·기업별 검색에서 캘린더 목표일·기존 보도 재소개는 새 승인·결과로 발행하지 않았습니다. 전체 뉴스 없음과 구분합니다."
+    },
+    "clinical": {
+      "message": "대사·심혈관·신장·안과 후보 검색에서 이번 구간 신규 등록·중요 변경을 직접 증명해 추가한 항목은 없습니다. 예정 시작·완료일은 신규 등록 근거로 사용하지 않았습니다. 등록처 전수·이전 스냅샷 비교는 미완료입니다."
+    },
+    "social": {
+      "message": "리제네론 CMC 규제 매니저 현재 공고 1건을 공식 원문으로 검토했습니다. 최초 게시일 미확인이며 당일 신규 채용으로 집계하지 않습니다. 과거 사회·채용 기록 570건을 ID·URL 대조했으며 기존 공고는 재발행하지 않습니다."
+    }
+  }
+}
