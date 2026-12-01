@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-02",
+  "slot": "AM",
+  "window": {
+    "start": "2026-12-01T07:00:00Z",
+    "end": "2026-12-01T23:00:00Z"
+  },
+  "items": [
+    {
+      "report_date": "2026-12-02",
+      "slot": "AM",
+      "collected_at": "2026-12-01T23:11:03Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-01T23:11:03Z"
+      },
+      "nct": "",
+      "id": "shionogi-f2g-20261201",
+      "event_key": "shionogi:f2g:acquisition-announcement:20261201",
+      "section": "news",
+      "kind": "acquisition",
+      "title": "시오노기, F2G 인수 추진…선급 8억 달러·조건부 최대 7.5억 달러",
+      "summary": "[사실] 시오노기는 F2G 지분 전량 인수를 위한 확정 주식매매계약을 발표했다. 선급 대가는 조정 조건부 8억 달러이며, 최대 7.5억 달러의 조건부 대가에는 olorofim 미국 첫 승인 시 1.5억 달러와 판매 마일스톤이 포함된다. [해석] 기존 지역 라이선스에서 글로벌 항진균제 권리 확보로 확대하는 거래다. 최대 총액을 확정 지급액으로 보거나 거래 종결·미국 허가가 완료됐다고 해석하지 않는다. 발표는 12/1이며 정확한 원문 시각 미확인으로 이번 회차에 지연 발견해 보강한다.",
+      "highlight": "확정 선급·조건부 마일스톤·거래 종결을 구분",
+      "company": "Shionogi / F2G",
+      "drug": "olorofim",
+      "tags": [
+        "인수",
+        "항진균제",
+        "조건부 대가",
+        "지연 발견"
+      ],
+      "sources": [
+        {
+          "label": "Shionogi 공식 발표",
+          "url": "https://www.shionogi.com/us/en/news/2026/12/shionogi-reinforces-commitment-to-infectious-disease-with-planned-acquisition-of-f2g-ltd-securing-global-rights-to-investigational-antifungal-olorofim.html"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "content_hash": "d1ac1294",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-12-02",
+      "slot": "AM",
+      "collected_at": "2026-12-01T23:11:03Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-01T23:11:03Z"
+      },
+      "nct": "",
+      "id": "noom-novo-20261201",
+      "event_key": "noom:novo:care-platform-collaboration:20261201",
+      "section": "news",
+      "kind": "partnership",
+      "title": "Noom·노보, Wegovy 접근성과 행동변화·진료 지원을 결합하는 협력",
+      "summary": "[사실] Noom은 노보의 허가된 비만 치료제를 의사 주도 관리 플랫폼의 행동변화·임상·대사건강 지원과 결합하는 협력을 발표했다. 적격 회원의 Wegovy 접근성 확대가 목적이다. [해석] 처방약 유통·환자 관리 경로의 협력이며 신규 약물 허가나 임상 효과 비교 결과는 아니다. 이 발표만으로 장기 치료 지속성·재증가 방지 효과를 확정하지 않는다. 계약 금액은 확인되지 않았다.",
+      "highlight": "비만약 접근성과 환자 관리의 결합 · 새 임상 결과 아님",
+      "company": "Noom / Novo Nordisk",
+      "drug": "Wegovy (semaglutide)",
+      "tags": [
+        "비만",
+        "대사",
+        "플랫폼",
+        "상업화 협력"
+      ],
+      "sources": [
+        {
+          "label": "Noom 공식 발표",
+          "url": "https://www.noom.com/in-the-news/noom-and-novo-collaborate-to-bring-obesity-treatments-to-nooms-integrated-care-platform/"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "content_hash": "e62fd454",
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-12-02",
+      "slot": "AM",
+      "collected_at": "2026-12-01T23:11:03Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-01T23:11:03Z"
+      },
+      "nct": [
+        "NCT07834372",
+        "NCT07853716"
+      ],
+      "id": "heartflow-rct-enrollment-20261201",
+      "event_key": "heartflow:rewrite-cad-refine-cac:first-patients:20261201",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "Heartflow, 무증상 고위험 관상동맥질환 RCT 2건 첫 환자 등록",
+      "summary": "[사실] REWRITE-CAD(350명)와 REFINE-CAC(500명)는 CCTA 후 플라크 분석 결과를 의사에게 제공하는 군과 통상 관리군을 비교한다. 주요 지표는 90일 지질저하치료 시작·강화 또는 변경이며, 주요 결과는 2028년 4분기 예정이다. [해석] 약물 효능시험이 아닌 영상 기반 치료 의사결정 연구의 진행 소식이다. 신규 임상 등록이나 심혈관 사건 감소 결과로 집계하지 않는다.",
+      "highlight": "회사: Heartflow · 무증상 CAD · 영상 분석 기반 치료 결정 RCT · 결과 미발표",
+      "company": "Heartflow",
+      "drug": "해당 없음(Heartflow Plaque Analysis)",
+      "tags": [
+        "심혈관",
+        "CAD",
+        "첫 환자 등록",
+        "영상 AI",
+        "신규 등록 아님"
+      ],
+      "clinical": {
+        "sponsor": "Heartflow",
+        "conditions": [
+          "무증상 고위험 관상동맥질환"
+        ],
+        "phase": "해당 없음(진료전략·영상기술 RCT)",
+        "enrollment": 850,
+        "status": "첫 환자 등록(회사 발표)",
+        "primary_endpoint": "90일 지질저하치료 시작·강화/변경",
+        "design": "CCTA 후 분석결과 공유 대 통상 관리 무작위 비교"
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 공식 첫 환자 등록 발표. 최초 등록일·이전 스냅샷 중요변경 비교로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Heartflow 공식 배포문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412855/0/en/heartflow-begins-enrollment-in-high-risk-asymptomatic-randomized-controlled-trials-appoints-preventive-cardiology-leader-ron-blankstein-m-d-as-chief-scientific-officer.html"
+        }
+      ],
+      "published_at": "2026-12-01T13:00:00Z",
+      "content_hash": "a5d05a28",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "12/2 AM 별도 웹·기업별 뉴스 조사",
+      "section": "news",
+      "status": "partial",
+      "checked_at": "2026-12-01T23:11:03Z",
+      "count": 2,
+      "reason": "기업 미지정 글로벌 검색 및 Novo/Lilly/Roche/Pfizer/GSK/Sanofi 검색. 시오노기 공식 인수 발표, Noom 공식 협력 원문 확인. 시오노기 날짜만 확인되어 지연 발견 표시. 컨콜 전체 Q&A 미완료."
+    },
+    {
+      "source": "대사·심혈관·신장·안과 임상 후보",
+      "section": "clinical",
+      "status": "partial",
+      "checked_at": "2026-12-01T23:11:03Z",
+      "count": 1,
+      "reason": "질환별 발표·결과 검색. Heartflow 공식 첫 환자 등록·NCT·규모·평가변수 확인. 신규 등록 또는 등록처 중요 변경 검증으로 집계하지 않음. 등록처 전수와 구조화 이전 스냅샷 비교 미완료."
+    },
+    {
+      "source": "공식 채용·공개 소셜 검색",
+      "section": "social",
+      "status": "partial",
+      "checked_at": "2026-12-01T23:11:03Z",
+      "count": 0,
+      "reason": "Lilly/Pfizer/Roche/BMS/GSK/Novo/Genentech, Alnylam/Ionis/Merck/Altimmune/Boehringer/Madrigal, AstraZeneca/Novartis/Sanofi/Amgen/Gilead/Regeneron/Vertex/Johnson 그룹 검색. LinkedIn/X 공개 검색에서 발행 가능한 신규 검증 원문 미확보. 모든 회사 개별 공고 전수 조사 아님."
+    }
+  ],
+  "updated_at": "2026-12-01T23:11:03Z",
+  "status": "partial",
+  "section_status": {
+    "news": {
+      "message": "공식 원문 검토 뉴스 2건. 시오노기는 발행 시각 미확인·지연 발견으로 표시했고, 선급·조건부 대가를 분리했습니다. Noom 협력을 새 임상 결과로 해석하지 않았습니다."
+    },
+    "clinical": {
+      "message": "Heartflow RCT 2건의 첫 환자 등록 발표를 1개 진행 소식으로 묶었습니다. 신규 등록·중요 필드 변경 건수가 아닙니다. 등록처 전수·이전 스냅샷 비교는 미완료입니다."
+    },
+    "social": {
+      "message": "등록 기업별·공개 소셜 후보를 검색했으나 새로 원문 검증해 추가한 공고는 없습니다. 기존 공고는 재발행하지 않으며, 동적 채용 페이지·소셜 검증 미완료는 채용 없음과 다릅니다."
+    }
+  }
+}
