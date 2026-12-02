@@ -32,3 +32,10 @@ GitHub main 최신 보고서/index를 읽어 병합한다. 큰 파일의 fetch_f
 - 매 회차 sources.json의 채용 웹 확인 대상을 검색한다. 공식 채용 페이지와 회사가 연결한 채용 플랫폼에서 원문을 검증한다. Roche와 Genentech는 공식 채용 창구를 각각 확인하며 동일 공고는 합친다.
 - 명시된 기업 외 상장 바이오·제약사도 검색한다. [Nasdaq Biotechnology Index](https://indexes.nasdaqomx.com/Index/Overview/NBI), [SEC 거래소별 상장사 자료](https://www.sec.gov/files/company_tickers_exchange.json), [한국거래소 상장법인 목록](https://kind.krx.co.kr/corpgeneral/corpList.do), [홍콩거래소 주식 목록](https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities) 등 지역별 공식 목록과 기업 미지정 직무 검색으로 후보군을 확장한다. 북미·유럽·아시아를 폭넓게 검색하고, 기존 목록 밖에서 관련 공고를 발견하면 공식 채용 URL을 확인해 두 출처 파일에 추가한다.
 - 검색은 대사·심혈관·신장·안과 및 사업개발·임상개발·CMC·Medical Affairs·상업화 관련 직무를 우선한다. LinkedIn·X는 공개 탐색 경로로 사용한다. coverage에 확인한 기업과 미확인 출처를 기록한다. 상장 여부가 검색 대상이라는 의미이며 매회 전 세계 상장사 전수 확인을 뜻하지 않는다.
+
+
+## 바이오 연구 채용 누락 보완 (2026-12-03)
+- L’Oréal 공식 채용(https://careers.loreal.com/)을 매 회차 웹 확인 대상에 포함한다. 제약·바이오 업종 분류만으로 후보를 제한하지 않는다. 화장품·소비재 기업의 피부·두피·모낭·모발·세포생물학·조직공학·재생·오가노이드·단일세포/공간 오믹스·바이오 연구 관련 공고도 직무 내용으로 선별한다.
+- 기업명 묶음 검색에 더해 회사명 없는 직무·기술 검색을 영어·프랑스어 등 원문 언어로 수행한다. Research Technician, Research Engineer, skin/scalp/hair follicle biology, technicien recherche, biologie cuir chevelu 등을 포함한다. 단순 판매·일반 마케팅 공고를 바이오 연구직으로 분류하지 않는다.
+- 사용자가 제보한 L’Oréal Research Technician 공고 ID 47427428608: https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608 . 2026-12-03 검색 도구에서 프랑스어·영어 원문 접근 실패. 상세 직무·최초 게시일·현재 모집 여부는 미검증으로 기록하고 후속 공개 원문 확인 대상으로 유지한다. URL만으로 모낭 연구 등 세부 내용을 단정하거나 reviewed를 붙이지 않는다.
+- 출처 목록 추가는 자동 수집 연결 또는 매회 모든 공고 검증 완료를 의미하지 않는다. 접근 실패는 coverage에 미확인으로 기록한다.

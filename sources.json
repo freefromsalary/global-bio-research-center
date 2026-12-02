@@ -384,6 +384,14 @@
       "url": "https://www.careers.jnj.com/",
       "enabled": false,
       "reason": "웹 검색·공식 원문 확인 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "name": "L’Oréal 공식 연구·혁신 채용",
+      "company": "L’Oréal",
+      "section": "social",
+      "url": "https://careers.loreal.com/",
+      "enabled": false,
+      "reason": "공식 웹 원문 검토 대상. 피부·두피·모낭·세포생물학 등 바이오 연구직 포함. 서버 자동 수집 어댑터 미연결."
     }
   ]
 }

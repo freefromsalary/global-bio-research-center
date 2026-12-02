@@ -339,6 +339,13 @@
       "section": "social",
       "url": "https://www.careers.jnj.com/",
       "mode": "web_review"
+    },
+    {
+      "name": "L’Oréal 공식 연구·혁신 채용",
+      "company": "L’Oréal",
+      "section": "social",
+      "url": "https://careers.loreal.com/",
+      "mode": "web_review"
     }
   ]
 }
