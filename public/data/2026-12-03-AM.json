@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-03",
+  "slot": "AM",
+  "window": {
+    "start": "2026-12-02T07:00:00Z",
+    "end": "2026-12-02T23:00:00Z"
+  },
+  "items": [
+    {
+      "report_date": "2026-12-03",
+      "slot": "AM",
+      "collected_at": "2026-12-02T23:40:54Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-02T23:40:54Z"
+      },
+      "nct": "",
+      "id": "pfizer-litfulo-nsv-20261202",
+      "event_key": "pfizer:litfulo:nsv-filing-acceptance:20261202",
+      "section": "news",
+      "kind": "regulatory_update",
+      "title": "화이자 LITFULO 성인 비분절형 백반증 신청 FDA 접수…승인은 아직",
+      "summary": "[사실] FDA가 ritlecitinib의 성인 비분절형 백반증 추가 신청을 접수했고 심사 목표는 2027년 하반기다. EMA도 신청을 검증해 심사 중이다. 근거는 TRANQUILLO 2·TRANQUILLO 3상 프로그램이다. [해석] 적응증 확장 심사의 진전이며 새 적응증 승인이나 새 3상 결과 발표와는 구분한다. 중등도 원형탈모의 혁신치료제 지정은 별도 적응증 소식이다.",
+      "highlight": "미국·유럽 심사 진전 · 백반증 승인 확정 아님",
+      "company": "Pfizer",
+      "drug": "LITFULO (ritlecitinib)",
+      "tags": [
+        "규제",
+        "FDA",
+        "백반증",
+        "추가 신청 접수"
+      ],
+      "sources": [
+        {
+          "label": "Pfizer 공식 발표",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/fda-accepts-pfizers-application-litfulo-adults-nonsegmental"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "content_hash": "54f364cc",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 35
+      }
+    },
+    {
+      "report_date": "2026-12-03",
+      "slot": "AM",
+      "collected_at": "2026-12-02T23:40:54Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-02T23:40:54Z"
+      },
+      "nct": "",
+      "id": "helus-offering-20261202",
+      "event_key": "helus:125m-offering-pricing:20261202",
+      "section": "news",
+      "kind": "financing",
+      "title": "Helus, 주당 8달러 공모 가격 확정…총조달 예정액 1억2500만 달러",
+      "summary": "[사실] Helus는 보통주 1562만5000주를 주당 8달러에 공모하는 가격을 확정했다. 수수료·비용 차감 전 총액은 1억2500만 달러이며 인수단 추가매수 옵션은 별도다. 자금은 HLP003·HLP004 개발과 운영에 사용할 계획이고 종결은 조건 충족을 전제로 12월 3일경 예상한다. [해석] 개발 자금 확보 계획과 주식 희석을 함께 평가해야 한다. 순유입액 또는 납입 완료액이 아니다. 최초 발행 시각 미확인으로 전일 후보를 이번 회차에 지연 보강한다.",
+      "highlight": "공모 가격 확정 · 총액/순액·옵션·납입 완료를 구분",
+      "company": "Helus Pharma",
+      "drug": "HLP003 / HLP004",
+      "tags": [
+        "자금조달",
+        "공모",
+        "희석",
+        "지연 발견"
+      ],
+      "sources": [
+        {
+          "label": "Helus 공식 IR 발표",
+          "url": "https://ir.helus.com/news-releases/news-release-details/helus-pharma-announces-pricing-us125-million-public-offering"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "content_hash": "61edf398",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 15
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "12/3 AM 별도 웹·기업별 뉴스 조사",
+      "section": "news",
+      "status": "partial",
+      "checked_at": "2026-12-02T23:40:54Z",
+      "count": 2,
+      "reason": "기업 미지정 바이오·제약 및 Novo/Lilly/Roche/Pfizer/GSK/Sanofi 검색. Pfizer·Helus 공식 원문 직접 확인. GlobeNewswire Helus 직접 열기 실패는 공식 IR로 대체. Helus 발행시각 미확인·지연 보강. 컨콜 전체 Q&A 미완료."
+    },
+    {
+      "source": "질환별 임상 후보 검토",
+      "section": "clinical",
+      "status": "partial",
+      "checked_at": "2026-12-02T23:40:54Z",
+      "count": 0,
+      "reason": "MASH/비만/심혈관/신장/안과 후보 검색. JAMA EMPAVR 논문 목록 확인했으나 결과 본문 미검증으로 미발행. 등록처 전수·신규 공개일·이전 스냅샷 변경 검증 미완료."
+    },
+    {
+      "source": "공식 채용·공개 소셜 검색",
+      "section": "social",
+      "status": "partial",
+      "checked_at": "2026-12-02T23:40:54Z",
+      "count": 0,
+      "reason": "Lilly/Pfizer/Roche/BMS/GSK/Novo/Genentech, Alnylam/Ionis/Merck/Altimmune/Boehringer/Madrigal, AstraZeneca/Novartis/Sanofi/Amgen/Gilead/Regeneron/Vertex/Johnson 그룹 검색. LinkedIn/X에서 발행 가능한 새 검증 원문 미확보. 모든 기업 개별 공고 상세 전수 조사 아님."
+    }
+  ],
+  "updated_at": "2026-12-02T23:40:54Z",
+  "status": "partial",
+  "section_status": {
+    "news": {
+      "message": "공식 원문 검토 2건. 신청 접수와 승인, 공모 가격 결정과 납입 완료를 분리했습니다. 날짜는 확인했으나 출처 시간대가 명확하지 않은 시각은 정규화하지 않았습니다. Helus는 지연 발견 표시."
+    },
+    "clinical": {
+      "message": "대사·심혈관·신장·안과 후보를 검색했으나 이번 회차에 직접 결과를 검증해 추가한 임상은 없습니다. EMPAVR 논문 목록은 확인했으나 결과 본문 검증 미완료로 발행하지 않았습니다. 신규 등록·중요 변경 및 등록처 전수 검증도 미완료입니다."
+    },
+    "social": {
+      "message": "등록 기업별·공개 소셜 후보를 검색했으나 새로 검증해 추가한 공고는 없습니다. 기존 채용은 재발행하지 않습니다. 일부 동적 본문·최초 게시일 미검증은 실제 채용 없음과 다릅니다."
+    }
+  }
+}
