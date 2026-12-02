@@ -87,6 +87,63 @@
         "category": "계약·사업개발",
         "priority": 15
       }
+    },
+    {
+      "id": "loreal-job-262715",
+      "event_key": "job:loreal:262715",
+      "report_date": "2026-12-03",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "로레알, 모발·두피 생물학 Research Technician 채용 · 세포모델·스크리닝 전문가",
+      "summary": "[사실] 프랑스 Aulnay-sous-Bois 연구·혁신 부문의 전일제 기간제(CDD) 공고다. 모발·두피 생물학 연구, 2D·3D·공동배양·재구성 세포모델 시험법 개발·검증, 원료의 생물학적 평가와 HTS·Episkin 플랫폼 시험 이전을 담당한다. 세포생물학·생명공학·생화학 관련 교육과 세포배양 중심의 연구·개발 실무 최소 5년을 요구한다. [해석] 화장품 기업 내 바이오 연구직으로 추적할 가치가 있다. 특정 약물개발·탈모 치료제 임상이나 사업계약의 증거는 아니다. 페이지 표시일은 12월 2일이며 오늘 오전 회차에 사용자 제보 후 브라우저 검증해 지연 보강했다.",
+      "highlight": "회사: L’Oréal · 분야: 모발·두피 세포생물학 · 전문가: 세포배양·2D/3D 모델·기능성 스크리닝",
+      "company": "L’Oréal",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "모발·두피",
+        "세포생물학",
+        "2D/3D 모델",
+        "원료 평가",
+        "현재 공고",
+        "지연 보강"
+      ],
+      "sources": [
+        {
+          "label": "L’Oréal 공식 채용 · 브라우저 본문 확인",
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "collected_at": "2026-12-02T23:49:48Z",
+      "infographic": null,
+      "job": {
+        "id": "262715",
+        "web_id": "47427428608",
+        "field": "모발·두피 생물학·세포모델 기반 원료 평가",
+        "expertise": "세포배양·이미징·분자생물학/생화학·유세포분석, 관련 연구·개발 실무 최소 5년",
+        "location": "Aulnay-sous-Bois, France",
+        "contract": "CDD (전일제 기간제)",
+        "displayed_date": "2026-12-02",
+        "first_posted_at": null,
+        "first_seen_at": "2026-12-02T23:49:48Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-02T23:49:48Z",
+        "method": "browser",
+        "evidence": "공식 페이지 본문·공고번호262715·표시 날짜·담당 업무·요구 자격 직접 확인"
+      },
+      "content_hash": "bb39dd81",
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      }
     }
   ],
   "coverage": [
@@ -113,9 +170,18 @@
       "checked_at": "2026-12-02T23:40:54Z",
       "count": 0,
       "reason": "Lilly/Pfizer/Roche/BMS/GSK/Novo/Genentech, Alnylam/Ionis/Merck/Altimmune/Boehringer/Madrigal, AstraZeneca/Novartis/Sanofi/Amgen/Gilead/Regeneron/Vertex/Johnson 그룹 검색. LinkedIn/X에서 발행 가능한 새 검증 원문 미확보. 모든 기업 개별 공고 상세 전수 조사 아님."
+    },
+    {
+      "source": "L’Oréal 공식 채용 · 실제 브라우저 검증",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2026-12-02T23:49:48Z",
+      "count": 1,
+      "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+      "reason": "검색 도구 실패 후 실제 브라우저에서 본문·requisition262715·표시일12/2·CDD·업무·5년 이상 경력 확인. 12/3 AM 사용자 요청 보강. 표시일과 최초 게시일을 구분."
     }
   ],
-  "updated_at": "2026-12-02T23:40:54Z",
+  "updated_at": "2026-12-02T23:49:48Z",
   "status": "partial",
   "section_status": {
     "news": {
@@ -125,7 +191,7 @@
       "message": "대사·심혈관·신장·안과 후보를 검색했으나 이번 회차에 직접 결과를 검증해 추가한 임상은 없습니다. EMPAVR 논문 목록은 확인했으나 결과 본문 검증 미완료로 발행하지 않았습니다. 신규 등록·중요 변경 및 등록처 전수 검증도 미완료입니다."
     },
     "social": {
-      "message": "등록 기업별·공개 소셜 후보를 검색했으나 새로 검증해 추가한 공고는 없습니다. 기존 채용은 재발행하지 않습니다. 일부 동적 본문·최초 게시일 미검증은 실제 채용 없음과 다릅니다."
+      "message": "로레알 모발·두피 생물학 연구직 1건을 실제 브라우저로 원문 검증해 오전 회차에 지연 보강했습니다. 페이지 표시일은 12/2, 최초 게시일인지는 미확인입니다. 기존 다른 기업 공고는 반복 발행하지 않습니다."
     }
   }
 }
