@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-02",
+  "slot": "PM",
+  "window": {
+    "start": "2026-12-01T23:00:00Z",
+    "end": "2026-12-02T07:00:00Z"
+  },
+  "items": [],
+  "coverage": [
+    {
+      "source": "12/2 PM 별도 웹·기업별 뉴스 조사",
+      "section": "news",
+      "status": "partial",
+      "checked_at": "2026-12-02T07:58:17Z",
+      "count": 0,
+      "reason": "일반 바이오·제약 및 Novo/Lilly/Roche/Pfizer/GSK/Sanofi 묶음 검색. 규제·계약·실적·컨콜 후보 탐색. Helus 자금조달 날짜는 확인했으나 회차 내 발행시각 검증 미완료, Cinclus는 전일 사건 재보도 후보로 추가 발행하지 않음. 서버 회차 보고서는 최초 읽기 시 404였으며 원천 수집 완료를 의미하지 않음."
+    },
+    {
+      "source": "질환별 임상 후보 검토",
+      "section": "clinical",
+      "status": "partial",
+      "checked_at": "2026-12-02T07:58:17Z",
+      "count": 0,
+      "reason": "MASH/비만/심혈관/신장/안과 결과·시험 후보 검색. 예정 발표·완료일과 지난달 행사 안내 제외. 신규 공개일 또는 이전 스냅샷 실제 변화 증거 미확보. 국제 등록처 전수 확인 미완료."
+    },
+    {
+      "source": "공식 채용·공개 소셜 후보 검색",
+      "section": "social",
+      "status": "partial",
+      "checked_at": "2026-12-02T07:58:17Z",
+      "count": 0,
+      "reason": "Lilly/Pfizer/Roche/BMS/GSK/Novo/Genentech, Alnylam/Ionis/Merck/Altimmune/Boehringer/Madrigal, AstraZeneca/Novartis/Sanofi/Amgen/Gilead/Regeneron/Vertex/Johnson 그룹 검색. LinkedIn 후보 중 상세·시각 미검증 및 익명 고용주 공고 미발행. X 날짜 검색 발행 가능 원문 미확보. 전체 회사 개별 상세 전수 검증 아님."
+    }
+  ],
+  "updated_at": "2026-12-02T07:58:17Z",
+  "status": "partial",
+  "section_status": {
+    "news": {
+      "message": "12/2 오후 구간 신규 사건으로 원문·발행 시각을 검증해 추가한 뉴스는 없습니다. 날짜만 확인되거나 과거 사건의 재보도인 후보는 회차 내 신규로 단정하지 않았습니다. 전체 뉴스 부재를 의미하지 않습니다."
+    },
+    "clinical": {
+      "message": "대사·심혈관·신장·안과 후보 검색에서 신규 등록 또는 중요 변경으로 검증한 추가 항목은 없습니다. 예정 발표·시작·완료일은 결과나 신규 등록으로 집계하지 않았습니다. 등록처 전수 및 스냅샷 비교 미완료입니다."
+    },
+    "social": {
+      "message": "기업별·공개 소셜 채용 후보를 검색했으나 추가로 검증해 발행한 공고는 없습니다. 기존 노보·리제네론·Arrowhead 공고는 재발행하지 않습니다. 일부 상세 원문 검증 미완료는 채용 없음과 다릅니다."
+    }
+  }
+}
