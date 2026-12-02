@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T23:11:03Z",
+  "updated_at": "2026-12-02T00:41:16.630Z",
   "reports": [
     {
       "date": "2026-12-02",
       "slot": "AM",
       "file": "2026-12-02-AM.json",
-      "count": 3,
+      "count": 173,
       "status": "partial"
     },
     {
