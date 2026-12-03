@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "status": "not_started",
+  "items": [],
+  "coverage": [
+    {
+      "source": "별도 키워드 조사",
+      "status": "not_started",
+      "reason": "관심 키워드 설정을 등록했습니다. 첫 별도 원문 조사 전이며, 현재 결과는 기존 검토 브리핑에서 선별합니다."
+    }
+  ]
+}

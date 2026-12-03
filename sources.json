@@ -392,6 +392,34 @@
       "url": "https://careers.loreal.com/",
       "enabled": false,
       "reason": "공식 웹 원문 검토 대상. 피부·두피·모낭·세포생물학 등 바이오 연구직 포함. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "name": "KIND 관심 기업 공시·IR",
+      "url": "https://kind.krx.co.kr/",
+      "section": "news",
+      "enabled": false,
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "name": "KIPRIS 관심 자산·출원인 특허",
+      "url": "https://www.kipris.or.kr/",
+      "section": "news",
+      "enabled": false,
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "name": "ClinicalTrials.gov 관심 자산 검색",
+      "url": "https://clinicaltrials.gov/",
+      "section": "news",
+      "enabled": false,
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "name": "Pfizer 비만 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "section": "news",
+      "enabled": false,
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
     }
   ]
 }

@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-03",
+  "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
+  "sources": [
+    {
+      "label": "회사 공식 홈페이지·IR",
+      "url": "https://www.ddpharmatech.com/"
+    },
+    {
+      "label": "올릭스 공시·IR (KIND)",
+      "url": "https://kind.krx.co.kr/"
+    },
+    {
+      "label": "Pfizer 공식 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline"
+    },
+    {
+      "label": "Google",
+      "url": "https://www.google.com/"
+    },
+    {
+      "label": "LinkedIn 공개 검색",
+      "url": "https://www.linkedin.com/"
+    },
+    {
+      "label": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/"
+    },
+    {
+      "label": "KIND 공시",
+      "url": "https://kind.krx.co.kr/"
+    },
+    {
+      "label": "KIPRIS 특허",
+      "url": "https://www.kipris.or.kr/"
+    }
+  ],
+  "groups": [
+    {
+      "id": "dd",
+      "name": "디앤디파마텍 · 전체 자산",
+      "description": "DD01·자보페그두타이드와 DD18을 포함한 DD/NLY/TLY 코드·회사·플랫폼 소식",
+      "aliases": [
+        "D&D Pharmatech",
+        "D and D Pharmatech",
+        "DND Pharmatech",
+        "디앤디파마텍",
+        "디앤디 파마텍",
+        "347850",
+        "zabopegdutide",
+        "자보페그두타이드",
+        "자보페그듀타이드",
+        "DD01",
+        "DD02S",
+        "DD03",
+        "DD07",
+        "DD18",
+        "NLY01",
+        "NLY12",
+        "TLY012",
+        "pegsebrenatide",
+        "페그세브레나타이드",
+        "Neuraly",
+        "뉴랄리"
+      ],
+      "patterns": [
+        "\\bDD[\\s-]?\\d{2}[A-Z]?\\b",
+        "\\bNLY[\\s-]?\\d{2}\\b",
+        "\\bTLY[\\s-]?\\d{3}\\b"
+      ],
+      "sources": [
+        {
+          "label": "D&D 공식 파이프라인·뉴스",
+          "url": "https://www.ddpharmatech.com/"
+        },
+        {
+          "label": "DD01 명칭 공식 확인",
+          "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=111"
+        }
+      ]
+    },
+    {
+      "id": "ucn2",
+      "name": "UCN2 · DD18",
+      "description": "우로코르틴2·CRHR2 관련 자산과 비만·근육 보존 단서. 기전명만으로 DD18과 같은 약이라고 판단하지 않습니다.",
+      "aliases": [
+        "UCN2",
+        "UCN-2",
+        "Urocortin 2",
+        "Urocortin-2",
+        "우로코르틴2",
+        "유로코르틴2",
+        "DD18",
+        "CRHR2",
+        "CRF2"
+      ],
+      "sources": [
+        {
+          "label": "DD18·UCN2 공식 발표",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=110"
+        }
+      ]
+    },
+    {
+      "id": "olix",
+      "name": "올릭스 · 전체 파이프라인",
+      "description": "공개 OLX 코드 전체와 신규 코드 자동 탐색. 파트너·모발·피부·간·안과·지방조직 연구를 함께 추적",
+      "aliases": [
+        "OliX",
+        "OliX Pharmaceuticals",
+        "올릭스",
+        "226950",
+        "OLX702A",
+        "OLX501A",
+        "OLX104C",
+        "OLX101A",
+        "OLX301A",
+        "OLX301D",
+        "OLX304C",
+        "OLX703A",
+        "OLX706A",
+        "OLX706B",
+        "OLX706C",
+        "OLX702N",
+        "OLX702P",
+        "OLX702R",
+        "OLX702X",
+        "OLX40X"
+      ],
+      "patterns": [
+        "\\bOLX[\\s-]?\\d{2,4}[A-Z]*\\b"
+      ],
+      "sources": [
+        {
+          "label": "올릭스 공식 IR · KIND",
+          "url": "https://kind.krx.co.kr/external/dst/irReference/17802/2025%20OLIX_IR%20BOOK.pdf"
+        },
+        {
+          "label": "올릭스 공식 소통",
+          "url": "https://t.me/s/olix_official"
+        }
+      ]
+    },
+    {
+      "id": "pfizer",
+      "name": "화이자 · 비만/경구 자산",
+      "description": "코드·인수 자산 또는 화이자+비만 맥락을 탐색. 중단·과거 자산도 이력으로 구분",
+      "aliases": [
+        "berobenatide",
+        "베로베나타이드",
+        "베로베나티드",
+        "MET-097i",
+        "PF-08653944",
+        "PF'3944",
+        "MET-233i",
+        "PF-08653945",
+        "MET-034i",
+        "PF-08654696",
+        "PF-08654698",
+        "MET-815i",
+        "PF-08656795",
+        "PF-07976016",
+        "PF-07999415",
+        "YP05002",
+        "danuglipron",
+        "다누글리프론",
+        "PF-06882961",
+        "lotiglipron",
+        "로티글리프론",
+        "PF-07081532",
+        "Metsera",
+        "멧세라",
+        "메트세라",
+        "YaoPharma",
+        "야오파마"
+      ],
+      "companies": [
+        "Pfizer",
+        "화이자"
+      ],
+      "context": [
+        "obesity",
+        "비만",
+        "overweight",
+        "체중",
+        "GLP-1",
+        "GLP1",
+        "GIP",
+        "amylin",
+        "아밀린",
+        "oral",
+        "경구",
+        "weight management",
+        "Metsera",
+        "YaoPharma"
+      ],
+      "sources": [
+        {
+          "label": "Pfizer 공식 파이프라인",
+          "url": "https://www.pfizer.com/science/drug-product-pipeline"
+        },
+        {
+          "label": "YP05002 공식 계약",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement"
+        }
+      ]
+    },
+    {
+      "id": "gsk",
+      "name": "GSK · MASH/BD",
+      "description": "회사명과 MASH 또는 사업개발 맥락이 함께 확인된 내용만 선별",
+      "aliases": [],
+      "companies": [
+        "GSK",
+        "GlaxoSmithKline",
+        "글락소스미스클라인",
+        "지에스케이"
+      ],
+      "context": [
+        "MASH",
+        "NASH",
+        "MASLD",
+        "지방간염",
+        "대사이상",
+        "지방간",
+        "business development",
+        "사업개발",
+        "사업 개발",
+        "BD",
+        "licensing",
+        "license",
+        "라이선스",
+        "기술이전",
+        "기술 이전",
+        "in-licensing",
+        "out-licensing",
+        "partnership",
+        "partnering",
+        "제휴",
+        "파트너링",
+        "acquisition",
+        "인수",
+        "M&A",
+        "deal",
+        "계약"
+      ],
+      "sources": []
+    },
+    {
+      "id": "gilead",
+      "name": "길리어드 · MASH/BD",
+      "description": "회사명과 MASH 또는 사업개발 맥락이 함께 확인된 내용만 선별",
+      "aliases": [],
+      "companies": [
+        "Gilead",
+        "길리어드",
+        "길리어드사이언스"
+      ],
+      "context": [
+        "MASH",
+        "NASH",
+        "MASLD",
+        "지방간염",
+        "대사이상",
+        "지방간",
+        "business development",
+        "사업개발",
+        "사업 개발",
+        "BD",
+        "licensing",
+        "license",
+        "라이선스",
+        "기술이전",
+        "기술 이전",
+        "in-licensing",
+        "out-licensing",
+        "partnership",
+        "partnering",
+        "제휴",
+        "파트너링",
+        "acquisition",
+        "인수",
+        "M&A",
+        "deal",
+        "계약"
+      ],
+      "sources": []
+    },
+    {
+      "id": "abbvie",
+      "name": "애브비 · MASH/BD",
+      "description": "회사명과 MASH 또는 사업개발 맥락이 함께 확인된 내용만 선별",
+      "aliases": [],
+      "companies": [
+        "AbbVie",
+        "애브비",
+        "애브비이"
+      ],
+      "context": [
+        "MASH",
+        "NASH",
+        "MASLD",
+        "지방간염",
+        "대사이상",
+        "지방간",
+        "business development",
+        "사업개발",
+        "사업 개발",
+        "BD",
+        "licensing",
+        "license",
+        "라이선스",
+        "기술이전",
+        "기술 이전",
+        "in-licensing",
+        "out-licensing",
+        "partnership",
+        "partnering",
+        "제휴",
+        "파트너링",
+        "acquisition",
+        "인수",
+        "M&A",
+        "deal",
+        "계약"
+      ],
+      "sources": []
+    },
+    {
+      "id": "madrigal",
+      "name": "마드리갈 · MASH/BD",
+      "description": "회사명과 MASH 또는 사업개발 맥락이 함께 확인된 내용만 선별",
+      "aliases": [],
+      "companies": [
+        "Madrigal",
+        "마드리갈",
+        "매드리갈"
+      ],
+      "context": [
+        "MASH",
+        "NASH",
+        "MASLD",
+        "지방간염",
+        "대사이상",
+        "지방간",
+        "business development",
+        "사업개발",
+        "사업 개발",
+        "BD",
+        "licensing",
+        "license",
+        "라이선스",
+        "기술이전",
+        "기술 이전",
+        "in-licensing",
+        "out-licensing",
+        "partnership",
+        "partnering",
+        "제휴",
+        "파트너링",
+        "acquisition",
+        "인수",
+        "M&A",
+        "deal",
+        "계약"
+      ],
+      "sources": []
+    }
+  ]
+}

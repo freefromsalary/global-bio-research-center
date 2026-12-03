@@ -346,6 +346,30 @@
       "section": "social",
       "url": "https://careers.loreal.com/",
       "mode": "web_review"
+    },
+    {
+      "name": "KIND 관심 기업 공시·IR",
+      "url": "https://kind.krx.co.kr/",
+      "section": "news",
+      "mode": "web_review"
+    },
+    {
+      "name": "KIPRIS 관심 자산·출원인 특허",
+      "url": "https://www.kipris.or.kr/",
+      "section": "news",
+      "mode": "web_review"
+    },
+    {
+      "name": "ClinicalTrials.gov 관심 자산 검색",
+      "url": "https://clinicaltrials.gov/",
+      "section": "news",
+      "mode": "web_review"
+    },
+    {
+      "name": "Pfizer 비만 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "section": "news",
+      "mode": "web_review"
     }
   ]
 }
