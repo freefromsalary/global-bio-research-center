@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:51:58Z",
+  "updated_at": "2026-12-03T23:54:53Z",
   "status": "partial",
   "items": [
     {
@@ -56,6 +56,58 @@
         "priority": 75
       },
       "content_hash": "fnv1a:2526b763"
+    },
+    {
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "collected_at": "2026-12-03T23:54:53Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-03T23:54:53Z"
+      },
+      "nct": "",
+      "id": "hepta-madrigal-longitudinal-mash-20261203",
+      "event_key": "hepta:madrigal:collaboration-expanded:20261203",
+      "section": "news",
+      "kind": "research_collaboration",
+      "title": "Hepta·Madrigal, MASH 혈액 기반 치료반응 연구 협력 확대",
+      "summary": "[사실] Hepta의12월3일09:00 EST 배포문은 Madrigal 3상 프로그램의 종단 혈액 샘플과 임상 추적자료에 LiquidTransformer를 적용하는 협력 확대를 알렸다. cfDNA 메틸화 신호로 간 세포·생물학적 경로와 치료반응의 연관성을 연구한다. [해석] 연구 협력 확대이며 새 MASH 약물 효능 결과·진단 허가·대규모 약물 기술이전 발표가 아니다. 기존229명 진단 코호트는 앞선 AASLD 자료로 이번 새 결과와 구분한다. 금전 조건은 공개되지 않았다. 홈페이지에 새 글이 없어 Business Wire 공식 배포문의 합법 재전재 본문으로 검증했고 원 배포 링크는 브라우저 본문이 열리지 않았다.",
+      "highlight": "Madrigal · MASH/BD · Hepta 혈액기반 연구 확대 · 약물 효능 결과·금액 공개 없음",
+      "company": "Hepta / Madrigal Pharmaceuticals",
+      "drug": "LiquidTransformer (연구 플랫폼)",
+      "tags": [
+        "MASH",
+        "Madrigal",
+        "Hepta",
+        "연구 협력",
+        "액체생검",
+        "치료반응"
+      ],
+      "sources": [
+        {
+          "label": "Hepta 공식 Business Wire 배포문 재전재 · 09:00 EST",
+          "url": "https://wvva.marketminute.com/article/bizwire-2026-12-3-hepta-expands-collaboration-with-madrigal-to-read-liver-biology-from-blood-revealing-how-mash-and-its-treatment-affect-the-organ"
+        },
+        {
+          "label": "Business Wire 원 배포 링크 · 본문 접근 미확인",
+          "url": "https://www.businesswire.com/news/home/20261203026941/en/"
+        }
+      ],
+      "published_at": "2026-12-03T14:00:00Z",
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "madrigal"
+      ],
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "계약·사업개발",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:5dd7e49b"
     }
   ],
   "coverage": [
@@ -198,6 +250,211 @@
       "method": "browser",
       "report_date": "2026-12-03",
       "slot": "PM"
+    },
+    {
+      "source": "기업 미지정·기업별 일반 웹 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "검색어: biotech pharma December3 2026 licensing acquisition FDA clinical; Pfizer/GSK/Gilead/AbbVie/Madrigal obesity MASH; 디앤디파마텍/올릭스12/4. 독립매체·공식회사·공시 후보를 대조. 웹 전체 전수 확인 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "web_search_and_browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 뉴스",
+      "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+      "status": "ok",
+      "reason": "ARO-ALK7 Part2 중간 결과 본문 확인. IR 기존 /news-releases 경로404 후 공식 뉴스룸에서 대체 원문 확인.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Biohaven 공식 IR",
+      "url": "https://biohaven.gcs-web.com/news-releases/news-release-details/biohaven-and-sk-biopharmaceuticals-close-strategic-global",
+      "status": "ok",
+      "reason": "12/3 04:06 EST 종결·3.5억 달러 수령·부분 임상보류·비용 분담 확인.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "BioNTech 공식 성명",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html",
+      "status": "ok",
+      "reason": "PRESERVE-003 stage2 첫 중간분석 후 지속, 눈가림 및2027 두번째 분석 확인. 시각 미제공.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06937203",
+      "status": "partial",
+      "reason": "ARO-ALK7 단일 시험 본문 확인: 최초공개2025-04-22, 최종갱신2026-11-27,141명은전체시험모집수, 결과표없음. 관심임상 전체 신규/변경 대조는 미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Hepta 회사 홈페이지",
+      "url": "https://hepta.bio/",
+      "status": "partial",
+      "reason": "기술·발표 목록 확인. Madrigal 협력 새 글은 홈페이지 목록에 없어 공식 배포 재전재로 확인.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Hepta 공식 배포문 재전재",
+      "url": "https://wvva.marketminute.com/article/bizwire-2026-12-3-hepta-expands-collaboration-with-madrigal-to-read-liver-biology-from-blood-revealing-how-mash-and-its-treatment-affect-the-organ",
+      "status": "ok",
+      "reason": "Business Wire 배포문 전체·12/3 09:00 EST 확인. 연구 협력 확대, 신규 약물효능·금전조건 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Business Wire 원 배포 링크",
+      "url": "https://www.businesswire.com/news/home/20261203026941/en/",
+      "status": "failed",
+      "reason": "브라우저에서 본문 공백. 공식 배포 재전재 본문으로 합법 대체 검증.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "디앤디 공식 언론보도",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "ok",
+      "reason": "현재 첫 페이지 최신11/12. 이 목록에서 새 발표 미확인; 회사·자회사 전체 소식 없음의 의미 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "올릭스 공식 공개 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "ok",
+      "reason": "최신12/3 OLX104C 첫투약은 이전PM에 보강됨. 같은 소식을 AM에 재발행하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신12/2 LITFULO는 기존AM에 검토됨. 비만 자산 전체등록처·행사발언 비교는 미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 뉴스",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "12/3 Shingrix심혈관3상은 이전PM검토. 이번에새 MASH/BD로 재분류하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 공식 뉴스",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "브라우저목록 Loading Results 상태에서 완료 결과를 확보하지 못함. 소식 없음 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie 공식 뉴스",
+      "url": "https://news.abbvie.com/",
+      "status": "failed",
+      "reason": "실제 브라우저 탐색 시간초과. 이번회차MASH/BD새소식 검증 미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND 디앤디파마텍 검색",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍(A347850) 최근1년 최종보고서 검색 첫페이지 확인. 최신항목11/27,사업공시11/12·11/2등. 회사한곳첫페이지 결과만,모든관심회사공시전수아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "디앤디파마텍"
+    },
+    {
+      "source": "KIPRIS 디앤디파마텍 검색",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "status": "partial",
+      "reason": "한글회사명 검색: 국내22건 표시, 첫기준조회. 과거특허·다른출원인도포함되어 출원인/권리자와공개일검증필요. 이전스냅샷없어 신규/권리변경 발행0건으로 단정하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "디앤디파마텍",
+      "observed_result_count": 22
+    },
+    {
+      "source": "공개 LinkedIn 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "site:linkedin.com/posts Hepta Madrigal after:2026-12-02 검색은 결과없음. LinkedIn전체·채용전체 부재를뜻하지 않으며 게시물 원문검증은미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "site:linkedin.com/posts \"Hepta\" \"Madrigal\" after:2026-12-02"
+    },
+    {
+      "source": "기업명 없는 연구직 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "research technician hair follicle jobs after:2026-12-01 탐색. AI개요는근거로채택하지 않았고 검색결과공고의원문/최초일자미검증으로신규채용발행안함.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "\"research technician\" \"hair follicle\" jobs after:2026-12-01"
+    },
+    {
+      "source": "Reuters 독립 취재 후보",
+      "url": "https://www.reuters.com/legal/litigation/proposed-us-curbs-force-rethink-china-biotech-deals-2026-12-03/",
+      "status": "failed",
+      "reason": "웹검색으로중국바이오투자규제제안기사를발굴했으나실제브라우저본문공백. 미검토기사로발행하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "날짜 혼동 후보 제외",
+      "url": "https://www.shionogi.com/global/en/news/2026/11/e20261118_1.html",
+      "status": "partial",
+      "reason": "일반검색에서발굴된IntraBio종결은11/18, Kodiak DAYBREAK도과거발표, Exelixis12/3승인예정은이후연기공시존재. 이들을12/4신규사건으로발행하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "web_search_screening",
+      "report_date": "2026-12-04",
+      "slot": "AM"
     }
   ],
   "sessions": [
@@ -351,6 +608,224 @@
       "summary": "지연 보강: 올릭스 OLX104C 2a상 첫 투약을 공식 공개 채널로 확인해 뉴스에 저장했습니다. DD18 공개 후속 보도는 12/1 자료의 지연 발견으로 별도 저장했습니다. 회사 목록 일부·등록처·공시·특허 전체 검증은 미완료입니다.",
       "linked_event_keys": [
         "olix:olx104c:phase2a-first-dose:20261203"
+      ],
+      "new_keyword_item_count": 1
+    },
+    {
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-03T23:54:53Z",
+      "coverage": [
+        {
+          "source": "기업 미지정·기업별 일반 웹 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "검색어: biotech pharma December3 2026 licensing acquisition FDA clinical; Pfizer/GSK/Gilead/AbbVie/Madrigal obesity MASH; 디앤디파마텍/올릭스12/4. 독립매체·공식회사·공시 후보를 대조. 웹 전체 전수 확인 아님.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "web_search_and_browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "Arrowhead 공식 뉴스",
+          "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+          "status": "ok",
+          "reason": "ARO-ALK7 Part2 중간 결과 본문 확인. IR 기존 /news-releases 경로404 후 공식 뉴스룸에서 대체 원문 확인.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "Biohaven 공식 IR",
+          "url": "https://biohaven.gcs-web.com/news-releases/news-release-details/biohaven-and-sk-biopharmaceuticals-close-strategic-global",
+          "status": "ok",
+          "reason": "12/3 04:06 EST 종결·3.5억 달러 수령·부분 임상보류·비용 분담 확인.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "BioNTech 공식 성명",
+          "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html",
+          "status": "ok",
+          "reason": "PRESERVE-003 stage2 첫 중간분석 후 지속, 눈가림 및2027 두번째 분석 확인. 시각 미제공.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT06937203",
+          "status": "partial",
+          "reason": "ARO-ALK7 단일 시험 본문 확인: 최초공개2025-04-22, 최종갱신2026-11-27,141명은전체시험모집수, 결과표없음. 관심임상 전체 신규/변경 대조는 미완료.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "Hepta 회사 홈페이지",
+          "url": "https://hepta.bio/",
+          "status": "partial",
+          "reason": "기술·발표 목록 확인. Madrigal 협력 새 글은 홈페이지 목록에 없어 공식 배포 재전재로 확인.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "Hepta 공식 배포문 재전재",
+          "url": "https://wvva.marketminute.com/article/bizwire-2026-12-3-hepta-expands-collaboration-with-madrigal-to-read-liver-biology-from-blood-revealing-how-mash-and-its-treatment-affect-the-organ",
+          "status": "ok",
+          "reason": "Business Wire 배포문 전체·12/3 09:00 EST 확인. 연구 협력 확대, 신규 약물효능·금전조건 아님.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "Business Wire 원 배포 링크",
+          "url": "https://www.businesswire.com/news/home/20261203026941/en/",
+          "status": "failed",
+          "reason": "브라우저에서 본문 공백. 공식 배포 재전재 본문으로 합법 대체 검증.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "디앤디 공식 언론보도",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+          "status": "ok",
+          "reason": "현재 첫 페이지 최신11/12. 이 목록에서 새 발표 미확인; 회사·자회사 전체 소식 없음의 의미 아님.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "올릭스 공식 공개 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "ok",
+          "reason": "최신12/3 OLX104C 첫투약은 이전PM에 보강됨. 같은 소식을 AM에 재발행하지 않음.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "Pfizer 공식 뉴스",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "최신12/2 LITFULO는 기존AM에 검토됨. 비만 자산 전체등록처·행사발언 비교는 미완료.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "GSK 공식 뉴스",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "partial",
+          "reason": "12/3 Shingrix심혈관3상은 이전PM검토. 이번에새 MASH/BD로 재분류하지 않음.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "Gilead 공식 뉴스",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "브라우저목록 Loading Results 상태에서 완료 결과를 확보하지 못함. 소식 없음 아님.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "AbbVie 공식 뉴스",
+          "url": "https://news.abbvie.com/",
+          "status": "failed",
+          "reason": "실제 브라우저 탐색 시간초과. 이번회차MASH/BD새소식 검증 미완료.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND 디앤디파마텍 검색",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍(A347850) 최근1년 최종보고서 검색 첫페이지 확인. 최신항목11/27,사업공시11/12·11/2등. 회사한곳첫페이지 결과만,모든관심회사공시전수아님.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM",
+          "query": "디앤디파마텍"
+        },
+        {
+          "source": "KIPRIS 디앤디파마텍 검색",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "status": "partial",
+          "reason": "한글회사명 검색: 국내22건 표시, 첫기준조회. 과거특허·다른출원인도포함되어 출원인/권리자와공개일검증필요. 이전스냅샷없어 신규/권리변경 발행0건으로 단정하지 않음.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM",
+          "query": "디앤디파마텍",
+          "observed_result_count": 22
+        },
+        {
+          "source": "공개 LinkedIn 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "site:linkedin.com/posts Hepta Madrigal after:2026-12-02 검색은 결과없음. LinkedIn전체·채용전체 부재를뜻하지 않으며 게시물 원문검증은미완료.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM",
+          "query": "site:linkedin.com/posts \"Hepta\" \"Madrigal\" after:2026-12-02"
+        },
+        {
+          "source": "기업명 없는 연구직 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "research technician hair follicle jobs after:2026-12-01 탐색. AI개요는근거로채택하지 않았고 검색결과공고의원문/최초일자미검증으로신규채용발행안함.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM",
+          "query": "\"research technician\" \"hair follicle\" jobs after:2026-12-01"
+        },
+        {
+          "source": "Reuters 독립 취재 후보",
+          "url": "https://www.reuters.com/legal/litigation/proposed-us-curbs-force-rethink-china-biotech-deals-2026-12-03/",
+          "status": "failed",
+          "reason": "웹검색으로중국바이오투자규제제안기사를발굴했으나실제브라우저본문공백. 미검토기사로발행하지 않음.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "browser",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        },
+        {
+          "source": "날짜 혼동 후보 제외",
+          "url": "https://www.shionogi.com/global/en/news/2026/11/e20261118_1.html",
+          "status": "partial",
+          "reason": "일반검색에서발굴된IntraBio종결은11/18, Kodiak DAYBREAK도과거발표, Exelixis12/3승인예정은이후연기공시존재. 이들을12/4신규사건으로발행하지 않음.",
+          "checked_at": "2026-12-03T23:54:53Z",
+          "method": "web_search_screening",
+          "report_date": "2026-12-04",
+          "slot": "AM"
+        }
+      ],
+      "summary": "Madrigal·Hepta MASH연구협력확대를별도검증저장했습니다. ARO-ALK7인체중간결과는임상탭에저장하고올릭스OLX501A와경쟁맥락을구분했습니다. KIND·KIPRIS에서디앤디검색을실행했으나모든회사·특허변경전수검증은미완료입니다.",
+      "linked_event_keys": [
+        "arrowhead:aroalk7:part2-interim:20261203"
       ],
       "new_keyword_item_count": 1
     }

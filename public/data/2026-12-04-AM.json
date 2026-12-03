@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-04",
+  "slot": "AM",
+  "items": [
+    {
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "collected_at": "2026-12-03T23:54:53Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-03T23:54:53Z"
+      },
+      "nct": "",
+      "id": "biohaven-sk-opakalim-closing-20261203",
+      "event_key": "biohaven:skbp:opakalim-license:closing:20261203",
+      "section": "news",
+      "kind": "licensing_closing",
+      "title": "SK바이오팜·Biohaven, 오파칼림 글로벌 계약 종결…3.5억 달러 지급",
+      "summary": "[사실] 12월 3일 04:06 EST 공식 발표에 따르면 SK바이오팜은 Kv7 플랫폼과 opakalim의 세계 독점 권리를 확보했고 Biohaven은 종결 시 3.5억 달러를 받았다. 5천만 달러는 1년 뒤, 최대1.5억 달러는 개발·규제 조건부 지급이며 로열티는 별도다. Knopp 관련 최대2.45억 달러 의무도 별개다. [해석] 8월 계약의 실제 종결이라는 후속 진전이다. 신규 환자 등록의 부분 임상보류는 해제된 것이 아니며 승인도 아니다. RISE 3는 보류 전에 모집 완료했고 기존 배정 환자 투약은 지속된다. 보류 관련 추가 비용은 50:50 분담하되 Biohaven 부담 상한은5천만 달러다.",
+      "highlight": "실제 종결·3.5억 달러 수령 확인 · 나머지 확정 지급/조건부 대금 구분 · 부분 임상보류 지속",
+      "company": "SK Biopharmaceuticals / Biohaven",
+      "drug": "opakalim (BHV-7000)",
+      "tags": [
+        "계약 종결",
+        "국내 연계",
+        "Kv7",
+        "뇌전증",
+        "부분 임상보류"
+      ],
+      "sources": [
+        {
+          "label": "Biohaven 공식 IR · 종결 발표",
+          "url": "https://biohaven.gcs-web.com/news-releases/news-release-details/biohaven-and-sk-biopharmaceuticals-close-strategic-global"
+        },
+        {
+          "label": "SEC 공식 종결 공시 첨부",
+          "url": "https://www.sec.gov/Archives/edgar/data/1935979/000193597926000099/ex991skclosingpr.htm"
+        }
+      ],
+      "published_at": "2026-12-03T09:06:00Z",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "content_hash": "fnv1a:bee0090b"
+    },
+    {
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "collected_at": "2026-12-03T23:54:53Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-03T23:54:53Z"
+      },
+      "nct": "NCT05671510",
+      "id": "biontech-gotistobart-stage2-interim-20261203",
+      "event_key": "biontech:preserve003:stage2-first-interim-continue:20261203",
+      "section": "news",
+      "kind": "clinical_update",
+      "title": "BioNTech·OncoC4, 고티스토바트 3상 첫 중간분석 후 변경 없이 지속",
+      "summary": "[사실] PRESERVE-003의 허가 목적 stage 2에서 전체생존기간 첫 사전계획 중간분석 후 독립위원회가 변경 없는 지속을 권고했다. 회사는 중간 결과에 대해 눈가림 상태를 유지하며 두 번째 분석은2027년 계획이다. 대상은 면역항암·백금치료 후 진행한 전이성 편평 비소세포폐암이다. [해석] 시험 지속 권고는 효능 입증·성공 발표가 아니다. 앞서 공개된 비허가 목적 stage 1 수치를 이번 stage 2 결과로 사용하지 않는다. 공식 원문은12월3일 날짜만 제공해 수집 구간 귀속은 미확정이며 이번 오전에 확인한 당일 자료로 표시한다.",
+      "highlight": "3상 stage 2 지속 권고 · 효능 수치 미공개 · 2027년 두 번째 분석 계획",
+      "company": "BioNTech / OncoC4",
+      "drug": "gotistobart (BNT316/ONC-392)",
+      "tags": [
+        "3상",
+        "NSCLC",
+        "중간분석",
+        "지속 권고",
+        "발행 시각 미확인"
+      ],
+      "sources": [
+        {
+          "label": "BioNTech 공식 성명 · 12/3",
+          "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-03",
+      "temporal_status": "date_only_window_unconfirmed",
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 35
+      },
+      "content_hash": "fnv1a:b4be1b8b"
+    },
+    {
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "collected_at": "2026-12-03T23:54:53Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-03T23:54:53Z"
+      },
+      "nct": "NCT06937203",
+      "id": "arrowhead-aroalk7-part2-interim-20261203",
+      "event_key": "arrowhead:aroalk7:part2-interim:20261203",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "title": "ARO-ALK7·터제파타이드 병용, 비만·당뇨 초기 임상서 추가 지방 감소 신호",
+      "summary": "[사실] Arrowhead는 1/2a상 Part 2에서 ARO-ALK7 200mg과 터제파타이드5mg 병용군의24주 평균 체중 감소가 약11%, 터제파타이드 단독군은 약5%였다고 발표했다. 같은 시점 내장지방 감소는 약32% 대11%였다. 1차 지표는 안전성이고 회사는 당뇨 코호트에서 중대한 이상사례가 없었다고 밝혔다. [해석] 소규모·초기 중간분석으로 장기 안전성·임상적 우월성 확정은 아니다. 올릭스 OLX501A와 같은 ALK7 표적 경쟁환경을 살필 자료지만 서로 다른 후보의 인체 효능을 대신 입증하지 못한다. 등록처 최초 공개2025년4월22일로 신규 등록 아님. 원문12월3일 시각 미제공으로 구간 귀속 미확정이다.",
+      "highlight": "Arrowhead · 비만/T2D · ARO-ALK7+터제파타이드 · 24주 체중 약11% 대5% · 소규모 중간분석",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "ARO-ALK7 + tirzepatide",
+      "tags": [
+        "대사",
+        "비만",
+        "T2D",
+        "ALK7",
+        "OLX501A 경쟁 맥락",
+        "1/2a상",
+        "중간 결과",
+        "신규 등록 아님"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 중간 결과",
+          "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro"
+        },
+        {
+          "label": "ClinicalTrials.gov · NCT06937203",
+          "url": "https://clinicaltrials.gov/study/NCT06937203"
+        },
+        {
+          "label": "올릭스 공식 채널 · OLX501A 표적 비교 맥락",
+          "url": "https://t.me/s/olix_official"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-03",
+      "temporal_status": "date_only_window_unconfirmed",
+      "clinical": {
+        "sponsor": "Arrowhead Pharmaceuticals",
+        "conditions": [
+          "비만",
+          "제2형 당뇨병"
+        ],
+        "phase": "Phase 1/2a",
+        "enrollment": 141,
+        "status": "ACTIVE_NOT_RECRUITING (전체 등록시험)",
+        "primary_endpoint": "안전성·치료 후 이상사례",
+        "design": "Part 2: ARO-ALK7+저용량 터제파타이드 대 위약+터제파타이드; 용량상승; 초기 중간분석",
+        "enrollment_note": "141명은 전체 시험 Actual enrollment, 이번200mg 효능군 표본수가 아님"
+      },
+      "clinical_event": {
+        "type": "result",
+        "evidence": "회사12/3 결과 발표와 등록처 대조. First Posted2025-04-22; Last Update2026-11-27. 등록처 결과표는 아직 게시되지 않음. 신규·중요 필드변경 집계 아님."
+      },
+      "matched_keyword_groups": [
+        "olix"
+      ],
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:9a5cfb88"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "기업 미지정·기업별 일반 웹 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "검색어: biotech pharma December3 2026 licensing acquisition FDA clinical; Pfizer/GSK/Gilead/AbbVie/Madrigal obesity MASH; 디앤디파마텍/올릭스12/4. 독립매체·공식회사·공시 후보를 대조. 웹 전체 전수 확인 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "web_search_and_browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 뉴스",
+      "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-presents-interim-clinical-data-aro",
+      "status": "ok",
+      "reason": "ARO-ALK7 Part2 중간 결과 본문 확인. IR 기존 /news-releases 경로404 후 공식 뉴스룸에서 대체 원문 확인.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Biohaven 공식 IR",
+      "url": "https://biohaven.gcs-web.com/news-releases/news-release-details/biohaven-and-sk-biopharmaceuticals-close-strategic-global",
+      "status": "ok",
+      "reason": "12/3 04:06 EST 종결·3.5억 달러 수령·부분 임상보류·비용 분담 확인.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "BioNTech 공식 성명",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/PRESERVE-003-Phase-3-Clinical-Trial-of-Gotistobart-Advances-to-Second-Pre-Specified-Interim-Analysis.html",
+      "status": "ok",
+      "reason": "PRESERVE-003 stage2 첫 중간분석 후 지속, 눈가림 및2027 두번째 분석 확인. 시각 미제공.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT06937203",
+      "status": "partial",
+      "reason": "ARO-ALK7 단일 시험 본문 확인: 최초공개2025-04-22, 최종갱신2026-11-27,141명은전체시험모집수, 결과표없음. 관심임상 전체 신규/변경 대조는 미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Hepta 회사 홈페이지",
+      "url": "https://hepta.bio/",
+      "status": "partial",
+      "reason": "기술·발표 목록 확인. Madrigal 협력 새 글은 홈페이지 목록에 없어 공식 배포 재전재로 확인.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Hepta 공식 배포문 재전재",
+      "url": "https://wvva.marketminute.com/article/bizwire-2026-12-3-hepta-expands-collaboration-with-madrigal-to-read-liver-biology-from-blood-revealing-how-mash-and-its-treatment-affect-the-organ",
+      "status": "ok",
+      "reason": "Business Wire 배포문 전체·12/3 09:00 EST 확인. 연구 협력 확대, 신규 약물효능·금전조건 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Business Wire 원 배포 링크",
+      "url": "https://www.businesswire.com/news/home/20261203026941/en/",
+      "status": "failed",
+      "reason": "브라우저에서 본문 공백. 공식 배포 재전재 본문으로 합법 대체 검증.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "디앤디 공식 언론보도",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "ok",
+      "reason": "현재 첫 페이지 최신11/12. 이 목록에서 새 발표 미확인; 회사·자회사 전체 소식 없음의 의미 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "올릭스 공식 공개 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "ok",
+      "reason": "최신12/3 OLX104C 첫투약은 이전PM에 보강됨. 같은 소식을 AM에 재발행하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신12/2 LITFULO는 기존AM에 검토됨. 비만 자산 전체등록처·행사발언 비교는 미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 뉴스",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "12/3 Shingrix심혈관3상은 이전PM검토. 이번에새 MASH/BD로 재분류하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 공식 뉴스",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "브라우저목록 Loading Results 상태에서 완료 결과를 확보하지 못함. 소식 없음 아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie 공식 뉴스",
+      "url": "https://news.abbvie.com/",
+      "status": "failed",
+      "reason": "실제 브라우저 탐색 시간초과. 이번회차MASH/BD새소식 검증 미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND 디앤디파마텍 검색",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍(A347850) 최근1년 최종보고서 검색 첫페이지 확인. 최신항목11/27,사업공시11/12·11/2등. 회사한곳첫페이지 결과만,모든관심회사공시전수아님.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "디앤디파마텍"
+    },
+    {
+      "source": "KIPRIS 디앤디파마텍 검색",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "status": "partial",
+      "reason": "한글회사명 검색: 국내22건 표시, 첫기준조회. 과거특허·다른출원인도포함되어 출원인/권리자와공개일검증필요. 이전스냅샷없어 신규/권리변경 발행0건으로 단정하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "디앤디파마텍",
+      "observed_result_count": 22
+    },
+    {
+      "source": "공개 LinkedIn 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "site:linkedin.com/posts Hepta Madrigal after:2026-12-02 검색은 결과없음. LinkedIn전체·채용전체 부재를뜻하지 않으며 게시물 원문검증은미완료.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "site:linkedin.com/posts \"Hepta\" \"Madrigal\" after:2026-12-02"
+    },
+    {
+      "source": "기업명 없는 연구직 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "research technician hair follicle jobs after:2026-12-01 탐색. AI개요는근거로채택하지 않았고 검색결과공고의원문/최초일자미검증으로신규채용발행안함.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "query": "\"research technician\" \"hair follicle\" jobs after:2026-12-01"
+    },
+    {
+      "source": "Reuters 독립 취재 후보",
+      "url": "https://www.reuters.com/legal/litigation/proposed-us-curbs-force-rethink-china-biotech-deals-2026-12-03/",
+      "status": "failed",
+      "reason": "웹검색으로중국바이오투자규제제안기사를발굴했으나실제브라우저본문공백. 미검토기사로발행하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "날짜 혼동 후보 제외",
+      "url": "https://www.shionogi.com/global/en/news/2026/11/e20261118_1.html",
+      "status": "partial",
+      "reason": "일반검색에서발굴된IntraBio종결은11/18, Kodiak DAYBREAK도과거발표, Exelixis12/3승인예정은이후연기공시존재. 이들을12/4신규사건으로발행하지 않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "web_search_screening",
+      "report_date": "2026-12-04",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "partial",
+      "reason": "공식주소 실제방문했으나본문공백또는목록로딩미완료. 개별직무·게시일·중복검증미완료,새채용없음으로처리하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "partial",
+      "reason": "공식주소 실제방문했으나본문공백또는목록로딩미완료. 개별직무·게시일·중복검증미완료,새채용없음으로처리하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "partial",
+      "reason": "공식주소 실제방문했으나본문공백또는목록로딩미완료. 개별직무·게시일·중복검증미완료,새채용없음으로처리하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "partial",
+      "reason": "공식주소 실제방문했으나본문공백또는목록로딩미완료. 개별직무·게시일·중복검증미완료,새채용없음으로처리하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "partial",
+      "reason": "공식주소 실제방문했으나본문공백또는목록로딩미완료. 개별직무·게시일·중복검증미완료,새채용없음으로처리하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "공식채용랜딩/목록을실제브라우저로확인. 관련직무별검색·개별본문·최초게시일대조는미완료. 기존Arrowhead반복공고와L’Oréal262715를신규로재게시하지않음.",
+      "checked_at": "2026-12-03T23:54:53Z",
+      "method": "browser",
+      "report_date": "2026-12-04",
+      "slot": "AM",
+      "section": "social"
+    }
+  ],
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "공식 원문 브라우저 검토2건: SK바이오팜·Biohaven실제계약종결, BioNTech중간분석후지속. 날짜만있는발표는구간귀속미확정으로표시. 글로벌검색·기업검색을병행했으나실적/컨콜전수검토미완료."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "ARO-ALK7 회사 중간결과와등록처대조1건. 신규임상등록아님. 전체시험141명과이번분석표본을구분. 다른등록처·전체질환변경검증은미완료."
+    },
+    "social": {
+      "status": "partial",
+      "message": "공식채용출처의랜딩/목록접근을점검했으나개별직무·최초게시일검증은미완료. 신규채용없음이아니며기존공고를재게시하지않았습니다."
+    }
+  },
+  "status": "partial",
+  "window": {
+    "start": "2026-12-03T07:00:00Z",
+    "end": "2026-12-03T23:00:00Z"
+  },
+  "updated_at": "2026-12-03T23:54:53Z"
+}
