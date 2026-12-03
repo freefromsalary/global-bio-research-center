@@ -713,6 +713,123 @@
       "report_date": "2026-12-03",
       "slot": "PM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "report_date": "2026-12-03",
+      "slot": "PM",
+      "collected_at": "2026-12-03T14:51:58Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-03T14:51:58Z",
+        "method": "browser"
+      },
+      "id": "olix-olx104c-phase2a-first-dose-20261203",
+      "event_key": "olix:olx104c:phase2a-first-dose:20261203",
+      "section": "news",
+      "kind": "clinical_milestone",
+      "title": "올릭스 OLX104C, 탈모 2a상 첫 환자 투약…인체 유효성 검증 단계로",
+      "summary": "[사실] 올릭스 공식 채널은 12월 3일 08:55 KST에 호주에서 OLX104C(OLX72021) 2a상 첫 환자 투여를 완료했다고 밝혔다. 공식 홈페이지는 트래픽 초과로 열리지 않아 회사 공식 공개 채널 본문으로 대체 검증했다. [해석] 기존 1b/2a 프로그램의 후속 단계 진행이며 신규 시험 등록이나 유효성 성공 발표가 아니다. 약효 결과·기술이전 체결·특정 파트너 확대를 의미하지 않는다. 오후 브리핑에 지연 보강했다.",
+      "highlight": "올릭스 · AR 표적 RNAi 탈모 치료제 · 호주 2a상 첫 투약 · 효능 결과는 아직",
+      "company": "OliX Pharmaceuticals / 올릭스",
+      "drug": "OLX104C (OLX72021)",
+      "nct": "",
+      "tags": [
+        "올릭스",
+        "OLX104C",
+        "OLX72021",
+        "남성형 탈모",
+        "RNAi",
+        "첫 환자 투약",
+        "지연 보강"
+      ],
+      "sources": [
+        {
+          "label": "올릭스 공식 공개 채널 · 12/3 첫 투약 발표",
+          "url": "https://t.me/s/olix_official/158"
+        },
+        {
+          "label": "공식 홈페이지 발표 · 현재 트래픽 초과",
+          "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=581&page=1&code=news"
+        }
+      ],
+      "published_at": "2026-12-02T23:55:39Z",
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "olix"
+      ],
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:1ef68f1f"
+    },
+    {
+      "report_date": "2026-12-03",
+      "slot": "PM",
+      "collected_at": "2026-12-03T14:51:58Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-03T14:51:58Z",
+        "method": "browser"
+      },
+      "id": "gsk-zoster133-cv-trial-announcement-20261203",
+      "event_key": "gsk:zoster133:cv-phase3-announcement:20261203",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "GSK, 싱그릭스 심혈관 사건 예방 3상 발표…등록처는 아직 모집 전",
+      "summary": "[사실] GSK는 12월 3일 ZOSTER-133 3상 개시를 발표했다. 심혈관질환 또는 위험요인 2개 이상인 50세 이상 성인에게 재조합 대상포진 백신과 위약을 1:1 배정하고 심혈관 사망·비치명적 심근경색·뇌졸중의 첫 발생까지 시간을 평가한다. 등록처 예상 모집은 16,390명이며 현재 상태는 ‘모집 전’이다. [해석] 회사의 시험 개시 발표와 실제 첫 환자 투약은 구분해야 한다. 관찰연구의 연관성을 무작위시험으로 검증하려는 계획이며 심혈관 예방 효능·적응증 승인은 아직 없다. 최초 공개일은 10월 13일로 12월 3일 신규 등록이 아니다. 원문은 날짜만 제공해 08~16시 구간 귀속 미확정인 당일 지연 확인 자료로 보강했다.",
+      "highlight": "GSK · 싱그릭스/RZV · 심혈관 예방 3상 · 16,390명 계획 · 회사 개시 발표/등록처 모집 전 구분",
+      "company": "GSK / GlaxoSmithKline",
+      "drug": "Shingrix / RZV",
+      "nct": "NCT07872046",
+      "tags": [
+        "심혈관",
+        "3상",
+        "회사 개시 발표",
+        "신규 등록 아님",
+        "발행 시각 미확인",
+        "지연 보강"
+      ],
+      "sources": [
+        {
+          "label": "GSK 공식 12/3 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-starts-phase-iii-trial-to-determine-if-shingrix-recombinant-zoster-vaccine-reduces-risk-of-heart-attack-and-stroke/"
+        },
+        {
+          "label": "ClinicalTrials.gov · 최초 공개일·모집상태·설계",
+          "url": "https://clinicaltrials.gov/study/NCT07872046"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-03",
+      "temporal_status": "date_only_window_unconfirmed",
+      "clinical": {
+        "sponsor": "GlaxoSmithKline",
+        "conditions": [
+          "심혈관질환",
+          "심혈관 위험요인 2개 이상"
+        ],
+        "phase": "Phase 3",
+        "enrollment": 16390,
+        "status": "NOT_YET_RECRUITING (등록처) / 회사는 3상 개시 발표",
+        "primary_endpoint": "심혈관 사망·비치명적 심근경색·비치명적 뇌졸중(3P-MACE) 최초 발생까지 시간",
+        "design": "무작위·관찰자 눈가림·위약대조·사건 기반, 1:1 배정"
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "GSK 공식 시험 개시 발표와 등록처 대조. First Posted 2026-10-13; Last Update Posted 2026-12-03. 이전 스냅샷 비교가 없어 신규/중요 필드변경으로 집계하지 않음."
+      },
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "content_hash": "fnv1a:eea900e1"
     }
   ],
   "display_mode": "research",
@@ -720,7 +837,7 @@
   "report_date": "2026-12-03",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-03T09:30:54.079Z",
+  "updated_at": "2026-12-03T14:51:58Z",
   "window": {
     "start": "2026-12-02T23:00:00.000Z",
     "end": "2026-12-03T07:00:00.000Z"
@@ -1080,17 +1197,368 @@
       "status": "not_configured",
       "section": "news",
       "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "디앤디 공식 언론보도",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "ok",
+      "reason": "현재 표시 최신 보도는11/12. 이 목록에서 당일 새 발표는 확인하지 못함. 다른 출처 전체의 부재를 뜻하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "올릭스 공식 홈페이지",
+      "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=581&page=1&code=news",
+      "status": "failed",
+      "reason": "실제 브라우저도 일일 트래픽 초과. 공식 공개 채널로 대체 검증.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "올릭스 공식 공개 채널",
+      "url": "https://t.me/s/olix_official/158",
+      "status": "ok",
+      "reason": "12/3 08:55:39 KST 첫 환자 투약 공지 직접 확인.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "status": "partial",
+      "reason": "11/3 기준 페이지 확인. 자산 전체 페이지·12/3 신규 변경 비교는 미완료.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 뉴스",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "ok",
+      "reason": "12/3 RZV 심혈관 3상 발표와 본문 확인. MASH/BD 신규 항목으로 분류하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead 공식 뉴스",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "최신 목록은12/1 Biktarvy. MASH/BD 다른 공시·채용까지 검증한 것은 아님.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "AbbVie 공식 뉴스",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "최신 목록12/1. 모든 자회사·공시·임원 발언 전수 검증 아님.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 파이프라인",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현 파이프라인 본문 확인. 이전 스냅샷 비교 없으므로 신규 변경으로 발행하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Google 일반/기업 검색",
+      "url": "https://www.google.com/",
+      "status": "ok",
+      "reason": "기업 미지정 글로벌 바이오 검색 및 기업별 12/3 검색. 검색어: biotech pharma December3 2026 licensing earnings clinical; 올릭스 첫 환자 2026 12 3; 디앤디파마텍12/3; Pfizer/GSK/Gilead/AbbVie/Madrigal MASH obesity licensing.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "LinkedIn 공개 원문",
+      "url": "https://www.linkedin.com/posts/longevitytechnology_longevity-geroscience-obesityresearch-activity-7533868813705162753-_tFX",
+      "status": "partial",
+      "reason": "DD18 공개 게시물 본문 확인. 정확한 게시시각·전체 회사 채용 검색은 미완료.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Longevity.Technology",
+      "url": "https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/",
+      "status": "partial",
+      "reason": "12/1 기사 공개 부분만 검토. 가입 장벽 이후 본문·원논문은 미확보.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07872046",
+      "status": "partial",
+      "reason": "ZOSTER-133 본문·최초공개10/13·모집 전·16,390명 확인. 관심 약물 전체 등록처 비교 미완료.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "브라우저 접근 확인. 관심기업 공시별 검색·정정 대조 미완료. 관련 공시 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "브라우저 검색 화면 접근 확인. 출원인/권리자별 결과·명세서·변동 조회 미완료. 신규 특허0건으로 집계하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "url": "https://www.biospace.com/job-trends.rss",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "url": "https://www.linkedin.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "url": "https://x.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "not_checked",
+      "reason": "이번 지연 보강에서 공식 채용 개별공고의 브라우저 검증은 수행하지 못함. 기존 서버 수집 상태와 구분하며 신규 채용 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "section": "social"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "지연 보강: 올릭스 공식 공개 채널로 OLX104C 2a상 첫 투약을 검증했습니다. 기업 미지정·기업별 검색을 병행했으나 실적·컨콜·글로벌 공식 발표 전수 확인은 미완료입니다. 기존 영문 피드는 검토 전 후보입니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "GSK ZOSTER-133 공식 발표·NCT07872046을 대조했습니다. 최초 공개10/13이므로 신규 등록 아님. 회사 개시 발표와 등록처 모집 전 상태를 구분합니다. 12/3 원문 시각 미확인으로 08~16 구간 귀속 미확정. 전체 임상 변경 검증은 미완료입니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "공식 채용 개별공고의 이번 회차 브라우저 검증은 미완료입니다. 기존 Arrowhead 재수집을 신규로 발행하지 않았습니다. 관련 채용 없음으로 해석하지 마세요."
     }
   }
 }

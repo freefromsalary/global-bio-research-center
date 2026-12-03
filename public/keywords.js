@@ -1,4 +1,4 @@
-import {keywordResults,matchGroup,coreVisible} from './keyword-policy.js?v=1';
+import {keywordResults,matchGroup,coreVisible} from './keyword-policy.js?v=2';
 const $=s=>document.querySelector(s),make=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 let groups=[],items=[],research={},groupId='all',page=1,failures=[];
 const kstDay=(value=new Date())=>{const d=new Date(value);if(Number.isNaN(d.getTime()))return '';return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);};

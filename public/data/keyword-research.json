@@ -1,13 +1,358 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "status": "not_started",
-  "items": [],
+  "updated_at": "2026-12-03T14:51:58Z",
+  "status": "partial",
+  "items": [
+    {
+      "report_date": "2026-12-03",
+      "slot": "PM",
+      "collected_at": "2026-12-03T14:51:58Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-03T14:51:58Z",
+        "method": "browser"
+      },
+      "id": "dd18-longevity-public-report-20261201-delayed",
+      "event_key": "dd18:longevity:preclinical-obesityweek-coverage:20261201",
+      "section": "social",
+      "kind": "public_social_followup",
+      "title": "[지연 발견] DD18의 근육 보존·세마글루타이드 병용 전임상에 공개 전문매체 관심",
+      "summary": "[사실] Longevity.Technology의 12월 1일 기사 공개 부분과 연결된 LinkedIn 게시물은 디앤디파마텍 DD18의 ObesityWeek 전임상 발표를 소개했다. 공개 내용은 생쥐에서 지방·제지방 지표와 세마글루타이드 병용 가능성을 다룬다. [해석] 사람 임상 결과나 신규 파트너 계약이 아니다. 과거 학회 발표에 대한 후속 보도이며 오늘 새로 얻은 효능 데이터로 집계하지 않는다. 기사 전체는 회원가입이 필요해 공개 부분만 검토했고 정량 수치·비공개 본문은 인용하지 않았다. LinkedIn의 ‘1일’ 표시는 정확한 게시일로 환산하지 않았다.",
+      "highlight": "DD18 · 공개 전문매체/LinkedIn 후속 보도 · 생쥐 전임상 · 인체 효과·BD 계약 아님",
+      "company": "D&D Pharmatech / 디앤디파마텍",
+      "drug": "DD18 / UCN2",
+      "nct": "",
+      "tags": [
+        "DD18",
+        "UCN2",
+        "비만",
+        "전임상",
+        "공개 소셜",
+        "지연 발견"
+      ],
+      "sources": [
+        {
+          "label": "Longevity.Technology · 12/1 공개 기사 부분",
+          "url": "https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/"
+        },
+        {
+          "label": "Longevity.Technology 공개 LinkedIn 게시물",
+          "url": "https://www.linkedin.com/posts/longevitytechnology_longevity-geroscience-obesityresearch-activity-7533868813705162753-_tFX"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "dd",
+        "ucn2"
+      ],
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:2526b763"
+    }
+  ],
   "coverage": [
     {
-      "source": "별도 키워드 조사",
-      "status": "not_started",
-      "reason": "관심 키워드 설정을 등록했습니다. 첫 별도 원문 조사 전이며, 현재 결과는 기존 검토 브리핑에서 선별합니다."
+      "source": "디앤디 공식 언론보도",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "ok",
+      "reason": "현재 표시 최신 보도는11/12. 이 목록에서 당일 새 발표는 확인하지 못함. 다른 출처 전체의 부재를 뜻하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "올릭스 공식 홈페이지",
+      "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=581&page=1&code=news",
+      "status": "failed",
+      "reason": "실제 브라우저도 일일 트래픽 초과. 공식 공개 채널로 대체 검증.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "올릭스 공식 공개 채널",
+      "url": "https://t.me/s/olix_official/158",
+      "status": "ok",
+      "reason": "12/3 08:55:39 KST 첫 환자 투약 공지 직접 확인.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "status": "partial",
+      "reason": "11/3 기준 페이지 확인. 자산 전체 페이지·12/3 신규 변경 비교는 미완료.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 뉴스",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "ok",
+      "reason": "12/3 RZV 심혈관 3상 발표와 본문 확인. MASH/BD 신규 항목으로 분류하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead 공식 뉴스",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "최신 목록은12/1 Biktarvy. MASH/BD 다른 공시·채용까지 검증한 것은 아님.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "AbbVie 공식 뉴스",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "최신 목록12/1. 모든 자회사·공시·임원 발언 전수 검증 아님.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 파이프라인",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현 파이프라인 본문 확인. 이전 스냅샷 비교 없으므로 신규 변경으로 발행하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Google 일반/기업 검색",
+      "url": "https://www.google.com/",
+      "status": "ok",
+      "reason": "기업 미지정 글로벌 바이오 검색 및 기업별 12/3 검색. 검색어: biotech pharma December3 2026 licensing earnings clinical; 올릭스 첫 환자 2026 12 3; 디앤디파마텍12/3; Pfizer/GSK/Gilead/AbbVie/Madrigal MASH obesity licensing.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "LinkedIn 공개 원문",
+      "url": "https://www.linkedin.com/posts/longevitytechnology_longevity-geroscience-obesityresearch-activity-7533868813705162753-_tFX",
+      "status": "partial",
+      "reason": "DD18 공개 게시물 본문 확인. 정확한 게시시각·전체 회사 채용 검색은 미완료.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "Longevity.Technology",
+      "url": "https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/",
+      "status": "partial",
+      "reason": "12/1 기사 공개 부분만 검토. 가입 장벽 이후 본문·원논문은 미확보.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT07872046",
+      "status": "partial",
+      "reason": "ZOSTER-133 본문·최초공개10/13·모집 전·16,390명 확인. 관심 약물 전체 등록처 비교 미완료.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "브라우저 접근 확인. 관심기업 공시별 검색·정정 대조 미완료. 관련 공시 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "브라우저 검색 화면 접근 확인. 출원인/권리자별 결과·명세서·변동 조회 미완료. 신규 특허0건으로 집계하지 않음.",
+      "checked_at": "2026-12-03T14:51:58Z",
+      "method": "browser",
+      "report_date": "2026-12-03",
+      "slot": "PM"
+    }
+  ],
+  "sessions": [
+    {
+      "report_date": "2026-12-03",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-03T14:51:58Z",
+      "coverage": [
+        {
+          "source": "디앤디 공식 언론보도",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+          "status": "ok",
+          "reason": "현재 표시 최신 보도는11/12. 이 목록에서 당일 새 발표는 확인하지 못함. 다른 출처 전체의 부재를 뜻하지 않음.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "올릭스 공식 홈페이지",
+          "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=581&page=1&code=news",
+          "status": "failed",
+          "reason": "실제 브라우저도 일일 트래픽 초과. 공식 공개 채널로 대체 검증.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "올릭스 공식 공개 채널",
+          "url": "https://t.me/s/olix_official/158",
+          "status": "ok",
+          "reason": "12/3 08:55:39 KST 첫 환자 투약 공지 직접 확인.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "Pfizer 공식 파이프라인",
+          "url": "https://www.pfizer.com/science/drug-product-pipeline",
+          "status": "partial",
+          "reason": "11/3 기준 페이지 확인. 자산 전체 페이지·12/3 신규 변경 비교는 미완료.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "GSK 공식 뉴스",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "ok",
+          "reason": "12/3 RZV 심혈관 3상 발표와 본문 확인. MASH/BD 신규 항목으로 분류하지 않음.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "Gilead 공식 뉴스",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "최신 목록은12/1 Biktarvy. MASH/BD 다른 공시·채용까지 검증한 것은 아님.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "AbbVie 공식 뉴스",
+          "url": "https://news.abbvie.com/",
+          "status": "partial",
+          "reason": "최신 목록12/1. 모든 자회사·공시·임원 발언 전수 검증 아님.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "Madrigal 공식 파이프라인",
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "status": "partial",
+          "reason": "현 파이프라인 본문 확인. 이전 스냅샷 비교 없으므로 신규 변경으로 발행하지 않음.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "Google 일반/기업 검색",
+          "url": "https://www.google.com/",
+          "status": "ok",
+          "reason": "기업 미지정 글로벌 바이오 검색 및 기업별 12/3 검색. 검색어: biotech pharma December3 2026 licensing earnings clinical; 올릭스 첫 환자 2026 12 3; 디앤디파마텍12/3; Pfizer/GSK/Gilead/AbbVie/Madrigal MASH obesity licensing.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "LinkedIn 공개 원문",
+          "url": "https://www.linkedin.com/posts/longevitytechnology_longevity-geroscience-obesityresearch-activity-7533868813705162753-_tFX",
+          "status": "partial",
+          "reason": "DD18 공개 게시물 본문 확인. 정확한 게시시각·전체 회사 채용 검색은 미완료.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "Longevity.Technology",
+          "url": "https://longevity.technology/news/dd18-adds-muscle-preserving-angle-to-obesity-treatment/",
+          "status": "partial",
+          "reason": "12/1 기사 공개 부분만 검토. 가입 장벽 이후 본문·원논문은 미확보.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07872046",
+          "status": "partial",
+          "reason": "ZOSTER-133 본문·최초공개10/13·모집 전·16,390명 확인. 관심 약물 전체 등록처 비교 미완료.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "브라우저 접근 확인. 관심기업 공시별 검색·정정 대조 미완료. 관련 공시 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "브라우저 검색 화면 접근 확인. 출원인/권리자별 결과·명세서·변동 조회 미완료. 신규 특허0건으로 집계하지 않음.",
+          "checked_at": "2026-12-03T14:51:58Z",
+          "method": "browser",
+          "report_date": "2026-12-03",
+          "slot": "PM"
+        }
+      ],
+      "summary": "지연 보강: 올릭스 OLX104C 2a상 첫 투약을 공식 공개 채널로 확인해 뉴스에 저장했습니다. DD18 공개 후속 보도는 12/1 자료의 지연 발견으로 별도 저장했습니다. 회사 목록 일부·등록처·공시·특허 전체 검증은 미완료입니다.",
+      "linked_event_keys": [
+        "olix:olx104c:phase2a-first-dose:20261203"
+      ],
+      "new_keyword_item_count": 1
     }
   ]
 }
