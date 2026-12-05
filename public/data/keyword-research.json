@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T23:54:53Z",
+  "updated_at": "2026-12-05T11:58:26Z",
   "status": "partial",
   "items": [
     {
@@ -455,6 +455,287 @@
       "method": "web_search_screening",
       "report_date": "2026-12-04",
       "slot": "AM"
+    },
+    {
+      "source": "디앤디 공식 언론보도",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "partial",
+      "reason": "실제 Chrome 원문 목록 확인. 최신 표시11/12. 이 목록에서 12/5 신규 발표 미확인; 전체 출처의 새 소식 없음은 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "필수 브라우저 검증",
+      "status": "failed",
+      "reason": "연결된 자동화 브라우저 목록이 비어 있고 iab 생성은 Browser is not available로 실패. 네이티브 Chrome에서 디앤디 확인 후 사용자 입력 감지로 중단, 재조회 시 사용자가 다른 화면을 사용 중임을 확인. 다른 원문 검증은 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "기업 미지정·키워드 일반 웹 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "biotech pharma December5 2026 clinical licensing; OLX 2026.12.05; zabopegdutide December2026; Pfizer MASH December5 2026 검색. 일정/과거자료/예정완료일 후보를 신규결과로 채택하지 않음. 실제 브라우저 개별 검증 미완료.",
+      "method": "web_search",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "url": "https://www.linkedin.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "url": "https://x.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "url": "https://www.kipris.or.kr/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "url": "https://clinicaltrials.gov/",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "status": "not_checked",
+      "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+      "checked_at": "2026-12-05T11:58:26Z",
+      "report_date": "2026-12-05",
+      "slot": "PM"
     }
   ],
   "sessions": [
@@ -828,6 +1109,297 @@
         "arrowhead:aroalk7:part2-interim:20261203"
       ],
       "new_keyword_item_count": 1
+    },
+    {
+      "report_date": "2026-12-05",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-05T11:58:26Z",
+      "coverage": [
+        {
+          "source": "디앤디 공식 언론보도",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+          "status": "partial",
+          "reason": "실제 Chrome 원문 목록 확인. 최신 표시11/12. 이 목록에서 12/5 신규 발표 미확인; 전체 출처의 새 소식 없음은 아님.",
+          "method": "browser",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "필수 브라우저 검증",
+          "status": "failed",
+          "reason": "연결된 자동화 브라우저 목록이 비어 있고 iab 생성은 Browser is not available로 실패. 네이티브 Chrome에서 디앤디 확인 후 사용자 입력 감지로 중단, 재조회 시 사용자가 다른 화면을 사용 중임을 확인. 다른 원문 검증은 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "기업 미지정·키워드 일반 웹 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "biotech pharma December5 2026 clinical licensing; OLX 2026.12.05; zabopegdutide December2026; Pfizer MASH December5 2026 검색. 일정/과거자료/예정완료일 후보를 신규결과로 채택하지 않음. 실제 브라우저 개별 검증 미완료.",
+          "method": "web_search",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Novo 공식 채용",
+          "url": "https://www.novonordisk.com/careers.html",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "LinkedIn 공개 원문 검색",
+          "url": "https://www.linkedin.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "X 공개 원문 검색",
+          "url": "https://x.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Eli Lilly 공식 채용",
+          "url": "https://careers.lilly.com/us/en/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Pfizer 공식 채용",
+          "url": "https://www.pfizer.com/about/careers/join-us",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Roche 공식 채용",
+          "url": "https://careers.roche.com/global/en/search-results",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Bristol Myers Squibb 공식 채용",
+          "url": "https://careers.bms.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "GSK 공식 채용",
+          "url": "https://www.gsk.com/en-gb/careers/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Genentech 공식 채용",
+          "url": "https://careers.gene.com/us/en/search-results",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Alnylam Pharmaceuticals 공식 채용",
+          "url": "https://www.alnylam.com/careers-open-positions",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Ionis Pharmaceuticals 공식 채용",
+          "url": "https://ionis.com/careers",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Merck & Co. (MSD) 공식 채용",
+          "url": "https://jobs.merck.com/us/en",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Altimmune 공식 채용",
+          "url": "https://altimmune.com/careers/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Boehringer Ingelheim 공식 채용",
+          "url": "https://www.boehringer-ingelheim.com/careers",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "AstraZeneca 공식 채용",
+          "url": "https://careers.astrazeneca.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Novartis 공식 채용",
+          "url": "https://www.novartis.com/careers",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Sanofi 공식 채용",
+          "url": "https://jobs.sanofi.com/en",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Amgen 공식 채용",
+          "url": "https://careers.amgen.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Gilead Sciences 공식 채용",
+          "url": "https://www.gilead.com/careers",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Regeneron 공식 채용",
+          "url": "https://careers.regeneron.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Vertex Pharmaceuticals 공식 채용",
+          "url": "https://www.vrtx.com/careers/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Johnson & Johnson 공식 채용",
+          "url": "https://www.careers.jnj.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "L’Oréal 공식 연구·혁신 채용",
+          "url": "https://careers.loreal.com/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "KIND 관심 기업 공시·IR",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 관심 자산·출원인 특허",
+          "url": "https://www.kipris.or.kr/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "ClinicalTrials.gov 관심 자산 검색",
+          "url": "https://clinicaltrials.gov/",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Pfizer 비만 파이프라인",
+          "url": "https://www.pfizer.com/science/drug-product-pipeline",
+          "status": "not_checked",
+          "reason": "이번 회차 실제 원문 브라우저 검증 미완료. 새 소식 없음으로 처리하지 않음.",
+          "checked_at": "2026-12-05T11:58:26Z",
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        }
+      ],
+      "summary": "브라우저 검증 경로 제한으로 미완료. 디앤디 공식 목록 확인과 일반 웹 검색은 수행했으나 관심 자산·공시·특허·채용의 필수 원문 검증은 완료하지 못했습니다. 검증 후 발행한 신규 항목은 없으며 실제 새 소식 0건을 뜻하지 않습니다.",
+      "new_keyword_item_count": 0
     }
   ]
 }
