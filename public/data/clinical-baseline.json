@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T08:09:45.999Z",
+  "updated_at": "2026-12-06T03:49:26.088Z",
   "items": [
     {
       "section": "clinical",
@@ -336,7 +336,7 @@
       },
       "event_key": "e4dbf665d0e520ee320c6cc5eb240e80143db4d56ed861862d349e0a281e7ccd",
       "content_hash": "c38c7cd465b7ca17b120e3b2d55d055c37fbd1b6e937807bb145e5edc6d36b45",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사",
@@ -961,7 +961,7 @@
       },
       "event_key": "0cb0e4dc5adb274b91bc395c3d6cbbe7bd407978bc2e551eb05c095bc550d8e3",
       "content_hash": "7bdceb1704a12a629045a1a510408df5ac8fcb07a9e6b3f34eab5380801cc383",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -1023,7 +1023,7 @@
       },
       "event_key": "90f202c1306f5127a9cbdb5bef39d99eeaba5f843799c7efa2e8a6af53ba3a58",
       "content_hash": "ed056da211a7b35f9c2f86cd5aa8c541dc8915f9ba27eb01155156f93db9344b",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -1323,7 +1323,7 @@
       },
       "event_key": "9de75b9b33c8d54b81b45abd90d7f8b5ff69b13c357d2e8352cc06da42cf32d3",
       "content_hash": "a77842ea27b0be0b28854bacd04826ebee79c309b869fc27cae2eec21f056337",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -1971,7 +1971,7 @@
       },
       "event_key": "a265990cad7d40537c6c696c08ac090caa467c5f88ab4c090540b92a137e2028",
       "content_hash": "6b5fe259792e7d95bec2cc7685fc43fd510a6996d35074c55cf0a7930ddf3c04",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -2241,7 +2241,7 @@
       },
       "event_key": "c61bb55de12761c15696b037b663e61cc0eb2122ed78993618e2177c24fa60cb",
       "content_hash": "d6e051152161176b092ead91b2ae5753406b811bd244d010483570ba245e572d",
-      "collected_at": "2026-12-05T08:09:44.276Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사",
@@ -2384,7 +2384,7 @@
       },
       "event_key": "13e1ecd5acde5715de2759fefd2b9859727a617bf28ee91e686b84c396b345a9",
       "content_hash": "5c8e414ac3c6139fc90a5e0f10b2d31b76e2975544052f0f3d63e67dfba69c67",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -2453,7 +2453,7 @@
       },
       "event_key": "7f9899accfafc58883bbd7d3690b5922856bf3590f57d79af4078e221e671d92",
       "content_hash": "9fe764d7565935986a0d62bad2d344cb5d52d1694ef257fde59dd873207c3a3a",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -2779,7 +2779,7 @@
       },
       "event_key": "9954b7943a51131f853bd220318686f2a67b577d40abd9302c2592179cc0d60d",
       "content_hash": "f6b51f27f293f1d516b1d02e62d6506eb4fee237374c4a2a586504e11bee3701",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -2845,7 +2845,7 @@
       },
       "event_key": "c7ba8080622edee5c2c13b46d0226d3a45ce586f229d87967213cbd947bf28de",
       "content_hash": "788bf766e01955167fa6f4c9030aa2e935348bf8b1a122847fe1ad7f0b96ae0d",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -2984,7 +2984,7 @@
       },
       "event_key": "41551eaba36e4044a9747dde8df00d2a5ce2172474fa7027d2e7502311149188",
       "content_hash": "1f75e40cb1433f6baf6d5c8185823cf5a7c00fafb0dc4b4deba33224af10ae90",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -3433,7 +3433,7 @@
       },
       "event_key": "9d70dffb93eaec80003f38dd7a97563f40f5fd36a074ffc476d6c7bee743edd5",
       "content_hash": "7f8e7023df1a19cf686660402f0823f5517190e14eff0036bacc2b78c2fb843c",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -3673,7 +3673,7 @@
       },
       "event_key": "076bea35aed50de12d1b2931f02dc4b681bda3baf3b99a524cccdbf0c3d0c7ac",
       "content_hash": "caf93bdf429cc12f256175a52210d1e9f8190139ed9956532e53615019acf1b3",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -3732,7 +3732,7 @@
       },
       "event_key": "5a3b41d4ceda8dd1d083b8e0a575d1a37d405b3642e42dd2748c4a59bece5b19",
       "content_hash": "99f1deb576ba5751cd4dc36a84025f1f4822f8bbc5922bb142e6891216dd219a",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -3802,7 +3802,7 @@
       },
       "event_key": "1dcfc63fb363aba14aeeab7e21a1bca24d280a0a3f2aece386e84e23e61fb4ca",
       "content_hash": "72cbd658ff209ae0a72ee67ecdc8cfd00031fea08e0b661d0efdd29664b51d03",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -4315,7 +4315,7 @@
       },
       "event_key": "3f3e4c9fe84b1c53d52383f1557a50c59c44ef932123b95322a15e700324f642",
       "content_hash": "91f0b4ab1029a593c0306a0a1c95f171a89087ebe051b203e93a2c8122cfc507",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -4388,7 +4388,7 @@
       },
       "event_key": "6aac42db9c86463fba99f9c190a6e5135640ac5de30d0bb4dc08a98dd9181fae",
       "content_hash": "bdfc453bbc319359b91537a1f38d3133c9340afa2b7517dd9ade0e78d3dc2f1f",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -4891,7 +4891,7 @@
       },
       "event_key": "ba861b6ec2975d858d586539ad3aea1c6f1b0a45018992135c2874490dc17857",
       "content_hash": "effb0570d8fdd159fa099dc3180f16fd71b5dea5717e3532ba8e59bcc2d43f45",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -4959,7 +4959,7 @@
       },
       "event_key": "0e11f87fdc0635aad3b91dfe3916ef4d90aca9284739b55aa5452109b0194efe",
       "content_hash": "3b731dad2ae1eb69c06ea575c3d5ae1686f0d4e3d03cc006c1b3af83f054f6aa",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -5027,7 +5027,7 @@
       },
       "event_key": "e329645456748df82a62f4b2ffbc2556dd91c324121feb382da444aa2cac1a9b",
       "content_hash": "d502830ef16223e1ea47d77a988354ab67adb689df64dbfb34aff81419776e82",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -6231,7 +6231,7 @@
       },
       "event_key": "10f12a6d0f569f2bc1f08227fd36be0a21609d27007f0b1dfba6b93b71ca6d78",
       "content_hash": "cb4772632ebd3351302152f6b86987196ed7d6ddfa961b0d49d4e31e8f50a154",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -6723,7 +6723,7 @@
       },
       "event_key": "1183d94ab8eafbf5cf67671f69abebf4529bee5ce9f24cf92222f70a34b73bb4",
       "content_hash": "7a68b5cf5fe14f4bc030f9ba0b7549afed2c56f6e4673e7a7ab8fce2fa8377d6",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사",
@@ -7136,7 +7136,7 @@
       },
       "event_key": "b1e712d95e40d88f557c43e47e68346cf3e503a456624012dfa00ff929ccbb12",
       "content_hash": "e7cb3b2f26cecab84dcefb3ec01c100ee80014e73ae426ae88aaf22d397a42b6",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -7205,7 +7205,7 @@
       },
       "event_key": "d30f17dab0f004db56e40f88db4751ff09f00ca84db91f34720fe6322c04345f",
       "content_hash": "217df8241838c204a76c50a0857da8115949e48c4b890f1c4ccb054cf30371fa",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -7821,7 +7821,7 @@
       },
       "event_key": "dc215be690421390883b196b9d6cc8bd728e626a434d94c3d1d34cb57c840c01",
       "content_hash": "b9cd6a6490a14d62ddae22916d18581d6987666388178e8b38952d50ad3314a5",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -8669,7 +8669,7 @@
       },
       "event_key": "2cbae7d4c369766efa01ad9f8651b41368e84f8759e57dfe4f83e93c68578838",
       "content_hash": "2e7675ccd1a826d690064b0275f6b26bf75e88bab167168537b7b29680a4b028",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사",
@@ -9478,7 +9478,7 @@
       },
       "event_key": "38acfca263d6aa4e1fcce40bc755fccd116a248f5418dfc0d65903e9a1baac9a",
       "content_hash": "d4ba3881bc622e2ed43e2f246640dda2de7064204ca3eb574acd09a452355fb2",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -9822,7 +9822,7 @@
       },
       "event_key": "2c150d8c7dedc9989bc2df464fbf9e6d12e167e7d2e7ff917813c7c90e4e66c4",
       "content_hash": "c9fc93b92deb9dc1b89f7c9c5f351a17f42fa5b3a405eaf96a7d8c758a8fea2e",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -13864,7 +13864,7 @@
       },
       "event_key": "a89be0edba226049440472e9645bc7343ff1df31ba5b8d257a9cdc61f0692b91",
       "content_hash": "2149d95b1ee4d850b2ab82ef6495ab4242e1c3a79dd721a716cc7212aceaeee5",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -15941,7 +15941,7 @@
       },
       "event_key": "cd9c68131f5cbf17bddc4344746ef1fa22c6bf5eb834f441f94e5a245da5e4ea",
       "content_hash": "0d9277a5cbf56fd32de1fca829af606b40cb158fdfe7375c701f8f021bab2d17",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -16818,7 +16818,7 @@
       },
       "event_key": "b79dab62af90d00c369ee3362852f1a2f79fb04ecb810c2449dbc57660a64489",
       "content_hash": "84b0fbd6cef91463766296c441ef3ac3b401b6480ca29f3708de1d56151ff086",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -18044,7 +18044,7 @@
       },
       "event_key": "c811b8bb73989777b41cd81a20a51cfe20dfd4c33437800f0f78f576f69366a1",
       "content_hash": "ca1df5a19769b4ebef9d4f68ba328da243da4321c60f2085ddc8541bc0fb8d73",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -18116,7 +18116,7 @@
       },
       "event_key": "ab80c912134a8883befd7f5a7f1b6baad0a7d98e8f092ada6ab52e6d5d4e9d5b",
       "content_hash": "71f8a9b15b40dc4f9df7cbeec55db23cfe3713f2a1dba7ecc2b11e2b94dc3d12",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -19503,7 +19503,7 @@
       },
       "event_key": "c4daed24b616e097976a1f8d68ef0d71b225292c777eab4a7502ab14c13c694b",
       "content_hash": "9b11750588e740636147add08013676187b90ea3cf767156b588efcddde88513",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -21079,7 +21079,7 @@
       },
       "event_key": "14c4e536dc15ea1c6ffb0986982c7ce9f88a5dd7fd86e35293a43ab6973ca0c1",
       "content_hash": "597e064c5ed203e1c4171bb4c7d236f5eb90a1d3da310f305e7204d923844d1b",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -21801,7 +21801,7 @@
       },
       "event_key": "50354f9b514621b94dfffb14e83274105feaa97fd81141d9d387d8f1cc9abd1a",
       "content_hash": "73465d0caad76bd52c800606a1124f366392370e47da6bdc238296d817f2ea08",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -21952,7 +21952,7 @@
       },
       "event_key": "37b93c01b45ae8eaac37bb55dfc15cb1939aaaf9ab3132cc13527818f700f35a",
       "content_hash": "d876f7c5df24c295071dd651f9b3af0f7f7a91d313676b969b5ffc12831a657d",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -22237,7 +22237,7 @@
       },
       "event_key": "08ec171393bd225a162799985793e642c5dd5dc4007303cf38c146d501fc493e",
       "content_hash": "d5935071d1af7831ecd7d9ae4114c97bcf01a4823b479b61afa4e6e7e9de77c3",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -22570,7 +22570,7 @@
       },
       "event_key": "64716620d49b03273fa56b4dcfb404c972ef9f465e8b9d9bc67ce7bb5f67f05e",
       "content_hash": "eba7f99b739d76bb161f6d060dcacf69012f35605ce570632f1ea3da1429836d",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -22700,7 +22700,7 @@
       },
       "event_key": "577b2e50357579fc7a215b419d0ecab209286cef35e7f776520c3dbf44428349",
       "content_hash": "2879b01b6c26ba23f966ff2807a907fed3891eca30b761fae07ee774653d27b7",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -26484,7 +26484,7 @@
       },
       "event_key": "261fa53cf8b0c3523c419a12716312006fc97fa9a6f1bdcdb74fe3cf4b41aeb1",
       "content_hash": "fedfdc5ab186b6bd2e5bc5e31e5d013033e0002be69154e6ded4bbd4da5a9b8a",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -27809,7 +27809,7 @@
       },
       "event_key": "9f1790bd19099f34e3ba40fb9d1d623285d3ee3e9846ab0ba409067805de1720",
       "content_hash": "88196b1c26aaad2f4f9fab241dd1e00f0a0290798316e81c43c76b6c66482724",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -31443,7 +31443,7 @@
       },
       "event_key": "f0cab4f64274df8c4402df7d49b3f81b30918fdd9dba437e5fefb78c123d4523",
       "content_hash": "c1411587bf620253f724221dbfaa9c0a54b0f2430c48a5afd6af59160a23fab0",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -31793,7 +31793,7 @@
       },
       "event_key": "6fab05ae0746482cf95782dc69060035e3f1f768a4ccd6f559859ace18b3140b",
       "content_hash": "e000a2cd4282e8b36508a07bf9e89a30c81edbe02a090613fc1a299d78d2645d",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -33090,7 +33090,7 @@
       },
       "event_key": "c538fc62d0880eec9ffa2157337d13bd09fde21d38009ed35c4490df2b98254d",
       "content_hash": "ce81d12ad79d727d1525b706d79f42723d11bd68fd8afd6e42e38a03478e23d2",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -35524,7 +35524,7 @@
       },
       "event_key": "4c7fb00be210f73841a3afc3f48b91ad0f10a3a156fc24b78f9b4a869232afe9",
       "content_hash": "e69d2533988878f6ae2ead1c6b4a6fde0f0c8d22c969757c598624a48a493e12",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -40222,7 +40222,7 @@
       },
       "event_key": "66ff621d9a7a10598925876337cad969893aaaef0e013492f0ee4d8a643c1c9b",
       "content_hash": "8406f2d6d3da7741d446b4f156abbd560227e462322b6b31eb6acecde16cf2c0",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -41762,7 +41762,7 @@
       },
       "event_key": "d4cad277cf930a6369cdf7bb078e3fafdb022590a7513cb8f40afdc3aad3b328",
       "content_hash": "403e0cfdc89bd354a051d969ec39f059c56ffa0addb66b738ee797531483efe2",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -45147,7 +45147,7 @@
       },
       "event_key": "3f081e5d5f0d9a00b7c89e509d7cbdf36040a7d636926e6e14a90a72a04a93c6",
       "content_hash": "e1a11b138f8afdc9909d434ab1037b100d71588da67b86864b111cc0c3b06cd0",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -46399,7 +46399,7 @@
       },
       "event_key": "a7855b20a05ea4904eeab963560f570e347ce03fda1a732dd3e793ba57a3cf1b",
       "content_hash": "0ac2d92ea3f6c22b1ebe34722b5a9866f6139243466938fc16c15e1984258b07",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -47063,7 +47063,7 @@
       },
       "event_key": "4ec105398f72306eb7f62af2736faf4a3280491b929d2241e7f8c12c7f040278",
       "content_hash": "d1d9336dffb49a9c7e1b6222d5900edbf0b9d37e434f6a5eeafb2a72c62ec7f0",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -47205,7 +47205,7 @@
       },
       "event_key": "be516b9c434e2e196cca8fc972efb59afddf219a67692cc10b19d382bf62eba1",
       "content_hash": "172b4ac55c25a419f220abe6e394c1078f09a615e2d04bdc75d6488f3093e2fc",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -47899,7 +47899,7 @@
       },
       "event_key": "cd8bde40e83242b177083f744dfaf8581198e060a9d30b4818b49dd4fdc4fdcf",
       "content_hash": "0c22fa323beb3211566ff7eb84f1754cf37068aee6f1bbc24b9f947b031d0bbb",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -48103,7 +48103,7 @@
       },
       "event_key": "092723d2de2c6b3571a7c2fe8f8185d2792e330d0be69ac7b2a0e88c1873c289",
       "content_hash": "b171084fecb1b721bd78df4ebac037671ecea143921d374359e47785d494b789",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사",
@@ -48677,7 +48677,7 @@
       },
       "event_key": "afa37bc52af7843675cfff470a265b1433becf63b4ecb3ff2f1847ad940d943b",
       "content_hash": "c2df8338e7ba18b8751ca99ba63a4338fec923402f9075da538ab270504924ed",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -57439,7 +57439,7 @@
       },
       "event_key": "8b2237d451af736e0c7e74f0feff689e6b38ffdde1537f267222479c6571084f",
       "content_hash": "b163355357526b3e770c04427b5e818781b6721a5f3083472caace2669d232ba",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -61592,7 +61592,7 @@
       },
       "event_key": "369bdcad33f37bcdc2b2b9128ca1e14ad418328fddb37c768d554b44e0e40ef6",
       "content_hash": "2870ce3e04fac98413839beed169b669a9df73087ca388937815b3272f6cd7da",
-      "collected_at": "2026-12-05T08:09:44.276Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -62742,7 +62742,7 @@
       },
       "event_key": "30eb246b10c10d5449767b77605c5ee5105dbf7de1e8ee32e343851fb07c343c",
       "content_hash": "a2f700adc9b0ce6e88dc296968eb47d0b6215a970cb068bfe1daaee0e2c8eda7",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -62948,7 +62948,7 @@
       },
       "event_key": "25beb1292435618ec95ce0cf6bf12a47d4064d45ec976867fced8af45df0e76c",
       "content_hash": "4d09ece514ea4eb74bf6d24eca4876016355836ac855bd191b282e80a06af228",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -64639,7 +64639,7 @@
       },
       "event_key": "19331f2d0af00991d5469545c86703c83818f799b1d42cc2365d664cac882d16",
       "content_hash": "e5a2c3e660975fd2695462ea7e393e1a1a9dce6528063c10ca3aef4978ac79a2",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -66082,7 +66082,7 @@
       },
       "event_key": "9e4c479555a9e1a3d9d1deb862d0d6c1cf1e4767d00233e641aa00c4cd809e8d",
       "content_hash": "7cc295e1462631d5734fcfcf7556837fe31c0065995e6f367e73d40ce83e9820",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -66650,7 +66650,7 @@
       },
       "event_key": "5b8d8f6edaef65e709e76f7e1ed34691b52ec78bb118195c4a7513902090b94f",
       "content_hash": "d2d5db6e2cb9033bd2e7d9ccae28c1df6a2ae0fca9b920011dc321e4044e0e6d",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -72267,7 +72267,7 @@
       },
       "event_key": "ea756cfa48a01a8d8d205a645f5852c420c749bea7975b6ab96ad42f943b3a1f",
       "content_hash": "e6d733560d7d01bbc0fff5b584d5f0b65a9cd8d85cff10deb8512c634ab6aca7",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.484Z",
       "research": {
         "topics": [
           "대사",
@@ -73066,7 +73066,7 @@
       },
       "event_key": "880d33556e9827984d3a1f4192c84bde1d298cb55d98ea2fe3cab9d6710228b0",
       "content_hash": "505e18ea0fb17df39f46542b71a728c47b655551e2dba4e956018085b3dfbc84",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -76728,7 +76728,7 @@
       },
       "event_key": "62b230d6485f4dea5fa59b30ca8dbada581ba591e28c0255d8d99d765c940366",
       "content_hash": "3e918e631ffbdda526b74d7e517bfd4a3f5f457bb20b3f9f8811d92ae1589fef",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -80295,7 +80295,7 @@
       },
       "event_key": "45c66369922409e189715922566adab29ca26482b3c77780f49dae90bed3e12c",
       "content_hash": "90210e0d34d16ba2feae811a42e71dcee1ad7739cb65a35f9aced9d45d59dc12",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -84902,7 +84902,7 @@
       },
       "event_key": "b26ef1476344202282ad53b56e68dd35128e928501f02602b3446a3c01f15160",
       "content_hash": "e008fd9efac592bceb556b6b5a8a6f5a04f61be6f4850f9091dbf3c44e67ffe1",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -92363,7 +92363,7 @@
       },
       "event_key": "7f684d38b6d2e06792917dbaf7e381fb75381c1711634b9f1f5b9d1537d4c610",
       "content_hash": "88ab2f6dc3abc222bdc7b5f5bde0b53bb059dbffd5dbdaee79ba53e366b640a7",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -100161,7 +100161,7 @@
       },
       "event_key": "928bec8cfac0f2f249a2888549d523088871982b692a5f315155933be7dc94a4",
       "content_hash": "778be1743bd2843a6689e5a938eef6d0f657da38202cd2cd12cc53da61db0e35",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -100446,7 +100446,7 @@
       },
       "event_key": "7b4b529b12ab5437c07bf8e3e610bc02af8906d251e91a93c116ff652caa2a01",
       "content_hash": "93319f1cb4721872b67107a3392805d418df67a2d6f7061fa071e880786e6f20",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -102696,7 +102696,7 @@
       },
       "event_key": "9ea5933e95d3aef2aa8e3c41b313ebe1303fccb3ec741ddfb5a4905b0f272ce0",
       "content_hash": "d8766625cc33046eaf4e84b972d383d8ecf37acb751a3d9c347794b475314478",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -103867,7 +103867,7 @@
       },
       "event_key": "9b4db41a6d8ec7a5d2c432996b732ab159abd5f8735e55239ac79f2a5048f244",
       "content_hash": "61ecd3cc7cffaf99a15f1fea3866921e61bd3bd3625a7dc04453def381996370",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -105427,7 +105427,7 @@
       },
       "event_key": "e74ad2fb0033f54766ce33908d03a4f39bece1027723f58006863c7e4390e7a3",
       "content_hash": "27c028aa6c4dfe9fe6dff6f76ccced40f38343988d27120e0ef6360bf47f71c7",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -108402,7 +108402,7 @@
       },
       "event_key": "b18747d3e7d15a98682d22a2c5245151d10c8260e9f187e2d749cb7c26e4a6b0",
       "content_hash": "cca48d944829230b3a0a240c5245bfcd8a608501bd831473ff37c98e5dfef9ec",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -108740,7 +108740,7 @@
       },
       "event_key": "4c9aa27f71a7382e23f32557eb769f18ff4ad7641e4ca81dea408766111c8bd6",
       "content_hash": "9acc0065a6f094c5c3ebec46be1b2057a746154644cb536baf3e92f2b3748e98",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -114836,7 +114836,7 @@
       },
       "event_key": "d25b190997201ac7f4571739e8012818af2782ae41cdd0738399576c06feaf07",
       "content_hash": "88d7c2bdc084851678fd2c95d62be65b70c346004e8aa8b67657f9b82464afd2",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -119022,7 +119022,7 @@
       },
       "event_key": "aedd57fa40c6caec43068371d3e37762f2515a6a52bc5038dc564a3479c7ba8a",
       "content_hash": "2488a048590d1b7508320ff6dc5edeb044556b0ffd4ab32c2d7cd8d16c78c556",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -120571,7 +120571,7 @@
       },
       "event_key": "c107c627ea14a918d7e3515e5469019763a562e5a079ccda065031361c1c33dd",
       "content_hash": "eb2791e413a7e9d91634919c933621760a03cad3c0a2207ddccfe049db908884",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -126363,7 +126363,7 @@
       },
       "event_key": "cdc46d2e425c51f11ad9d4d21e44e660616b3a42f97c717a9d7bc76d3dc3aec0",
       "content_hash": "88b56797aa6fd698527c170417edbb327ed29d94e1d352687ec3b527492f1629",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -128206,7 +128206,7 @@
       },
       "event_key": "2e1a0e5d51f0341030f76d996c4ff11a2c790e09e1ae9b1cef02062487f02d9c",
       "content_hash": "c64d45e62549e7e879bfdf97d4302c8103b474f65cf2ed462f58d124acf0a71c",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -132318,7 +132318,7 @@
       },
       "event_key": "3a314649be79721773437ad2cccf2da40cf24c682a6c225c2f5062ae74a1d73f",
       "content_hash": "a7848073c42042a4660786cdbcfbc8f1ce488a1c1aa734440fd6d044b7f3373c",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -132978,7 +132978,7 @@
       },
       "event_key": "57b2c9bdb9ae40c4a891f7af2779a2e63720a1cdaa5ac34c48cf93404e8e1d89",
       "content_hash": "48901b13b268928d3ab42d614b348bb954c08ed0929fc4fdde107ce9c071cc36",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -140369,7 +140369,7 @@
       },
       "event_key": "a12cee3e51f445b64dc3106cdd8331e3e6be9f30a1b72d8e48312cf0fd0a01ec",
       "content_hash": "9831de54ddfa16cd484daf303c695cbefc5aee91c1a922b4877f6f99de81a700",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -149687,7 +149687,7 @@
       },
       "event_key": "2e980eaa51f265a476957e79ad05543d01e8e37cd099549e5fe292a7d774fe0f",
       "content_hash": "810372ee496d2fb98c072bdf058e858f48f03699429e60b343a3771a285cc1c2",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -152770,7 +152770,7 @@
       },
       "event_key": "cbfc6f01f466efc02c5e9eada00160e46ff178192bc0656a3ce3ead02568d488",
       "content_hash": "968c2b6eaf269e9d8737213038fe0eceb83b0fa65e5637e6252054510ee67e8f",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -154795,7 +154795,7 @@
       },
       "event_key": "587393175151189f7414b7d96bd3553e0e0c8a188447892a852db6f344deecbb",
       "content_hash": "34cc25c48fe65221c82063c6405132fa6f23db1eda02bdfa3805ef17d5029a22",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.486Z",
       "research": {
         "topics": [
           "대사",
@@ -157233,7 +157233,7 @@
       },
       "event_key": "9bfb71522af54b1e37c2bb44b84d81cdcc07f55ba95de3f3ef72632b95f1b14c",
       "content_hash": "1071fce30564a6c140e288609a2a8516eb44dad36b31dd60299131396ba8744f",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -157368,7 +157368,7 @@
       },
       "event_key": "cb4b7a3c3a2e892166c35d4fcf3d4465d302ff387fddece7bd017f2787ba7930",
       "content_hash": "db265bfad48dce91eefd801d357790fafafb8e342fcf8e774b352eb59056bce8",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -167836,7 +167836,7 @@
       },
       "event_key": "c2872ee607868ceadd07935b1aa1fdbd2f5ea60ec135aea7b38b07070040ae16",
       "content_hash": "62c55c5c3a5c010cc3e251bab00c89f7c9705e4aded240e95e4d2358b2950600",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -167985,7 +167985,7 @@
       },
       "event_key": "248ed29e06a1cb3bb0d3d324095f25ddbce6af0df6a7f235c091a4bf97d583f8",
       "content_hash": "bb9d8b422eaba16325f18767e48bda75492da9b5a9219b8c9fe0f66c4b503a57",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -173976,7 +173976,7 @@
       },
       "event_key": "1311ff47d3d6e11464ec8f103576fafbc8171a13fd5b70ed0a9b0db59ef64dcd",
       "content_hash": "dff9500250a7cf8f4b06030feffb93ccfc0cf8a2bd64e438e8f2f54b0c58dac7",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -176586,7 +176586,7 @@
       },
       "event_key": "e388984419e7cb67e0e2c7cde1d253e80ada9103f45ae39ab880e1c648ee7876",
       "content_hash": "019293c708f02db57d2ec9012cfdb14da35a2819b669d8267ed6bfc233af8c11",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -177057,7 +177057,7 @@
       },
       "event_key": "bac630a02bb503919dcd150f5a795bb7bd9b72f876fd81d39c146cc94378b094",
       "content_hash": "726b84ddffebd4cb1250998ffc03f81b0c3d1cca971b44ca3814f0889a2c9605",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -178729,7 +178729,7 @@
       },
       "event_key": "a1ea675e33d819f12faf6c40b96be345587a9e2a45c693e912c341af0f1d3e8b",
       "content_hash": "fed85cee48879069ac0740f4d841e7f365e32f7c6bf1efd2f476a7bef416ed78",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -181784,7 +181784,7 @@
       },
       "event_key": "c3cda4f7e829244023b5a6b9b68b34d74ded3997f55a3046d7e630b085eabc9a",
       "content_hash": "21175f93ee9aa2f77837fe08d785b13f330b0ce2b5087511a2803afc7fcc337c",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -182858,7 +182858,7 @@
       },
       "event_key": "0e93ca4cb389b43b443ee97071c2a729e4a262165a75590219ae1ee1675f2bac",
       "content_hash": "4ddef215e6500ce585aab42b79c0df9fdde31c3adc1c024b0d70c46f63db1c0c",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "대사",
@@ -186269,7 +186269,7 @@
       },
       "event_key": "ed0839e8cabeebdff22d5cb5d5382578c6f77356e5ee018c2012f9dbd505d210",
       "content_hash": "7d5a26e666b2dc9dda92232b8da99924d75b048c1c12055cdcce92480a206e77",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -191277,7 +191277,7 @@
       },
       "event_key": "c875298248035961362c3230f76b0a17ad7f495961c3d575c2512b55efbbdfa3",
       "content_hash": "7d7cf3d07ba06797f5d9fdd829704cc4a2377113e466015224f2f00bc86f7e84",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -195156,7 +195156,7 @@
       },
       "event_key": "97a9bc06e176a0af682610c18ee3c51e7e45991fa925dcc60d1063a63c2df1be",
       "content_hash": "ade5adbb9bca814573456a66835caacf5db3f58f6cba6105cb0f252651611b8c",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -199617,7 +199617,7 @@
       },
       "event_key": "a71a8fb94ba98c9462f60ab6d4e1d31e542195bd0ca86eb06994fc4423050220",
       "content_hash": "b19cf821495a04540085ad6f6a9cc6279f579d3088ff042036feb21043299ab9",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -201527,7 +201527,7 @@
       },
       "event_key": "6e7b6d9bb62625efbd2df46140d407e7d36bfffae5724879283be52a17dde9be",
       "content_hash": "8b430b3fdba6c97e4b46267aec6bc52190b5366b20e50f757420c5e9fe62ee3f",
-      "collected_at": "2026-12-05T08:09:44.276Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -210291,7 +210291,7 @@
       },
       "event_key": "38621b3c1b1ea34951b405c1f3f07c57489d4c6fb9c07beab96b06bf70e914e2",
       "content_hash": "765a3853cc76d18a5ca8280874fa83ad19f882e7c453cffd83b39f30ce02ed00",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -212736,7 +212736,7 @@
       },
       "event_key": "8e65a30eb1efc29d91055cb8b8117a20077c0f2b39cf2bb244b6b193e5baaf63",
       "content_hash": "e78ffe41481a5c620e2f4c52d74827140da3dd5f13259fdbc88bb1319fac1654",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -217576,7 +217576,7 @@
       },
       "event_key": "8424796b215bef1e342344029cc6e608c8a5fe605bad156cedc0e1c2930cf773",
       "content_hash": "45728940459e3357fc7792aae9c5b0b5cff32c93d1bff010130995dcd96860da",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -219222,7 +219222,7 @@
       },
       "event_key": "a70948506871285ff4c1559c775b2483eb7d0d7eae065048389c841c1d8cc196",
       "content_hash": "0f826015272b76e2bcf2a8f31862d2808d921e700dc2d74c8ddb17f118ac5cea",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -220408,7 +220408,7 @@
       },
       "event_key": "70b47b92ebdf6dc2a8345572dae8e77bb11d967c00d86d7da8956910ab274b7e",
       "content_hash": "62ae23a5d0c3fe32e3da108a3c2594e3a16423f4b7ebefb4c69609c5416b3d27",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -221190,7 +221190,7 @@
       },
       "event_key": "bd33ee4f8789cf1e7d48d25810f79198c0a2703dd3866b97d778f58ba8116515",
       "content_hash": "5a21b8b7f088be726ce3facb08a9d810f7d86aaaf615cdfdeb398c13039f23d6",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -221538,7 +221538,7 @@
       },
       "event_key": "e0ef9855172e672d4a71150e121dd5a132d6bbb53c5e4fd5d8be9b455c9a407a",
       "content_hash": "67c42538a9f9b0b5e5061a07eebaf89fceedc5696182fd08f361665d489711bf",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -224392,7 +224392,7 @@
       },
       "event_key": "92d9fe73a6063ae347dd8b0a5ea99e1c9694022f1b9a8b25b5cbbd39877a712c",
       "content_hash": "4ef93b0c1076d6309b89650d6a5e65ab9c91b62feaefbf559e8887de0d8e80b8",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -229831,7 +229831,7 @@
       },
       "event_key": "8ed9f5ace0de887a652478ce8936d91696c728b4888b9574372fb8877e4e200c",
       "content_hash": "dcd083c05c5e500c6cdc8c482db2eeb73d00680be8a7ca1e3aec21fca665827d",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -242257,7 +242257,7 @@
       },
       "event_key": "f59bb50e5e4aa8e5799bdf1226d5aacb43a780ad5f8201cfbabe34966927205a",
       "content_hash": "ae85094506d450f34909285f43621169ffd2ed76665357ebe674b7eb92140aae",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -250724,7 +250724,7 @@
       },
       "event_key": "027863fc3efb97a24f6f45bfa716b0a777a35eb3ceff9e8056b5b462ff7e82d5",
       "content_hash": "1928b38fded30915a54b4d2ef8e412f5a3b7f9770cf1f6e899acd8092b641e00",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -251817,7 +251817,7 @@
       },
       "event_key": "30ac646bd601f8ed53543bb3318b465a475247d1d8f86213be8ae5f73db0670e",
       "content_hash": "22389aadc0d52956dbfec2a24f16e18ec2f2c534d30a76bf058d2b05cd31092b",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -252454,7 +252454,7 @@
       },
       "event_key": "1876b717e734f07bbd02457c57109938264cf2c98e353ee5db530009c1420c58",
       "content_hash": "f4eb735dd7592c62fac950f5040a399f838eea72968fc07d890519cb2471dc20",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -257252,7 +257252,7 @@
       },
       "event_key": "b4ac315594b189582716f9c72ea16c46e25eddf9f81714fca222ba7b76740a70",
       "content_hash": "72d63c564a37e37c2267abdb760553188decf73c0cb7991be74a89acc33773a3",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -259508,7 +259508,7 @@
       },
       "event_key": "87dd74352760ed5266304cca3f0c31c6ad8e13fe333f6f6d3855659f209382b0",
       "content_hash": "0c0d7265c528e0443bd39968049873caefa550e5c199adba0b10c58bb0be1221",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -259729,7 +259729,7 @@
       },
       "event_key": "0e0955a62c07d8934605affe07673b046ace05b42d33ddbfdf24960fccb70b42",
       "content_hash": "a159ea78b25387377c0714a00d8e03e7c90b6e1228f7c954a0148249e256ee37",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -274441,7 +274441,7 @@
       },
       "event_key": "6c8532e3bd8efa62e1ab347149c893dd81ce0fd71789b61e2673b7249309cc66",
       "content_hash": "6fec97129fb0159692ad98ad0ff6e6921b256c262e77d6fd664227f0264ec934",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -275390,7 +275390,7 @@
       },
       "event_key": "e5fce4f5146c314a4dddb1661e266715638e8d5e81527c2dbccd176c69bdad12",
       "content_hash": "c9b83ba8432295b0bdd09cc6f2e371a977a289d518ccdd6aaa112948ed54bba4",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -276643,7 +276643,7 @@
       },
       "event_key": "1be6bca4ed0f7877dd9079f3a1c3a3a9e7b4979677d444741b06cad2c1da5250",
       "content_hash": "f8b8866173ecc1e857f1c94f2155f6e7e9a7b358e56a6f86042fb05d44c61fd9",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -277172,7 +277172,7 @@
       },
       "event_key": "e4c08f18de6bbba17410a7be1fd4caea5f4d3b506d3351371b1ad05cefd0d4de",
       "content_hash": "65079b87b7b521ac3e82dae4ccab7bd8413c963afd4a9aba7d30bd0b75686704",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.723Z",
       "research": {
         "topics": [
           "대사"
@@ -277245,7 +277245,7 @@
       },
       "event_key": "50a95e79b41952cf51f500842bb4d03520270a58211ab5d903974d88c4fafc76",
       "content_hash": "2ac45c611e4cdb482e5c4d62dadd0d87bbe7f9be005350e887a17f1595b6c14b",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -277313,7 +277313,7 @@
       },
       "event_key": "1fad674825a443aed4bb2e0b95e0ece737ff4db3928a58ab215dc9f010a3e309",
       "content_hash": "8ae8ddae2386780d910e1253927e5990f485f275d209bff1960aada77e042269",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -277379,7 +277379,7 @@
       },
       "event_key": "16457977258f97da9bdf559d36890084dc6a3e81e3e599e359680ff5565e0954",
       "content_hash": "168538c1b4f78da1699f926c544fe763d0c1f2f88bd49f42569056d9f84bfdcc",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -277458,7 +277458,7 @@
       },
       "event_key": "ac1e90772cb51f1a9a02670104915472b2bfc958c6ed100cf999b69222c4aaf5",
       "content_hash": "cce39856cf70616c09492b3eb19423b567d7d55c8daec62923211e472f72c14a",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -277539,7 +277539,7 @@
       },
       "event_key": "d253f3cbfa2bdee2c4648b81ff20b33d874d2ccf735a293e3def4885e61d8409",
       "content_hash": "5ed954213324b6c18c61f57bddf941b72cc67632dd543b1f898a14911317a1dc",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -277655,7 +277655,7 @@
       },
       "event_key": "d5de67cb22abdf4af79817fcdabe9f3bccde608e55c5c0c495e2172255e2ab9b",
       "content_hash": "a46592de8c4756d8895171ec17250b76f7d17b4bb5d82cae31d54f3d91dc2b09",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -277750,7 +277750,7 @@
       },
       "event_key": "9f47483f2c026baaa14c0f65f5e8408d4389470abe9c33384efd9582fe0ac8d4",
       "content_hash": "0fdbec85fd21115d5c6c699d39efd5811b698874e104e5dfe39ae6f473238a45",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -277865,7 +277865,7 @@
       },
       "event_key": "83bb1c1ce49e9f396cca9736bbbbbf9ab6cbd3add935c0c08e00db8fa3b9e93a",
       "content_hash": "501ab40885f8d4ced8dd8a2050907c6b02f6d0555c45b326ca568be9231e2f0e",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -277927,7 +277927,7 @@
       },
       "event_key": "1dfdd2fcc798c34709c39ffc4421e109bc2e0beb012821f2c5eeb910881b3c20",
       "content_hash": "e6825003c62696af72d8e56ff70f96918f590544efd1889d8fec2342c89ee227",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -278003,7 +278003,7 @@
       },
       "event_key": "39e127b92de71c553c718e8afed104d15d4c0f8fa13dd6b924980a04106bdc34",
       "content_hash": "9e9a4443bbb5ff2ac9787cc97056a0e30de8a38fd667a4bf0aa2d903950d1096",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -278072,7 +278072,7 @@
       },
       "event_key": "f56787537085a27510477e5327e58b07740c39941000f84837d9c37e30c69370",
       "content_hash": "ae0dd938b606a0e5610da7b5bb4d8a17e3e70918b2fec167bd126b3af700ef95",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.723Z",
       "research": {
         "topics": [
           "대사"
@@ -278148,7 +278148,7 @@
       },
       "event_key": "2acfa077581c0f37c1a4e9edfc8f4172eaa5df3e75aaded6dad32e471493eef6",
       "content_hash": "c0546a47b8038423ae431f8f570626acbf88333a98121a9a50a22701a9049046",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사",
@@ -278214,7 +278214,7 @@
       },
       "event_key": "a8271390bfdda55405f1f743446822dfab34ab4475117db251aaf09f4c4c7545",
       "content_hash": "5ccc772b2e4b0786f1279738985db959b9bd8670d9a7820d6e8a5605eb38dd7a",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -278294,7 +278294,7 @@
       },
       "event_key": "c9b10e809e8906cd378050347cea5ff651524bb87208e91ce1972b7b29996ce6",
       "content_hash": "15a65432b5761959f30e5cd5210415a06a4ed3b23f4d7ef02e50c0b4e7302d72",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -278364,7 +278364,7 @@
       },
       "event_key": "0dea2706c601ac317f79dd3dfd93f034d9d8f5324aec275d4fa3247fe1400db3",
       "content_hash": "b68d8970d839172dd1b14a590c99c3361532d9dac08c52ac789b63de65a8b4ea",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사",
@@ -278445,7 +278445,7 @@
       },
       "event_key": "8660bc808ae06eaf80a387cf1a5d2776f9a0ff159891fe93ff569be7f3b50371",
       "content_hash": "e6e29c5ca32e2ffdde1e894a2a2bcf7ead69230a6b2133832d0710775d6a12b7",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -278555,7 +278555,7 @@
       },
       "event_key": "9368be0f94b473b6b9e39698132bb67e8ab368fb75be0300141f5eebee2ca99c",
       "content_hash": "4b1df6401d5fac64e375683a8e47256bc27e964fef4551a4968951105881a234",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -278628,7 +278628,7 @@
       },
       "event_key": "96cfa327b6aefcfa2e0ad7026ed949674f6f78ae9ac49b14d5c5b345872ce202",
       "content_hash": "90de092da32b81dbc3f91bdafae97a40c183b52e598c33391e81ae9e29e62b3c",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -278696,7 +278696,7 @@
       },
       "event_key": "98f7d8853b4fc61cd9ed0f486a5d9ef95c6cb3584128691c82c2b45f2ca04439",
       "content_hash": "c930373ce5a952dedd98dc8a092e6f9dfd855f232931e636b409dc3870606d9f",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -278764,7 +278764,7 @@
       },
       "event_key": "77e3dc0fe03f71a68a858e6c0326cbf00ef46072b969bef2979ecb9010c79c46",
       "content_hash": "d56dd44444105ac61e36b5fe122b7ebf111f5fac8b58f1d71911f36006f96c99",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -278836,7 +278836,7 @@
       },
       "event_key": "bbd684c2932d2eb4913dbf721af4be1c1c0e54f0191d00ebce35d62683fb7d00",
       "content_hash": "4175c242f248a6cdbab014c2581c12475a9b5f23d4104359b745e09505f2934b",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.723Z",
       "research": {
         "topics": [
           "대사"
@@ -278904,7 +278904,7 @@
       },
       "event_key": "cad41de05d1e4b282873c8efdcddd7e55306ad7a2dd3700d4c563da06e433bf2",
       "content_hash": "8c0b1fa94a07d7da8e023f8d588a0cab2c86968ffbc924a4d1b6b0ee9b6dd8be",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -278972,7 +278972,7 @@
       },
       "event_key": "33cc8648a5c1f6c548bd1f43d417be0e6b60350960947770420a62b7197b6fe8",
       "content_hash": "b3f9e77461f44e98f4133fc693d303553ff9d25184d2b32efd221af83cc4a2a8",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -279069,7 +279069,7 @@
       },
       "event_key": "cbba43506f7a05cdcd0f1a74b08da18aeac9f0fa6eec418cc65fc520037d6c4a",
       "content_hash": "e3828a0d1c4531e5cbe4e061ebc4ff53c5fbeff3ec13e5e0ecd7841af167ed84",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -279135,7 +279135,7 @@
       },
       "event_key": "8fa698d4af9a56647df33d0efcfab5e09d31c9f4602db6007552b7eb8256ec9e",
       "content_hash": "b69d2d27bb352c764c08f4ac4aefe7b36f0bf980a1f0579d87d7717a9c2a479f",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -279211,7 +279211,7 @@
       },
       "event_key": "e4b786e61958a394fdc149b3f0260f8022bd86149242e913d120def502185c85",
       "content_hash": "18e8d5fa3bc69f93989dd0ea4f3546019f3b727e8067e6cca93d0c3ead789b62",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -279286,7 +279286,7 @@
       },
       "event_key": "264d26ba697963fd5e58ae656246bc06a3b2820bd799c7db4cf822e12438d021",
       "content_hash": "aafffda9d6aff656aec446b611c850b5e23027c145843c55688043996e6c2413",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -279354,7 +279354,7 @@
       },
       "event_key": "5485d5de20590a442afbddf668e303e67e5ff4b6a1cd094d2e2e1894cf025bfb",
       "content_hash": "fe12c3b66e74742c76d5b5cca9f42114709946b7bb2488f1f35babc55f472a13",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -279429,7 +279429,7 @@
       },
       "event_key": "0bad7d5cd349b8b92a5e7a0601f3bd18ca53e902f5556aa5789bbc73fd58ed3c",
       "content_hash": "c54dae0154a1db271ee46e3722518554b956d1be684976ec9ee7500c8bd18b0a",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -279494,7 +279494,7 @@
       },
       "event_key": "91e0d5a8d9025f9d7fd61a559a5dc649b78528ec9dad303115e1a3ac6caa35ef",
       "content_hash": "bee3858526a6244ae381dc99f5f2918152bdc163fce2ec0fc0fce8a600c84f60",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -279562,7 +279562,7 @@
       },
       "event_key": "9461ebc6846f8059befe7562fb815e3b2d9f0db836c3ae22ed471203533d6e2b",
       "content_hash": "195fac447dd8b27f55d697df4e9cd02df767f02cd6cb67b9f955c046d6f5f6cb",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -279631,7 +279631,7 @@
       },
       "event_key": "3a5d4305095cc8b2bc1713f6252b9424d40b31ab5e105c75d4c2d840a5057f06",
       "content_hash": "fab784d65bf0a27e159bc2e5ac91537e299d8f07320c1a68726978304f8c1415",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -279699,7 +279699,7 @@
       },
       "event_key": "34fc640b4c4fed082344b1b1650a02e4c4d5e1b7216fbd3cc4e6faad420aeff5",
       "content_hash": "fa34146eca17d41fc2e4d9e46b0cb921cdc8e411adacb91bb3e2f18f9e4db2ad",
-      "collected_at": "2026-12-05T08:09:44.276Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -279764,7 +279764,7 @@
       },
       "event_key": "0009fbbe9e62d2cb929771fc68a954f4fe7335ca5ef82136acfd04e05fd6e1fd",
       "content_hash": "599abbd7d7fc9b305ac0b3eccd057a120bf6abc9e973fcd2fb98c869165c2021",
-      "collected_at": "2026-12-05T08:09:44.276Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사",
@@ -279870,7 +279870,7 @@
       },
       "event_key": "70c0b6f1a15fc06c8751acf72e87a2d5c3a24dbd4e1caf4ffb4fc32c3e35cde8",
       "content_hash": "871179ae4d44a4e784dde1aa464ba9a53a717e9121e5a9ccb80d3a6941f5828c",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사",
@@ -279930,7 +279930,7 @@
       },
       "event_key": "5a16d6fec117107f22ed5ab710f4c4842559327bb2f8232ea0864cc3a2cfe159",
       "content_hash": "b33510034c9b0e93915ca7962c5a66df73594b0bb02a5aaab880ff5cbbe3f3db",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -280067,7 +280067,7 @@
       },
       "event_key": "20280ed46e0d9595fda5c05a72a12c93b29b539436a896d8573a7adda0519064",
       "content_hash": "d04a6dbf47b076494d832c875e42ff4217de437700c7bacf85214f4c5a280a09",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -280128,7 +280128,7 @@
       },
       "event_key": "7985ce2340c44218763d56d9ff1d6064df773fbb388313fed1cf6ad8c15e587f",
       "content_hash": "5be8ce39643c63e939e489ea5002a60e42b3d43c46309ea103c5f0617694b36e",
-      "collected_at": "2026-12-05T08:09:44.276Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사"
@@ -280200,7 +280200,7 @@
       },
       "event_key": "14fe2779c0c44fd2d2d28cb3ef9ec17aed6807f7a18ee373145d1ceca44399fd",
       "content_hash": "9dd6fb03c2f1d92ec13616e8a6f5e5e1b3ad591289de54cf12e7deaff04ec2cb",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.724Z",
       "research": {
         "topics": [
           "대사"
@@ -280269,7 +280269,7 @@
       },
       "event_key": "0314d255ff8527681e0ae4e5887e23e6afd2c1cbba06aff47afcf78b44cc2b53",
       "content_hash": "6da1b571139f42cfd4d29d3ef6e2600d06cc19fbf2d97469b6e14d1cbc4d1b43",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -280338,7 +280338,7 @@
       },
       "event_key": "9d6ee362421dffeca0ebd76c1e6837ab6f369f074090e77a03c45e7255976d88",
       "content_hash": "24e01e4ef1fbe3ff09a5f58ccc1a228e15b2edd489431019b6ca9e4b290f4655",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -280413,7 +280413,7 @@
       },
       "event_key": "786f4c395ab4f386f6ed6999f57512fdcf7eb830f0b9020a69a9e27592a08e22",
       "content_hash": "22933f6acf7612ee3bf72feb7fa13f132110430d02bab61b59c0fa360931cedd",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -280481,7 +280481,7 @@
       },
       "event_key": "f4be0e8ea89c2fc6a4702f62f4cfdb81322233959b554aab9cc228211d4a1ad2",
       "content_hash": "556aeb867472bcdc2c5e50610c2e7f1094b3f006cd6247e342fa064253b02337",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -280545,7 +280545,7 @@
       },
       "event_key": "511b712e7d68b90ce7e1899bd7db53c148c2f0cec49b45a8b0b0016a2993cf6d",
       "content_hash": "39872874178ca018b8efac4091364bbeca1a6f1b5b42602574c1c4c8208e99fe",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -280637,7 +280637,7 @@
       },
       "event_key": "45350914778571b95e902cd7cd4c371d5462f863481e508f43e9bcaef7426dbf",
       "content_hash": "5764b318af3d45a485aa0eb1167b50045c3243503a0433c46016b4bc970f6f08",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -280754,7 +280754,7 @@
       },
       "event_key": "5499723d4011b4dd6e4939e2576d5bcdddc7555c702db0479dfcae3949f16af4",
       "content_hash": "dda3e38e91fd0de873764531efb0325b5c3109b47bf6cbdbfa906f9f3f19a901",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -280822,7 +280822,7 @@
       },
       "event_key": "c6a79ba998922722deb3fc32fdc55977ca7ff7fb5127337d46bc2b472fb97ac0",
       "content_hash": "48f37f791956a4594f62489eefa77c5565edbafed0ba740731465ec0733e7cf6",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.723Z",
       "research": {
         "topics": [
           "대사"
@@ -280887,7 +280887,7 @@
       },
       "event_key": "ef90000cf3a20767e4f0dfadd99efb7952c3870367ec825bfc497dc3e88a0c76",
       "content_hash": "54c1e69f7abf8b76485d1ccc16754ae5c3af03d4d156b841aa9cceab2c48bcfa",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -280956,7 +280956,7 @@
       },
       "event_key": "0383502b231cd61ac561a954dd87df94551f145a2e089f374f49a6a4c2fcd9b9",
       "content_hash": "bbea27ecd3b7b97257d3061e45b87463d72d7b71a1146771c151934b4621ec5a",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.721Z",
       "research": {
         "topics": [
           "대사"
@@ -281021,7 +281021,7 @@
       },
       "event_key": "e4283d18ffed5ee426ae7517bd5c5c43751f874ae6dc0ea857c0cb19e3ad5b1e",
       "content_hash": "8e16c37777c5742637d3dd07051be72b2339999a1889facb64358f078ef72f2f",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -281091,7 +281091,7 @@
       },
       "event_key": "c58c82e747307da94a02fbdef8f7f9b2b788535bae82397b8e092129e519feac",
       "content_hash": "d9a373eca31e895816ad4332c546d1ae7bb025a3ef0d78206b74ce8bbc3f65b6",
-      "collected_at": "2026-12-05T08:09:44.275Z",
+      "collected_at": "2026-12-06T03:49:24.725Z",
       "research": {
         "topics": [
           "대사",
@@ -281160,7 +281160,7 @@
       },
       "event_key": "7a2d997d748fbbf9d8908caa56f148e870f83f6b6a8c4c317d65779dfb58c36b",
       "content_hash": "57fad98fd0d6247a2e11a0d4b11f8823afd04181f8f7ddbd7597b877f3527fde",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -281228,7 +281228,7 @@
       },
       "event_key": "03076110ee728f0538c0783e4f5994556e9c3b539b26effb7a971f2dcaa55d45",
       "content_hash": "759d70ed0e971ad515d5e9bc9219bdaf12433a62f727ad650da6bf63416c9fbf",
-      "collected_at": "2026-12-05T08:09:44.274Z",
+      "collected_at": "2026-12-06T03:49:24.720Z",
       "research": {
         "topics": [
           "대사"
@@ -281292,7 +281292,7 @@
       },
       "event_key": "84002b387ecd49f1da4f460b15b31f15455714b34013a8c4c36b2989b27b8121",
       "content_hash": "64ee654e7d16df393dc04901955cde56569715932899e795389dae41ee1ea516",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281360,7 +281360,7 @@
       },
       "event_key": "0e4f5d8f6e70cff1759340f6c9527865914f0280793eab1a9d9c90419a9f7069",
       "content_hash": "e7b1c3731da8aa1df777abc045a1f15092150bf24ac53388b7403956ee3b6754",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281424,7 +281424,7 @@
       },
       "event_key": "305dc84fb019ea2b7f75ad11b47d93e7a6960f4ca3b18be209da6a97c13cedd6",
       "content_hash": "60d752cf290d322d58928c1de4f9b57f5f7ad89ea7863427ccae6620af695299",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281488,7 +281488,7 @@
       },
       "event_key": "771d26d0d5282e0128de603d1d8a86031d72d08ccbe6b792ec736a1916a90dcb",
       "content_hash": "15040a376438879bf6a759acfea003f0a472203568e83319fe83cbac0f3f15ce",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281552,7 +281552,7 @@
       },
       "event_key": "b77757e110e66153fedb9410d2355aaa00af4979d1be89aee742e1dc72ad4c6d",
       "content_hash": "333e47bde89d20061c65c3336f021689ce1d77912ec5cc105043db32bb6677b8",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281616,7 +281616,7 @@
       },
       "event_key": "12bdca0aae1bdae10b690e1b502b68d044ae08c3d8ca68c48e3aae82e9a86faa",
       "content_hash": "64e880d293e72ec2f2c3a69726c87672c6f410557efdff0c6bbfbe354136cbff",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281685,7 +281685,7 @@
       },
       "event_key": "28689241de53445bdc3963e45a2c546bd2ac12ba9942f6857779a015f24eb192",
       "content_hash": "9fd3d7eb3c0c624e6c6c9230e97c23561536e0c275ad1b7b08af3fc13455b259",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281755,7 +281755,7 @@
       },
       "event_key": "9a89d7cbfc799374934ca8f7f2696b2869d63e17cc07a06bde3a1562dd88c1b8",
       "content_hash": "6421d84bcb418392cd466468e7b3c6b89b246a2eece7461fca2d78580f599cb7",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281819,7 +281819,7 @@
       },
       "event_key": "5ad8db7e9bbe8585a2d10b674da71bf11bc8ad84129596e3b0f9b3820d78254c",
       "content_hash": "faa4f91d14cf9faae011ab84e1240b0843aad2cd1e894e105e030216b12e1503",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281887,7 +281887,7 @@
       },
       "event_key": "917cb351980b4fcb0c57dbc39aa01acc931071d907cf00918daae2bd963475be",
       "content_hash": "df0e47716ea76a846a01e9d7f82088ccd3db38e10f62050c69bdda0e0e788d6a",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -281951,7 +281951,7 @@
       },
       "event_key": "0e63bbf0ebebe340ead15fef74da6fe7c633a19933abe502d2e2e3a10f6737a7",
       "content_hash": "e7067e2f8840601fdaf746e4db85ad943668d8241b535763caa6a9815c98d26c",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282019,7 +282019,7 @@
       },
       "event_key": "7e3f737f24b36e890048f2fb7a099aa4771707e08d100268c245be2107b790dc",
       "content_hash": "3bb57e5343d6194ab009f963ebc44d2587d6ac5ba1fdb2711f4afb4e8e8b5974",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282084,7 +282084,7 @@
       },
       "event_key": "6f17ffb8051ddd2fc2b724ced5b6ad71ddb13d6f138f6703c38ba1f2bbc3bcc9",
       "content_hash": "50d338049fc92facf9584933bd4e4646ce3ca1aee79a9f00b097ccd744e76ff4",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282153,7 +282153,7 @@
       },
       "event_key": "b73ec5941cdc2998c246c52a07954642eaec5a316ab79a89745b588237f38895",
       "content_hash": "750a295eda2d7699a558885a251b28c9cac17c550e1d7054ed4b6b7ec9a1d61c",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282223,7 +282223,7 @@
       },
       "event_key": "be7812168c989181ca0068342ab206418d822b5e23d2094736fe28c2d0d9ca4e",
       "content_hash": "01632da9ea0eabf1b2e22cd790b5f9a9fd6fa0a91a38c2d57e66b40d3e1a7015",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282292,7 +282292,7 @@
       },
       "event_key": "82bf4e19f99d78e3e073fcbfa81d037c3e4a00bd045c1c4c7b56be38bcdbc8d0",
       "content_hash": "4978ef6ac44468c33680700a02ca8c244fcae6e467aa52b0abb48da932bf60b7",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282360,7 +282360,7 @@
       },
       "event_key": "5d16d4fb571a319513c060acb47c3ddeaa2f076e95ab75118f9317998b2e3a72",
       "content_hash": "941c1bf3a8512725f748d53a782b78e5be39ccf249bd1d915b0959d1bf1096f4",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282429,7 +282429,7 @@
       },
       "event_key": "099d18d6e28e51ba23a170dc16f00a198ae36475bc50e80a21ffe0ed7fb1dd8c",
       "content_hash": "62aedc43acb765a86a2bded961f96a7b475156fb297566accfbfc7a0c3aa0420",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282501,7 +282501,7 @@
       },
       "event_key": "ba28a9a0df8bc429bdcf2bc089af15a715988dc1d8327e74a74f9f8dd84415f0",
       "content_hash": "da707a83b2629950b88d957d92abf2eeb96d832d0db3f4204e50a0fafec82b5c",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282582,7 +282582,7 @@
       },
       "event_key": "2d24c1abd0cecf3a78cb569f14196cd36a39e223dc975173178997e3909ab72f",
       "content_hash": "4b2dc938a169dde9acb69db47faf211b16cf875df4ad633b4284edfbe66bc42b",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282650,7 +282650,7 @@
       },
       "event_key": "4418b70d328140e1091422c2e3ed3ca99be8730bd9f8c734b6d994e8037e14b3",
       "content_hash": "0298e0ffee541798acaff221b8ac4c163b5f6c0b180e0df1c7a28e66999fb3b5",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282718,7 +282718,7 @@
       },
       "event_key": "7fbc407e5b25e936f412af3504feef8513e126dc5d7ef8a4f4f4f04f47162fb6",
       "content_hash": "ff5bbe93cd2063db8860abcb4c7c48dbf010ff3293b285598c97d1abb4b476c0",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "대사",
@@ -282776,7 +282776,7 @@
       },
       "event_key": "fda6ec5740c104ea13e2a741fa2a6576b776dd49631328fc502e6a421cc2c4ad",
       "content_hash": "f16f47bb443334dc348a4b78bee96adb29b27b578c2541d8c0f7f595c9efa906",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282833,7 +282833,7 @@
       },
       "event_key": "b0e7381a5581702315ea31770e9655b92c6ecdfbad05f55e4b8162ba80a543cb",
       "content_hash": "68e8571aebaf157fcae702a558bbc8b6d8cee1c11cc69ac89258670febe4e9e8",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282899,7 +282899,7 @@
       },
       "event_key": "c08a55da3d6f2eb286f9d701ae12b2b17db5ba56f8967658063f050e034c2e46",
       "content_hash": "d6d1184c6462d0a99cec644a565b3ef93c4f3fe3006cc8ee555ee7b498857f64",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -282972,7 +282972,7 @@
       },
       "event_key": "fe35427467e7de0b6c4d54c2072b9ab37f5a6b34f70ee8be4f009dc03f8fb96e",
       "content_hash": "119965cbd2eb7502976a9eb7d8418edcf7f799a0b95e2528f36bbab88e11e404",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283041,7 +283041,7 @@
       },
       "event_key": "4b0d874e1faef3283025e9cfed8b72191e12b1c964dd37f37166c76d353d4d2f",
       "content_hash": "d4821aa6650056b08175c766b43f6c50c2d83836d560da840da90490f7424e94",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283120,7 +283120,7 @@
       },
       "event_key": "5c53d7a58690c262259ddb3186acac33e2cc3aa6db6df51ce754dee62b681397",
       "content_hash": "a475c5081ffb55d4cbadb45eff9dedeab69a45d124c5c0fb94e6a7be28346767",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283191,7 +283191,7 @@
       },
       "event_key": "1b85b63b525b8ffbeb87b007d606530564df247adc742936d10914cfab14a03d",
       "content_hash": "e039fc687b9414d829356dfa9bee6a268690a436a0a910f3f20bd339ac2554d8",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "대사",
@@ -283278,7 +283278,7 @@
       },
       "event_key": "c74cb057a6e95045d8c47845da4835b74ec4cb70c2dba6615010a126c06d5da1",
       "content_hash": "52a59c9ea62dc57e5937b1b8245203c63aad521a2ef690d2de0cdd21304d509a",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283353,7 +283353,7 @@
       },
       "event_key": "b9256e7180c34729d401833813facc29caaf6d6c84c397beb3b7e4fbb991890f",
       "content_hash": "045c8fe3e6c5f1d1f29f4f6b5c37093f545a13d019f32b022d75e7113acc026e",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283429,7 +283429,7 @@
       },
       "event_key": "bca63a36802bbead2bd4beb6329c39910b393034a28f2bdf00d91201986a617d",
       "content_hash": "ab9307e493c00ec449632b6dc3782bd6e843f276e2e737a838b0123ea3b67e24",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283493,7 +283493,7 @@
       },
       "event_key": "0e06d93ccac1ae8da32b54f314f6f69623b0b43b22733ad25c344dd96161695d",
       "content_hash": "636452336184a19872ef0858079df9e39afbb21a9c5b42a0acb73594ea3d01b8",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283561,7 +283561,7 @@
       },
       "event_key": "821cf0a493d4621f3d1483095c1f1ad02e1533c331ef1a2a3d5ed3241e9a5404",
       "content_hash": "efb334f0ad7a1bd118303b5fc881d89952f03a0b27ee605d973534d0335e94b2",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283618,7 +283618,7 @@
       },
       "event_key": "92b0640eb731ffb36ec1afd033ca89914f0d3b4243b1b0b94d9bd9abc4f83431",
       "content_hash": "0e8171deeba3d6a70228e70c106010698d316d6118a8892be5e8726f45f5df97",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283697,7 +283697,7 @@
       },
       "event_key": "3c8905484ce2e01c8a256e499850656675e152d7044c711bab8fc1077bf6828b",
       "content_hash": "e029cb79a42232e458062e0aee0376b3d2031111aa679aa89eb5be3bf652a04b",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283759,7 +283759,7 @@
       },
       "event_key": "9ef4993e6f3cdd1861d77c3e2f9540332801b20aa452dcb1b10bea2dee68c552",
       "content_hash": "4f3c1093ebe778feab59fe661b642383c4cd62d93d8afef60dc4f42a70c0448c",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283840,7 +283840,7 @@
       },
       "event_key": "faabede891f25140e8dfc6f8b4bfb4371f12b2f82ed7eb5cb65a0077e925c996",
       "content_hash": "3dec48f21bb83aee33b62b556b9904c8dacb7db9ed6ba1f11afcd31da989e141",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283897,7 +283897,7 @@
       },
       "event_key": "efcbc855ca034106ad6edc116d63201a4f66e539251d7e30de2339aea88709fe",
       "content_hash": "5a525f9436a587fcbef849caeb84e3d151dc09aa6c126fe580369f1cbce742eb",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -283985,7 +283985,7 @@
       },
       "event_key": "d6b18e9e3d71f25ced4e2fc81b71c1cbaa51457021a345394d3eed4660efb962",
       "content_hash": "d22768bbb1ba02e96d8431737036b7859bcbcbdfa33ce1d08cf425519f62c915",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284042,7 +284042,7 @@
       },
       "event_key": "44f0ab66bd99a12532bca23bcd01e0eb56f09c45a4002491976fabee88f81e4c",
       "content_hash": "a393b7a0132e63b6de5489d803b0d8fe946d298495f98b86e9d071854c98b61e",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284118,7 +284118,7 @@
       },
       "event_key": "11ba1f879440985736bc3c5796d712c6edfaeccb5e7b4d22e1232d4721df8425",
       "content_hash": "13ead8fe954e9ae7924043bec8926360d0da7e27542c6ad34538167b2b06ffdb",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284180,7 +284180,7 @@
       },
       "event_key": "bd9fbde6e4218f764c6b36aaa29befe3fc2f59e1685d0570aac544cb421acdad",
       "content_hash": "77fbd8f895b713e54cd02b2d18412cfe2066c71587e1feda90a0454d1d38a370",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284242,7 +284242,7 @@
       },
       "event_key": "7caccd785fee20fe6e4b23dad2e39bf19133c14fe20c2f18b96b57f5c91bbe22",
       "content_hash": "3c4fd3b0b8adf77c61d338371517bfbfcb720302b7ae766e7345e16623fb4d3a",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284311,7 +284311,7 @@
       },
       "event_key": "574b87075ec93fa3a95a9f8f5c078ce30ab5a61bc6d2003a7fdd251f77fc18a1",
       "content_hash": "8235c55f239c5291d0365b827f01b1df0515b70acbc98b77d9397d5b8aa59fe6",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284375,7 +284375,7 @@
       },
       "event_key": "0652be8b04b19f98421f3d45d844ac8291ffd7fffe3bc7fcf5cddead70493224",
       "content_hash": "0969b1d3462d62b0b6d1f0ccfdd2ed421c8a53ab78ac62e2d25471aa91bbb2f6",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284432,7 +284432,7 @@
       },
       "event_key": "db756710cab09ba6d4674ffd31630783e8043c379cbf7897b482949b44385687",
       "content_hash": "948bb230b2800b86a8f11ac149aebaa7586f52429a9e6a1534faa6c6f1ca44ae",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284500,7 +284500,7 @@
       },
       "event_key": "b7433be35849640ed5a9aa558870b0fee56094df1a742a6f01a82149d119c4f1",
       "content_hash": "744e8386ac1fbeda4f17acf963be7ae978048f5493ec5023c4d4645442812769",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284565,7 +284565,7 @@
       },
       "event_key": "c22fb86bc370d4600a19095c802ac80307cfe4181e6d1dae3ff5e0e097aaacee",
       "content_hash": "0c0dbe245cddbfad79ff14a27ef31d7162bb31ef1865805f717f9af96cd8c078",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284627,7 +284627,7 @@
       },
       "event_key": "dbd5eecdf72c01021580000e03a5e23c20973c2f9c96fc1f882e8ae4af83d0c7",
       "content_hash": "9a8c8f162a77e695fc2d4ce8daca79d2833bcd0023728b6aef3809b7069a8441",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284684,7 +284684,7 @@
       },
       "event_key": "d025309eded1cbf3d15340955c28e7e1ab22e9bfd1e8fe6afd32bf9c73aa2698",
       "content_hash": "0f7e345ce7737db2327e350f0b1167d8167025fa3023b64eaadfe9b2ff2c9af8",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284757,7 +284757,7 @@
       },
       "event_key": "a8a1303cacba186e50984d8f3833997d602fcf9a3ff09f2d4f6d824e2cee003f",
       "content_hash": "246ca62f8397be4ba92c87e9ecd59035b81abb5da61e5d68e39d97ae1c0cf4bf",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284821,7 +284821,7 @@
       },
       "event_key": "77c1f6f59d3f7fe77c7d77e2d284aa4852380c023bf57e1c10da479ff96b5322",
       "content_hash": "cccec244b0ccfbfea1a915c240c17ff192f89c4d6537d0d5d25670b1d4bc6103",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284886,7 +284886,7 @@
       },
       "event_key": "5268540e3f50c611af3c7352fffc20662b6f4b6fb74173a808da8c734813c11b",
       "content_hash": "7ba2f2fca12c9e6303f8ad6a51ba73b82cc98774c4cb2502183c3d6db7a51ced",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -284952,7 +284952,7 @@
       },
       "event_key": "372d465dfabcea34ecfd90aa974ac183d16cdfcf52b8f596d407d0972dfea19d",
       "content_hash": "23edd1b7fde396a27643db3bec7225e677ad75246ba9c520728bf89bbefe3071",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285024,7 +285024,7 @@
       },
       "event_key": "9b03cc27ad59f81f8210a6cd382d16adfdfb4d6537bad79d376d33b681ee7a45",
       "content_hash": "a33143589fd6dac43a66dab4371e862fac59965ae4f3d4619b3e14306137aa6c",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285087,7 +285087,7 @@
       },
       "event_key": "4e70feabaab322af9dd35555e621d4678aa9678ce1bbdac99091178f1a4d9de7",
       "content_hash": "4f71ec0c54f677e1b74a1798314c41b7291ceff203ebeb845404b1e399b3413a",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285156,7 +285156,7 @@
       },
       "event_key": "8e3bac97301ce1bb5fb019e9138a85882f4f69e319d43f91d699a55977d94500",
       "content_hash": "7236d15800f7c623dc818d8ab0faf1fbb77e0da277a0a8f1e3bf044212aecfab",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285213,7 +285213,7 @@
       },
       "event_key": "c920f2502a4bfffbc5c93f2cc860fcd76fb6d5adf07af815a6b2366fdc28b41d",
       "content_hash": "90dcd00d91a0f747e79a3365bace0f6ff01f1a12ea2448fad15698891dd33e85",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285283,7 +285283,7 @@
       },
       "event_key": "9330b9bd35771a0f2a578c52fb7761e0ff094289b8a49b3548a7d16a972afbb5",
       "content_hash": "4775543d175ded26f2a912b0358f5dae4480c451ced55c51de274f4010d5a8a2",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285340,7 +285340,7 @@
       },
       "event_key": "b04af784da884666b46e7431b3aeb06258591a0d7ab1cb0517498a5b9d6a9ff5",
       "content_hash": "181f3fa3cd89197b9f41005e1a73435aed94502127517691e705dda174844536",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285404,7 +285404,7 @@
       },
       "event_key": "7b361ae3a14e41a5d2e7a340cfbd9b569c4609b31b29014189b35aee7c089376",
       "content_hash": "d744d33f6efef57874c694c03dff4123bb9659cabae44e1a048be7c2010a9aaa",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285469,7 +285469,7 @@
       },
       "event_key": "2a309a07066463e1570dc9e6e6f61d6d5334159baf4170f38a57b1a6e6b97e77",
       "content_hash": "9b91f93f55791be6cad693b8eb38b15e697cb55460e75a926c13ff0dff9b269f",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285544,7 +285544,7 @@
       },
       "event_key": "85dc169f1cd893252ddcb1e02619c30a9b19bfe176ba62b3a131cef2d68e470a",
       "content_hash": "571c85329cd512d8986ace01ff82d9f7e4c2155c78cb9d54d4343103637ed1f7",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285608,7 +285608,7 @@
       },
       "event_key": "75dc1942b3890d9bd19750748dd2919754dbd3190622b3bd0baa3fe79d73c1b9",
       "content_hash": "1726c213b3f0eea6740cc080fecb087a017a4f994d76dd8386c21bbfbca50021",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285684,7 +285684,7 @@
       },
       "event_key": "8ff6d7e23418925d1b7e3069f2958fee6d1bf5afef00a0d09538cba066e368a0",
       "content_hash": "4635a04f91a2ca50330f618b2a25f3a185e821e53d10803e4d09a1c980909942",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285749,7 +285749,7 @@
       },
       "event_key": "5decb7c9aabb2c32621380fcbc68e8fe345a1350eb683736eed71ef09710e6b3",
       "content_hash": "1c9243ba6c375c48e05d3ab98c0fd416991a99a98d914304099e3bad9d0b40f9",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285811,7 +285811,7 @@
       },
       "event_key": "65a834bab117ef94119c34cf285ac75d9c747a2c702035fa48adcca6a4b2e37b",
       "content_hash": "e4b64b559d7895ee12171accda640da96ab9e90d089d36130998e60c7efc0751",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285875,7 +285875,7 @@
       },
       "event_key": "ca0b812626356ad3c23dcf90f3366317b2bdad8152de220ecef3ac9d0e2d9be3",
       "content_hash": "4d6e4a3402864048d75fa11653124a45b6e75cde2a4314f4f4ec172c82d0befc",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -285937,7 +285937,7 @@
       },
       "event_key": "4e9a9ee3877defe438b4aebc0d1548bdd4ffaba364716ce42e12537c8cf5b232",
       "content_hash": "d553f1612954fac5993df95dc9f8c72c387b3d6a80e9969afccdfbaf42607103",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286004,7 +286004,7 @@
       },
       "event_key": "4671dbf4518497f11b0369b693513a078d3d07534d306ff7b9158dcf102afbb6",
       "content_hash": "fcf726b55f3c89237f5a66d53d88d635de74d7317bed41deeaa6bbf130c64e4d",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286073,7 +286073,7 @@
       },
       "event_key": "663d08e38939c5ee6a4efbd92363ad23d9b683e26cd822da4a70a27664107798",
       "content_hash": "73a09cf685de025def667d818fb6099bc1d486077d9eccaaaa30de00feaa1102",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286143,7 +286143,7 @@
       },
       "event_key": "295e43da3ce66ade010a409374e42eeacbf159bb89325aa6b6a1357be49e86aa",
       "content_hash": "54b93c02594ddacd171ff036661ff7c93570c6369e19c11a9639823b87cce63b",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286209,7 +286209,7 @@
       },
       "event_key": "6bda660d30ecd5950a37c9660caf822896dfe417bc059d1d5f2bce4a9ddd22cd",
       "content_hash": "54348dd1dcfab77691dfc3f5c03752fc24f32d8d81b1da0ba68cbfe4123b8bf2",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286273,7 +286273,7 @@
       },
       "event_key": "69d42cd9d22e255d73feba6188558091f2a35fcc292d6f3357bc6b6549f748cc",
       "content_hash": "4ead343851a7206ef6bf0cca72ce22cbc1fda347731fbb99f2154fcc38fe8add",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286338,7 +286338,7 @@
       },
       "event_key": "232ab555e6c8dac56262f90b1e4eef4313daafc6aa2929676d096f8d35f4737b",
       "content_hash": "0dc48e7b314e2fdfd13677b48416ac1d885a85ca34aef71975da06ce7672c4fe",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286395,7 +286395,7 @@
       },
       "event_key": "3e2b704fb5a542e53ecb8d20616d2e8a01ac1aaf381e7b2b1ed249fa1ef64c90",
       "content_hash": "a9b47ffdd1f91c09c24e30265f7122550ed127d3b59274351a1127ca6e2a6bf0",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286467,7 +286467,7 @@
       },
       "event_key": "4e85282ef24abf13590c35114e58da61d3cd0120f60d715defb46f4a1c021737",
       "content_hash": "5189d8cf4c799ce847c1e81f945de4863d183f057e2c475d38c75d47c2d9eb81",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286531,7 +286531,7 @@
       },
       "event_key": "e31a0469fd17164b324f44a712dc749b80e5258a5f84859fbb4c3c4346855f39",
       "content_hash": "6a4cae6c3607188bb3ef7c6ef8cfd24fadeb7b5636b53e5e7e5c4b6a60621579",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286599,7 +286599,7 @@
       },
       "event_key": "b60c9b975a7f203d0e7057a93c9d3f7c0d02bf64a0f84184281d5d8cd98f0e4d",
       "content_hash": "e28c71eb272cc2c806a3f96909401c993d0e2407fef1a389495545bfefedb849",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286668,7 +286668,7 @@
       },
       "event_key": "532fc3f9cfe983d9aa840203663ce40caca97fc78b3b1c895f05e48c6338cfe5",
       "content_hash": "79e19bc73295b901bfdeeecec73f334d3a11a7f7864c985c586eaf7ac63d69b8",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286744,7 +286744,7 @@
       },
       "event_key": "5375596862845e84705e54c7ff4c86cd297c1cb1c4b691e1d84084077ae7cb31",
       "content_hash": "4421fe136c1eb94b77745306d57f4de6fd16f855f600c7734065bdbde0ec859c",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286809,7 +286809,7 @@
       },
       "event_key": "f2b90a793320bc9ec9a8c5fd23f419826030c1ceb7f38b5a42810fb1252e7ea4",
       "content_hash": "33a81789d9e4e3e6fa5b0dd99aa8e0e9507755409a9bb4aacda4a623159023a3",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286885,7 +286885,7 @@
       },
       "event_key": "c393b2d92a9b2df6c3ba48deb83f44430f2794010e7b1e0ea911227f11eb354f",
       "content_hash": "39ba94c7f553f42933367aec8541f0e443533bd81d64cf0e2408eb80cce87e21",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -286962,7 +286962,7 @@
       },
       "event_key": "e0e59730699065b60b81386c0f8eb0173588ae0c048db7515e07824b1adf1f59",
       "content_hash": "015bd944d5d544e392539070418bcc2efd98f2428100cad69b28e3a44cdf43f8",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287030,7 +287030,7 @@
       },
       "event_key": "10b034a087f3b252e3c3713514b119c1dbd3ec3c32463f41833606f4deb39554",
       "content_hash": "407d33c6ee950de0b7bc9d09e6344cf82d1eb45b16e8c591feee7a53c3ce7a10",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287099,7 +287099,7 @@
       },
       "event_key": "e946676ca24bb148e7cbfe183362644ef8bb7a59258d2e9c406e51ed4fb95452",
       "content_hash": "53317b0b95e1359b13f37080728de50eacdb33ff04b6d3861aa72e01686a229c",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287191,7 +287191,7 @@
       },
       "event_key": "aecaebd4c351ea25bea971fbcf7c60443a256f2781baef20f4cb943e540a9183",
       "content_hash": "4b0874c63020138387f06b420f00ac89e6be9e893894c23e08be40d337c73ffa",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287261,7 +287261,7 @@
       },
       "event_key": "9f13c583fdf33322e014d4a25cde3427da2f5f4daa4a52952a0100ce76bf9eb2",
       "content_hash": "b20e80b6d2849bc18e4b16da99ab5cdac1d046d9410ea7196d27f3d85a4acb8d",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287329,7 +287329,7 @@
       },
       "event_key": "53695eeca924bf3210127060a1c026cd88e4faff78a9f7b3be71339f6ae72b72",
       "content_hash": "b1c0649cd0454a70f391d654d792718fa1298d4aacbcd873d6ffe948bd463fcb",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287411,7 +287411,7 @@
       },
       "event_key": "04d07c0776905b1877baf4a1a6ce626bedfa4efdf442fe5c193ca51455d9932d",
       "content_hash": "30ade4aa69195f93dcc667d003a58917c1d6412ef50448a2da3ef0fb331b34d2",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287475,7 +287475,7 @@
       },
       "event_key": "f6d7e9d255d4694e73973f3f86ff390b1b5d9c825a2b4779280273a17042340a",
       "content_hash": "64235f4a2d3d888aaae22e0d11b527e846029efca63ac7f502d6f22fed4a8fcd",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287543,7 +287543,7 @@
       },
       "event_key": "b45154a73c6aac5ef757eb61e5cb7aa511f9cb4f3c7562b4bc8af5e36c727337",
       "content_hash": "f2d5d76e0cb52621b3ab09e1fdb6efa06b9cca9186e2bd9ed2318afb8a5ab1bd",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287601,7 +287601,7 @@
       },
       "event_key": "c5296fedbc5e19fcace09c18839d493a650f8cdabb4fd2b507db5c519b3862f6",
       "content_hash": "c7288b7e9faad81e3e18becab266ba5ed21ece6b60c5b970cb786ace8b22aac3",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287674,7 +287674,7 @@
       },
       "event_key": "4ed2d4c07ab01dd52507ed8ad8e4ed74194662a06b7de11ed2b4762d9a59b3a1",
       "content_hash": "3761260a771de916e34d86b380cbf7799e994b42108921806bc3b7a8ef1c2bbb",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287760,7 +287760,7 @@
       },
       "event_key": "68e632cee90d3b3a35599b48941b755f426ed49f7dfa95e8beeb8bf7d7222912",
       "content_hash": "036080c38cd4945313832da218aeb34d10a3fbc450ed088f19c1446931438d1c",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287829,7 +287829,7 @@
       },
       "event_key": "2ebd8a75bba2daacb88434f34a390c791d19dfcbe62054a4c4ae0fe0c920781b",
       "content_hash": "171f0612dfec3193811bddd80dbe38857e672de60fc46b2b2d0f6089dd04d455",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287886,7 +287886,7 @@
       },
       "event_key": "3f6a93beadb11203a8122013bbb9a664538a5c3334ae829bf34be5cd9aef0c94",
       "content_hash": "b8253b877e529a22cd171804f46fb263f70192d23bd5888a36a46f201b0f37f8",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -287950,7 +287950,7 @@
       },
       "event_key": "703461a699604e5caacbe2cabacbca4b36134626e001d5b935131c4f82542796",
       "content_hash": "76332cf1511c16a5945e46749b7641cd1b2b47171015daa3da03bab701b40097",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288012,7 +288012,7 @@
       },
       "event_key": "6b1748357277f6082845a31a5e3cf29a5e33c78ff7bd5d61c162bb3623530c20",
       "content_hash": "e8450bfd3d283daf33ac6e26900fc8732295cd088d38ad990699af6015f58ca7",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288090,7 +288090,7 @@
       },
       "event_key": "7c4dbdae98fb60ee6cc1ae72f81fcc70d56543a2a3b71d53d5475e7f85700ce1",
       "content_hash": "6e8caa1b77cd6aaf3a1d8dfd596d03dd4716bad57fe4beca5a4a13364199bcb1",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288154,7 +288154,7 @@
       },
       "event_key": "144791685b3f7d3bce38027b8e4411330208cf873e1ff017cb77dd2d75394ef3",
       "content_hash": "f7fc7624aca48120b30581f5ac4e3ec5561a27a70ec52c635df5dea0eb263e11",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288222,7 +288222,7 @@
       },
       "event_key": "2f4035ea2fe716cac465e17bbf65f02292529e34c1e736da092960fb5590b831",
       "content_hash": "186423e6e39f64a89ebe978f643a1ace30d6eb8d2068eaebb4137e535816ef5c",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288290,7 +288290,7 @@
       },
       "event_key": "95cd028bb0006506d31f4c7e595e84d2a144c91d9dff4175fe4f385e4766f14a",
       "content_hash": "7ec483c804830495d28ad9d5f22ddeeaa02d3e3e149b3105d0c47caf972eb101",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288354,7 +288354,7 @@
       },
       "event_key": "e756fb3f4dfaf9a99ee163e3a6cb68c2e89f7e6c03a665de1d956f10ec9baf05",
       "content_hash": "ec00c178b141a6d20d616dcf199e618cf4f49017f2f4f3d032a5c32cae31e4ba",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288422,7 +288422,7 @@
       },
       "event_key": "ac6acc344e6af90058946bab77eaa6485f1efc7d62669a6adbea6064b97778ae",
       "content_hash": "c85e29707bad41462c5082c5ab5efeffb2c1c7101c961c0f5b3df44b4b4f9e6b",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288488,7 +288488,7 @@
       },
       "event_key": "2d627417d635fbaa40d81a3f73e68a4643b46ce28f43486c4a1e7ed268fb3ce6",
       "content_hash": "36cd6d73a961bf72e6404dc2bd9c8865208160609ef00f56be30ece6a0bb3045",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288557,7 +288557,7 @@
       },
       "event_key": "ad31f08b69fdb110fe92cc89fd48afbd1685b06f11dbb9dce1d4c2a7e816604e",
       "content_hash": "a8df4e06b0b97090aa02964c881754248682d9b3a61a2a37da7c16205ec99cbd",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288620,7 +288620,7 @@
       },
       "event_key": "3c5c3a8a8cecc199ea1759232d46c2970a80e9ac9901b6bcf607dfeb1b0da068",
       "content_hash": "f80504067bf7384e488246eb09c6234435607d32fbdbffb84e120740789b09e3",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288684,7 +288684,7 @@
       },
       "event_key": "8715ff2067b24f7eb934893969b2a1929d848ca6d6f1727cbb04e3aedb76659e",
       "content_hash": "1f12e1b676a8d3d8ca2ca8146a484baa8ead396596b0fe354170eed12098c1cd",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288765,7 +288765,7 @@
       },
       "event_key": "cbd5f7b9fd7089ccd9952ba4ae6f3c58aa816d9d260060ce23fc3ebdfdaaf6cb",
       "content_hash": "52f74dc8428ac7af11e7fd05a0de980a6c9b17a8f1bc073596dbd21fdabccc9a",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288831,7 +288831,7 @@
       },
       "event_key": "3443bd8de1d1a2ab95a1044b7fde5d8017a0a756b585350b60c27b8c2bf368e9",
       "content_hash": "1292eb2ee6857b29656d3839c756079d3d35f62ad228bdedf808ebaf2a855ca1",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.402Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288895,7 +288895,7 @@
       },
       "event_key": "722b60b792b30729d09d48dd582f58979883ac489713e7ab708ef8eaec88900a",
       "content_hash": "2cb045e264edac723d5066f4eecc10a3d232d76071e1c271f56011b05e1b01fa",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -288963,7 +288963,7 @@
       },
       "event_key": "4483a89a2acb7ace207d13ea09900adc0cd0a9218c07e6de3c978a3f823dfb6f",
       "content_hash": "c82d3606c3004c0e8524bfd840d39d596249ede3948982b7f98a84dc7dd75f18",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289031,7 +289031,7 @@
       },
       "event_key": "69ce939e6d4874425551b997f919d4f78dab3b547dae60717654e5b3b45d3f33",
       "content_hash": "f6966c28f011f0093b1e04df21a1405690e9246c89138b2a5114cf0e0a14013b",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289093,7 +289093,7 @@
       },
       "event_key": "5ecb64e46302c318ef4e3f7e841692326223d17969c78b51dec559fd2283a328",
       "content_hash": "3aaa135cd311d10e82ed6e7b74653ab2f730bd8797ff030c528510b106259e9a",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289163,7 +289163,7 @@
       },
       "event_key": "d6a699724342706ef3107713104f2406f2608e56c6d3d172ae5e41a791f3fd6a",
       "content_hash": "49b91f550c3604d814783f56197b2962cec1eee6217246333470865869d824ac",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289230,7 +289230,7 @@
       },
       "event_key": "3934c5a4a2dd0eb6a2c635bb39670e6cc1f0e91254ad04c44c8048ad47399c16",
       "content_hash": "68c73ec2f8f7a72f35af8ca503cb2b28faa4d7bb67107fb65e84a69cf7f7e5f0",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289298,7 +289298,7 @@
       },
       "event_key": "ebd20a9f40c1359393f88e2f90221dd8175ec19147187eaac430528c1aee4e47",
       "content_hash": "4221160538999cb23c5ecf433770eedf20d403d4a874c7f4f79ed46255b6653d",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289366,7 +289366,7 @@
       },
       "event_key": "f00a4b8faa552f2a1179d7e26a6c89c5395d3c1fc44fb5fde7c741b71dd44d55",
       "content_hash": "5d52439303064fb5764b84ac837255a3e481956df12c9dc82de3d9b35ca0a89b",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289450,7 +289450,7 @@
       },
       "event_key": "ac6880416071792077123915e943032a06e21794909fa519e2b09774d8430b01",
       "content_hash": "81a995033249ed95981337788eb12e131f8b108dc1e003ac0294cd95e36a64aa",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "대사",
@@ -289519,7 +289519,7 @@
       },
       "event_key": "d5ee47b45ec4446b9499e473aaf2924c0a62adc8271718ba26675a054f78cd0c",
       "content_hash": "624e192a46c7edb7a24b4217c717200f1a40d095c77023b604fbc78eec9f3bb4",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289592,7 +289592,7 @@
       },
       "event_key": "b235e4cf4f680e5ce1f897a44c95d00cf6df436cd13102734570c97e18746cb8",
       "content_hash": "99a504b18e56ca24276f39dcabb5eea9f9306ea499eb70c6835ef8b11c4abc0b",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289663,7 +289663,7 @@
       },
       "event_key": "163d6b6bf500719ed566cd55ad9acf3e75ac43ae74196434a4bb5d18625ede7f",
       "content_hash": "78f3180c69be4d4ed5adf45219450f74137cd762c76e345a66894aa3abe69803",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289739,7 +289739,7 @@
       },
       "event_key": "8b6523b5e394a517fd02d91056512fcc5fe34022a328ebc13d464a7b67789812",
       "content_hash": "b8f38fc9743060d0a839d820419efd91b429ca95371d5179cf4a5da53622eeaa",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289803,7 +289803,7 @@
       },
       "event_key": "5f83ca6710b09df23476cfa301b24bceab68639c20ed6953ec413afbc7f0698a",
       "content_hash": "70c52df8c38ea8f69a47100aa893e80a8be14cfaa73c277c74c42562daa489a2",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -289877,7 +289877,7 @@
       },
       "event_key": "9011daa2797e7bbb483b83338aa050416caeaecf0090755571e8c8376006a83b",
       "content_hash": "a676559666259e06b1d384c0ba771f277aa032acacd030303060d042d15cdd57",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "대사",
@@ -289936,7 +289936,7 @@
       },
       "event_key": "eac6ce2f875a364a365509fb2815c1784bda611e6cd2da4f22a6eb6638d6b297",
       "content_hash": "25103b18f44631b4eace1325d6bf4c4bebc6e2c23b3dee8df758b2f96ce6cf33",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290000,7 +290000,7 @@
       },
       "event_key": "945c9c551bd3f4819bfc1322d312527388d2932fe78c4f7820fdd805921a2e74",
       "content_hash": "b0fdb4587c2b03eae36be0e11646088969b4bf729c99051f51603c886a5e3fb6",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290073,7 +290073,7 @@
       },
       "event_key": "ccb148d22f03317be3ffdbe50bc914b80a35b8ccedfd7c92b44b65c45e59e0d6",
       "content_hash": "4c74afe5a047039235bec407570dfeba9607294f5a5480a5a161798d12e8cc90",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.403Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290142,7 +290142,7 @@
       },
       "event_key": "8cdc959c7be6b19cbdc1841f30cd7156ae9b173c05606b54696e76c02b00fe2f",
       "content_hash": "1167106bceee44056d0f914a58289fc34eb0ded1d62fa8cb1b94466507e2c00d",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290222,7 +290222,7 @@
       },
       "event_key": "49eb942b3e009107993e532ee7711cb60cbfb943815f4af3be6d6a1a4d9cfc0c",
       "content_hash": "d52158f1ff6662621302fc3e28988c5cc3053273abb7b698b0d9146cf87464d4",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290292,7 +290292,7 @@
       },
       "event_key": "d6810090e931172a5db225230313cbd4d0f5fc31b28460a2a05faeb4cbdd7536",
       "content_hash": "c700b11dfbe4a1bb553a4be971a1eec0673beec8eb95e9df6eed3dc7b18c7d32",
-      "collected_at": "2026-12-05T08:09:45.406Z",
+      "collected_at": "2026-12-06T03:49:25.401Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290362,7 +290362,7 @@
       },
       "event_key": "db5b96200e091ce5a6df593cd08132984a223cdfef947d36430524029eea1b0d",
       "content_hash": "e2acd3117fed2941f4f80603f5e895e6b2932230ec3710f6c613b6de0170fd51",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290426,7 +290426,7 @@
       },
       "event_key": "046b82c4fc3857f15aee4d99b29d5bb36af3eca90ffe49da2bc26beefe92ebc9",
       "content_hash": "ca8f7fb93be1ba78f334063a2818ef1e086ac3448ca24d269218aa227658957f",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290527,7 +290527,7 @@
       },
       "event_key": "b8ad08d7079bc4ceaa64f5744bc313c54832304a8ebfc6217b3cb741b93591b8",
       "content_hash": "6ea0cc4c2ab006cdab59a8741f3195b29e9c0f3b7f9aa10bfc98d96b151d5bdb",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.400Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290614,7 +290614,7 @@
       },
       "event_key": "02a34c330675d8d299cd8d154909c8fa88c15dc19bc2bb7152bb9d9fe2e9404b",
       "content_hash": "c350773b0a502346dac5af6dda709dbddf5c3d01fb19cccf59299c6be0a393c5",
-      "collected_at": "2026-12-05T08:09:45.408Z",
+      "collected_at": "2026-12-06T03:49:25.405Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290685,7 +290685,7 @@
       },
       "event_key": "4a472774e075d2d22bfb82f41485f18eae82e1601e607af908e3348324dbfae7",
       "content_hash": "8b22883df5c04115c5f4edbd64439345d227028cf84b3193046dc7031962223d",
-      "collected_at": "2026-12-05T08:09:45.405Z",
+      "collected_at": "2026-12-06T03:49:25.399Z",
       "research": {
         "topics": [
           "심혈관"
@@ -290749,7 +290749,7 @@
       },
       "event_key": "c656e89fa2a021ec7343cdd0dddf13b2746eeb484a827f00ccd822316a965dca",
       "content_hash": "6332dd1addea6efbad36fd9ab13899d015a1c8e6f7ca81a947b3322e5d132ccd",
-      "collected_at": "2026-12-05T08:09:45.407Z",
+      "collected_at": "2026-12-06T03:49:25.404Z",
       "research": {
         "topics": [
           "대사",
@@ -290826,7 +290826,7 @@
       },
       "event_key": "adeaf772902d8f88484cd26b423413ec3890b44d7766b9d104c1b3e02dc84a81",
       "content_hash": "185a7908db6b490e19e659fb5582316db83a4710fca9df572c5f0b2d81b0ed45",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -290889,7 +290889,7 @@
       },
       "event_key": "d31b966f7bd14cc3ac5fcb2aedd8de94b850eadc3e859b2f974fc6e07ebe5638",
       "content_hash": "1ce125015473ab08e01768d0f76ff6aea9e3a2330ab4e161dda01cf3975b965a",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.486Z",
       "research": {
         "topics": [
           "대사",
@@ -290954,7 +290954,7 @@
       },
       "event_key": "99f5e58dbebb314cb8acd665744950d1ac83b05c5cdd3a6e8119bdf9641aa20b",
       "content_hash": "454f8a85a08cf90dd6e380ddd419b251682adff8ced960bae697682fc2ebdaa0",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -291018,7 +291018,7 @@
       },
       "event_key": "3e93fcebeab925a74ee54e7ce9d10bd25603f4682fa5e993ae685e50f5b363b9",
       "content_hash": "623107034d914f1f81b5a2a1a914df52bcdf266491600a94dddc661d96272fb2",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -291088,7 +291088,7 @@
       },
       "event_key": "6920c8c78086558c9a619ddd23c91663cc0ab092615b665693f0f15f41b5a827",
       "content_hash": "37c5b08862f1c7f1cdf2d82517ee42adab75b73809c37546cf6deae331d1eec1",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.486Z",
       "research": {
         "topics": [
           "안과"
@@ -291161,7 +291161,7 @@
       },
       "event_key": "09614810107722e326d49e556ef00d088125c5568dc7a01704fcd34f7910221d",
       "content_hash": "88fbca6351055fa54367569ef091d15489ce7142ce26b062f191fc9ceb4d4545",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.486Z",
       "research": {
         "topics": [
           "안과"
@@ -291233,7 +291233,7 @@
       },
       "event_key": "f2a585a920aec8cf13fc88b367c161e97ae622cc6752ec8b094be780dd553470",
       "content_hash": "4820b5053b8d2720a02c2fc5599ada67c0a8255e2e21f017aa391fab942ed3d4",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.486Z",
       "research": {
         "topics": [
           "안과"
@@ -292227,7 +292227,7 @@
       },
       "event_key": "e61c2881bfa0f984c4728afb4a35aca7e10554190cf287e06d21d7d15ba1b455",
       "content_hash": "d612f18f6aa2e5a5827074c0e8a3a4ccb357d30e0433dfae75a3087d37ca5da3",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292295,7 +292295,7 @@
       },
       "event_key": "9a3a15fbd28d6209c5fe5d9b5ee5d1b7c02f3c6b9f56d867310425a7de99cba7",
       "content_hash": "bee0a558e3df26403ffb86f93cd389dc7c56c5358a2c399c47b611798fa0a6bf",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292363,7 +292363,7 @@
       },
       "event_key": "b7bd575f5136bdcf8b0a87f7c68f0b69d55b44ecd7449be493165b0440af7bf5",
       "content_hash": "169ca4a3f5851478b38832c70298a5f8e766f9a7f5b27cb9ba9c176ea78f51fb",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292423,7 +292423,7 @@
       },
       "event_key": "f78b6cd8bc960ed608d54a05b97925b10fb71bd5388f13af4729e644919c08af",
       "content_hash": "dc4f529d982db2f3cccdb771cadab3b5f3a5e69b55d24f857c5f614514aba00c",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292492,7 +292492,7 @@
       },
       "event_key": "4b39173048535d012c7c602f7699ac7619c3168e0b523fea5462c419c45025b2",
       "content_hash": "9e8238aab7abc858afd58b24dc5528bd5882ff34c9eeff912ec5cde86ee7a138",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292564,7 +292564,7 @@
       },
       "event_key": "f89915e59416536a1189061c53db8e551971c2f23ea2f858a546d01275898c8a",
       "content_hash": "be297f0f6c362bb84271088b7733482c0c17d8fa7969e942ef9f239f16e17bf7",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292641,7 +292641,7 @@
       },
       "event_key": "c2dc6dc0d5d84932e22d77e72723e936bae070dffb045ec592a5c3ded25290e2",
       "content_hash": "92b19b974ecbc3552cdb50f348f04f8099fb69eb97224bdb45f466e6d2eb848f",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292729,7 +292729,7 @@
       },
       "event_key": "8d6bba052c578dabc0a6c8d5981d57ca012ecdff2e081050ef4a717f1276b7c7",
       "content_hash": "1ba71a5f34b606c04becf50a369b679be3361edc25fa679c64ec9c5e803612cf",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사",
@@ -292799,7 +292799,7 @@
       },
       "event_key": "8994cd18eae3d9889f00bfa6b9566b09c1d2dc23f599bbe1f6af5d81409dcc9b",
       "content_hash": "fc13b9d1e968c6e13de64b8fa128882134c3b802b3495400b1402510f8286d2b",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292867,7 +292867,7 @@
       },
       "event_key": "adcc9b2d8c143481899c9b69d00a63b25e1671505da3dba469cc095544f2a385",
       "content_hash": "82fd8130ad8e4baf1524c4c21adc7d6963ae8ed477d238b97757e9cbbab9a166",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.715Z",
       "research": {
         "topics": [
           "대사"
@@ -292943,7 +292943,7 @@
       },
       "event_key": "5aee1acdd419c62e683b8a06397017a2f1e56c2d5642e7ee97543604bfeab668",
       "content_hash": "01ec586b93f5557cfa8f0ef259d63eff7f59203e076f31b47d66f70e2a5678bf",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293030,7 +293030,7 @@
       },
       "event_key": "5cf1f2d044bf459b7c9306f30057712b27a8911de2e656d62629fc85e76d4435",
       "content_hash": "870613760dd6d4500a3321364362f22a2f12d93a8a12641e64bed3f95e4ff725",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사",
@@ -293101,7 +293101,7 @@
       },
       "event_key": "9ab7c61e145d9c20e84d1c8d24e7b36c1e497762d34ffecd922dacbcc1824932",
       "content_hash": "7dda38c27fa48d5fe4883925aa59745370496ab8fe5f7cd16e632158a6e1bd6d",
-      "collected_at": "2026-12-05T08:09:44.270Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293163,7 +293163,7 @@
       },
       "event_key": "13eb54a73db21b8c3d94d7f6f91e00f07693541eafa764433da08f7bf5b1a1d3",
       "content_hash": "3564bfda16a490a7944a02c72d4be6da6eb4b96491d67a07b5c0c7eca6f07cc9",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293220,7 +293220,7 @@
       },
       "event_key": "36e69755a9a120bcac0464e6419c02d45a0e647fa8a2d028f4596a70fc4e4795",
       "content_hash": "8d661d3c5b8d556c7ce1c04e454ebb5730280f8239f261a3fb64bcdb51ba48ac",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293290,7 +293290,7 @@
       },
       "event_key": "dd5fc3033d8a2913a10321b7ba19fc7ca72df4a8d0348d9f438a2929e1b998aa",
       "content_hash": "85d4db8b329f7c0b03c923dcbd1842b00d94f2b04d6a0a5b4f837250c87a96a6",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사",
@@ -293363,7 +293363,7 @@
       },
       "event_key": "8122cd767953a3d13a2cfff9ac51c2785de6d85e127af9bac6d028c07eb598a4",
       "content_hash": "0fc855f70f4e2c69c0f695cf5b6d8691613f1f839afe99b52de3c689f6d31026",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사",
@@ -293438,7 +293438,7 @@
       },
       "event_key": "bb23af016af5f7ff2c0d061dfe5b56fead22d6e68a81ac3f660e87c1a1a2183a",
       "content_hash": "2d0dc14a4c1740eb67ffbba4b62fe72b8a8112f6156b020c10b59501796e12dc",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293496,7 +293496,7 @@
       },
       "event_key": "6d9ffc5deb54a41e7c9d425b0459c30f74fc555c8bb272490d67241f34d8d8ee",
       "content_hash": "cd28182b06350db75ec7367a0992e797d4f9c1380b547000961ceda07d207991",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293569,7 +293569,7 @@
       },
       "event_key": "e46c73ef35db7cab4663aff99bf490937e97deb765bdedb803d65dd283e49621",
       "content_hash": "7dd861473cb465e5ab16136fb94b9f2729adcd1caa69989dda5ba6487da2e986",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293639,7 +293639,7 @@
       },
       "event_key": "70476f2d595f997a1b80443aeb0ab83ceda1dd94e8dda7368dd428dda370f3b7",
       "content_hash": "cbf7331f7038bc35c882f83fe1385d304c0a81fa2ba5f047eda069957a8c98df",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.716Z",
       "research": {
         "topics": [
           "대사"
@@ -293722,7 +293722,7 @@
       },
       "event_key": "fb1248793f4df18b81567fefad4b8b99253de4b0c7ef4401f8a2fbb312fac31d",
       "content_hash": "ffb54e85674dfd2e7e2e71eaa110667864f748a116e441e03fc550bfc031cf09",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -293795,7 +293795,7 @@
       },
       "event_key": "2c3e6ca28b559d8c36a828f0a3e7200bd6a278daa6f9b378ea616c90e5203cfc",
       "content_hash": "376c92adb33fec8b7e841d111dbc2baed04988a9f63f945da3ee7688afb1dbc8",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -293859,7 +293859,7 @@
       },
       "event_key": "563b7409334cf8991bd30b2a53db79dd119127089127869ab19c5899dbec0e28",
       "content_hash": "af6df8063e8207f22df3c8b0b9d2bb018ba3863717dfed369f6125be676002da",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -293925,7 +293925,7 @@
       },
       "event_key": "23c4ca4f26c125531bf281c1212a824e2d2dec352620e308effcddbd8e8237b5",
       "content_hash": "c23cd7ddab4a988eaab6be7c1651cec5318017827acfea2492cb1a7512493949",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -293996,7 +293996,7 @@
       },
       "event_key": "995e0542c38a53b0e442c43774e3a20afc920d5f7522721a0916f70b3e6720d8",
       "content_hash": "2e972d40f5c0dfd1dd9c9c09f7b8a6ad74d9908d1808d1f8d8f43ccca4e642ca",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294064,7 +294064,7 @@
       },
       "event_key": "7fd81d9b2171cac97d9afad397e34f2eacfe9c1ea061845d281ef08ddd5605c9",
       "content_hash": "183a2b32d2251debf71cec69324ddeb2848cfed4ac2459363cb867b17c725173",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294138,7 +294138,7 @@
       },
       "event_key": "f950dc75ae66bee78e1089e59eb39ea3988b73a29aff6588e09d7da625a5f98d",
       "content_hash": "b9a56e2714eb783ab2f7843be8acba3deeb719125c86cf72e080591324a7cb96",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294214,7 +294214,7 @@
       },
       "event_key": "aec35b3c55583a5ca00ba5a9d03225a26b662ac7a8bfb6c3d8385856fc81e18f",
       "content_hash": "f8eefb9b5d1b24e2a0961d48b2986590c110424a4e0a33be245e5975f7c8178b",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294283,7 +294283,7 @@
       },
       "event_key": "11de82d022b1f62865eaa1aec093b1207ea961412f63d2a597af8c1f38156d38",
       "content_hash": "e567366e07e696c128079c29669f41d9866a5c579ba4256a0b321d33f19cf838",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294383,7 +294383,7 @@
       },
       "event_key": "ad2a74f7597657f38c06ba2f1a6d14ab7478fb1d495d1938ed2c76e9e7d68b1f",
       "content_hash": "b4cfc53c43933921285ae4cbc4af817d0c34d6fdb85db53b56bbbf58e727b4af",
-      "collected_at": "2026-12-05T08:09:44.271Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294452,7 +294452,7 @@
       },
       "event_key": "b9d1b383f1b6b89cdd9423515f6d4693d124382db64da638136b96afc350f2fc",
       "content_hash": "ea7b3b5f98f0ce698685f027ed38bec9e79146b1a8f0b2a4a3864da658a8656c",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294516,7 +294516,7 @@
       },
       "event_key": "dc66b16ee9dc4263fa2eac4ab912b919a4183e79cd27b17b6ad8d3fece60106e",
       "content_hash": "f169edc2269a6c30369244ef29d5968b8835de8e5361490856ceca2339bbd579",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294580,7 +294580,7 @@
       },
       "event_key": "27bc9be86c48d8e8f01112145e34d4a7c3ff32e10708fff7b684350aa17a295b",
       "content_hash": "707761d677ec7036228d813324c63878f81fe9a48247821f4f5eb6f57f23eb3d",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294645,7 +294645,7 @@
       },
       "event_key": "15a0b7a28906467cdf584652b2e339d639dd3e06c3c2b8b4ddb1e608b91fe036",
       "content_hash": "802d9260fd44216adcb87c7cf1294e2a99d0f5671fcdc5b7f2a3a211724a490c",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.717Z",
       "research": {
         "topics": [
           "대사"
@@ -294717,7 +294717,7 @@
       },
       "event_key": "048f2db35fdf11aaa43e2a55d0dae0181bfa2f92b39adaef6ac10287cbb5e0c7",
       "content_hash": "5afa4b19902a63c0849ab186674b98c28f4dc08a3b864c96703fcc6926ccdc92",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -294785,7 +294785,7 @@
       },
       "event_key": "40b7dabd82088419147b449d62c2953009522e43cced177ace485c3a14ace347",
       "content_hash": "9724e145ed3f65d16a0defd584c21705d4ff0215dbc2f8635f557cd0390c9086",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -294865,7 +294865,7 @@
       },
       "event_key": "0a25023f323a9c40cd26fa48a66141f229fd554d19bce3b865e8fa9a0dcaf669",
       "content_hash": "4366fa040ad33bbe218f9d97d2847b3d7497f0d851d4d21f401b1c8da29c862d",
-      "collected_at": "2026-12-05T08:09:44.272Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -294934,7 +294934,7 @@
       },
       "event_key": "9b10ac43afd75372e1499deeb0a56867279b5daf04a024fb72c6172e630128f2",
       "content_hash": "033a342b3f28901f551c01220e753746b9f74cf387c4e4f41afd4793b2dca16c",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -295003,7 +295003,7 @@
       },
       "event_key": "6d8c0fee6165f2b868eb53a38748307aa10d4e1e25224a2d1680b5fd7ba91ec1",
       "content_hash": "5d9047fcc4d111ee31e2a2f9ce131c898aab0b2c1169d996cb0ba6c24247d3ee",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사",
@@ -295076,7 +295076,7 @@
       },
       "event_key": "481b9d43ef183b0b25f60f6d3f335e07da53a0e86b33d2835fd204cecd804a53",
       "content_hash": "7c71c62ac592e589d006a0b174732fb233b77273675d60ff3c1a7f19f5fb4729",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -295140,7 +295140,7 @@
       },
       "event_key": "a9cd710e21cace63f82e76fb1d7d30999afbc2df8c396a7b6bc1f050ff9b7b24",
       "content_hash": "a5d74288c21014259585e1f5c3ba3abe9b9ba730ed94594bb7826e839fc5ad0e",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -295209,7 +295209,7 @@
       },
       "event_key": "e49604a3338813f6f4035cd9b939cc5be50de8a133707cce71701625d791f742",
       "content_hash": "0d70acf5b480a274af052572d877ef6938a1267f4ebc3f0fb79418f735cb0443",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.718Z",
       "research": {
         "topics": [
           "대사"
@@ -295277,7 +295277,7 @@
       },
       "event_key": "ae920e099715e1dbaa9ec3f53c80be5427d7475227ef6fe010984396df7701e0",
       "content_hash": "eb1918d011ed9b2bb9687d4dce560654d266ca2ff9bc136426cf5cd76d739f12",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -295357,7 +295357,7 @@
       },
       "event_key": "e693b1fad4ed827518a36bf59632125b61f927fc0e908586cefff73a8a1ec0b2",
       "content_hash": "27f5c4a57b5c61cee887186231ac2b5cb8e98b856d80b5de91a02153b56a1f18",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -295442,7 +295442,7 @@
       },
       "event_key": "54fcd76af268d52d75e70140272f5c3ada4d6797b004db84386dd87e3ce8513b",
       "content_hash": "5767aea9aa0aae8919e4bf873260b04c5ee652e7487c07883461162160239d70",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -295510,7 +295510,7 @@
       },
       "event_key": "fdcbef268f68aa4a7d747af78bfca69c9d9a82e2c87f94c0f1787da4a207ead1",
       "content_hash": "443cbc02e5fc118e7ed6b795d10605e919ea03eb8f60c3d3d893b1ef58ac0d1f",
-      "collected_at": "2026-12-05T08:09:44.273Z",
+      "collected_at": "2026-12-06T03:49:24.719Z",
       "research": {
         "topics": [
           "대사"
@@ -295574,7 +295574,7 @@
       },
       "event_key": "f23c8f1c9a5e5b15229e0f5faefce204057fe888a8dff08dd3f35035e6e8f171",
       "content_hash": "ebf2a56d6fb8011459d3af0b8761e245659994bd416e41dc2a2ee791cfe267c5",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -295644,7 +295644,7 @@
       },
       "event_key": "d65f65ac4d3eb81352825384d67b949ac3d5aba6009c14fc30134585e90bc9c1",
       "content_hash": "4b438c415a0dd9c9a1dc9cde9af9762d6230605c59c24861c6b692370561eceb",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -295736,7 +295736,7 @@
       },
       "event_key": "5fa9545826bbae6d7a2ef005f5f0fbfb623063536b097fc53bc9c816df4e661b",
       "content_hash": "fa0575f31e37f7fdc6709a44b4d56e89a04d40eb1535cce5fb0dea01200aae74",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -295793,7 +295793,7 @@
       },
       "event_key": "21e327c5afe2f145116f4c1ebe0a3b3d2248372dae59781e36ecade92063bb50",
       "content_hash": "cf7b60d5dd39de533683b4f39008e9d854e9db4ffcdfccdf22356b5ec82e532b",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -295859,7 +295859,7 @@
       },
       "event_key": "e2b5363529f90a37bca3eeb94c1cd98ffcddecc2506cc63a03fae092387b4c39",
       "content_hash": "bebd6538c74c240cff42fdb03f3209888b98c95a17b8bb4dbf8cc820b64ad7d8",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -295931,7 +295931,7 @@
       },
       "event_key": "0fab64d5b1ccd10ce8c3d06e55fec9e78601aea683122ccc9aa244c61488f1d3",
       "content_hash": "0b738a6e8049fc34b3c438b90abc94a3785cadec7af43697f15b1c0bfb685031",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296003,7 +296003,7 @@
       },
       "event_key": "c730a040a5da407eb9d7c122ac4c58b13538802d9d564e4be9448d32e2b92ee6",
       "content_hash": "cd008df973648f2c2936d85c6063e201567724cd83ea162f1b5344b2d6bb27cc",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296067,7 +296067,7 @@
       },
       "event_key": "4ad6c302e214ab720e20f927f7c7a09b5958b7156e2aab4a473e490697053212",
       "content_hash": "19188b61ba93661d38122aa263a976dc74fd60abcb5e216994b46757e0cd52ec",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296131,7 +296131,7 @@
       },
       "event_key": "353e99fa5f16810742e1be4e2c612ec96b1a856a5de32a13131f0ce830b4191e",
       "content_hash": "ba93153d97383813cf5e9edf39852800fc5f93ed0fcaf5ed129b86868e2f2153",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296203,7 +296203,7 @@
       },
       "event_key": "be583b273dbf78eb7d0536e7fc931d0ce65762e821699d5756ffb2a3718a1906",
       "content_hash": "8920436d5681973c1ae9e6e13cca1c4b1a50e0609922777b680671dfa4b55d60",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296279,7 +296279,7 @@
       },
       "event_key": "ea6f35f42611da0d13cec4b3e78afd70b792b7a89a08c70b4ebd3bdef7b4f17c",
       "content_hash": "00f2c067151a8ad1a4d1d73aa7a416ec3e7bb12ee2c371d00b1895988c130573",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296343,7 +296343,7 @@
       },
       "event_key": "71354aafa8224eb39988540f42e44cbb90768b7c7631bd414ea190266475acd7",
       "content_hash": "c1a9aa20a7215a322d8600de9ac79d0a67a986e47a13581bbf5fee67f78a4cce",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.392Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296413,7 +296413,7 @@
       },
       "event_key": "eb6d3926e128c1127e030f5d914f5290533a7c6cee31d61c4229e71195114d08",
       "content_hash": "dc03f24ac94a81f56431aaebd982084470e0e5ec044b3f0bb41294a19bd30967",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296488,7 +296488,7 @@
       },
       "event_key": "ead99682f79d661ec19470b62e2b73b6a02c139b361a26cf87ff5c5b28f99290",
       "content_hash": "0b88f5bdab91f724f26f0196e85a01711b8eee0684eadf677f6d7fe60abed5cf",
-      "collected_at": "2026-12-05T08:09:45.399Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296545,7 +296545,7 @@
       },
       "event_key": "3e7c5dc589fe59a06fcc6144adf3389db83c1221b7c7afccfb75b1561e303099",
       "content_hash": "3f2dc214e7485735f062a8ffaa139053f98135e7743f2617f7b7d358931a40e3",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296604,7 +296604,7 @@
       },
       "event_key": "48332564f0c90f42989222f457fea0479cd9e0afab01aa742350306ec924a5d9",
       "content_hash": "cb48fb2f798df1c1cc1c989743a12e545c50a3d1fdbecdf99674b7ff5bdedece",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296739,7 +296739,7 @@
       },
       "event_key": "96eac3a493d1b0c60e92fc7627f1ef78c25cdb7717dde5a7994a787c76f222d4",
       "content_hash": "2c659d0a543f2cd9b20bc48f78dbd13522dbcc7799a8d93ace3be85edc8cb1b7",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296810,7 +296810,7 @@
       },
       "event_key": "1e637cde6d5925941ab17967c307904a42b1d3b3af1766bdbe5e31523671026a",
       "content_hash": "40d2d3d4309e464c10f0904a7f887f7644ec9e8dded1fb3b949bcb8941af18b9",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296874,7 +296874,7 @@
       },
       "event_key": "a0a75f2e277fcf202db2f3620e3565fa6ef520be50dbee86fb4b06c9dc1e637c",
       "content_hash": "e1a5c4907a9de34ab120e4c19ae51eac52b6f55fd081f72947779a2563de0e29",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -296950,7 +296950,7 @@
       },
       "event_key": "82121d349d218bd3de10a09a9f5acac8e32470c536c17d22b25eb947a620812b",
       "content_hash": "eeae0cb9f00d32ee591d0fff514fc34b3d35e43665ed4223ffb9f2d3195cf9a4",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297016,7 +297016,7 @@
       },
       "event_key": "01877d42f050d76d28d66804b6b20d6542b2d64ad901ce759b8ae73699114f4d",
       "content_hash": "e57687021a19eb2aa3c36b63b0cfae9cc480bd6d8baae51289e3ce27242af597",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297074,7 +297074,7 @@
       },
       "event_key": "21550195ea566015e1377c3479cb84e741497790c34ccf705dba6f6fce2b7cb5",
       "content_hash": "1ebff73c440a2fe13e50d1b781c183f352dfa7fb47b471d57598d1310e9160f3",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.393Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297144,7 +297144,7 @@
       },
       "event_key": "d184928224a00a71a52092eb34f761c2ce740f573f45f78ce8a8b565943c9011",
       "content_hash": "e8e14e8814f1289e12809719826c2da795eef9b5aeaf97f630daad400981abbd",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297214,7 +297214,7 @@
       },
       "event_key": "04ca8c067468fdd7e716ef1ebdf0e996ca9aa4d695bf624a042dbd6c66c6a815",
       "content_hash": "46cbeb24f31f73656514c04bfd1c680f03ea027586e4b0c8ee7c34cebeef3093",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297482,7 +297482,7 @@
       },
       "event_key": "7f2d86fec0d2476d6e9451689f265d982da55e0ebf56ae966c073b15cd0f1cef",
       "content_hash": "a0de41649629d5f77352aa34942d4d93a4defcd9322e0161528192de6208d2ae",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297539,7 +297539,7 @@
       },
       "event_key": "783b1697021d918c3850f29513f3d891566a471cc71d01d7120a315041f657b3",
       "content_hash": "0182afc8aafa28a19f2e1a13a42fbd13ca1e89b7636483fd7ae032bfca54b81f",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297610,7 +297610,7 @@
       },
       "event_key": "f988bd36ab0844db11e618f537cbbf6d1f7f425b67f2fa15cefed9fd20ce5d07",
       "content_hash": "386537cb2685af8a3c7bf7574a42f82076f0e2c54c8058d18a1154273746b981",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297673,7 +297673,7 @@
       },
       "event_key": "34d929d271967cc91cbcb2e03a820c03fabe2fbc565e1f278cbcdb8e3b0328a1",
       "content_hash": "6f40aef07ce2c90f6a974d54d11dfdc9b52a9766996a2649f81a32266baac8f1",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297741,7 +297741,7 @@
       },
       "event_key": "bed44d8650a42c8d54dbf32d03741174524625b4e4c32a93a9f4f63567b08335",
       "content_hash": "4be0ac546e06fc2d0584a874cb18564936c225a3637081e668bf1b7b237dfac8",
-      "collected_at": "2026-12-05T08:09:45.400Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297821,7 +297821,7 @@
       },
       "event_key": "5c468f69e477052cda0064edd2f628b46093ae931fbddf7af1c762f006ee6863",
       "content_hash": "0ebf2f5bc1c968b8e151710f80eb33093b3be1e1c14197f58aaaa1629b36f4f4",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "대사",
@@ -297886,7 +297886,7 @@
       },
       "event_key": "623250b9feef333f390f0a1265129db0ca8abf438af6788168c73dc4d8eda24f",
       "content_hash": "7ac0e566551fa6dffd559da446ee4dc6ef56c8c36f276e3b18709c995be3e188",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -297943,7 +297943,7 @@
       },
       "event_key": "367b4fd03b3663e961acbffd9f9104466aeb53e3128b3ac7344efd8c96306b57",
       "content_hash": "e0a9b7e8730b9eb3e2d62cccdc554cdf5eeaa224a335de4df7647deb2b70e989",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298023,7 +298023,7 @@
       },
       "event_key": "3560b618996ab7462c3a081d5e76d2aed6b9b3c8758fecbe868f7f276e598f43",
       "content_hash": "374dfb7340fb7ccd19798e49f90cdadab8d91a5ddf268b41436e1ea2363ace07",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298087,7 +298087,7 @@
       },
       "event_key": "38888f40dfa748e29e4482086f78302eae99c76b84720d73c98824a640399757",
       "content_hash": "2165b563cba7e2dbc8d89988ade96b2a4dd0f9426cde98fbabeb782e619b18c2",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.394Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298155,7 +298155,7 @@
       },
       "event_key": "e08d4beef48145d8d4e0696de3abd0a33a598306ebc5c8e4b5ff125fd7ef878e",
       "content_hash": "6fb1fa5f672b8e075f2d2e4837900492def9d70d253fdd9f7e9f269791a05d5f",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298240,7 +298240,7 @@
       },
       "event_key": "2efed8ce5ade93185f8a0b5d59f52ffb5352090c9c18502ecad083db3195c62f",
       "content_hash": "470bc8ff28f5fe73ea135b8d85eff8f87706c9f6c83ae423fcd9b0dafc35b8f8",
-      "collected_at": "2026-12-05T08:09:45.402Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298304,7 +298304,7 @@
       },
       "event_key": "e486938080d53de164fe960ed172607e92669bd76bba526c26bb39cd4a05816e",
       "content_hash": "9fa1ddd3d2c9cf1e34f3d5513ef15f6e722c75ccf63baba9d8a792d111f9fcd4",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298368,7 +298368,7 @@
       },
       "event_key": "f0b200592ca62c467ebff628b25c57f2cabbc843db42454d575ebdb8c1b0a44d",
       "content_hash": "78ecb23b024db5d39a4dce96413db87722bf39533c6007dfa12b919db2bcd6db",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298461,7 +298461,7 @@
       },
       "event_key": "8697f09fed429fd8f8fc1b840b818c6da092f170c7c8edab24566c110840d21b",
       "content_hash": "4496f430f51f666cc96ab23d04455379072dd6f9821ee3dce7fc9fc20eda6d5f",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298562,7 +298562,7 @@
       },
       "event_key": "c60e6fe26d8c46cc084dde15008b612e9454f02b202f67c09b9d929e7c49c6bc",
       "content_hash": "c4284e1708b1c7e0dd9072a9466f5d04720fe8d8a188b7262180a5f032d8acf5",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298624,7 +298624,7 @@
       },
       "event_key": "4271c665939e2c71b14f9c269d45032df87aabfebb456800eec63db8123ef8c9",
       "content_hash": "e6c7425b65020b903a4f9b2ac0753fca5b8206c255e8e83d53e3659915604532",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298693,7 +298693,7 @@
       },
       "event_key": "714a940aa38ec61bedbc0ab9b4537fe57cd3c03f0e14ce9fbbf1c7f6a6fdffb2",
       "content_hash": "513c339e0db399dae75ffaaef2f0a36b9a96a0f4766bcc85e04a4dbfa33f5a16",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298762,7 +298762,7 @@
       },
       "event_key": "bb08d6dd3397296224ccb609dfeb6f4c15212099c721cb9680ce94b0c02bcafc",
       "content_hash": "733c84957d1f342068227ca0c43010ad97340fe5fc925d2a4c68ba782ae03937",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298828,7 +298828,7 @@
       },
       "event_key": "17b31a3c6ffa52f26cc49712f8b744a856a5974bb6f0920f6061219a03cfcd51",
       "content_hash": "55a933e8b53de9e3b4d80d37a72959f966661eb87d47ccf16d1a7727f29b956d",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298887,7 +298887,7 @@
       },
       "event_key": "767ad8178783805b070d838550ea974b6a1a4e1c14ca6e4d29555dc102469f22",
       "content_hash": "6b1543598ead6296eebdca4fbafeb0630c5f6da8e3ff83ad4b5891c436cf4c33",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -298963,7 +298963,7 @@
       },
       "event_key": "b52d71cf8f6f60298df2792465b03d6330ddd3e02ac251a7222cb5dd7548f709",
       "content_hash": "a03a31ed42e9d176ce4fc00bc24f69864b73dc8f43f0ac80ba151fe9512f267c",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299025,7 +299025,7 @@
       },
       "event_key": "9ff8db2c84bdedeebc8a97f9e0c0381d3e68d99919c2316796cc585a4d5b8afc",
       "content_hash": "4bb3c535e74610112646f590bd1882fb6d917f8a2a6cba93e2473cff48506770",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299098,7 +299098,7 @@
       },
       "event_key": "5c0f762edd3fc428e6ee4e767ca81cefd338bb6bb33b9756c69457c4ae298fdd",
       "content_hash": "bbc4c86d0ed3f0e303b5a18b222520934da72c789e9d07a7702f2d4781b7eda1",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299178,7 +299178,7 @@
       },
       "event_key": "042d26ce3037c2d658c8ae7c00f3f5176f91effbef2a4a8747db61017bdb21fd",
       "content_hash": "cf538d709d6f18f86277bf667250df7d66e2f418e98dcea28bf7a664f720eafd",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.395Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299239,7 +299239,7 @@
       },
       "event_key": "cb01cad00bc2fe8b0dbb2a64ad95065dcd05903b51875655e5b1a99355870bc1",
       "content_hash": "c1512f4df62314292223a69d27dccdc7f4118933413cefb8451227bf7c31d640",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299307,7 +299307,7 @@
       },
       "event_key": "12962c07b2b0d497eb60785eb14f45a39365b28a7428aa0e82219035fe47436a",
       "content_hash": "94874bea0aafcb570f5bc10bff33405ba6733f3a7ab570390c5907b8ece690df",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299375,7 +299375,7 @@
       },
       "event_key": "de794a0452c6c0c12615050492daee05acd25d6612ecadc31b8b67dcfda3c35e",
       "content_hash": "b98917c81af960b928fb43bad7599ee72cda168ab8362c5db5c90ce20deabc37",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299444,7 +299444,7 @@
       },
       "event_key": "11c9061fca59edfe2c5a7a9cbfbc90b94c33d7f5d4c1041832ef3545acbcf838",
       "content_hash": "8707a4262a7a0486ac0f50cf8da165e46b6c697460e80357eac54c702831bd5a",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299512,7 +299512,7 @@
       },
       "event_key": "a2a785f5a032f63dd83e3c690e3752418d6345359d308b6eef2d89f9c0ea003e",
       "content_hash": "c99b30dd557856889cec5a7a8d20ce82e5357ef1b7f609d95b544a02d80024c3",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299584,7 +299584,7 @@
       },
       "event_key": "f731c8a695d2319b9e66789024ba09d1fd4fe5f4450d63b07f1c3bcbf88f2877",
       "content_hash": "374216f5a8e927599cf34d06b6718677085d57e733b265186d92cdf44ce01f55",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299652,7 +299652,7 @@
       },
       "event_key": "71e36ca4b231b01684ea6f73f2438b8dca1eccc342bd1a76d4b6b9a1605c8286",
       "content_hash": "8dc07b7ddc16aa0b2a72eefc0a81b7dbefceecdff4d04778ad971e56e028f3a0",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299731,7 +299731,7 @@
       },
       "event_key": "1f9063cc3fc3fbdcbe2a06567fc3a00cc71ddedade268895c97dc0bffea5fdf8",
       "content_hash": "df5cdb25b7ee07005e5eff72ac2b6619c9e2cd96fd49dff6abdf76bce456fcdf",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299795,7 +299795,7 @@
       },
       "event_key": "cccf939f6017fbb1c44f58d9004791d93b41f13fd4a7f05a618f82f5d1ec8e7a",
       "content_hash": "7bc9562894f1e8a80b915b1b4c9ce8b6b281689a1758213fe7917ba86424af91",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299860,7 +299860,7 @@
       },
       "event_key": "94e7efc516ce668554069b5ae68cc5a51fec514b2cee4f822712d531773d4354",
       "content_hash": "c95876229e74995778ed815376b144e05a4673389bb5537de487ee2af0159945",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299920,7 +299920,7 @@
       },
       "event_key": "320b780448ff526c07636c687a3fde9b8936adac86ddf5d4e796236f4efae320",
       "content_hash": "997a758e214a856f01fcd0c466f6b145809d2e36f101b88d074d40402d5ae90f",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -299986,7 +299986,7 @@
       },
       "event_key": "1a42c5cef45b096543ff496b0ae05f903dbd2622a095b6bef14b3b94b3c29f5c",
       "content_hash": "fffd4a50e99fe73a81cd31508f02fb8ec42df224be4e482de00760c762bc7525",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300054,7 +300054,7 @@
       },
       "event_key": "e6deb18dbaf17ed496b07e044cd556cc6cb3a06afadf6fe177f7a1e12777751b",
       "content_hash": "c77c36b8e1fdb62c90976f5134a7a66b1a8b3d346638f737f566502c20cd754d",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300126,7 +300126,7 @@
       },
       "event_key": "ddf35d5178177be07d0f7fe16fd1341f5ad57470addd40dd6c7097f1840e5c9b",
       "content_hash": "228767868b6daabdca55a9bf9a0b3dec9a6faa1e88fb4e2d210feccf3dda3868",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300202,7 +300202,7 @@
       },
       "event_key": "9c0f1e4d29244b00e1a74ac436d7895244708f71eca1dbdfd24315ff21c4bb1a",
       "content_hash": "3c4ea3d6001786dcd54d7899786ef3640f10030fde7184334c2e4b7379048cb7",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300281,7 +300281,7 @@
       },
       "event_key": "4ee304baf0267fe88a2396d288bd1e27b861f727592122b2706fabeb46b932c5",
       "content_hash": "04286d6a17e977dbba3ff024c19f65470df2b5af564eb70f4738193576759640",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300350,7 +300350,7 @@
       },
       "event_key": "3203b8634df0330c2863f45f542c616ec692dd75b50dfd58ee806d15d317083c",
       "content_hash": "15099077f09ee3b92b672a5d01825333f77e3c4d30430eff66b9b51812b6f5a5",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300422,7 +300422,7 @@
       },
       "event_key": "4499a055bd74b04e6f9f8eeac375ae7734fffa260a4b49ff9373f44f3599ddb5",
       "content_hash": "0aafe0648b649a15922a9b2df22a66f8bda49d1b80a86ceaa3d2da1d545c922a",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300495,7 +300495,7 @@
       },
       "event_key": "767a52f8aae424cab6a5484c8943479d4bb0f749612bf42a2130d71be58c7d52",
       "content_hash": "c57ce47e88360975d1a4985ac06cd68337c965e82fa67764b1f15d11eebbf8a4",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.396Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300583,7 +300583,7 @@
       },
       "event_key": "60c5d2907bfdb455403b095e1975e32cf79f58f87450c74bd9498d8647ca8259",
       "content_hash": "93c19ede0f96777e7b542e1857695f4ce78a0033223c6cfb24d24a80c6b60715",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300657,7 +300657,7 @@
       },
       "event_key": "b6a5990fd9a895fb1bc5316075b5d3ec772ebe22c3f20155636481e2fa1e9753",
       "content_hash": "49261b9ee76d272b36bb4eef73ba622e6b2d0bbf7584fff0f13dca9ef2174501",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300727,7 +300727,7 @@
       },
       "event_key": "779b0c432fa8bb9dddb92ea8cebc6020d8eed60fa9e57ae62a8427818e9d1fdd",
       "content_hash": "ed66fb0b99ab70277e07aa277a198006010d75e245d8e6232c486083c175e58e",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300791,7 +300791,7 @@
       },
       "event_key": "26af114d340567acab0005e12b33be23d58690afb5a8333afe1842a32855ab5d",
       "content_hash": "f1e69765ba9935f9b6e92dfa4336936fad666580a92ecacb08f421388cfb973d",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300855,7 +300855,7 @@
       },
       "event_key": "2855edbf330cbc9ab2ad8355c489b1050dd6806e42fa01106e4e803851d0ccb8",
       "content_hash": "7993380ee6e6cee9c12ee1ddd4a65e0664b503c8b1cfe1d07923d98cda5f78b7",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300927,7 +300927,7 @@
       },
       "event_key": "8158b9d76f8a1e9894bc88f555c3c51b24e725c4fe2072b42beadeab0fed4417",
       "content_hash": "7c5951ae119bd0ab9a4e988fb62573c4f1d45aa667a04778dd9ea5215e0489ed",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -300999,7 +300999,7 @@
       },
       "event_key": "83e9a27d36284e37666aad43032256ffaa2317b53bea21b4b4ead3dd497d7077",
       "content_hash": "1fac5bc7ab1fdd404cf99b9432b7b0ecb5c9699257614c69c0e4d3f06a2d812b",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301127,7 +301127,7 @@
       },
       "event_key": "7d5d50eef757ac65dc0021c205b6678c4e5ff19e64b4193d09e166f592c0996f",
       "content_hash": "ec762beacd253cf7c6f1f9d09b70a033c319971ea4ebd3e4a651481665437d43",
-      "collected_at": "2026-12-05T08:09:45.403Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301192,7 +301192,7 @@
       },
       "event_key": "cbece028e2dddd9df4be061071b565def1b6e311a9fc9156464a32a193f5ed8d",
       "content_hash": "132b76e6c28b8a5992935fd1b520517999e51a0a90a2ae9b93764841dc04b87a",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301270,7 +301270,7 @@
       },
       "event_key": "17ae76f006db322e98a232a0fe335f65b87d44a34db453d36a51d4741cbe7f01",
       "content_hash": "399ae7afae0e39a534aae9db5667a3422cabfeaf48a6d4fa14c2c4565da971e4",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301336,7 +301336,7 @@
       },
       "event_key": "50f49c89838da3376c3bb7b9f035c733b980112ef9bf17d349119e6431e2124d",
       "content_hash": "8980addd8ed44bfa3c4972f34d5dcdb7e68939ef11ceb89103d84586ea32275d",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301409,7 +301409,7 @@
       },
       "event_key": "013bfa75a50cea46b2ad68a7bc4e5df3150c283e057ff6e73abd3656ea0c93b3",
       "content_hash": "1fcb8e2bb5ade0c101995650b9588faa881c55d98118ca1fc5777d04bc93aed5",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301481,7 +301481,7 @@
       },
       "event_key": "8dbf0c578422e877a3d56263f1ccc3216098d66f497a7a2bffc7fa263c2223a7",
       "content_hash": "49cd7a5a0be83a7c0a8649a31372060ad8b4db1c18f241a8ce2ace53b09be1de",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301549,7 +301549,7 @@
       },
       "event_key": "874185e8c2bafd4e638aced323af28ce4c541e6c7f62355fe0853fe226cc87cd",
       "content_hash": "a39bdb333498e166053f15074e9ab6b729a101e206935e2c9ad434a5dd469625",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301612,7 +301612,7 @@
       },
       "event_key": "789d20c1d4019f1b265633c4a24dda119843b263aa033ebad799ad0bad74e53b",
       "content_hash": "c7889d5c6d7964f943f62d6e1badd7dd2a3c2737a7ca3bba0deb09827427a834",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.397Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301685,7 +301685,7 @@
       },
       "event_key": "f178cdffe18b916fc0a9c03a31b2ae2c6f90772b97c69c887060b5ed8ed509c8",
       "content_hash": "ba7e75dc671600f1f8444fb8b01801bf0f73e5b63079bb83a7bdfeed146f006a",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301755,7 +301755,7 @@
       },
       "event_key": "493fbc9c3b7354ec4116183a9fb8ed7bee802790a94b321844ed2f5310c763a8",
       "content_hash": "5768c720aaee228ab4d0a7d991331d5b066089d0fbf8302734fed9d2595ea158",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301824,7 +301824,7 @@
       },
       "event_key": "a27a7137d04e892799e39959c81c4fb7fba9c398f490cf5e43e820a792fb9e89",
       "content_hash": "e84b4b62f9f94521a4f7e9b00bd59dc3583d7bb135fe4aa7a48883530ca56e7b",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301893,7 +301893,7 @@
       },
       "event_key": "56eacb1b05fc00d47203c512d1f5fecd49c9d187d5537972c6e0116dc098cc87",
       "content_hash": "6fbb5d365ed628915bef68088cb877cdc2c30483fa46fd88640f4a2546f1fa8d",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -301962,7 +301962,7 @@
       },
       "event_key": "77b0fb552e302da2029ea8334fb87f21575165ed3d3d907f5bd6e9580478d5ab",
       "content_hash": "a37214fe89cec40b8e62c4bff1c56198c9cbaa20bd3510f99be916c5216ef377",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -302027,7 +302027,7 @@
       },
       "event_key": "e9c241bd1ced4a1ea33847c2251e25e53ee744b4479d3a5bad6920e477411fda",
       "content_hash": "3f1dc3b37a2ccb13946c092d4bcabc8987a538356813a9bb725c614117443d97",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -302084,7 +302084,7 @@
       },
       "event_key": "90aa278e4d90f9be45a3f7d784d7b9039472203e63d89ab652babb6c357560c0",
       "content_hash": "c61e0c42ee0d973088ffccd24b3b889b571ec00893576ab712cfba1cd6e450b8",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -302156,7 +302156,7 @@
       },
       "event_key": "f84f37b91ab7ee7808b80d4af66b30d34af43d1ea97207042c12318dd839c738",
       "content_hash": "3d52be70e072cd0dcd2c9e0e63b5e73867a2962c1a6fce058cbff7b96d25b7a9",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -302220,7 +302220,7 @@
       },
       "event_key": "b1973d0428b37ad6d231b8a12f2d747ead57e4c233b0fa685a22170cb5342d10",
       "content_hash": "9922df53778877c99ddec7e70f5a3ae83c2c937b349f957e726259093201950b",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -302292,7 +302292,7 @@
       },
       "event_key": "40a7dc36b8faf1bb925e516cd3794576f844c5602a91d36dc0e459e485aa62e2",
       "content_hash": "8f32717279260202c2d332e752411c48de7313159ba551ceead6d277374c4251",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -302369,7 +302369,7 @@
       },
       "event_key": "5fb043442f16840751e5de9806b6e3d336e35ca9ad5df26977e52165af950341",
       "content_hash": "7276562b5e2ec18323956e5fb7ce3965295775fb16166697298f70b880fcd23d",
-      "collected_at": "2026-12-05T08:09:45.404Z",
+      "collected_at": "2026-12-06T03:49:25.398Z",
       "research": {
         "topics": [
           "심혈관"
@@ -302437,7 +302437,7 @@
       },
       "event_key": "a2fb59cd591a427988d200f9f510e63281be4a288ccbe91b62449077b5f21d8c",
       "content_hash": "a1ddfa35cf7ab14ff626fa758227281291732299543d16a86db2fe1e056ca8e2",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.484Z",
       "research": {
         "topics": [
           "안과"
@@ -302505,7 +302505,7 @@
       },
       "event_key": "0dfc9337fd6bbe0dfd95aec92efc22a5916fbe3cf8323d6ddbda4a6c655d97ba",
       "content_hash": "f1310fd14457434253cc85915ed9b09afae4194985eb0553e0c9546a88d2cb7d",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -302575,7 +302575,7 @@
       },
       "event_key": "dadc22ce434337d5c0577f5256829de23c983b40a20f41bab8bfd3cb491465de",
       "content_hash": "f33ea86544fddf16ec5ab4a4337e2b6dcac7ddb1ccb4d3fcf7eddf04f358ce02",
-      "collected_at": "2026-12-05T08:09:45.582Z",
+      "collected_at": "2026-12-06T03:49:25.485Z",
       "research": {
         "topics": [
           "안과"
@@ -302587,6 +302587,467 @@
         "type": "administrative_update",
         "changed_fields": [],
         "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
+      }
+    },
+    {
+      "report_date": "2026-12-02",
+      "slot": "AM",
+      "collected_at": "2026-12-01T23:11:03Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-01T23:11:03Z"
+      },
+      "nct": [
+        "NCT07834372",
+        "NCT07853716"
+      ],
+      "id": "heartflow-rct-enrollment-20261201",
+      "event_key": "heartflow:rewrite-cad-refine-cac:first-patients:20261201",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "Heartflow, 무증상 고위험 관상동맥질환 RCT 2건 첫 환자 등록",
+      "summary": "[사실] REWRITE-CAD(350명)와 REFINE-CAC(500명)는 CCTA 후 플라크 분석 결과를 의사에게 제공하는 군과 통상 관리군을 비교한다. 주요 지표는 90일 지질저하치료 시작·강화 또는 변경이며, 주요 결과는 2028년 4분기 예정이다. [해석] 약물 효능시험이 아닌 영상 기반 치료 의사결정 연구의 진행 소식이다. 신규 임상 등록이나 심혈관 사건 감소 결과로 집계하지 않는다.",
+      "highlight": "회사: Heartflow · 무증상 CAD · 영상 분석 기반 치료 결정 RCT · 결과 미발표",
+      "company": "Heartflow",
+      "drug": "해당 없음(Heartflow Plaque Analysis)",
+      "tags": [
+        "심혈관",
+        "CAD",
+        "첫 환자 등록",
+        "영상 AI",
+        "신규 등록 아님"
+      ],
+      "clinical": {
+        "sponsor": "Heartflow",
+        "conditions": [
+          "무증상 고위험 관상동맥질환"
+        ],
+        "phase": "해당 없음(진료전략·영상기술 RCT)",
+        "enrollment": 850,
+        "status": "첫 환자 등록(회사 발표)",
+        "primary_endpoint": "90일 지질저하치료 시작·강화/변경",
+        "design": "CCTA 후 분석결과 공유 대 통상 관리 무작위 비교"
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 공식 첫 환자 등록 발표. 최초 등록일·이전 스냅샷 중요변경 비교로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Heartflow 공식 배포문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412855/0/en/heartflow-begins-enrollment-in-high-risk-asymptomatic-randomized-controlled-trials-appoints-preventive-cardiology-leader-ron-blankstein-m-d-as-chief-scientific-officer.html"
+        }
+      ],
+      "published_at": "2026-12-01T13:00:00Z",
+      "content_hash": "a5d05a28",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "innocare-zurletrectinib-pediatric-cn-20261127",
+      "event_key": "innocare:zurletrectinib:pediatric-cn-approval:20261127",
+      "section": "news",
+      "kind": "regulatory_approval",
+      "title": "이노케어, 중국서 zurletrectinib 소아 NTRK 융합 고형암 승인",
+      "summary": "[사실] NMPA가 ICP-723의 2~12세 NTRK 융합 양성 고형암 적응증을 승인했다. 기존 12세 이상 허가에 이은 연령 확대이며 소아용 구강붕해정도 소개했다. [해석] 분자진단으로 선별하는 소아 환자의 치료 접근성 확대다. 회사가 제시한 반응률을 타 약제 대비 우월성의 확정 근거로 해석하지 않는다.",
+      "highlight": "성인·청소년에서 소아로 중국 허가 범위 확대",
+      "company": [
+        "InnoCare Pharma"
+      ],
+      "drug": [
+        "zurletrectinib",
+        "ICP-723"
+      ],
+      "tags": [
+        "중국",
+        "NMPA",
+        "소아암",
+        "NTRK",
+        "적응증 확대"
+      ],
+      "sources": [
+        {
+          "label": "InnoCare 공식 발표 · GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/11/27/3411068/0/en/innocare-announces-approval-of-the-next-generation-trk-inhibitor-zurletrectinib-for-the-treatment-of-pediatric-patients-with-solid-tumors-in-china.html"
+        }
+      ],
+      "published_at": "2026-11-27T05:13:00Z",
+      "content_hash": "13e392a2",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "biocon-hertuzo-brazil-20261127",
+      "event_key": "biocon:hertuzo:anvisa-approval:20261127",
+      "section": "news",
+      "kind": "regulatory_approval",
+      "title": "바이오콘, HER2 양성 유방암 바이오시밀러 Hertuzo 브라질 승인",
+      "summary": "[사실] 바이오콘은 파트너 Bionovis에 허여한 pertuzumab 바이오시밀러 Hertuzo가 ANVISA 승인을 받았다고 발표했다. 적응증은 승인 라벨에 따른 HER2 양성 유방암이다. Bionovis·Bahiafarma와의 기존 10년 PDP 공급 협력에 이어진 허가다. [해석] 브라질 공공의료 접근성 확대의 기반이다. 기존 계약을 오늘 새로 체결한 계약으로 집계하지 않는다. 원문은 날짜만 확인되어 회차 내 정확한 발행 시각은 미확인이다.",
+      "highlight": "기존 10년 브라질 공급 협력의 허가 단계 진전",
+      "company": [
+        "Biocon",
+        "Bionovis",
+        "Bahiafarma"
+      ],
+      "drug": [
+        "Hertuzo",
+        "pertuzumab"
+      ],
+      "tags": [
+        "브라질",
+        "ANVISA",
+        "바이오시밀러",
+        "HER2",
+        "발행 시각 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Biocon 공식 발표",
+          "url": "https://www.biocon.com/biocon-announces-approval-for-biosimilar-pertuzumab-in-brazil-through-local-partner-bionovis/"
+        },
+        {
+          "label": "NSE 공식 공시",
+          "url": "https://nsearchives.nseindia.in/corporate/BIOCON_27112026082717_Pressrelease27112026-Signed.pdf"
+        }
+      ],
+      "published_at": null,
+      "content_hash": "215ed620",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "novartis-job-REQ-10093210",
+      "event_key": "job:novartis:REQ-10093210",
+      "section": "social",
+      "kind": "job",
+      "title": "노바티스, 인도 임상개발 과학자 채용 · 임상 데이터 검토 전문가",
+      "summary": "[사실] 공식 공고 REQ-10093210은 임상 데이터 검토, 환자 안전·평가변수 추세 분석과 시험 문서 작성을 맡는 Clinical Development Scientist를 모집한다. 생명과학·보건 관련 고급학위와 임상시험 관련 경험을 요구한다. [해석] 임상개발 운영·과학 역량 채용이다. 특정 질환이나 신규 파이프라인 확대의 증거는 아니다. 공식 페이지 표시일은 11월 26일이나 최초 게시일인지 수정일인지는 확인되지 않아 현재 공고로만 소개한다.",
+      "highlight": "회사: Novartis · 분야: 임상개발 · 전문가: 임상 데이터·환자 안전 분석",
+      "company": [
+        "Novartis"
+      ],
+      "drug": [],
+      "tags": [
+        "임상개발",
+        "인도",
+        "현재 공고",
+        "당일 신규 아님"
+      ],
+      "job": {
+        "id": "REQ-10093210",
+        "field": "임상개발·임상 데이터 검토",
+        "expertise": "생명과학·보건 관련 고급학위, 임상시험 수행·보고 경험 및 GCP 지식",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-27T12:56:09Z",
+        "temporal_status": "current_listing",
+        "status": "active",
+        "displayed_date": "2026-11-26"
+      },
+      "sources": [
+        {
+          "label": "Novartis 공식 채용 공고",
+          "url": "https://www.novartis.com/careers/career-search/job/details/req-10093210-clinical-development-scientist"
+        }
+      ],
+      "published_at": null,
+      "content_hash": "6628c705",
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Novartis / University of Oxford",
+      "drug": [
+        "inclisiran",
+        "Leqvio"
+      ],
+      "nct": [
+        "NCT03705234"
+      ],
+      "tags": [
+        "심혈관",
+        "ASCVD",
+        "siRNA",
+        "3상",
+        "결과 발표"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": "2026-11-23T06:00:00Z",
+      "id": "novartis-orion4-results-20261123",
+      "event_key": "novartis:orion4:topline:2026-11-23",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "title": "노바티스, inclisiran ORION-4 3상서 주요 심혈관 사건 감소 발표",
+      "highlight": "ASCVD 환자 1만6천 명 이상 참여 · 1차 평가변수 충족 · 상세 결과는 2027년 상반기 예정",
+      "summary": "[사실] 노바티스는 ASCVD 환자 대상 ORION-4에서 표준 지질강하치료에 inclisiran을 추가했을 때 주요 심혈관 사건(MACE)이 통계적으로 유의하고 임상적으로 의미 있게 감소했다고 발표했다. 1만6천 명 이상을 무작위 배정한 이중눈가림·위약대조 3상이며 옥스퍼드대와 공동 의뢰했다. 초기·3개월 투여 후 6개월마다 투여한다. 위험비·절대위험 감소 등 상세 수치는 이번 발표에 없고 전체 결과는 2027년 상반기 공개 예정이다. [해석] LDL-C 감소를 넘어 임상 사건 감소 근거를 제시한 점이 핵심이다. 효과 크기·하위군·안전성 세부 평가는 상세 공개 후 가능하다. 국내 급여·허가 변화는 이 발표만으로 확정할 수 없다. 신규 등록이 아닌 기존 시험의 결과 발표다.",
+      "clinical": {
+        "conditions": [
+          "죽상경화성 심혈관질환 (ASCVD)"
+        ],
+        "phase": "PHASE3",
+        "status": "결과 발표",
+        "enrollment": ">16000",
+        "sponsor": "University of Oxford / Novartis",
+        "primary_outcomes": [
+          "관상동맥질환 사망·심근경색·허혈성 뇌졸중·긴급 관상동맥 재관류술 복합 MACE"
+        ]
+      },
+      "clinical_event": {
+        "type": "result",
+        "evidence": "회사 공식 배포 원문 확인. 등록처 신규·필드 변경으로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Novartis 공식 배포 원문 · GlobeNewswire",
+          "url": "https://rss.globenewswire.com/news-release/2026/11/23/3408011/0/en/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-in-first-outcomes-study-of-an-sirna-therapy-in-ascvd.html"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "31e1ed82",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "규제",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Nykode Therapeutics",
+      "drug": [
+        "abi-suva",
+        "VB10.NEO"
+      ],
+      "nct": [],
+      "tags": [
+        "실적",
+        "컨콜",
+        "암 백신"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": "2026-11-23T06:00:00Z",
+      "id": "nykode-q3-2026-results",
+      "event_key": "nykode:earnings:2026q3",
+      "section": "news",
+      "kind": "earnings",
+      "title": "Nykode 3분기 실적: 현금 6,730만 달러·2029년까지 운영자금 전망",
+      "highlight": "Abili-T 중간 결과는 2027년 예정 · 실적 웹캐스트는 한국시간 23일 22시",
+      "summary": "[사실] Nykode는 9월 말 현금 6,730만 달러와 2029년까지의 운영자금 전망을 발표했다. 두경부암 대상 abi-suva 무작위 2상 Abili-T의 첫 중간 결과는 2027년 예정이며, 보고기간 이후 벨기에에서 프로토콜 승인을 받아 승인 국가가 10개로 늘었다. 실적 발표 웹캐스트는 11월 23일 14시 CET(한국시간 22시) 예정으로 오후 수집 구간 이후다. [해석] 현금 잔액과 운영자금 전망은 임상 결과가 아니다. 운영기간은 회사 추정이며 신규 효능 결과 발표로 해석하지 않는다. 이번 회차에는 아직 열리지 않은 웹캐스트 발언을 포함하지 않았다.",
+      "sources": [
+        {
+          "label": "Nykode 회사 발표 · MFN 공시 배포",
+          "url": "https://www.mfn.se/ob/a/nykode-therapeutics/nykode-therapeutics-quarterly-report-q3-2026-5ae9e1da"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "e131c80f",
+      "research": {
+        "topics": [],
+        "category": "실적·컨콜",
+        "priority": 35
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Johnson & Johnson",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "안과",
+        "임상개발",
+        "현재 공고 · 신규 아님"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": null,
+      "id": "jnj-job-r106638",
+      "event_key": "job:johnson-johnson:r-106638",
+      "section": "social",
+      "kind": "job",
+      "title": "J&J, 안과 초기 임상개발 Clinical Sciences 부디렉터 채용 — 기존 공고 첫 소개",
+      "highlight": "안과 초기 임상·FIH 경험자 · 미국 뉴저지 하이브리드 · 11월 17일 게시",
+      "summary": "[사실] J&J는 안과 초기 임상개발에서 시험 설계·실행과 의료 데이터 검토를 담당할 Associate Director를 모집한다. 과학 관련 학사 이상과 제약·바이오·CRO 등 임상연구개발 경력 6년 이상, 최초 인체투여(FIH) 경험이 필수이며 고급 학위와 안과 개발 경험은 우대한다. 미국 뉴저지 Raritan 또는 Titusville 하이브리드 근무다. 공식 게시일은 11월 17일, 예상 마감은 12월 3일로 이번 수집 구간 신규 공고는 아니다. [해석] 기존 공고를 처음 소개하며 특정 후보물질의 성공이나 조직 확대를 뜻하지 않는다.",
+      "job": {
+        "id": "R-106638",
+        "field": "안과 초기 임상개발·Clinical Sciences",
+        "expertise": "과학 관련 학사 이상, 임상연구개발 6년 이상 및 FIH 경험 필수; 안과 개발·고급학위 우대",
+        "first_posted_at": null,
+        "first_posted_date": "2026-11-17",
+        "first_seen_at": "2026-11-23T08:54:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "sources": [
+        {
+          "label": "J&J 공식 채용 R-106638",
+          "url": "https://www.careers.jnj.com/en/jobs/r-106638/associate-director-clinical-sciences-ophthalmology-early-development/"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "8a3f2be7",
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
+    },
+    {
+      "id": "job-pfizer-4961972",
+      "event_key": "job:pfizer:4961972",
+      "content_hash": "d980eb42",
+      "report_date": "2026-11-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "화이자, 비만·심혈관대사 후기 임상개발 총괄 채용 — 현재 공고",
+      "summary": "[사실] Global Development Lead(시니어 디렉터)가 담당 자산의 임상전략·시험 설계·허가 제출을 총괄하며 비만 포트폴리오도 지원한다. 제2형 당뇨를 포함한 후기 심혈관대사 개발 경험과 학사+관련 경력 12년 또는 박사+7년을 요구한다. 공고에 ‘27일 전 게시’가 표시되지만 최초 게시일의 정확한 날짜·시각은 확정하지 않았다. 미국·캐나다 복수 근무지 공고이며 하이브리드 조건은 원문 확인 필요. [해석] 기존 공고의 첫 소개로, 신규 조직 확대나 계약 신호로 단정할 수 없다.",
+      "company": "Pfizer",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "현재 공고 · 신규 아님",
+        "비만",
+        "임상개발"
+      ],
+      "sources": [
+        {
+          "label": "Pfizer 공식 채용",
+          "url": "https://www.pfizer.com/about/careers/job/4961972"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-11-23T00:23:20Z",
+      "infographic": null,
+      "highlight": "비만·심혈관대사 후기 임상개발 전문가 채용 · 최초 공고일 미확인",
+      "job": {
+        "id": "4961972",
+        "field": "비만·심혈관대사 후기 임상개발",
+        "expertise": "후기 심혈관대사·제2형 당뇨 임상 리더십, 학사+12년 또는 박사+7년 관련 경력",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-23T00:23:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T00:23:20Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
+    },
+    {
+      "id": "job-regeneron-R51589",
+      "event_key": "job:regeneron:R51589",
+      "content_hash": "90905efa",
+      "report_date": "2026-11-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "리제네론, 비만·동반질환 임상개발 시니어 메디컬 디렉터 채용 — 현재 공고",
+      "summary": "[사실] 심혈관·신장·대사 팀에서 비만과 동반질환 개발을 담당한다. 2/3상 설계와 초기 임상 계획·허가 문서를 이끌며 MD 또는 동등 의학 학위와 산업계 임상개발 경력 4년 이상을 요구한다. 내과·내분비·심장 전문 수련을 우대한다. 근무지는 뉴욕 태리타운·매사추세츠 케임브리지·뉴저지 워런이다. 최초 공고일은 미확인으로 이번 회차 신규 채용으로 집계하지 않는다. [해석] 공고로 확인되는 업무 범위이며 특정 약물의 성과나 조직 확대를 입증하지 않는다.",
+      "company": "Regeneron",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "현재 공고 · 신규 아님",
+        "비만",
+        "임상개발"
+      ],
+      "sources": [
+        {
+          "label": "Regeneron 공식 채용",
+          "url": "https://careers.regeneron.com/de/stellen/r51589/senior-medical-director-clinical-development-cvrenalmetabolism/"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-11-23T00:23:20Z",
+      "infographic": null,
+      "highlight": "비만·심혈관·신장·대사 임상개발 전문가 채용 · 최초 공고일 미확인",
+      "job": {
+        "id": "R51589",
+        "field": "비만·심혈관·신장·대사 임상개발",
+        "expertise": "MD 또는 동등 의학학위, 산업계 임상개발 4년 이상; 내과·내분비·심장 수련 우대",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-23T00:23:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T00:23:20Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
       }
     },
     {
