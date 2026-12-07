@@ -626,6 +626,54 @@
       "report_date": "2026-12-07",
       "slot": "AM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "report_date": "2026-12-07",
+      "company": "Harmony Biosciences",
+      "drug": "EPX-100 (clemizole)",
+      "nct": "",
+      "tags": [
+        "AES2026",
+        "Dravet",
+        "공개표지연장",
+        "사후보강",
+        "회차 이후 자료 대조"
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-07T16:27:34Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-07T16:27:34Z"
+      },
+      "backfill": true,
+      "id": "harmony-epx100-aes18m-retrospective-20261207-am",
+      "event_key": "harmony:epx100:argus-18m:aes2026",
+      "slot": "AM",
+      "section": "news",
+      "kind": "conference_followup",
+      "title": "[사후 보강] Harmony EPX-100, AES에서 18개월 연장연구 발표",
+      "highlight": "12/7 04~06시 KST 학회 발표 건. 이후 회사 발표로 확인한 17명 분석에서 발작 빈도 중앙값 약57% 감소; 대조군 없는 연장연구.",
+      "summary": "발표 일정은 12/6 정오~14시 MT(12/7 04~06시 KST)로 공식 사전 공지됐습니다. 실제 발표 사실과 결과 수치는 12/7자 후속 회사 발표로 사후 확인했습니다. 18개월 이상 투여한 Dravet 증후군 환자17명에서 28일당 운동성 발작 빈도가 기저 대비 중앙값 약57% 감소했고 약60%가50% 이상 감소했습니다. 이는 공개표지 연장연구로, 무작위 대조 3상 확증 결과와 구분해야 합니다. ARGUS·LIGHTHOUSE 톱라인은 회사 목표상2027년 중반입니다. 수치가 08시 전에 모두 공개됐다고 확인한 것은 아닙니다.",
+      "event_at": "2026-12-06T19:00:00Z",
+      "published_date": "2026-12-07",
+      "sources": [
+        {
+          "label": "Harmony 결과 발표(회차 이후 자료로 사후 확인)",
+          "url": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-clinically-meaningful-durable-18"
+        },
+        {
+          "label": "Harmony 공식 학회 발표 일정(11/24)",
+          "url": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-present-new-18-month-open-label-extension"
+        }
+      ],
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 55
+      },
+      "content_hash": "fnv1a:224685ef"
     }
   ],
   "display_mode": "research",
@@ -633,7 +681,7 @@
   "report_date": "2026-12-07",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-07T04:59:04Z",
+  "updated_at": "2026-12-07T16:27:34Z",
   "window": {
     "start": "2026-12-06T07:00:00.000Z",
     "end": "2026-12-06T23:00:00.000Z"
@@ -1398,20 +1446,437 @@
       "checked_at": "2026-12-07T04:59:04Z",
       "report_date": "2026-12-07",
       "slot": "AM"
+    },
+    {
+      "source": "DART 올릭스 CSR 공시",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900427",
+      "status": "ok",
+      "reason": "본문과 하위 프레임 전체 검토. 안전성 분석82명·목표98명·SAE1명 및 ACTRN 확인. 신규등록 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "올릭스 공식 보도자료",
+      "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=582&page=1&code=news",
+      "status": "ok",
+      "reason": "OLX702A/MARC1 1상 안전성·내약성 CSR 수령 확인. 효능·거래·2상확정으로 해석하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Harmony 공식 일정·결과",
+      "url": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-announces-clinically-meaningful-durable-18",
+      "status": "ok",
+      "reason": "학회예정시각12/7 04~06시KST와 후속12/7 발표를 대조. 발표사실·수치 사후확인이며 당시08시 공개완결성은 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "partial",
+      "reason": "표시 최신11/12. 이 목록에서12/7 새발표 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX 공식채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "12/7 15:09 CSR수령 공지,12/4 ALK7후속은12/7신규로 재게시안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "목록최신12/2 LITFULO. 관심비만자산 전체부재 의미아님.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "최신12/3 Shingrix. 과거MASH행사 재발행안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results상태,목록완료미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "12/7 ASH안내 후보는 정확한발행시각·전체본문 미검증;MASH/BD신규로 채택안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재본문 확인,이전스냅샷비교없어 신규변경집계안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=OLX75016",
+      "status": "partial",
+      "reason": "검색화면본문만확인,결과목록완료·전체관심자산변경비교미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "현재홈접근확인. 회사별과거공시전수대조미완료;핵심올릭스는DART로검증.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "홈화면접근확인. 출원인별명세서/권리이력검색미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "LinkedIn 공개탐색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fposts+%22OLX702A%22+after%3A2026-12-06+before%3A2026-12-08",
+      "status": "partial",
+      "reason": "해당검색결과없음. LinkedIn전체공고부재아님.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "BMS 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Alnylam 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Ionis 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "MSD 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "failed",
+      "reason": "브라우저 본문공백,원문검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Boehringer 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "failed",
+      "reason": "브라우저 본문공백,원문검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Vertex 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "JNJ 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "L’Oreal 공식 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "partial",
+      "reason": "공식진입페이지본문 확인. 개별공고·최초게시일 및12/7시점존재여부검증은미완료. 새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "failed",
+      "reason": "브라우저 본문공백,원문검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
+    },
+    {
+      "source": "기업 미지정·기업별 광범위 후보 검색",
+      "status": "partial",
+      "method": "web_search",
+      "checked_at": "2026-12-07T16:27:34Z",
+      "reason": "biotech pharma December6/7 2026 clinical approval licensing; OliX/DND December7; Praxis/Harmony AES; Avenzo VelaVigo ESMO. Avenzo12/4자료는12/7신규에서제외. Oryzon12/7자료는회차내정확시각미확인으로제외. 예정일을결과로집계안함.",
+      "backfill": true,
+      "report_date": "2026-12-07",
+      "slot": "AM"
     }
   ],
   "section_status": {
     "news": {
-      "message": "12/7 오전 지연 조사: 필수 브라우저 검증 연결이 복구되지 않아 편집 미완료입니다. 서버 수집 자료는 보존하며 새 소식 없음으로 해석하지 않습니다.",
-      "status": "partial"
+      "status": "partial",
+      "message": "Harmony AES발표 사후보강1건. 결과수치는회차이후회사자료대조임을명시."
     },
     "clinical": {
-      "message": "12/7 오전 지연 조사: 필수 브라우저 검증 연결이 복구되지 않아 편집 미완료입니다. 서버 수집 자료는 보존하며 새 소식 없음으로 해석하지 않습니다.",
-      "status": "partial"
+      "status": "partial",
+      "message": "대사·심혈관·신장·안과 신규등록/변경 전수대조미완료. 확인못함과없음을구분."
     },
     "social": {
-      "message": "12/7 오전 지연 조사: 필수 브라우저 검증 연결이 복구되지 않아 편집 미완료입니다. 서버 수집 자료는 보존하며 새 소식 없음으로 해석하지 않습니다.",
-      "status": "partial"
+      "status": "partial",
+      "message": "23개공식채용진입페이지점검,개별공고최초게시일·12/7신규검증미완료. 기존Arrowhead재수집은신규발행안함."
     }
   }
 }
