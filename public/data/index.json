@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T20:23:18.502Z",
+  "updated_at": "2026-12-08T00:17:23Z",
   "reports": [
     {
       "date": "2026-12-08",
@@ -8,6 +8,14 @@
       "file": "2026-12-08-PM.json",
       "count": 125,
       "status": "partial"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "AM",
+      "file": "2026-12-08-AM.json",
+      "count": 2,
+      "status": "partial",
+      "updated_at": "2026-12-08T00:17:23Z"
     },
     {
       "date": "2026-12-07",

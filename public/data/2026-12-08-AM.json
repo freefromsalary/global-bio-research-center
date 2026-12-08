@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-08",
+  "slot": "AM",
+  "status": "partial",
+  "updated_at": "2026-12-08T00:17:23Z",
+  "window": {
+    "start": "2026-12-07T07:00:00Z",
+    "end": "2026-12-07T23:00:00Z"
+  },
+  "items": [
+    {
+      "report_date": "2026-12-08",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_result",
+      "nct": "",
+      "tags": [
+        "EoE",
+        "2b상",
+        "중간분석",
+        "조직학",
+        "명목p값"
+      ],
+      "published_at": "2026-12-07T11:30:00Z",
+      "published_date": "2026-12-07",
+      "collected_at": "2026-12-08T00:17:23Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-08T00:17:23Z"
+      },
+      "id": "eupraxia-ep104gi-resolve2b-interim-20261208am",
+      "event_key": "eupraxia:ep104gi:resolve2b-interim:20261207",
+      "title": "Eupraxia EP-104GI 2b상 중간분석—120mg 조직학 지표 개선, 최종결과와 구분",
+      "company": "Eupraxia Pharmaceuticals",
+      "drug": "EP-104GI",
+      "highlight": "120mg군 24주 EoEHSS grade·stage 개선. 52주 자료는16명·위약대조 종료 이후이며 중간분석 p값은 명목값.",
+      "summary": "EoE 대상 RESOLVE 2b상 중간분석에서120mg군의24주 조직학 grade·stage가 위약 대비 개선됐습니다(p=0.025·0.041). 24주 DSQ 증상반응률은120mg65%,160mg68%,위약39%였습니다. 전체126명이 무작위배정됐지만 시점별 자료는24주73명·52주16명이며,24주 이후 위약군은 활성치료로 전환됐습니다. 중간분석 p값은명목값이고 최종결과는 달라질 수 있습니다. SAE6건은 연구자 판단상 치료관련이 아니었습니다. 회사는120mg 후속개발을 선호하며 발표 후08:00ET 웨비나를 예고했으나 Q&A는 검증하지 못했습니다.",
+      "sources": [
+        {
+          "label": "Eupraxia 공식 결과 발표",
+          "url": "https://investors.eupraxiapharma.com/news-releases/news-release-details/eupraxia-pharmaceuticals-achieves-statistical-significance"
+        }
+      ],
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 70
+      },
+      "content_hash": "fnv1a:46b9fe3d"
+    },
+    {
+      "report_date": "2026-12-08",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_result",
+      "nct": "",
+      "tags": [
+        "MPSIIIA",
+        "Sanfilippo",
+        "DNL126",
+        "BBB",
+        "바이오마커",
+        "가속승인 준비"
+      ],
+      "published_at": null,
+      "published_date": "2026-12-07",
+      "collected_at": "2026-12-08T00:17:23Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-08T00:17:23Z"
+      },
+      "id": "denali-dnl126-mpsiiia-topline-20261208am",
+      "event_key": "denali:dnl126:mpsiiia:phase1-2-topline:20261207",
+      "title": "Denali DNL126, MPS IIIA 1/2상서 뇌척수액 HS 90% 이상 감소",
+      "company": "Denali Therapeutics",
+      "drug": "zafinofusp alfa (DNL126)",
+      "highlight": "공개표지1/2상 바이오마커 결과. 2027년 가속승인 신청 준비이며 인지기능 개선 확증이나 FDA 승인 완료는 아님.",
+      "summary": "Sanfilippo A형(MPS IIIA) 공개표지1/2상에서49주 뇌척수액 heparan sulfate가 기저 대비 평균90% 이상 감소해 일차평가변수를 충족했다고 발표했습니다. 전체시험은4개코호트20명이며, 이20명 모두가 동일한 핵심효능 분석집단이라고 단정하지 않습니다. 주요 이상반응은 주입관련 반응이었습니다. 회사는2027년 가속승인 BLA 제출과 추가3상 준비를 추진합니다. 바이오마커 변화와 인지·기능상 장기혜택을 구분해야 하며, 투약제는 아직 미승인입니다. 공식 본문은 정확한 발행시각을 제공하지 않아 시각은null로 기록합니다.",
+      "sources": [
+        {
+          "label": "Denali 공식 톱라인 발표",
+          "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-announces-positive-topline-results-pivotal"
+        }
+      ],
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "content_hash": "fnv1a:74d86391"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "Eupraxia 공식 결과",
+      "url": "https://investors.eupraxiapharma.com/news-releases/news-release-details/eupraxia-pharmaceuticals-achieves-statistical-significance",
+      "status": "ok",
+      "reason": "전체본문·126명배정·시점별표본·명목p값·24주이후위약전환 확인. 웨비나Q&A 미검증.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Denali 공식 결과",
+      "url": "https://investors.denalitherapeutics.com/news-releases/news-release-details/denali-therapeutics-announces-positive-topline-results-pivotal",
+      "status": "ok",
+      "reason": "본문 전체·20명4코호트·49주HS·2027신청계획 확인. 정확발행시각미제공.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "partial",
+      "reason": "목록 최신11/12.전체자산소식부재의미아님.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "12/7 CSR는이전PM검증. 새12/8 08:46 한소계약금수취공지는오전구간08시이후로PM후보이며이번AM재분류안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "목록최신12/2.전체경구비만등록처·컨콜발언대조미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "최신12/3 Shingrix.기존자료재발행안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results에서목록완료미확보.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "12/7 ASH안내목록확인.MASH/BD신규로분류안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재본문확인.이전스냅샷비교없어신규변경으로집계안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/study/NCT05608681",
+      "status": "partial",
+      "reason": "본문이용어목록상태여서시험내용검증미완료.관심질환전체신규등록전수아님.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "현재홈확인.12/8 09시파생상품공시를임상신규로채택안함.기업별전체공시대조미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "홈확인.출원인검색·명세서·권리변동대조미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "LinkedIn 공개탐색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fposts+%22DD18%22+after%3A2026-12-06",
+      "status": "partial",
+      "reason": "해당검색결과없음.공개LinkedIn전체·채용전체부재아님.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "failed",
+      "reason": "본문공백또는완료목록미확보.개별공고검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "failed",
+      "reason": "본문공백또는완료목록미확보.개별공고검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "failed",
+      "reason": "본문공백또는완료목록미확보.개별공고검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "failed",
+      "reason": "본문공백또는완료목록미확보.개별공고검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "failed",
+      "reason": "본문공백또는완료목록미확보.개별공고검증미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "공식진입페이지본문확인.개별공고최초일자·전체공고대조미완료.새공고없음으로판정안함.",
+      "method": "browser",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "기업 미지정·다기업 웹 후보 조사",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "biotech pharma December7 2026 results acquisition approval; Eupraxia RESOLVE; Pfizer/GSK/Gilead/AbbVie/Madrigal MASH 검색.67회차전체아카이브대조로이번두사건중복없음확인.",
+      "method": "web_search_and_archive",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "AM 회차 기존파일",
+      "url": "https://github.com/freefromsalary/global-bio-research-center/",
+      "status": "failed",
+      "reason": "원래AM파일은raw/contents조회404,index에도없어새로생성.기존PM보고서·baseline은보존.",
+      "method": "github",
+      "checked_at": "2026-12-08T00:17:23Z",
+      "report_date": "2026-12-08",
+      "slot": "AM"
+    }
+  ],
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "공식원문검토2건.실적·컨콜Q&A·전세계기업전수는미완료."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "대사·심혈관·신장·안과 신규등록·중요변경 전수대조미완료.타질환임상결과는글로벌뉴스에선별."
+    },
+    "social": {
+      "status": "partial",
+      "message": "23개공식채용진입페이지확인.개별공고최초게시일·공개소셜전수검증미완료.기존Arrowhead재발행안함."
+    }
+  }
+}
