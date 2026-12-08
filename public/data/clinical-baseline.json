@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T20:23:18.502Z",
+  "updated_at": "2026-12-08T08:07:50.298Z",
   "items": [
     {
       "section": "clinical",
@@ -336,7 +336,7 @@
       },
       "event_key": "e4dbf665d0e520ee320c6cc5eb240e80143db4d56ed861862d349e0a281e7ccd",
       "content_hash": "c38c7cd465b7ca17b120e3b2d55d055c37fbd1b6e937807bb145e5edc6d36b45",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사",
@@ -1023,7 +1023,7 @@
       },
       "event_key": "90f202c1306f5127a9cbdb5bef39d99eeaba5f843799c7efa2e8a6af53ba3a58",
       "content_hash": "ed056da211a7b35f9c2f86cd5aa8c541dc8915f9ba27eb01155156f93db9344b",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -1971,7 +1971,7 @@
       },
       "event_key": "a265990cad7d40537c6c696c08ac090caa467c5f88ab4c090540b92a137e2028",
       "content_hash": "6b5fe259792e7d95bec2cc7685fc43fd510a6996d35074c55cf0a7930ddf3c04",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -2845,7 +2845,7 @@
       },
       "event_key": "c7ba8080622edee5c2c13b46d0226d3a45ce586f229d87967213cbd947bf28de",
       "content_hash": "788bf766e01955167fa6f4c9030aa2e935348bf8b1a122847fe1ad7f0b96ae0d",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -3732,7 +3732,7 @@
       },
       "event_key": "5a3b41d4ceda8dd1d083b8e0a575d1a37d405b3642e42dd2748c4a59bece5b19",
       "content_hash": "99f1deb576ba5751cd4dc36a84025f1f4822f8bbc5922bb142e6891216dd219a",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -4315,7 +4315,7 @@
       },
       "event_key": "3f3e4c9fe84b1c53d52383f1557a50c59c44ef932123b95322a15e700324f642",
       "content_hash": "91f0b4ab1029a593c0306a0a1c95f171a89087ebe051b203e93a2c8122cfc507",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -6231,7 +6231,7 @@
       },
       "event_key": "10f12a6d0f569f2bc1f08227fd36be0a21609d27007f0b1dfba6b93b71ca6d78",
       "content_hash": "cb4772632ebd3351302152f6b86987196ed7d6ddfa961b0d49d4e31e8f50a154",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -18044,7 +18044,7 @@
       },
       "event_key": "c811b8bb73989777b41cd81a20a51cfe20dfd4c33437800f0f78f576f69366a1",
       "content_hash": "ca1df5a19769b4ebef9d4f68ba328da243da4321c60f2085ddc8541bc0fb8d73",
-      "collected_at": "2026-12-07T20:23:17.922Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -18606,7 +18606,7 @@
       },
       "event_key": "7573873a89f1453dc2e43bfd6f5068b033760f642299f28edbf2f4fcc4e1abbb",
       "content_hash": "598e4c8ef59a86f558b1eb69f3d45eec0f17d14017e0ade0ab24554c3bc2ea61",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -19503,7 +19503,7 @@
       },
       "event_key": "c4daed24b616e097976a1f8d68ef0d71b225292c777eab4a7502ab14c13c694b",
       "content_hash": "9b11750588e740636147add08013676187b90ea3cf767156b588efcddde88513",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -20285,7 +20285,7 @@
       },
       "event_key": "13082818540eba8c73443f6020045f35a2bc89456c1f8081c2af61e790927799",
       "content_hash": "6a9ecad97f0cfa440805684ba3972cf37adbc6f00c6ffa628194f48dd0157654",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -21801,7 +21801,7 @@
       },
       "event_key": "50354f9b514621b94dfffb14e83274105feaa97fd81141d9d387d8f1cc9abd1a",
       "content_hash": "73465d0caad76bd52c800606a1124f366392370e47da6bdc238296d817f2ea08",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -22237,7 +22237,7 @@
       },
       "event_key": "08ec171393bd225a162799985793e642c5dd5dc4007303cf38c146d501fc493e",
       "content_hash": "d5935071d1af7831ecd7d9ae4114c97bcf01a4823b479b61afa4e6e7e9de77c3",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -22436,7 +22436,7 @@
       },
       "event_key": "c03e150bd2c0bc091af7e228f24c01c136d6210d597a5f0404fe2a3e781a6575",
       "content_hash": "64f5a539087363d1db185299e80ff22c51188bd2ec2eb57bc585efcf457bbc58",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -22445,18 +22445,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "NOT_YET_RECRUITING",
-            "after": "RECRUITING"
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "type": "administrative_update",
+        "changed_fields": [],
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -22579,7 +22570,7 @@
       },
       "event_key": "64716620d49b03273fa56b4dcfb404c972ef9f465e8b9d9bc67ce7bb5f67f05e",
       "content_hash": "eba7f99b739d76bb161f6d060dcacf69012f35605ce570632f1ea3da1429836d",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -22709,7 +22700,7 @@
       },
       "event_key": "577b2e50357579fc7a215b419d0ecab209286cef35e7f776520c3dbf44428349",
       "content_hash": "2879b01b6c26ba23f966ff2807a907fed3891eca30b761fae07ee774653d27b7",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -23063,7 +23054,7 @@
       },
       "event_key": "736a6ff635af72120146a4d9a4743d3fec636031e58e5ea417bf68b28ff46633",
       "content_hash": "99383b5c5e523d54d15cca006ecb39ee3c0cb7f4b349f17eaea4a873fb3d639e",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -26331,7 +26322,7 @@
       },
       "event_key": "fc40242710cb1c1a115e9c0d135f0a73139a08028975977441933935d7ec01d2",
       "content_hash": "5442162ef8a1be35bbb32206b80fa7d23025e85d35ccbe7b1bffc3ba1cd4995a",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -27548,7 +27539,7 @@
       },
       "event_key": "d402db8b31a23516a38a0f0a4b7b029896081ce090aed66983ae9ba3dc1e1f21",
       "content_hash": "c783a2edfbe563288e97bdeb17e66b914d61c9e5a5ba35acc65c3a3313512f09",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -32240,7 +32231,7 @@
       },
       "event_key": "e8f19b6e580bece6e6a876b9e7ca2b241083c0f8eee2014d163c182436f444da",
       "content_hash": "429a4c361b283f2ea27c6e6d0eed6c18fa313615b6f69bbe9f655d1ef04d81e4",
-      "collected_at": "2026-12-07T20:23:17.922Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -34093,7 +34084,7 @@
       },
       "event_key": "46b9e352c8fbafb93260b131ce8dcfa1d63f65125f30982f8dfce5f70158ff44",
       "content_hash": "6873dfbfde9d75627a6e9ed9b04e13082cc06812a998d19dc48dfe8dee16f448",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -36855,7 +36846,7 @@
       },
       "event_key": "49e727b9bab43e06b9e116e49ab80a9e50ec0fe175dae15a94cfc0dc296c2b59",
       "content_hash": "9153fbff966d84403adb2a5c9983a4d1255b002b89bdc2fd0a7d3ccfe94343b2",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "심혈관"
@@ -36864,30 +36855,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status",
-          "enrollment"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "RECRUITING",
-            "after": "COMPLETED"
-          },
-          {
-            "field": "enrollment",
-            "before": {
-              "count": 84,
-              "type": "ESTIMATED"
-            },
-            "after": {
-              "count": 84,
-              "type": "ACTUAL"
-            }
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "type": "administrative_update",
+        "changed_fields": [],
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -40035,7 +40005,7 @@
       },
       "event_key": "838dc6849cec907d7af10a7e8891c96976bc2647a1db2c5bd39342dc8cd65788",
       "content_hash": "2f5f61fb22afa02702cd90064898d3dc96220403c8b6adf90fb5f25ce706a4e6",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "안과"
@@ -43496,7 +43466,7 @@
       },
       "event_key": "619bf1a29235bf2739489030c6f03b73d3693ee8c4aa3b4cbfb1ac135bfaf3cb",
       "content_hash": "820a58617e60c1c57847e06b371c9dabc430acd5b80afcb7d62eea9c891d982d",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -44233,7 +44203,7 @@
       },
       "event_key": "984bbbb06edf247c99476393eb3bd395f7043eacbb65b23d65fac97c74ea0291",
       "content_hash": "7720f694cc886cf535fb9206781d477502d3251f7ba1dccbddbe24a3a19de1c4",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -44242,18 +44212,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "NOT_YET_RECRUITING",
-            "after": "RECRUITING"
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "type": "administrative_update",
+        "changed_fields": [],
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -45458,7 +45419,7 @@
       },
       "event_key": "28c8864cf8b3f099ead0b4eaef95d94d9e51ac397aea0709779eb02e56c7b68e",
       "content_hash": "b377ee1e93cc10b8f79cab840f2539e384e11a696ba40ce96a5a1533ffd9c141",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사",
@@ -47102,7 +47063,7 @@
       },
       "event_key": "4ec105398f72306eb7f62af2736faf4a3280491b929d2241e7f8c12c7f040278",
       "content_hash": "d1d9336dffb49a9c7e1b6222d5900edbf0b9d37e434f6a5eeafb2a72c62ec7f0",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -47383,7 +47344,7 @@
       },
       "event_key": "3e4409d176575f9927e9889e4ce770a6bb9d32bddc338772e994b748f5bc4dd3",
       "content_hash": "203c4f83d04f97b04fb94b9d24190b3ccff2863b49f6ca91d3f8a15b64120c64",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -47512,7 +47473,7 @@
       },
       "event_key": "a377b8f2b7caa8ba389d9bb9d896e8cac08545c1e76346d61c04dfd16eecd275",
       "content_hash": "e946e3e2e13f36095b577a05ac04aa132d0c5fc5ca79800a638ee4b0c14aadcd",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -51728,7 +51689,7 @@
       },
       "event_key": "368a8fc127e10cfa59505fb38db34f77708ea4384f376bdd6b046fc1e332863c",
       "content_hash": "14aec0873799ff14b80526eaeb4bee7ed9b7f28ec230ee554bb5140660b1662b",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -51969,7 +51930,7 @@
       },
       "event_key": "1ea9db85c854ca085755784cf473d36af2c2805130bf51cda4de4957b8a653d6",
       "content_hash": "6b9659e36abaf48b473f8c8c3a6c0cc8e8fb37f372f9b3b7256efffffcdebc24",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -52593,7 +52554,7 @@
       },
       "event_key": "4112451c37fae79b7dcbe74f216bbda15e090ebd3aa3d45bb196510dc79dab7e",
       "content_hash": "42b284e04605d66a64c74bb773a9ab28db7b581b45416a3bf210efae4ef59b5d",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -53503,7 +53464,7 @@
       },
       "event_key": "5059f4459d876db1e9fc28823075769dcec7269026eff40d9c9bc371218bb801",
       "content_hash": "8a08db629a95033830dfc55e50a7ff4c57f88ba6d1dc5791be2fe0b6dfca5104",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -54342,7 +54303,7 @@
       },
       "event_key": "cedc546724026ca7f7a05a708bc1c092b1e63db1741686bef4b34fe5f0d87086",
       "content_hash": "edfb05a9be255c9427f83684dd542e2b55f40330d62f33799a444f7dac6af206",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -55791,7 +55752,7 @@
       },
       "event_key": "3f9e61fc88b2f31fcf41bcbf15de9d0d2829141c516ca7debf63989c8db88565",
       "content_hash": "0279a1a8145836e85f9d1d03968e12ec585ef9e976be6ef8220eb43019dc6e86",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -56065,7 +56026,7 @@
       },
       "event_key": "59bd2ba5704132e14e069ddf60232fcae23a00d7a63a6e202f701536e64de13d",
       "content_hash": "d6b04266a22c2abf053f48e65b277b96321dc3f020e2c1c0f57f6b1072e52853",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "대사",
@@ -56532,7 +56493,7 @@
       },
       "event_key": "85b235fced2b41bba3023e3a16f71115f9fd17b8cdb1254f5bb17defc006abaa",
       "content_hash": "18351b49ae9ef2f16da35466fe033e382aa2e3f980987813dd14b1e07e6ae521",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "대사",
@@ -56745,7 +56706,7 @@
       },
       "event_key": "29b5b25c9db696a9ea09cc057eb99d290ed044f9a4f3fc7f70ac1586aef4ec11",
       "content_hash": "b157541b236d5a7943dc711da03f563be5449adfa18903db6ff7ef53223dd70d",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -57405,7 +57366,7 @@
       },
       "event_key": "a89f41244b4d6dd91aa19e4fb5fc10ea082748f5bfe3b63eeeda9e78841ee5c5",
       "content_hash": "689e7ff38422ecc5af062b30c7aac3bb350be4ed49c8bbb071347267932d67d2",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "대사",
@@ -57538,7 +57499,7 @@
       },
       "event_key": "33ea0799120c8f601d80b4dc7103d6794176919c17642876668563ceb0d59450",
       "content_hash": "a203b5afb3b999f186d3402df53c14abb3179303a4010bcb7cbfca1334224fdc",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -59440,7 +59401,7 @@
       },
       "event_key": "5b33e4153653ced8e68f256f811498a36e59fcc48bf696eba5ffbc39c4512091",
       "content_hash": "255629133d1d3d73c51c0444df4a666ec99fdbdb8fde7958d01586b440d8c927",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "안과"
@@ -65568,7 +65529,7 @@
       },
       "event_key": "8e6e6d80522f6bad0ff35bd31cd764d4bb2d84d78a6dd763b4abf8e19c2530c5",
       "content_hash": "db0ea5bbebe76b61025edd7c6e910636a0d65916c569d768cb84b89eefc569b9",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -80269,7 +80230,7 @@
       },
       "event_key": "d040d95e579a4316a4283b1b2f02c5353acc2e4345d06d54e80705c7b521b985",
       "content_hash": "cfb81c09eb6ca420f991eddde958609726492143490180ba170bfb6089ce861a",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "대사",
@@ -81904,7 +81865,7 @@
       },
       "event_key": "ffc4104aa9d4137c1806557625f15d405fea27cced36499788f84f74b7cee556",
       "content_hash": "972eeb62c70c39b24883d88a404779ad4c2dd9d2de20a11345e61c08a336a2ca",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -93938,7 +93899,7 @@
       },
       "event_key": "d49e68d93e97bb01fae50da10f584b04b40a1a60085d429984bfe1de0544628d",
       "content_hash": "9c955538c450f21eee8828c88a6feb74beeb00acee62cf79611ea5afb46eaf06",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -99221,7 +99182,7 @@
       },
       "event_key": "ecbe67f757fd640b4af355d1191a22c73474625714c6b01033853ea75222dfcb",
       "content_hash": "0620721d61202d124935541a591e89a64afba641b35695682088c139968bc02f",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -100696,7 +100657,7 @@
       },
       "event_key": "26dec0b368e1e06530cd04b58708cdf38f77bfa29bda923cec2ccae29f6e6754",
       "content_hash": "3eccc0baf765442f79f637c3654f87c4f4edf71cb5850a861bd4ebf57eff590d",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "안과"
@@ -105044,7 +105005,7 @@
       },
       "event_key": "293bac671a863af929a96c0c131ec36bb6094cc7faa8f28b3dbc97b1e9b58f0d",
       "content_hash": "00290cc4c4d26e0e9d21ae817d1ba04ce90dac9b537a98568cd2847928ea261b",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -108441,7 +108402,7 @@
       },
       "event_key": "b18747d3e7d15a98682d22a2c5245151d10c8260e9f187e2d749cb7c26e4a6b0",
       "content_hash": "cca48d944829230b3a0a240c5245bfcd8a608501bd831473ff37c98e5dfef9ec",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -110084,7 +110045,7 @@
       },
       "event_key": "2cb260c4017486faec8b926b6129da6012b96b4609a730c9e0ba75df5a8f40b4",
       "content_hash": "9abdc0e74b894f04a1037613e3274792a0df4fdfb992d1d21e6e15b4da045401",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -111150,7 +111111,7 @@
       },
       "event_key": "a40f470b45cd9292740915df2d43bba900a916f11afdc349d42d710a76c229e2",
       "content_hash": "ace3366e4f858dbe6068aebc1d7e39c564cdb0bf04b94a8bff11058702bb7290",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -114875,7 +114836,7 @@
       },
       "event_key": "d25b190997201ac7f4571739e8012818af2782ae41cdd0738399576c06feaf07",
       "content_hash": "88d7c2bdc084851678fd2c95d62be65b70c346004e8aa8b67657f9b82464afd2",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -115470,7 +115431,7 @@
       },
       "event_key": "a5e544c8105829c427b3a97528c444644e359bf45b3883d0a48bad2ba9bf4a8f",
       "content_hash": "9b916639f5ac1d92901add4c07bd8cbc6da4e3bad0b425b92573336527a3090d",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -119814,7 +119775,7 @@
       },
       "event_key": "1226c1d5cb5875c2db400d4e61b32518431a2ba170d43c258ad8fb2ccea7f753",
       "content_hash": "88c3d1ad152ab8f05e710575bd0b67ff67b85a8766c13be5e61332be9d693092",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -130382,7 +130343,7 @@
       },
       "event_key": "4aa526ddeaf8b75d328129a11522d9be6432e9c491b316eafcde6c1370e26494",
       "content_hash": "99bf6f54aa103f1b5f05a6b8d386c448efcc1c5714e70374cafe9d30ef74b5a1",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -139844,7 +139805,7 @@
       },
       "event_key": "9e09bb1f25bf3dfe95a87c63d078923c6a22f799be980b0d43e4cb8c16dca3d5",
       "content_hash": "b5e909ec1a15b9e4df8855f9d1d3b72f2a2846fddff8935301f3bab272cf85bb",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -150686,7 +150647,7 @@
       },
       "event_key": "6fa57bb3676640d5ad582450daa31d32d15dcdebc0c35790d42dbff3775332f5",
       "content_hash": "c3b660b46ee5745b9f8858e879e747fe4f9327d5f0129a2e551f5f61e63d47cd",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "심혈관"
@@ -154341,7 +154302,7 @@
       },
       "event_key": "4a8c56a5b3995ac0cefd322edf957a70de579f6f95af54fb9a1742de9b262983",
       "content_hash": "09fceda349751a715cd3b8c4bba72e46bb45c4c43979fe7d9e84c36d7d6420ac",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -171799,7 +171760,7 @@
       },
       "event_key": "3ee7f7e7124d55c1fde8cd1f18aaac359c5973d11aa6259a6faff2324d72c1d7",
       "content_hash": "46d3343c85836aefb69124258c789e0274b6f76f895f2f32b139723f8b7e9ed1",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -177515,7 +177476,7 @@
       },
       "event_key": "664a5183464f6aae0120a9b5eebb2c29b308f53eab135ed1db09d5788cd44576",
       "content_hash": "1da69721be47853e725b68c9f5b59d70da1bbbfd178e94307c9de7837df9ee7f",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -177524,18 +177485,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "NOT_YET_RECRUITING",
-            "after": "RECRUITING"
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "type": "administrative_update",
+        "changed_fields": [],
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -189597,7 +189549,7 @@
       },
       "event_key": "283919b0b749c507784cb26074795eed49e50dce546b3fcdc1509cd6360f0c2a",
       "content_hash": "c1c82568d828d1b23e54829e2104ef0f056c51801ac19381fcc7d8ec5ae50044",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사",
@@ -193953,7 +193905,7 @@
       },
       "event_key": "9a8cb22e03505bccc364fabdf78643bf5c1411d1207611e89046212bd8c1ee04",
       "content_hash": "c1b6c3a25676c41af7df13d21a4fc41c8609b413886a0c670f2469f711900331",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -194660,7 +194612,7 @@
       },
       "event_key": "1854ef9fa5f2455566811ae7c37ef8cb2d3cade7f34c003126186093b9eae5f1",
       "content_hash": "4a8d0ae776c5ef652812694362a96d7425395387baf3fe039d626c30c0a54d35",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -194669,18 +194621,9 @@
         "priority": 50
       },
       "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "NOT_YET_RECRUITING",
-            "after": "RECRUITING"
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "type": "administrative_update",
+        "changed_fields": [],
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -195013,7 +194956,7 @@
       },
       "event_key": "4a0c3127693be87cc7f080d89fddf662262b8866538d25f7a2a22b3d008ed7dc",
       "content_hash": "ea6161aef0b3ec99729f789a757754dffe958e1d32faa61bef4bb1af30645cbf",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "대사",
@@ -224001,7 +223944,7 @@
       },
       "event_key": "73273e07c357d9d775a39e4353a61cbc0c9d0f5fd469e7923b6f9ffe8c9cc963",
       "content_hash": "f4a809ad2f669a2f00e2b6cfaf677f71304a247bbcf082661fa46f12a1eb6a05",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -224010,30 +223953,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status",
-          "enrollment"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "RECRUITING",
-            "after": "TERMINATED"
-          },
-          {
-            "field": "enrollment",
-            "before": {
-              "count": 9,
-              "type": "ESTIMATED"
-            },
-            "after": {
-              "count": 1,
-              "type": "ACTUAL"
-            }
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "type": "administrative_update",
+        "changed_fields": [],
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -234885,7 +234807,7 @@
       },
       "event_key": "8f4be6dd1675d26cbade81953d5cf6886e94acfe1d982d12e802607ad9c536a9",
       "content_hash": "12a419cac970443cfc4827614b60939f685d0c4ce4ffe8dfb4f726be0e532528",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -238066,7 +237988,7 @@
       },
       "event_key": "8d865687b2832bdcd983157281f28fcff1cf893e7f2b0637f55c72d0d1647ccc",
       "content_hash": "88fe6b6c5122ff15e5693124ac95d0e42187f1b57ffae4ee9d9a91a273238cf2",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "안과"
@@ -243429,7 +243351,7 @@
       },
       "event_key": "71317a02b2e645657620f0bc3e4a4621060e51bf57e9486431b067b88c8e35ec",
       "content_hash": "f942e77b42133fc4f4bff6abdf4528834cb652322cc4264fa1aedfedc5f47326",
-      "collected_at": "2026-12-07T20:23:17.922Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -245356,7 +245278,7 @@
       },
       "event_key": "ddf907cab78dff88c7ea8824e973a337ebc787f565d219eb5847b0ff014cf998",
       "content_hash": "32fc44bbff6ac3a7408c40087d253ee0fce993baca7045960e1f154c6a1cdf7b",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -245426,7 +245348,7 @@
       },
       "event_key": "6a20ce58582179767c8d4b4ce0745050bb5f4797ddcf16695064878332c790ef",
       "content_hash": "7eccf885ce9c4b46eb77e5d3bd1f23d574176948c503e0835ce5321815f41161",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -249847,7 +249769,7 @@
       },
       "event_key": "fecc2bbbfec6a9f1fe793e199710a1f5c01b1dc44597bc71f6555d4c15050e0a",
       "content_hash": "b12a0e881c0c7d7e93dc5fffaa4d03b9d7abb97e3f1c035b613d2a3cb3138e8b",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -260707,7 +260629,7 @@
       },
       "event_key": "8ba93dd86270e4eb0535b63e85d761e8c1c9135f13f574e410e84bf638d7d1a3",
       "content_hash": "9ab779c367db455a834b44627fe46be65f4f1cbc92c0e0ed4b9d898658645abe",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -262797,7 +262719,7 @@
       },
       "event_key": "59f18245b3a249e71d2aab1bf0ae18541e018567f38883e23f2226265291a597",
       "content_hash": "7aab7d2aa72489227781f1266717c4c1597d105fa45ef98045f6b9a74c21387e",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -269938,7 +269860,7 @@
       },
       "event_key": "f270b9f6c3b17a761403243d6fbd6318d83bdf2e11ad8616e53f110cf26cb6a3",
       "content_hash": "cdd0daaf300be16344a515dad5cb41a0807a57829eacfed145a029bbbeb999cd",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -272760,7 +272682,7 @@
       },
       "event_key": "09452e053b3041f10be87f21e71e9dee9ba2b6882f1b53a2fd7db0ff80ea9c03",
       "content_hash": "65095aa44e6ca3dcd7441a7db39551dfba8e579e349b5c4be916eaa003e21953",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -280012,7 +279934,7 @@
       },
       "event_key": "5a16d6fec117107f22ed5ab710f4c4842559327bb2f8232ea0864cc3a2cfe159",
       "content_hash": "b33510034c9b0e93915ca7962c5a66df73594b0bb02a5aaab880ff5cbbe3f3db",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -290831,7 +290753,7 @@
       },
       "event_key": "c656e89fa2a021ec7343cdd0dddf13b2746eeb484a827f00ccd822316a965dca",
       "content_hash": "5ee2e53e4d102e3f6faf3f56b21fcce12e376ad58e595277087ad66abf924acb",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "대사",
@@ -290842,18 +290764,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "NOT_YET_RECRUITING",
-            "after": "RECRUITING"
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "type": "administrative_update",
+        "changed_fields": [],
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -294305,7 +294218,7 @@
       },
       "event_key": "aec35b3c55583a5ca00ba5a9d03225a26b662ac7a8bfb6c3d8385856fc81e18f",
       "content_hash": "bfb4ad81356e1218214ad474decb674b07248cfc14202daa5b4414fca744563d",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사"
@@ -305043,7 +304956,7 @@
       },
       "event_key": "746394d3e6bcdc1f0f1f11cc9ee4566a52a5f9a0940180e8036bdd70949257af",
       "content_hash": "040dd47f9c4c16503a4a02533da6092f8047bebafb8280525b77867fc2e2661d",
-      "collected_at": "2026-12-07T20:23:17.232Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305052,9 +304965,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305103,7 +305016,7 @@
       },
       "event_key": "0d91032759386133a632b0a3866ba4518c003616b1a19233050ee857ef2a6cb2",
       "content_hash": "db8447192217ffbe820aa74b0d6fe72441a94a98ab993bc69715c2d947c233a2",
-      "collected_at": "2026-12-07T20:23:17.232Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305112,9 +305025,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305176,7 +305089,7 @@
       },
       "event_key": "765ff94d909ac8615747d2a335c19cca30b4ccfe2fea3a44646ea9c4fc719c9a",
       "content_hash": "67e645feaae9f2e375da81da681758f88a2c947716ceccc86ef050642f5bf646",
-      "collected_at": "2026-12-07T20:23:17.232Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사",
@@ -305186,9 +305099,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305259,7 +305172,7 @@
       },
       "event_key": "4643bed9fc1a93edfc2c6b30f58ade1b599944c087f00b7c68d50022d704b2bd",
       "content_hash": "a2e7eee12b46f9286864d4437f81d512334334f5182b6d41bb91449c24a038d6",
-      "collected_at": "2026-12-07T20:23:17.232Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305268,9 +305181,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305328,7 +305241,7 @@
       },
       "event_key": "0c793a1314ce2f835a5fae73408bb9762dc52846cfcbfda7caa64ecfae6ba221",
       "content_hash": "dcad9afe40692f4b7b01d5074d3f28dc6b24d75c8ed9ed6da4a4125eade2ee8f",
-      "collected_at": "2026-12-07T20:23:17.232Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305337,9 +305250,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305396,7 +305309,7 @@
       },
       "event_key": "5dd94248c637826ea3fb08da9a71876349407f7238097524b779134daf5b3142",
       "content_hash": "bbabad41b5f1be5b3cd4da91e8c95230d2cd256440077e9bedad22a3e7fee1a3",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305405,9 +305318,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305468,7 +305381,7 @@
       },
       "event_key": "a5e9c582245e037ad58ca803df555bf3db9b15e5f2b315b9aef9ffa9f25519fe",
       "content_hash": "9cf675f1769670be08db1f3bbe238fdc1d81ee07a7b4f7d79588bd41b0265cdc",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305477,9 +305390,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305544,7 +305457,7 @@
       },
       "event_key": "1e8af37e347267e938144a7c4d6c8a00014a01e4ce90e014ef48f82541fbf1f6",
       "content_hash": "ea5e66290ae73da6c141843b8161035810daff6ea1999494e022b8c4740c8abd",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305553,9 +305466,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305613,7 +305526,7 @@
       },
       "event_key": "38b01e12ef08c618d8511c0a62d2daa032bcd06ff92c24707ab70c499615c6fc",
       "content_hash": "93707d6e6d3678edfb99971ef3179e6219c82d6904021a5930432faa40f208dd",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.293Z",
       "research": {
         "topics": [
           "대사"
@@ -305622,9 +305535,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305677,7 +305590,7 @@
       },
       "event_key": "e925d09c577e3651d717ab098b69406f8da43ae13080cd7ae481468b223b6e38",
       "content_hash": "82e675a87b4201c6c3e38ec83a8689b7e4ff71667e3e673b5659cbb60c6273d9",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -305686,9 +305599,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305747,7 +305660,7 @@
       },
       "event_key": "f60573985d659c82fccac94444696f0a8688aa61ac426433a68a7cb20cc7c2ab",
       "content_hash": "961aa575094c864819b44b0f1dd3fd5a795622c4f185ad82a61fd53bad83ed96",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -305756,9 +305669,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305823,7 +305736,7 @@
       },
       "event_key": "d756ef7b5c9d3d88fd1053ed18845864302f0c566d4990517936bc212417c85a",
       "content_hash": "72edba7ef80d953f4bd52402ff5d4ada8d0b591130d5173bd37af30fc0de44c7",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -305832,9 +305745,9 @@
         "priority": 50
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305895,7 +305808,7 @@
       },
       "event_key": "f02b004876ed0fb34a4c45f0c533f03578bbc1d49765109be991c094e2a5a24c",
       "content_hash": "9fea02d6bcf357b4b6c7851827217ba29f0e142db70598f4a84479cdba8303b3",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -305904,9 +305817,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -305964,7 +305877,7 @@
       },
       "event_key": "9426650e0684f8b150a3bd65fb6b96f7aaaabd059374f577380d1d0076ac2c0f",
       "content_hash": "1819c586399f21539fef5fe1ad3ad0785fb81c36f794bebdf2e8aef2e4b105d8",
-      "collected_at": "2026-12-07T20:23:17.233Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -305973,9 +305886,9 @@
         "priority": 50
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306040,7 +305953,7 @@
       },
       "event_key": "3cfc75d3a8ea85d40dde23579c9d234d615a78c914194df08252e730d8bf1d14",
       "content_hash": "d5f9a577029c35cd3ff547ce09f1e96b47c7e3fb4b0d1e3a6195a328f3d68bc8",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306049,9 +305962,9 @@
         "priority": 50
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306111,7 +306024,7 @@
       },
       "event_key": "fb473b3865c4eb652510e29a1ce862128e9944e6d7ed64ba63f95ce704ad58a5",
       "content_hash": "ea40cb4171cb7ce1d2f89c95952f968119e292fc666bd0effb9f0359a705a627",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306120,9 +306033,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306188,7 +306101,7 @@
       },
       "event_key": "433a580da104e44be987a241e8873b09bb7aaf8dd81391a57a83c7b6f31381de",
       "content_hash": "9eb159baafd750d03b1b6edf5ff13d05a1c8cb141aa97a24747d153811217b1b",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306197,9 +306110,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306256,7 +306169,7 @@
       },
       "event_key": "c96f1858b20f66b1946a8f9a24e5d2c35f00fd6a6c08554131a8c43889b4abef",
       "content_hash": "820f14164b474c6f0ba350523bc0f6a5c9d6ebfc35311af8cbfa250d676a9fb3",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306265,9 +306178,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306332,7 +306245,7 @@
       },
       "event_key": "f3043416c2dd4e44196bd5365b83f646669a72778871eb9171220fbf395ad8d0",
       "content_hash": "a006ac57a1d7db63f6b476938fd6788feebc2f513ed4e2066da913ef9e210e2d",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306341,9 +306254,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306406,7 +306319,7 @@
       },
       "event_key": "df8686a3a9b2a3f8950f49609b169f9d2b04d0095d574c48824ddf044daadc05",
       "content_hash": "ef212c9bbf80af5202aa4a5e657d09a281a0e60e2de712ca0b2d8cf9903eb0de",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306415,9 +306328,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306480,7 +306393,7 @@
       },
       "event_key": "b413f8920418cd2b0d97301bd547762f5a7468502f68344ef6fda70916f5176e",
       "content_hash": "e6c25c6f3a8636222b360c0057d9d31e17cff8808525d98722f8bdfee4444e80",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306489,9 +306402,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306552,7 +306465,7 @@
       },
       "event_key": "f656466c68e740293c65d926fe8ab27c02b215c622c764297358050c28257637",
       "content_hash": "d289464efd92006c95f5b8e1f92dd8354804457faf4a4c4d5ea5f0b27bf73da0",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306561,9 +306474,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306640,7 +306553,7 @@
       },
       "event_key": "2cf2db42a2e71c0dad299bf602f657278da23089c5796fe649745c1149d19d2f",
       "content_hash": "c1e309df84c16c5d9bffa4e74f63bb4b0f80576935e2a131f5dfd6eca7b00116",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306649,9 +306562,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306723,7 +306636,7 @@
       },
       "event_key": "ad988ae21670410686a1166a86cbc2506f7bec737af41b8543060682b0738368",
       "content_hash": "d4ff4df0223efca7fb04474b31a37982d10cbda4b28b281d9f34646c1043a8cb",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306732,9 +306645,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306796,7 +306709,7 @@
       },
       "event_key": "9d61eca1a8521356daef068ad9ffed304c5598ca6b709539a1e2212787783c72",
       "content_hash": "0cec3803a967d0a5a7df7bd4ddb58d19129bd05a34a24e0403c26a53e640b1ba",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306805,9 +306718,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306854,7 +306767,7 @@
       },
       "event_key": "51313a5717084613292b266e6b57b3b6f486cfd78a009955b68af996eedee57d",
       "content_hash": "8c6dc96b261460d7be3bfdd6fb63c75d687011693b9628af35b2a6c543b026ed",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306863,9 +306776,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306922,7 +306835,7 @@
       },
       "event_key": "96cd4982b86412962446ac71f5b07d9cfd2a4854acea6e006f9c49882ddcfcd4",
       "content_hash": "5e0592624cecbf2e5a0135824c86abfba51b496b9a897c1245a7fef6456e69cd",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.294Z",
       "research": {
         "topics": [
           "대사"
@@ -306931,9 +306844,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -306987,7 +306900,7 @@
       },
       "event_key": "ebfb5056013fd4ea24bbaae5925bd72f6912aa104274f4775e95ee18453b9372",
       "content_hash": "a66818a310c4965c44c1214c26b0dd9dbe7758c291296f86c6472a52ecd1d7d6",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사"
@@ -306996,9 +306909,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307053,7 +306966,7 @@
       },
       "event_key": "c168a19e83b77d536dd428209a132675422af297e4a4b56e0106575f66f0a53a",
       "content_hash": "18dd7221c9f1f05e17a870cd2f55296cae96f7eaf00a4fe419bbf703f1afbeeb",
-      "collected_at": "2026-12-07T20:23:17.234Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사"
@@ -307062,9 +306975,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307125,7 +307038,7 @@
       },
       "event_key": "bcf6b551be7251b8c6940ccc57089709b4351830aa81576486b281ca3b815e5a",
       "content_hash": "46487f4509409c9021df25ef82527c3731f73ee9c7779f7db836bb6f34a20255",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사",
@@ -307135,9 +307048,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307184,7 +307097,7 @@
       },
       "event_key": "7bdd7ac169ae93e1060edf49362e3dbf5a5aa4af345c7110d2e5894be129d349",
       "content_hash": "2c376304b657c6d67e630cc74a5a9229112f5719c25b62310e7a8ae47a41b6a1",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사",
@@ -307194,9 +307107,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307296,7 +307209,7 @@
       },
       "event_key": "11eff3e211e24453e57116f0b911e45ffe17d15ca19dd8f972749ee82b72796e",
       "content_hash": "03def22749cfdc2071f6bd7c0e05b25ab31d6c9508c725438db6f63affd96c7b",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사"
@@ -307305,9 +307218,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307376,7 +307289,7 @@
       },
       "event_key": "7c1c7ec41ae691eac446271c8d9fb11093e37b3dccd017c29c1f8b34b0d41b8e",
       "content_hash": "ec8040e9f8cf661526f9f04d854f353d5e949dfe2295ab1a94574ae84cde00e2",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사"
@@ -307385,9 +307298,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307457,7 +307370,7 @@
       },
       "event_key": "aa96392a2158839df13d3827943812ace7b3c4d8d8203a1b1bd2901d302fe9fe",
       "content_hash": "8a8c6fb2204421237f9401f370579e0f28f2fea98ec9deeab5897a743632f1cf",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사"
@@ -307466,9 +307379,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307521,7 +307434,7 @@
       },
       "event_key": "d8f724a67f89a238068b64255d876360faf25ed21ed945113b43d9a9ee63851b",
       "content_hash": "4560ce39c973cf3c21f527cd91e375bbde6d34616a8c149d32a6d1bdeff2d53d",
-      "collected_at": "2026-12-07T20:23:17.235Z",
+      "collected_at": "2026-12-08T08:07:49.295Z",
       "research": {
         "topics": [
           "대사"
@@ -307530,9 +307443,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307594,7 +307507,7 @@
       },
       "event_key": "b1ba8d0ddbb47f481f269affc726381a1f0419bc92df369fa537625c3c75217f",
       "content_hash": "bbba3c8d0c5ac60feb1ee1ee1726135e7d2a00a158bc7f8d28825d0217946449",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "심혈관"
@@ -307603,9 +307516,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307668,7 +307581,7 @@
       },
       "event_key": "d6d86bfe487702eca7966deb4d8ad1d9c8bcc83303250ed798021c4491f02483",
       "content_hash": "dbc9296eb6bd0f1cf23b853377251f570de60d4388268a4b2898b7b38f7e6bab",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "심혈관"
@@ -307677,9 +307590,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307732,7 +307645,7 @@
       },
       "event_key": "64f44b1e6e28dfceac780d972fc841ff20ef41f96af5a9369d4ad151df512147",
       "content_hash": "de9670627fc09ba15f0c0d27d824eab06b1aa512b324fa2bc78446c7733b852a",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "심혈관"
@@ -307741,9 +307654,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307794,7 +307707,7 @@
       },
       "event_key": "d15063b5f72166f368fd79ccc1c4c95521f2ff346c333abd0b138d1d7e9bd37f",
       "content_hash": "24f3558cea3b6d4f791e2974090839e922dbc701374de8eee7a3d020f20a5022",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "심혈관"
@@ -307803,9 +307716,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307858,7 +307771,7 @@
       },
       "event_key": "a054e96ddc7fe61c54cbfd448308bbfd3545fc1a70af0dad79b0c90f04edc8a6",
       "content_hash": "244d2c40db5c74842a0a3a800a5fdd9e99f1093e28cbe0952c63c51cbe952c3a",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.822Z",
       "research": {
         "topics": [
           "심혈관"
@@ -307867,9 +307780,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -307938,7 +307851,7 @@
       },
       "event_key": "0e304e598b66b42095ddfa754e6b2e886e63866d87dd7e57caa86c2c8b86c2a0",
       "content_hash": "6b956076c7ff5f729785416b704d311660af272dd91e7f8d44578e0c2ae941fd",
-      "collected_at": "2026-12-07T20:23:17.917Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -307947,9 +307860,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308005,7 +307918,7 @@
       },
       "event_key": "b5aa269fb129d9726063402a03e417cd7a1bc4b1d68570dcaea5f8fa97aa0330",
       "content_hash": "fea730f5bc425ec8f8f95cf2bb95dd2f219b83c250121646b7cd476d26b00176",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308014,9 +307927,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308102,7 +308015,7 @@
       },
       "event_key": "1a201ca2e51316fc9a1cfc702ba404e4e6621da96aaf5b7a3bd63a18745e5ba0",
       "content_hash": "a842f880b2e737939c19179f21c7705c8de5bf1bbd493350a7f0cf468c1c1f86",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308111,9 +308024,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308170,7 +308083,7 @@
       },
       "event_key": "bf46e7575b87f24b52228d029f3ecdb6bd555f4a8942fb1178a8737ce3659957",
       "content_hash": "b87d9d29aaf427dcf260ed9a563bf742c1dbde6697d1273666dfcf1782e271e4",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308179,9 +308092,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308244,7 +308157,7 @@
       },
       "event_key": "9fcb463c4955a8cc0d0bf041911b3c6e12dccef8fb3d760c455682564e8cdcc1",
       "content_hash": "b6ece3d41a17114b4f1b4e84b5587c8e7cc7f72c80b6920fc78a761b6941b81d",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308253,9 +308166,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308316,7 +308229,7 @@
       },
       "event_key": "01041ca573e0c5663ac29e730a9b7ed2a2124ae26733111cf12a139377d0d0f2",
       "content_hash": "5385707101d4aa73bdd6d8f5d17ab0632b1102e8b5cb11de7ffdf044a85d7c42",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308325,9 +308238,9 @@
         "priority": 50
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308380,7 +308293,7 @@
       },
       "event_key": "b16ca35950355b3b418d8e0744367df89128ebb2927f757a0b5346e3b1069568",
       "content_hash": "a0f718408382cc5d121092c0f4997d8661c3fca30287d26c47ee972b5d833940",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308389,9 +308302,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308451,7 +308364,7 @@
       },
       "event_key": "82b10787e8f2682084030ef0d3b2bb21044d92690049f248ea451973b767c752",
       "content_hash": "fbe798f3a5425c61f1d269577394ae3469b02201bc14c9d3d02059a5480d071e",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308460,9 +308373,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308519,7 +308432,7 @@
       },
       "event_key": "b7545a782c2c914a0a0644e933276358ea3a9bf89f432862a1918d2aafa45e43",
       "content_hash": "f1f7a7acafd8f37cb7cdb3c22d4c3cd4fb25f24e451908e077b9d4c219def097",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308528,9 +308441,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308589,7 +308502,7 @@
       },
       "event_key": "a08406fec8886ab68948909504f2d433c6cf75429c3fbe7c879c70911eb05ed1",
       "content_hash": "198c5b024552364108ec9d26034e97322b3b0a47340f90c97deea2eb14043c16",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308598,9 +308511,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308647,7 +308560,7 @@
       },
       "event_key": "d4b4b8f567b2d93fc52436a006c102dad087a1b9002b6873b238da8ef85f12ae",
       "content_hash": "80d9127b6bb80054762c074a8c79c73d7e80cba6d05270e907bd0f838e844420",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308656,9 +308569,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308705,7 +308618,7 @@
       },
       "event_key": "d352a1f25db10e81ff05ab2c75e9847573ad12bc5119a14684a3ee7f0905c470",
       "content_hash": "162a3c552ece0523fcb0dca6dd4bfda4f134eb995d581219d69595104e3157fc",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308714,9 +308627,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308785,7 +308698,7 @@
       },
       "event_key": "f323640752439f615957f9e0bd1d258466e03f4ead9a996e5789df64d24a9193",
       "content_hash": "fc7c8ff6a54dc65654cf7ff795bd1c6b58bf827c9a8861a4bc9fb86a2d5b4386",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308794,9 +308707,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308853,7 +308766,7 @@
       },
       "event_key": "d2980b6d80da1e5eb3efa89d67d359590854accb496c5e2a0c1ec8a1fe27710a",
       "content_hash": "0c25398729244272c42a31d6920b92ed0157179e15014341367448bddd8890f2",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308862,9 +308775,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -308936,7 +308849,7 @@
       },
       "event_key": "0a24e96bfde02d52bcb145245681af66e46352ccd6e46786d97cba26ab07468f",
       "content_hash": "b8f30ad9844129c3a4e0154cf1d8754a1e3ef8ffac02de85c870ba0020594c3b",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -308945,9 +308858,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309000,7 +308913,7 @@
       },
       "event_key": "af0d8a76270a7f22bfe9d6e49c2e21aaaaa31f4101784a2f2d09553c92ddb375",
       "content_hash": "c5d4249cba8c545e68b1f91ee38be5a8ff0a3682940e1753aaea68f85e0dd44b",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309009,9 +308922,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309059,7 +308972,7 @@
       },
       "event_key": "683913e2800fb5362f5d9054bc9b2cfe0681d793346a72b25c4f01d15ac79833",
       "content_hash": "08ce13f9d3ea810f2017ecea843dd6ac8bee8811a25dbfe89b84fce8ff21531d",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309068,9 +308981,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309123,7 +309036,7 @@
       },
       "event_key": "3207355c2ce4849a109673bcf6975e7e27ef34677c851db4d13087abb9fe1b21",
       "content_hash": "2ab01dfcec3723212a1a7c29d65708a0160dea44bc1cb003505d677efebd08b9",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309132,9 +309045,9 @@
         "priority": 50
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309187,7 +309100,7 @@
       },
       "event_key": "3c1e27bbe7836f2166513739e59c9a41ab30e079a38ebd02c7d117727b52b6d9",
       "content_hash": "397b11d5b39fcc3d40c8d3a99ed312a4b60c5e4796ccf77391a027420c9c17f7",
-      "collected_at": "2026-12-07T20:23:17.918Z",
+      "collected_at": "2026-12-08T08:07:49.823Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309196,9 +309109,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309251,7 +309164,7 @@
       },
       "event_key": "3efcbcd75ad4f2a7105aa5e1b562d417159502a3d7a54ada2d6a3f76f65b5652",
       "content_hash": "be0cb1020b6ffbefabe305080cb0ee61538304b98b1c171fc252ec24b49ea0a8",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309260,9 +309173,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309315,7 +309228,7 @@
       },
       "event_key": "bb89d4077f99f0586ab173638ffc9be983ab142e16f4a51699ba3c5b030bab6a",
       "content_hash": "6e652d21180eeeaa1dc7874d14af49390f73b64c9eb466f9f2fee59abb1c9151",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309324,9 +309237,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309388,7 +309301,7 @@
       },
       "event_key": "f2f048b90b1f48f2c11420adc4a65fccb6ede58beb2a68475b4e502a7c4a985f",
       "content_hash": "0bf4a2f6da0f45a58b2d37b8a0c11e85608de903a1ed01be226737fe2adde1aa",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309397,9 +309310,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309458,7 +309371,7 @@
       },
       "event_key": "12f7de656e370d13244f4f0aeb94420bd92dc67d28838073bf6d731a00ece412",
       "content_hash": "63e8ed1a8dddc623a4154dff87672cb197eac2ca3ef9e0c8bca4bf0c9c8426b4",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309467,9 +309380,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309528,7 +309441,7 @@
       },
       "event_key": "bcc411a547e152158c3cb4c47e13a2fa503fe9cf84837672bccf8200020bc148",
       "content_hash": "6c465c53d0d984e604b9aad0e4f7093a8b5e2563db0611726f1972e0a452f599",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309537,9 +309450,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309590,7 +309503,7 @@
       },
       "event_key": "7f336026ab26b81d943a192bbc994a6b4cb9f47fc5f0dc9ffe375a82a18cf09e",
       "content_hash": "1f25088c290465f7fa637eb731dd15c3d787be6f105d9185d3dab21d42802651",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309599,9 +309512,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309654,7 +309567,7 @@
       },
       "event_key": "d1bc9276808249cea4491f624bac1cefd10c95e931829c239143508510f70485",
       "content_hash": "9a91bde5967ab75128ee3ca6dae4e8972a368cdf9c53107f0c4db4dbb4b66f2d",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309663,9 +309576,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309718,7 +309631,7 @@
       },
       "event_key": "6a9843c16a98b2860efa2be04327c777455b9c21d0e06c72016c074886ddf5c7",
       "content_hash": "ee0983cfa9b8c878e83fcfae4b599a62f36c12991ce41e3c85dd6a36e7021d83",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309727,9 +309640,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309781,7 +309694,7 @@
       },
       "event_key": "0a8254365c1d2c3612702648c50bdc2e2a5ba2fe9ca65fb07353d4be65824851",
       "content_hash": "d84f0d35ce4b0d19b700800bdea9606bf6616d23c374705f7ea5ff14d319bfa6",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309790,9 +309703,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309844,7 +309757,7 @@
       },
       "event_key": "ec9786c245ba1a1b8f8f6a5c95d16e1f6ac23310169586c7c17ba84a0d49fb88",
       "content_hash": "a06b8136ae63eec9c70aaa96f6a8925b2aab8dd7ac4384ef3a30cc7530bb114a",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309853,9 +309766,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309902,7 +309815,7 @@
       },
       "event_key": "42b3d8a9aecd3556baaec421909a0f1254065989082f79a189be6dad0c8bd3c6",
       "content_hash": "30d3cd103e46847a8ff3fe5879ea87d66aee9f795dd7e8731df9c578e4e26974",
-      "collected_at": "2026-12-07T20:23:17.919Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309911,9 +309824,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -309990,7 +309903,7 @@
       },
       "event_key": "c27e57d780ccf8dc89a62fe42d89a047587c1e6cb13af05d7d3312f8d204e7af",
       "content_hash": "04d98007f7773b2d093ed34d61995d018b0cc2ef676e906c3cfebd769aaa3b17",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -309999,9 +309912,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310061,7 +309974,7 @@
       },
       "event_key": "acbe4fee70c936e02f457ff8332aba91024033d6a07d966c108590d4eb4e42fc",
       "content_hash": "e6a6da00ba314924f7cb89b23fa68c26597d2d5d582be1455554d6599deb92b8",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.824Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310070,9 +309983,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310123,7 +310036,7 @@
       },
       "event_key": "fd900dad5e3fa2564221c9853d2f61a60dd726ddc936ad9bbc36cd38dd78af08",
       "content_hash": "4f294a432a61327e4f461048d213e9d28927ede1957bd265bd96c227b5931017",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310132,9 +310045,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310208,7 +310121,7 @@
       },
       "event_key": "c83a0a89a882e31821c06d5f64525944f3f592d0effbd68fd55330c1dd635ad1",
       "content_hash": "2f14498f4d985f7bb524e4c8a6af49f39bbf45bc3bae2c59f5c8b4d3f49fb78d",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310217,9 +310130,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310266,7 +310179,7 @@
       },
       "event_key": "0dd883a50fd9c6b1837824bbd7e4f5ef69a906d281e958dfe8291382f428b333",
       "content_hash": "0c4ba6ecf3ab993e55aeb04ad647b8783f54834793383aa4f4b6165a14c9a255",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310275,9 +310188,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310341,7 +310254,7 @@
       },
       "event_key": "71bb05f824d7658556fcebeaadff2aa2436487159fb612a5f5c5316684151204",
       "content_hash": "eb46f4ea20502d02789a77a266ec809fd89857b945a966848a0f7c40b0e0478c",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310350,9 +310263,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310428,7 +310341,7 @@
       },
       "event_key": "0c59d57ea9dec2bbef2f4f6f87727aaa16bac2c468eff4e64cf495b4debe390d",
       "content_hash": "1cd24d2420ce751c9ce120a48d4f85758dd1a9f94ada8bd0abb9415960bfa932",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310437,9 +310350,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310509,7 +310422,7 @@
       },
       "event_key": "afe61cf91273f349ee5efa166c2a08c4d1b12058c8db1dc3f477e24cc743ec47",
       "content_hash": "ec701375238642ca123137d8644119e9eec02b1489ab42cc97bf865b6bb3caba",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310518,9 +310431,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310577,7 +310490,7 @@
       },
       "event_key": "b6951b91c74d5f5effd23c6912c609ba3590373953c97d4eb5d014ed54643b9d",
       "content_hash": "6bb04d88ae96e177a5f376a08923149eff5567e33e218791c0834d2fffd75017",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310586,9 +310499,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310641,7 +310554,7 @@
       },
       "event_key": "1b224118cb00bf8fadf9ded4c26cebfb1ca648dd3878e8fbdd24a2078050a5b0",
       "content_hash": "e8c6f31650bcf83ce3c94acadae448dcc454231342d719cad7f32ed973ece88c",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310650,9 +310563,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310703,7 +310616,7 @@
       },
       "event_key": "0e53f48e69fd37c66925ad777d46ebcb32d1e377acbedbf0e4241a0cbf4555e1",
       "content_hash": "d49697e18bb475abbaaab8c6f6ca284c62b2bb82a422b3f4dd3492fe141c4d45",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310712,9 +310625,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310771,7 +310684,7 @@
       },
       "event_key": "3d3f057f2492af86bffd364accc5544bbdba26d89e1807ced76f19fcf32304b5",
       "content_hash": "67a6a0233875bda3bc7edd33aa017e1674350768948717c942bde09f092d8398",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310780,9 +310693,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310848,7 +310761,7 @@
       },
       "event_key": "34280684c1a2a07ab9a517a515e98b81892ecdfe4961f16d943d116c32787a34",
       "content_hash": "e06b51f7c6fac062fd6b7bc81a045af61370bebb8261ec7f55b054ad660d7420",
-      "collected_at": "2026-12-07T20:23:17.920Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310857,9 +310770,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310912,7 +310825,7 @@
       },
       "event_key": "8eabd2d03a5541300ea0ffbd3bc5c0e37da839fcda68825d6b83ec761179bec2",
       "content_hash": "e465dc28ff4c575267a0bf9b098ce88e438198671c5cc77d6b9c81f04ad6ca88",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -310921,9 +310834,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -310992,7 +310905,7 @@
       },
       "event_key": "fc6160e648a342b0cb5f11dbeebb25911cec77c7a286933f2ef012c13c2da282",
       "content_hash": "b78b58cc7949f7b7ea5110e51cad03dc353972c816cdb0984e418f88bf691596",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311001,9 +310914,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311054,7 +310967,7 @@
       },
       "event_key": "926d473184e91b97c0d127021d5c540a7ce2592a208fed814c2d30af82c6216d",
       "content_hash": "7a287e04c806a76a517402d7bf02e9572d04ceff70712e4a3d00d1cd67dfe062",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311063,9 +310976,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311123,7 +311036,7 @@
       },
       "event_key": "e0210efc1b9dc7aa406474421c8c44761bfaf6fba89588a331b720f6a5e0c2b3",
       "content_hash": "872101de50b12e08fbe9320e43bf3441da8cf62dc84c6633461338d02c67a3a9",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311132,9 +311045,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311180,7 +311093,7 @@
       },
       "event_key": "1404a956f6f5afb6940fc1cee6f16db549437ff32855f2bd5e93b00ef7ec88c8",
       "content_hash": "fc71a59cc9de1988aad554938aa62895f9e9f67abc9477840fc93d55f10c0e6c",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311189,9 +311102,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311242,7 +311155,7 @@
       },
       "event_key": "a9a40aa232ea56f2019921676ca38251f4d528052efb03dab31de1f9ffed4f92",
       "content_hash": "84d6be71cce25a7af84dc20d33728f89c1678e81100eb20fe9133173c0cfae63",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.825Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311251,9 +311164,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311300,7 +311213,7 @@
       },
       "event_key": "3fbeddeba5aa04d7b42b4c0b7675651c019c09ea3e11e5f3f7a6e03d1100d9cb",
       "content_hash": "41ee8b5040e8d12e64ef6758fd871d510055f428e9f1b35193b8db47920037c7",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311309,9 +311222,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311368,7 +311281,7 @@
       },
       "event_key": "0528b0b4f928272487d5fa346e773f8a2e14896f802c337e9b4fde8b22726c14",
       "content_hash": "6ee085379d61b5215fe216120fa03f066fd739677ea857d0cdd836efb5b75fcc",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311377,9 +311290,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311436,7 +311349,7 @@
       },
       "event_key": "9cb1ccbf0a23c70f40872de3b3f260797c86fd5f8ab92e4c061a9419f391f702",
       "content_hash": "1945958cd423bfc55c9b2f44e827405cd9662a5ade81679033c677726d9a07a6",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311445,9 +311358,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311504,7 +311417,7 @@
       },
       "event_key": "a61fe0f444f2a4cf6feddc535c64cdf86b4dd9f01e82aa68e36a21030007148b",
       "content_hash": "a96d38c0d62c85b213d109ae112ad9fbeb7c7d09d06d8eb73d744ce51a91d347",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311513,9 +311426,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311566,7 +311479,7 @@
       },
       "event_key": "224967c6a906c0712b69129c65751ba2dabefd5aa6bf67414f8bff41ec7d55da",
       "content_hash": "bb3302da9e994ab07a42fd78327f964949adbb97e9c5eba78b2bd7b078734f30",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "대사",
@@ -311576,9 +311489,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311643,7 +311556,7 @@
       },
       "event_key": "77e73c9bfd13122cdfc5ae4e66e45ea0d294cb9afdbee411c8a11f58b2d5266b",
       "content_hash": "75aad229efda171e69f2c2f3cf89f63f6743e9fa866a676d779f2c0b245e6e91",
-      "collected_at": "2026-12-07T20:23:17.921Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311652,9 +311565,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311708,7 +311621,7 @@
       },
       "event_key": "a86208ab39c4644071c2daadf2cd438681609ef355c25df4810bdd8ba477435e",
       "content_hash": "a1091fd1abe620bc6ae113661531c96161b1b51a2c99fba3763c1376cff42d32",
-      "collected_at": "2026-12-07T20:23:17.922Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311717,9 +311630,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311772,7 +311685,7 @@
       },
       "event_key": "86473b618666d0a561d0f1e1c8f14fdf1c28d9406decc9476d1d05abeefd25f2",
       "content_hash": "e21e064ce14199665765ceb622deeae7e951e5a190982a72b8c433f71f598503",
-      "collected_at": "2026-12-07T20:23:17.922Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311781,9 +311694,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311840,7 +311753,7 @@
       },
       "event_key": "92c4631b547965797f9955e36c06b9b04cac63ca83083790004f676449681018",
       "content_hash": "e4de8e64fa72c737990378faaa09e65a5215a17bdee57174cef566961c3f88eb",
-      "collected_at": "2026-12-07T20:23:17.922Z",
+      "collected_at": "2026-12-08T08:07:49.826Z",
       "research": {
         "topics": [
           "심혈관"
@@ -311849,9 +311762,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311908,7 +311821,7 @@
       },
       "event_key": "c7817a35e7c00575438c4db513a3d8d4ec878ed8d6b3ba5b90b895529d2cae15",
       "content_hash": "40fd0c0d669d811b3d598adba86a39f5c1d2359c06040a8cf88f16e21c2f73ed",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "대사",
@@ -311918,9 +311831,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -311972,7 +311885,7 @@
       },
       "event_key": "df2b4fbe59b9d68a9db10ca1465f1d7afdef1b29c8777766d38562fcdd079270",
       "content_hash": "c044df9c3da4417c176dc56e171f942992d6c621a13103c764d9085762977ddf",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "안과"
@@ -311981,9 +311894,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -312041,7 +311954,7 @@
       },
       "event_key": "e855a2fae1a4c65395b7a8002317bde62337f03211913079807444567e2cdc19",
       "content_hash": "c1e2e278feca5a0b26904bc69d5ff7e994f6b16e7546960706dd145707b5a8cb",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "안과"
@@ -312050,9 +311963,9 @@
         "priority": 30
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
       }
     },
     {
@@ -312105,7 +312018,7 @@
       },
       "event_key": "9a36c2a038e45a9950fa1d7a5742902bd3c93a61a00b03c8df2223a84f38554b",
       "content_hash": "d04673b1769b3ed9bf62f5658d959d9597c1e28ff2e9f0490f619f0aaa5ef393",
-      "collected_at": "2026-12-07T20:23:18.035Z",
+      "collected_at": "2026-12-08T08:07:49.903Z",
       "research": {
         "topics": [
           "안과"
@@ -312114,9 +312027,470 @@
         "priority": 50
       },
       "clinical_event": {
-        "type": "baseline",
+        "type": "administrative_update",
         "changed_fields": [],
-        "note": "초기 비교 기준자료. 신규 등록이나 중요 변경으로 확인된 자료가 아님."
+        "note": "주요 등록 필드 변화 없음. 브리핑에서 제외."
+      }
+    },
+    {
+      "report_date": "2026-12-02",
+      "slot": "AM",
+      "collected_at": "2026-12-01T23:11:03Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-01T23:11:03Z"
+      },
+      "nct": [
+        "NCT07834372",
+        "NCT07853716"
+      ],
+      "id": "heartflow-rct-enrollment-20261201",
+      "event_key": "heartflow:rewrite-cad-refine-cac:first-patients:20261201",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "Heartflow, 무증상 고위험 관상동맥질환 RCT 2건 첫 환자 등록",
+      "summary": "[사실] REWRITE-CAD(350명)와 REFINE-CAC(500명)는 CCTA 후 플라크 분석 결과를 의사에게 제공하는 군과 통상 관리군을 비교한다. 주요 지표는 90일 지질저하치료 시작·강화 또는 변경이며, 주요 결과는 2028년 4분기 예정이다. [해석] 약물 효능시험이 아닌 영상 기반 치료 의사결정 연구의 진행 소식이다. 신규 임상 등록이나 심혈관 사건 감소 결과로 집계하지 않는다.",
+      "highlight": "회사: Heartflow · 무증상 CAD · 영상 분석 기반 치료 결정 RCT · 결과 미발표",
+      "company": "Heartflow",
+      "drug": "해당 없음(Heartflow Plaque Analysis)",
+      "tags": [
+        "심혈관",
+        "CAD",
+        "첫 환자 등록",
+        "영상 AI",
+        "신규 등록 아님"
+      ],
+      "clinical": {
+        "sponsor": "Heartflow",
+        "conditions": [
+          "무증상 고위험 관상동맥질환"
+        ],
+        "phase": "해당 없음(진료전략·영상기술 RCT)",
+        "enrollment": 850,
+        "status": "첫 환자 등록(회사 발표)",
+        "primary_endpoint": "90일 지질저하치료 시작·강화/변경",
+        "design": "CCTA 후 분석결과 공유 대 통상 관리 무작위 비교"
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 공식 첫 환자 등록 발표. 최초 등록일·이전 스냅샷 중요변경 비교로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Heartflow 공식 배포문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412855/0/en/heartflow-begins-enrollment-in-high-risk-asymptomatic-randomized-controlled-trials-appoints-preventive-cardiology-leader-ron-blankstein-m-d-as-chief-scientific-officer.html"
+        }
+      ],
+      "published_at": "2026-12-01T13:00:00Z",
+      "content_hash": "a5d05a28",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "innocare-zurletrectinib-pediatric-cn-20261127",
+      "event_key": "innocare:zurletrectinib:pediatric-cn-approval:20261127",
+      "section": "news",
+      "kind": "regulatory_approval",
+      "title": "이노케어, 중국서 zurletrectinib 소아 NTRK 융합 고형암 승인",
+      "summary": "[사실] NMPA가 ICP-723의 2~12세 NTRK 융합 양성 고형암 적응증을 승인했다. 기존 12세 이상 허가에 이은 연령 확대이며 소아용 구강붕해정도 소개했다. [해석] 분자진단으로 선별하는 소아 환자의 치료 접근성 확대다. 회사가 제시한 반응률을 타 약제 대비 우월성의 확정 근거로 해석하지 않는다.",
+      "highlight": "성인·청소년에서 소아로 중국 허가 범위 확대",
+      "company": [
+        "InnoCare Pharma"
+      ],
+      "drug": [
+        "zurletrectinib",
+        "ICP-723"
+      ],
+      "tags": [
+        "중국",
+        "NMPA",
+        "소아암",
+        "NTRK",
+        "적응증 확대"
+      ],
+      "sources": [
+        {
+          "label": "InnoCare 공식 발표 · GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/11/27/3411068/0/en/innocare-announces-approval-of-the-next-generation-trk-inhibitor-zurletrectinib-for-the-treatment-of-pediatric-patients-with-solid-tumors-in-china.html"
+        }
+      ],
+      "published_at": "2026-11-27T05:13:00Z",
+      "content_hash": "13e392a2",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "biocon-hertuzo-brazil-20261127",
+      "event_key": "biocon:hertuzo:anvisa-approval:20261127",
+      "section": "news",
+      "kind": "regulatory_approval",
+      "title": "바이오콘, HER2 양성 유방암 바이오시밀러 Hertuzo 브라질 승인",
+      "summary": "[사실] 바이오콘은 파트너 Bionovis에 허여한 pertuzumab 바이오시밀러 Hertuzo가 ANVISA 승인을 받았다고 발표했다. 적응증은 승인 라벨에 따른 HER2 양성 유방암이다. Bionovis·Bahiafarma와의 기존 10년 PDP 공급 협력에 이어진 허가다. [해석] 브라질 공공의료 접근성 확대의 기반이다. 기존 계약을 오늘 새로 체결한 계약으로 집계하지 않는다. 원문은 날짜만 확인되어 회차 내 정확한 발행 시각은 미확인이다.",
+      "highlight": "기존 10년 브라질 공급 협력의 허가 단계 진전",
+      "company": [
+        "Biocon",
+        "Bionovis",
+        "Bahiafarma"
+      ],
+      "drug": [
+        "Hertuzo",
+        "pertuzumab"
+      ],
+      "tags": [
+        "브라질",
+        "ANVISA",
+        "바이오시밀러",
+        "HER2",
+        "발행 시각 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Biocon 공식 발표",
+          "url": "https://www.biocon.com/biocon-announces-approval-for-biosimilar-pertuzumab-in-brazil-through-local-partner-bionovis/"
+        },
+        {
+          "label": "NSE 공식 공시",
+          "url": "https://nsearchives.nseindia.in/corporate/BIOCON_27112026082717_Pressrelease27112026-Signed.pdf"
+        }
+      ],
+      "published_at": null,
+      "content_hash": "215ed620",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "novartis-job-REQ-10093210",
+      "event_key": "job:novartis:REQ-10093210",
+      "section": "social",
+      "kind": "job",
+      "title": "노바티스, 인도 임상개발 과학자 채용 · 임상 데이터 검토 전문가",
+      "summary": "[사실] 공식 공고 REQ-10093210은 임상 데이터 검토, 환자 안전·평가변수 추세 분석과 시험 문서 작성을 맡는 Clinical Development Scientist를 모집한다. 생명과학·보건 관련 고급학위와 임상시험 관련 경험을 요구한다. [해석] 임상개발 운영·과학 역량 채용이다. 특정 질환이나 신규 파이프라인 확대의 증거는 아니다. 공식 페이지 표시일은 11월 26일이나 최초 게시일인지 수정일인지는 확인되지 않아 현재 공고로만 소개한다.",
+      "highlight": "회사: Novartis · 분야: 임상개발 · 전문가: 임상 데이터·환자 안전 분석",
+      "company": [
+        "Novartis"
+      ],
+      "drug": [],
+      "tags": [
+        "임상개발",
+        "인도",
+        "현재 공고",
+        "당일 신규 아님"
+      ],
+      "job": {
+        "id": "REQ-10093210",
+        "field": "임상개발·임상 데이터 검토",
+        "expertise": "생명과학·보건 관련 고급학위, 임상시험 수행·보고 경험 및 GCP 지식",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-27T12:56:09Z",
+        "temporal_status": "current_listing",
+        "status": "active",
+        "displayed_date": "2026-11-26"
+      },
+      "sources": [
+        {
+          "label": "Novartis 공식 채용 공고",
+          "url": "https://www.novartis.com/careers/career-search/job/details/req-10093210-clinical-development-scientist"
+        }
+      ],
+      "published_at": null,
+      "content_hash": "6628c705",
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Novartis / University of Oxford",
+      "drug": [
+        "inclisiran",
+        "Leqvio"
+      ],
+      "nct": [
+        "NCT03705234"
+      ],
+      "tags": [
+        "심혈관",
+        "ASCVD",
+        "siRNA",
+        "3상",
+        "결과 발표"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": "2026-11-23T06:00:00Z",
+      "id": "novartis-orion4-results-20261123",
+      "event_key": "novartis:orion4:topline:2026-11-23",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "title": "노바티스, inclisiran ORION-4 3상서 주요 심혈관 사건 감소 발표",
+      "highlight": "ASCVD 환자 1만6천 명 이상 참여 · 1차 평가변수 충족 · 상세 결과는 2027년 상반기 예정",
+      "summary": "[사실] 노바티스는 ASCVD 환자 대상 ORION-4에서 표준 지질강하치료에 inclisiran을 추가했을 때 주요 심혈관 사건(MACE)이 통계적으로 유의하고 임상적으로 의미 있게 감소했다고 발표했다. 1만6천 명 이상을 무작위 배정한 이중눈가림·위약대조 3상이며 옥스퍼드대와 공동 의뢰했다. 초기·3개월 투여 후 6개월마다 투여한다. 위험비·절대위험 감소 등 상세 수치는 이번 발표에 없고 전체 결과는 2027년 상반기 공개 예정이다. [해석] LDL-C 감소를 넘어 임상 사건 감소 근거를 제시한 점이 핵심이다. 효과 크기·하위군·안전성 세부 평가는 상세 공개 후 가능하다. 국내 급여·허가 변화는 이 발표만으로 확정할 수 없다. 신규 등록이 아닌 기존 시험의 결과 발표다.",
+      "clinical": {
+        "conditions": [
+          "죽상경화성 심혈관질환 (ASCVD)"
+        ],
+        "phase": "PHASE3",
+        "status": "결과 발표",
+        "enrollment": ">16000",
+        "sponsor": "University of Oxford / Novartis",
+        "primary_outcomes": [
+          "관상동맥질환 사망·심근경색·허혈성 뇌졸중·긴급 관상동맥 재관류술 복합 MACE"
+        ]
+      },
+      "clinical_event": {
+        "type": "result",
+        "evidence": "회사 공식 배포 원문 확인. 등록처 신규·필드 변경으로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Novartis 공식 배포 원문 · GlobeNewswire",
+          "url": "https://rss.globenewswire.com/news-release/2026/11/23/3408011/0/en/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-in-first-outcomes-study-of-an-sirna-therapy-in-ascvd.html"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "31e1ed82",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "규제",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Nykode Therapeutics",
+      "drug": [
+        "abi-suva",
+        "VB10.NEO"
+      ],
+      "nct": [],
+      "tags": [
+        "실적",
+        "컨콜",
+        "암 백신"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": "2026-11-23T06:00:00Z",
+      "id": "nykode-q3-2026-results",
+      "event_key": "nykode:earnings:2026q3",
+      "section": "news",
+      "kind": "earnings",
+      "title": "Nykode 3분기 실적: 현금 6,730만 달러·2029년까지 운영자금 전망",
+      "highlight": "Abili-T 중간 결과는 2027년 예정 · 실적 웹캐스트는 한국시간 23일 22시",
+      "summary": "[사실] Nykode는 9월 말 현금 6,730만 달러와 2029년까지의 운영자금 전망을 발표했다. 두경부암 대상 abi-suva 무작위 2상 Abili-T의 첫 중간 결과는 2027년 예정이며, 보고기간 이후 벨기에에서 프로토콜 승인을 받아 승인 국가가 10개로 늘었다. 실적 발표 웹캐스트는 11월 23일 14시 CET(한국시간 22시) 예정으로 오후 수집 구간 이후다. [해석] 현금 잔액과 운영자금 전망은 임상 결과가 아니다. 운영기간은 회사 추정이며 신규 효능 결과 발표로 해석하지 않는다. 이번 회차에는 아직 열리지 않은 웹캐스트 발언을 포함하지 않았다.",
+      "sources": [
+        {
+          "label": "Nykode 회사 발표 · MFN 공시 배포",
+          "url": "https://www.mfn.se/ob/a/nykode-therapeutics/nykode-therapeutics-quarterly-report-q3-2026-5ae9e1da"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "e131c80f",
+      "research": {
+        "topics": [],
+        "category": "실적·컨콜",
+        "priority": 35
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Johnson & Johnson",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "안과",
+        "임상개발",
+        "현재 공고 · 신규 아님"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": null,
+      "id": "jnj-job-r106638",
+      "event_key": "job:johnson-johnson:r-106638",
+      "section": "social",
+      "kind": "job",
+      "title": "J&J, 안과 초기 임상개발 Clinical Sciences 부디렉터 채용 — 기존 공고 첫 소개",
+      "highlight": "안과 초기 임상·FIH 경험자 · 미국 뉴저지 하이브리드 · 11월 17일 게시",
+      "summary": "[사실] J&J는 안과 초기 임상개발에서 시험 설계·실행과 의료 데이터 검토를 담당할 Associate Director를 모집한다. 과학 관련 학사 이상과 제약·바이오·CRO 등 임상연구개발 경력 6년 이상, 최초 인체투여(FIH) 경험이 필수이며 고급 학위와 안과 개발 경험은 우대한다. 미국 뉴저지 Raritan 또는 Titusville 하이브리드 근무다. 공식 게시일은 11월 17일, 예상 마감은 12월 3일로 이번 수집 구간 신규 공고는 아니다. [해석] 기존 공고를 처음 소개하며 특정 후보물질의 성공이나 조직 확대를 뜻하지 않는다.",
+      "job": {
+        "id": "R-106638",
+        "field": "안과 초기 임상개발·Clinical Sciences",
+        "expertise": "과학 관련 학사 이상, 임상연구개발 6년 이상 및 FIH 경험 필수; 안과 개발·고급학위 우대",
+        "first_posted_at": null,
+        "first_posted_date": "2026-11-17",
+        "first_seen_at": "2026-11-23T08:54:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "sources": [
+        {
+          "label": "J&J 공식 채용 R-106638",
+          "url": "https://www.careers.jnj.com/en/jobs/r-106638/associate-director-clinical-sciences-ophthalmology-early-development/"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "8a3f2be7",
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
+    },
+    {
+      "id": "job-pfizer-4961972",
+      "event_key": "job:pfizer:4961972",
+      "content_hash": "d980eb42",
+      "report_date": "2026-11-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "화이자, 비만·심혈관대사 후기 임상개발 총괄 채용 — 현재 공고",
+      "summary": "[사실] Global Development Lead(시니어 디렉터)가 담당 자산의 임상전략·시험 설계·허가 제출을 총괄하며 비만 포트폴리오도 지원한다. 제2형 당뇨를 포함한 후기 심혈관대사 개발 경험과 학사+관련 경력 12년 또는 박사+7년을 요구한다. 공고에 ‘27일 전 게시’가 표시되지만 최초 게시일의 정확한 날짜·시각은 확정하지 않았다. 미국·캐나다 복수 근무지 공고이며 하이브리드 조건은 원문 확인 필요. [해석] 기존 공고의 첫 소개로, 신규 조직 확대나 계약 신호로 단정할 수 없다.",
+      "company": "Pfizer",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "현재 공고 · 신규 아님",
+        "비만",
+        "임상개발"
+      ],
+      "sources": [
+        {
+          "label": "Pfizer 공식 채용",
+          "url": "https://www.pfizer.com/about/careers/job/4961972"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-11-23T00:23:20Z",
+      "infographic": null,
+      "highlight": "비만·심혈관대사 후기 임상개발 전문가 채용 · 최초 공고일 미확인",
+      "job": {
+        "id": "4961972",
+        "field": "비만·심혈관대사 후기 임상개발",
+        "expertise": "후기 심혈관대사·제2형 당뇨 임상 리더십, 학사+12년 또는 박사+7년 관련 경력",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-23T00:23:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T00:23:20Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
+    },
+    {
+      "id": "job-regeneron-R51589",
+      "event_key": "job:regeneron:R51589",
+      "content_hash": "90905efa",
+      "report_date": "2026-11-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "리제네론, 비만·동반질환 임상개발 시니어 메디컬 디렉터 채용 — 현재 공고",
+      "summary": "[사실] 심혈관·신장·대사 팀에서 비만과 동반질환 개발을 담당한다. 2/3상 설계와 초기 임상 계획·허가 문서를 이끌며 MD 또는 동등 의학 학위와 산업계 임상개발 경력 4년 이상을 요구한다. 내과·내분비·심장 전문 수련을 우대한다. 근무지는 뉴욕 태리타운·매사추세츠 케임브리지·뉴저지 워런이다. 최초 공고일은 미확인으로 이번 회차 신규 채용으로 집계하지 않는다. [해석] 공고로 확인되는 업무 범위이며 특정 약물의 성과나 조직 확대를 입증하지 않는다.",
+      "company": "Regeneron",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "현재 공고 · 신규 아님",
+        "비만",
+        "임상개발"
+      ],
+      "sources": [
+        {
+          "label": "Regeneron 공식 채용",
+          "url": "https://careers.regeneron.com/de/stellen/r51589/senior-medical-director-clinical-development-cvrenalmetabolism/"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-11-23T00:23:20Z",
+      "infographic": null,
+      "highlight": "비만·심혈관·신장·대사 임상개발 전문가 채용 · 최초 공고일 미확인",
+      "job": {
+        "id": "R51589",
+        "field": "비만·심혈관·신장·대사 임상개발",
+        "expertise": "MD 또는 동등 의학학위, 산업계 임상개발 4년 이상; 내과·내분비·심장 수련 우대",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-23T00:23:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T00:23:20Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
       }
     }
   ]
