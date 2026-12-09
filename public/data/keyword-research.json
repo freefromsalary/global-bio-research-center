@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:31:49Z",
+  "updated_at": "2026-12-09T07:09:30Z",
   "status": "partial",
   "items": [
     {
@@ -2644,6 +2644,176 @@
       "checked_at": "2026-12-09T00:31:49Z",
       "report_date": "2026-12-09",
       "slot": "AM"
+    },
+    {
+      "source": "OliX 공식 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "ok",
+      "reason": "12/9 13:36 삼성증권 리포트 소개를 실제 본문 확인. OLX501A·OLX702A의 기존 개발 기대·분석 재소개로 신규 결과·BD 계약이 아니어서 새 키워드 항목 제외. 12/8 계약금 수취도 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "D&D",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "partial",
+      "reason": "공식 언론보도 최신11/12. DD18·DD01 신규를 이 목록에서 확인 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신12/8 가이던스 컨콜 예고. 비만 새 데이터 확인 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "최신12/8 Oxford동맹. 오전 발행 사건 반복 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "목록 Loading Results로 신규 확인 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "최신12/8 LUNA. 오전 발행 반복 제외, MASH/BD 신규 확인 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 파이프라인 열람. 이전 스냅샷 변경검증 없어 신규로 미집계.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "공개 LinkedIn 검색",
+      "url": "https://www.google.com/search?q=%28DD18+OR+zabopegdutide+OR+OLX702A%29+site%3Alinkedin.com+after%3A2026-12-08",
+      "status": "partial",
+      "reason": "검색어 (DD18 OR zabopegdutide OR OLX702A) site:linkedin.com after:2026-12-08 에 일치 결과 없음. LinkedIn 전체 소식 없음과 다름.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=DD18%20OR%20zabopegdutide%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 시도. 본문 glossary 위주, 신규 최초공개·기준 스냅샷 필드 비교 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "실시간 공시 일부 표시. 관심 회사별 08~16시 공시 검색 미완료. 16시 이후 보이는 공시는 이번 구간에 채택하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "status": "failed",
+      "reason": "브라우저 본문 본문바로가기만 표시. 회사별 검색 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍 실제 검색: 국내22건 목록과 회사 출원인·경구제형 관련 과거 출원 확인. 출원·공개·등록/권리이전 날짜 대조가 안 돼 신규로 발행하지 않음. 아디맵 IL18 등 동명이물 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Inventiva 공식 원문 대체",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15338022/inventiva?publisherId=90446",
+      "status": "ok",
+      "reason": "공식 PDF 브라우저 본문 미표시 → GlobeNewswire 합법 재전재 본문·22:01 CET 확인. 이번 오후 신규가 아닌 오전 회차에 지연 보완.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Insilico 공식 배포문",
+      "url": "https://en.prnasia.com/releases/global/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented-559753.shtml",
+      "status": "partial",
+      "reason": "원문 본문 확인. 01:00 표시의 시간대 확정 못해 오후 신규로 미채택. 12/10 발표예정과 이미 공개된 초록 구분, 기존2024계약 신규포장 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Strides 공식 미디어",
+      "url": "https://www.strides.com/media",
+      "status": "partial",
+      "reason": "공식 미디어 페이지 확인했으나 최신 표시3월. 12/9 EIR 후보는 거래소 PDF 검색결과만 확보해 브라우저 본문 검증 완료로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "기업 미지정 글로벌 뉴스·영/불 연구직 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "글로벌 바이오/제약·비만/MASH/안과, research technician skin, technicien recherche biologie, DD18/zabopegdutide/OLX 코드 등 일반검색 병행. 날짜만 맞는 예정완료일·주가페이지·기존기사 재노출 제외.",
+      "method": "web_search",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "not_checked",
+      "reason": "전체 상장기업 확장, 모든 기업 공식 IR·뉴스룸·컨콜, X 개별 원문, 국가별 등록처·특허 권리변동 전수검증 미완료. 글로벌 전체 신규0건으로 해석하면 안 됨.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
     }
   ],
   "sessions": [
@@ -5406,6 +5576,186 @@
       ],
       "summary": "12/9 지연 보완: 올릭스·한소 siRNA서열2종 계약금 수취. 발표12/8 08:46KST. 금액미공개. 해당 오후 전체 조사 완료 아님.",
       "new_keyword_item_count": 1
+    },
+    {
+      "report_date": "2026-12-09",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-09T07:09:30Z",
+      "coverage": [
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "ok",
+          "reason": "12/9 13:36 삼성증권 리포트 소개를 실제 본문 확인. OLX501A·OLX702A의 기존 개발 기대·분석 재소개로 신규 결과·BD 계약이 아니어서 새 키워드 항목 제외. 12/8 계약금 수취도 반복 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "D&D",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+          "status": "partial",
+          "reason": "공식 언론보도 최신11/12. DD18·DD01 신규를 이 목록에서 확인 못함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "Pfizer",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "최신12/8 가이던스 컨콜 예고. 비만 새 데이터 확인 못함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "GSK",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "partial",
+          "reason": "최신12/8 Oxford동맹. 오전 발행 사건 반복 제외.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "Gilead",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "목록 Loading Results로 신규 확인 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "AbbVie",
+          "url": "https://news.abbvie.com/",
+          "status": "partial",
+          "reason": "최신12/8 LUNA. 오전 발행 반복 제외, MASH/BD 신규 확인 못함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "Madrigal",
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "status": "partial",
+          "reason": "현재 파이프라인 열람. 이전 스냅샷 변경검증 없어 신규로 미집계.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "공개 LinkedIn 검색",
+          "url": "https://www.google.com/search?q=%28DD18+OR+zabopegdutide+OR+OLX702A%29+site%3Alinkedin.com+after%3A2026-12-08",
+          "status": "partial",
+          "reason": "검색어 (DD18 OR zabopegdutide OR OLX702A) site:linkedin.com after:2026-12-08 에 일치 결과 없음. LinkedIn 전체 소식 없음과 다름.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=DD18%20OR%20zabopegdutide%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "검색 시도. 본문 glossary 위주, 신규 최초공개·기준 스냅샷 필드 비교 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "실시간 공시 일부 표시. 관심 회사별 08~16시 공시 검색 미완료. 16시 이후 보이는 공시는 이번 구간에 채택하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "status": "failed",
+          "reason": "브라우저 본문 본문바로가기만 표시. 회사별 검색 미확인.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 실제 검색: 국내22건 목록과 회사 출원인·경구제형 관련 과거 출원 확인. 출원·공개·등록/권리이전 날짜 대조가 안 돼 신규로 발행하지 않음. 아디맵 IL18 등 동명이물 제외.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "Inventiva 공식 원문 대체",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15338022/inventiva?publisherId=90446",
+          "status": "ok",
+          "reason": "공식 PDF 브라우저 본문 미표시 → GlobeNewswire 합법 재전재 본문·22:01 CET 확인. 이번 오후 신규가 아닌 오전 회차에 지연 보완.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "Insilico 공식 배포문",
+          "url": "https://en.prnasia.com/releases/global/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented-559753.shtml",
+          "status": "partial",
+          "reason": "원문 본문 확인. 01:00 표시의 시간대 확정 못해 오후 신규로 미채택. 12/10 발표예정과 이미 공개된 초록 구분, 기존2024계약 신규포장 안 함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "Strides 공식 미디어",
+          "url": "https://www.strides.com/media",
+          "status": "partial",
+          "reason": "공식 미디어 페이지 확인했으나 최신 표시3월. 12/9 EIR 후보는 거래소 PDF 검색결과만 확보해 브라우저 본문 검증 완료로 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "기업 미지정 글로벌 뉴스·영/불 연구직 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "글로벌 바이오/제약·비만/MASH/안과, research technician skin, technicien recherche biologie, DD18/zabopegdutide/OLX 코드 등 일반검색 병행. 날짜만 맞는 예정완료일·주가페이지·기존기사 재노출 제외.",
+          "method": "web_search",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "미점검 범위",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+          "status": "not_checked",
+          "reason": "전체 상장기업 확장, 모든 기업 공식 IR·뉴스룸·컨콜, X 개별 원문, 국가별 등록처·특허 권리변동 전수검증 미완료. 글로벌 전체 신규0건으로 해석하면 안 됨.",
+          "method": "browser",
+          "checked_at": "2026-12-09T07:09:30Z",
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "관심 기업 공식 출처·일반검색·공개 LinkedIn·등록처·KIND/DART·KIPRIS를 부분 점검. OLIX13:36 리포트 재소개는 새 사건 아님으로 제외. 이번 확인 범위에서 발행 가능한 신규 키워드0건, 미확인 영역 있음. Inventiva MASH 중요 지연은 오전 회차에 보완."
     }
   ]
 }

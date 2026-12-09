@@ -1,21 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:31:49Z",
+  "updated_at": "2026-12-09T07:09:30Z",
   "reports": [
-    {
-      "date": "2026-12-09",
-      "slot": "AM",
-      "file": "2026-12-09-AM.json",
-      "count": 4,
-      "status": "partial",
-      "updated_at": "2026-12-09T00:31:49Z"
-    },
     {
       "date": "2026-12-09",
       "slot": "PM",
       "file": "2026-12-09-PM.json",
       "count": 163,
-      "status": "partial"
+      "status": "partial",
+      "updated_at": "2026-12-09T07:09:30Z"
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "AM",
+      "file": "2026-12-09-AM.json",
+      "count": 5,
+      "status": "partial",
+      "updated_at": "2026-12-09T07:09:30Z"
     },
     {
       "date": "2026-12-08",

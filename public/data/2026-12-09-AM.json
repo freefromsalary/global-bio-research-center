@@ -4,7 +4,7 @@
   "report_date": "2026-12-09",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-09T00:31:49Z",
+  "updated_at": "2026-12-09T07:09:30Z",
   "window": {
     "start": "2026-12-08T07:00:00Z",
     "end": "2026-12-08T23:00:00Z"
@@ -185,6 +185,67 @@
         "reviewed_at": "2026-12-09T00:31:49Z"
       },
       "content_hash": "fnv1a:e659147c"
+    },
+    {
+      "id": "inventiva-lanifibranor-nativ3-read-delay-20261209am",
+      "event_key": "inventiva:lanifibranor:nativ3:histology-reread-delay:20261208",
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "section": "clinical",
+      "kind": "clinical_development_update",
+      "title": "[지연 보완] Inventiva NATiV3 3상, 간 조직 판독 신뢰성 문제로 톱라인 연기",
+      "company": "Inventiva",
+      "drug": "lanifibranor",
+      "nct": "NCT04849728",
+      "summary": "[사실] Inventiva와 공동 책임연구자들은 MASH F2/F3 대상 NATiV3의 간 조직 판독을 신뢰성 있게 해석할 수 없다고 밝혔습니다. 2026년 4분기로 예고했던 톱라인을 발표할 수 없으며, 생검 슬라이드 재판독 설계·실행에 대해 FDA와 협의한 뒤 2027년 1분기에 결과 발표 일정을 업데이트할 계획입니다. 시험은 진행 중이며 회사는 안전성 때문에 생긴 지연은 아니라고 명시했습니다. [해석] 효능이 통계적으로 실패했다고 확정한 발표가 아니라, 현재 판독으로 효능 결론을 신뢰할 수 없다는 중요한 데이터 해석·일정 리스크입니다. 2027년 1분기는 결과 발표 확정 시점이 아니라 일정 업데이트 목표입니다. 12/8 22:01 CET(12/9 06:01 KST) 배포 건을 오후 조사에서 발견해 원래 오전 회차에 보완했습니다. 회사 PDF는 브라우저 본문이 표시되지 않아 공식 GlobeNewswire 배포문 재전재를 검증했습니다. 06:30 KST 예정 컨콜의 Q&A는 검증하지 못했습니다.",
+      "highlight": "MASH 3상 · 조직 판독 신뢰성 문제 · 4분기 톱라인 연기 · 안전성 지연 아님·효능 실패 확정 아님",
+      "tags": [
+        "MASH",
+        "3상",
+        "조직 판독",
+        "톱라인 연기",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "Inventiva 공식 발표 PDF",
+          "url": "https://inventivapharma.com/wp-content/uploads/Inventiva-PR-NATiV3-Update-EN-12.08.26.pdf"
+        },
+        {
+          "label": "공식 GlobeNewswire 배포문 재전재·22:01 CET",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15338022/inventiva?publisherId=90446"
+        }
+      ],
+      "published_at": "2026-12-08T21:01:00Z",
+      "collected_at": "2026-12-09T07:09:30Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T07:09:30Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "clinical": {
+        "sponsor": "Inventiva",
+        "conditions": [
+          "MASH·비간경변 F2/F3 간섬유화"
+        ],
+        "phase": "3상",
+        "enrollment": 1009,
+        "status": "시험 진행·톱라인 연기",
+        "primary_endpoint": "72주 MASH 해소 및 간섬유화 개선 등 조직학 지표"
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "공식 회사 진행 발표: 재판독·일정변경. 등록처 신규/주요필드변경으로 집계하지 않음."
+      },
+      "content_hash": "fnv1a:7e999b41"
     }
   ],
   "coverage": [
@@ -577,6 +638,13 @@
       "checked_at": "2026-12-09T00:31:49Z",
       "report_date": "2026-12-09",
       "slot": "AM"
+    },
+    {
+      "source": "Inventiva NATiV3 오전 사건 지연 보완",
+      "status": "ok",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15338022/inventiva?publisherId=90446",
+      "reason": "원문 12/9 06:01KST. 오후 조사에서 발견해 오전 회차에 저장."
     }
   ],
   "section_status": {
@@ -586,7 +654,7 @@
     },
     "clinical": {
       "status": "partial",
-      "message": "이번 오전 신규 등록·주요 변경 검증 미완료. 소식 없음과 다름. 누락됐던 릴리 결과와 GenSight 진행 발표는12/8 원래 회차에 지연 보완."
+      "message": "Inventiva NATiV3 조직판독 문제·톱라인 연기1건 지연 보완. 신규 임상 등록·효능 실패 확정 아님."
     },
     "social": {
       "status": "partial",

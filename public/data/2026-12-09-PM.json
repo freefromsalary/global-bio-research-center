@@ -11876,10 +11876,10 @@
   "report_date": "2026-12-09",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-08T19:13:24.626Z",
+  "updated_at": "2026-12-09T07:09:30Z",
   "window": {
-    "start": "2026-12-08T23:00:00.000Z",
-    "end": "2026-12-09T07:00:00.000Z"
+    "start": "2026-12-08T23:00:00Z",
+    "end": "2026-12-09T07:00:00Z"
   },
   "coverage": [
     {
@@ -12236,17 +12236,420 @@
       "status": "not_configured",
       "section": "news",
       "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "OliX 공식 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "ok",
+      "reason": "12/9 13:36 삼성증권 리포트 소개를 실제 본문 확인. OLX501A·OLX702A의 기존 개발 기대·분석 재소개로 신규 결과·BD 계약이 아니어서 새 키워드 항목 제외. 12/8 계약금 수취도 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "D&D",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "partial",
+      "reason": "공식 언론보도 최신11/12. DD18·DD01 신규를 이 목록에서 확인 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신12/8 가이던스 컨콜 예고. 비만 새 데이터 확인 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "최신12/8 Oxford동맹. 오전 발행 사건 반복 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "목록 Loading Results로 신규 확인 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "최신12/8 LUNA. 오전 발행 반복 제외, MASH/BD 신규 확인 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 파이프라인 열람. 이전 스냅샷 변경검증 없어 신규로 미집계.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "failed",
+      "reason": "브라우저 본문 비어 개별 공고 미확인. 채용 없음이라는 뜻 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "failed",
+      "reason": "브라우저 본문 비어 개별 공고 미확인. 채용 없음이라는 뜻 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 방문. 개별 공고·최초 게시일·전 공고 대조 미완료. 이미 취합한 Arrowhead 공고는 반복 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "공개 LinkedIn 검색",
+      "url": "https://www.google.com/search?q=%28DD18+OR+zabopegdutide+OR+OLX702A%29+site%3Alinkedin.com+after%3A2026-12-08",
+      "status": "partial",
+      "reason": "검색어 (DD18 OR zabopegdutide OR OLX702A) site:linkedin.com after:2026-12-08 에 일치 결과 없음. LinkedIn 전체 소식 없음과 다름.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=DD18%20OR%20zabopegdutide%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 시도. 본문 glossary 위주, 신규 최초공개·기준 스냅샷 필드 비교 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "실시간 공시 일부 표시. 관심 회사별 08~16시 공시 검색 미완료. 16시 이후 보이는 공시는 이번 구간에 채택하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "status": "failed",
+      "reason": "브라우저 본문 본문바로가기만 표시. 회사별 검색 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍 실제 검색: 국내22건 목록과 회사 출원인·경구제형 관련 과거 출원 확인. 출원·공개·등록/권리이전 날짜 대조가 안 돼 신규로 발행하지 않음. 아디맵 IL18 등 동명이물 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Inventiva 공식 원문 대체",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15338022/inventiva?publisherId=90446",
+      "status": "ok",
+      "reason": "공식 PDF 브라우저 본문 미표시 → GlobeNewswire 합법 재전재 본문·22:01 CET 확인. 이번 오후 신규가 아닌 오전 회차에 지연 보완.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Insilico 공식 배포문",
+      "url": "https://en.prnasia.com/releases/global/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented-559753.shtml",
+      "status": "partial",
+      "reason": "원문 본문 확인. 01:00 표시의 시간대 확정 못해 오후 신규로 미채택. 12/10 발표예정과 이미 공개된 초록 구분, 기존2024계약 신규포장 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "Strides 공식 미디어",
+      "url": "https://www.strides.com/media",
+      "status": "partial",
+      "reason": "공식 미디어 페이지 확인했으나 최신 표시3월. 12/9 EIR 후보는 거래소 PDF 검색결과만 확보해 브라우저 본문 검증 완료로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "기업 미지정 글로벌 뉴스·영/불 연구직 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "글로벌 바이오/제약·비만/MASH/안과, research technician skin, technicien recherche biologie, DD18/zabopegdutide/OLX 코드 등 일반검색 병행. 날짜만 맞는 예정완료일·주가페이지·기존기사 재노출 제외.",
+      "method": "web_search",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "not_checked",
+      "reason": "전체 상장기업 확장, 모든 기업 공식 IR·뉴스룸·컨콜, X 개별 원문, 국가별 등록처·특허 권리변동 전수검증 미완료. 글로벌 전체 신규0건으로 해석하면 안 됨.",
+      "method": "browser",
+      "checked_at": "2026-12-09T07:09:30Z",
+      "report_date": "2026-12-09",
+      "slot": "PM"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "이번 오후 구간에 브라우저 검증 후 새로 발행한 사건은 없음. 글로벌 소식 없음으로 단정하지 않음. 중요 Inventiva 소식은 원래 오전 회차에 지연 보완."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "신규 등록·필드변경 직접검증 미완료. 서버 원자료·변경 후보는 보존, 일괄 검토완료 처리 안 함."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "23개 공식 채용 진입페이지 확인. 개별 공고 신규 날짜·본문 검증 미완료. 기존 Arrowhead 공고 반복발행 제외."
     }
   }
 }
