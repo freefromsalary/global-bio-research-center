@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:17:23Z",
+  "updated_at": "2026-12-09T00:31:49Z",
   "status": "partial",
   "items": [
     {
@@ -185,6 +185,146 @@
       "matched_keyword_groups": [
         "olix"
       ]
+    },
+    {
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "id": "gsk-oxford-alliance-20261209am",
+      "event_key": "gsk:oxford:strategic-research-alliance:20261208",
+      "section": "news",
+      "kind": "research_collaboration",
+      "title": "GSK·옥스퍼드, 100명 이상 연구진 참여하는 전략적 연구동맹 공식화",
+      "company": "GSK / University of Oxford",
+      "drug": "",
+      "summary": "[사실] GSK는 12월 8일 옥스퍼드와 실험의학·암 예방·신경퇴행·계산모델링·통계 및 AI 연구를 묶는 전략적 연구동맹을 발표했습니다. 100명 이상 연구진과 1억 파운드 이상의 투자가 관련 프로그램을 지원해 왔다고 설명했습니다. 궤양성대장염 실험의학 연구의 첫 환자 투여도 언급했습니다. [해석] 지난 5년간 확대된 협력을 공식화한 것으로, 1억 파운드 전액을 오늘 새로 지급한 계약금이라고 볼 수 없습니다. 특정 MASH 자산 도입이나 임상 효능 성공 발표는 아닙니다.",
+      "highlight": "기존 다수 협력을 전략적 연구동맹으로 묶음 · 1억 파운드 이상은 관련 프로그램 투자 규모",
+      "sources": [
+        {
+          "label": "GSK 공식 연구동맹 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/"
+        }
+      ],
+      "published_date": "2026-12-08",
+      "tags": [
+        "GSK",
+        "연구 협력",
+        "사업개발",
+        "AI"
+      ],
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "matched_keyword_groups": [
+        "gsk"
+      ],
+      "nct": "",
+      "published_at": null,
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:8f930564",
+      "origin": "keyword_research"
+    },
+    {
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "id": "gilead-chai-discovery-20261209am",
+      "event_key": "gilead:chai:ai-drug-design-partnership:20261208",
+      "section": "news",
+      "kind": "research_collaboration",
+      "title": "Gilead·Chai Discovery, AI 항체 설계를 초기 연구개발에 적용하는 협력",
+      "company": "Gilead Sciences / Chai Discovery",
+      "drug": "Chai-3 (AI 설계 플랫폼)",
+      "summary": "[사실] Chai는 Gilead의 실험실 평가 이후 AI 분자설계 플랫폼을 초기 연구개발 프로그램에 적용하는 협력을 발표했습니다. 평가에서 높은 결합 친화도와 Gilead가 선택한 에피토프에 대한 특이성이 관찰됐다고 회사는 설명했습니다. [해석] 초기 신약발굴 플랫폼 협력이며 사람에서의 임상 효능이나 특정 MASH 치료제 기술이전은 아닙니다. 공개 발표문에 계약금·마일스톤 금액과 구체적인 개발 자산은 제시되지 않았습니다.",
+      "highlight": "Gilead BD · AI 항체설계 연구 협력 · 금전 조건·특정 약물 미공개",
+      "sources": [
+        {
+          "label": "Chai Discovery 공식 발표",
+          "url": "https://www.chaidiscovery.com/news/gilead-partnership"
+        },
+        {
+          "label": "공식 Business Wire 배포문 재전재·08:00 EST",
+          "url": "https://finance.yahoo.com/healthcare/articles/chai-discovery-announces-partnership-gilead-130000579.html"
+        }
+      ],
+      "published_at": "2026-12-08T13:00:00Z",
+      "published_date": "2026-12-08",
+      "tags": [
+        "Gilead",
+        "BD",
+        "AI",
+        "항체 설계"
+      ],
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "matched_keyword_groups": [
+        "gilead"
+      ],
+      "nct": "",
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:e659147c",
+      "origin": "keyword_research"
+    },
+    {
+      "report_date": "2026-12-08",
+      "slot": "PM",
+      "id": "olix-hansoh-upfront-received-20261208pm",
+      "event_key": "olix:hansoh:two-sirna-sequences:upfront-received:20261208",
+      "section": "news",
+      "kind": "deal_payment",
+      "title": "[지연 보완] 올릭스, 한소제약 siRNA 서열 2종 계약금 수취 완료",
+      "company": "OliX / Hansoh Pharma",
+      "drug": "공개되지 않은 siRNA 서열 2종",
+      "summary": "[사실] 올릭스는 12월 8일 08:46 KST 공식 채널에서 한소제약과 체결한 특정 siRNA 서열 2종의 글로벌 개발·상업화 계약에 따른 계약금 수취 완료를 알렸습니다. 유전자 타깃 전체가 아니라 개별 서열을 사업화하는 계약이며 향후 개발·허가·상업화 마일스톤과 판매 연동 로열티는 조건부입니다. [해석] 이 게시물에는 수취 금액과 서열·표적명이 공개되지 않았습니다. OLX702A·릴리 계약금 또는 전체 잠재 계약규모와 혼동하면 안 됩니다. 12월 8일 오후 대상 사건을 12월 9일 지연 보완했으며 오늘 신규 사건으로 재게시하지 않습니다.",
+      "highlight": "12/8 08:46 KST 발표 · 계약금 실제 수취 · 금액·표적 미공개 · 12/8 오후 회차 지연 보완",
+      "sources": [
+        {
+          "label": "올릭스 공식 채널 원문",
+          "url": "https://t.me/olix_official/161"
+        }
+      ],
+      "published_at": "2026-12-07T23:46:02Z",
+      "published_date": "2026-12-08",
+      "tags": [
+        "올릭스",
+        "한소제약",
+        "siRNA",
+        "계약금 수취",
+        "지연 보완"
+      ],
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 75
+      },
+      "matched_keyword_groups": [
+        "olix"
+      ],
+      "nct": "",
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:1a604ff",
+      "origin": "keyword_research"
     }
   ],
   "coverage": [
@@ -2343,6 +2483,166 @@
       "method": "github",
       "checked_at": "2026-12-08T00:17:23Z",
       "report_date": "2026-12-08",
+      "slot": "AM"
+    },
+    {
+      "source": "Cytokinetics / Medison",
+      "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/default.aspx",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/2026-12-08-AbbVie-Presents-Full-Phase-3-LUNA-Results-Showing-3-in-4-Women-on-AQUIPTA-R-atogepant-Had-at-Least-50-Fewer-Menstrual-Migraine-Days",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK / University of Oxford",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead Sciences / Chai Discovery",
+      "url": "https://www.chaidiscovery.com/news/gilead-partnership",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "partial",
+      "reason": "목록 최신11/12. DD18·DD01 신규 발표를 이 목록에서 확인하지 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "최신12/8 08:46 계약금 수취는12/8 PM에 지연 보완. 12/9 AM 신규로 재게시 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "12/8 금융가이던스 컨콜 예고 확인. 비만자산 신규 데이터로 분류 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "Oxford동맹 본문 추가 검증. MASH 신약 도입과 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 파이프라인 확인. 이전 구조화 스냅샷 변경검증 없어 신규 임상으로 미발행.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 뉴스룸",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "목록 Loading Results 상태. 합법 대체 공식 상대방 Chai 홈페이지에서 협력 본문 검증.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Google 공개 LinkedIn 탐색",
+      "url": "https://www.google.com/search?q=%28DD18+OR+zabopegdutide+OR+OLX702A%29+site%3Alinkedin.com+after%3A2026-12-07",
+      "status": "partial",
+      "reason": "검색어 (DD18 OR zabopegdutide OR OLX702A) site:linkedin.com after:2026-12-07. 기존 OLX702A CSR 후속 검색결과 확인, 개별 LinkedIn 원문 미검토라 새 소셜로 미발행.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=DD18%20OR%20zabopegdutide%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 시도했으나 glossary만 표시. 최초 공개일·이전 구조화 스냅샷 대조 미완료. 신규 0건 주장 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈페이지 일부만 표시. 회사별 기간 공시 검색 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "검색어 올릭스 실제 검색, 국내147건 목록 확인. 동명이물 포함; 출원인·공개/등록일·권리변동을 대조하지 못해 신규 특허로 미발행.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "일반 글로벌 웹·영/불문 직무 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "기업 미지정 바이오·제약 12/8, 비만/MASH, 영문 연구직·프랑스어 기술직 검색 병행. 검색결과만으로 채용/계약 검증 완료 처리 안 함.",
+      "method": "web_search",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "상장기업 확장·국가별 등록처·전체 회사 뉴스룸",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "not_checked",
+      "reason": "이번 회차 거래소별 신규기업 확장, 국가별 등록처 비교, 위에 기재하지 않은 기업 뉴스룸·IR 전수 점검 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
       "slot": "AM"
     }
   ],
@@ -4919,6 +5219,193 @@
       ],
       "summary": "관심기업공식발표재점검.올릭스CSR는12/7PM기존건으로중복제외,12/8 08:46 한소계약금수취공지새후보는08시구간밖으로오후검토대상.공시·특허·개별채용미확인범위존재.",
       "new_keyword_item_count": 0
+    },
+    {
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-09T00:31:49Z",
+      "coverage": [
+        {
+          "source": "Cytokinetics / Medison",
+          "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/default.aspx",
+          "status": "ok",
+          "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "AbbVie",
+          "url": "https://news.abbvie.com/2026-12-08-AbbVie-Presents-Full-Phase-3-LUNA-Results-Showing-3-in-4-Women-on-AQUIPTA-R-atogepant-Had-at-Least-50-Fewer-Menstrual-Migraine-Days",
+          "status": "ok",
+          "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "GSK / University of Oxford",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+          "status": "ok",
+          "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "Gilead Sciences / Chai Discovery",
+          "url": "https://www.chaidiscovery.com/news/gilead-partnership",
+          "status": "ok",
+          "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "D&D",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+          "status": "partial",
+          "reason": "목록 최신11/12. DD18·DD01 신규 발표를 이 목록에서 확인하지 못함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "OliX",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "최신12/8 08:46 계약금 수취는12/8 PM에 지연 보완. 12/9 AM 신규로 재게시 안 함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "Pfizer",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "12/8 금융가이던스 컨콜 예고 확인. 비만자산 신규 데이터로 분류 안 함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "GSK",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "partial",
+          "reason": "Oxford동맹 본문 추가 검증. MASH 신약 도입과 구분.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "Madrigal",
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "status": "partial",
+          "reason": "현재 파이프라인 확인. 이전 구조화 스냅샷 변경검증 없어 신규 임상으로 미발행.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "Gilead 뉴스룸",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "목록 Loading Results 상태. 합법 대체 공식 상대방 Chai 홈페이지에서 협력 본문 검증.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "Google 공개 LinkedIn 탐색",
+          "url": "https://www.google.com/search?q=%28DD18+OR+zabopegdutide+OR+OLX702A%29+site%3Alinkedin.com+after%3A2026-12-07",
+          "status": "partial",
+          "reason": "검색어 (DD18 OR zabopegdutide OR OLX702A) site:linkedin.com after:2026-12-07. 기존 OLX702A CSR 후속 검색결과 확인, 개별 LinkedIn 원문 미검토라 새 소셜로 미발행.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=DD18%20OR%20zabopegdutide%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "검색 시도했으나 glossary만 표시. 최초 공개일·이전 구조화 스냅샷 대조 미완료. 신규 0건 주장 안 함.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "홈페이지 일부만 표시. 회사별 기간 공시 검색 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "검색어 올릭스 실제 검색, 국내147건 목록 확인. 동명이물 포함; 출원인·공개/등록일·권리변동을 대조하지 못해 신규 특허로 미발행.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "일반 글로벌 웹·영/불문 직무 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "기업 미지정 바이오·제약 12/8, 비만/MASH, 영문 연구직·프랑스어 기술직 검색 병행. 검색결과만으로 채용/계약 검증 완료 처리 안 함.",
+          "method": "web_search",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "상장기업 확장·국가별 등록처·전체 회사 뉴스룸",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+          "status": "not_checked",
+          "reason": "이번 회차 거래소별 신규기업 확장, 국가별 등록처 비교, 위에 기재하지 않은 기업 뉴스룸·IR 전수 점검 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        }
+      ],
+      "summary": "GSK·Oxford 연구동맹, Gilead·Chai AI협력2건 공식 원문 검증. D&D·Pfizer·Madrigal, 공개소셜·등록처·특허 점검은 부분 확인. 과거 올릭스 수취는12/8 PM에 보완.",
+      "new_keyword_item_count": 2
+    },
+    {
+      "report_date": "2026-12-08",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-09T00:31:49Z",
+      "coverage": [
+        {
+          "source": "올릭스 공식 채널",
+          "url": "https://t.me/olix_official/161",
+          "status": "ok",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "reason": "원래12/8 오후 사건 지연 보완"
+        }
+      ],
+      "summary": "12/9 지연 보완: 올릭스·한소 siRNA서열2종 계약금 수취. 발표12/8 08:46KST. 금액미공개. 해당 오후 전체 조사 완료 아님.",
+      "new_keyword_item_count": 1
     }
   ]
 }

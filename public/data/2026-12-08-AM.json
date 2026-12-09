@@ -4,7 +4,7 @@
   "report_date": "2026-12-08",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-08T08:07:50.298Z",
+  "updated_at": "2026-12-09T00:31:49Z",
   "window": {
     "start": "2026-12-07T07:00:00.000Z",
     "end": "2026-12-07T23:00:00.000Z"
@@ -1206,6 +1206,65 @@
       "report_date": "2026-12-08",
       "slot": "AM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "report_date": "2026-12-08",
+      "slot": "AM",
+      "id": "lilly-retatrutide-triumph5-20261208am",
+      "event_key": "lilly:retatrutide:triumph5-topline:20261207",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "title": "[지연 보완] 릴리 레타트루타이드, TRIUMPH-5 3상서 터제파타이드 대비 체중감량 우월",
+      "company": "Eli Lilly",
+      "drug": "retatrutide / tirzepatide",
+      "nct": "NCT06662383",
+      "summary": "[사실] 비만 성인 863명을 무작위·이중눈가림으로 비교한 TRIUMPH-5에서 80주 체중 변화는 레타트루타이드 -25.7%, 터제파타이드 -20.3%였습니다. 제2형 당뇨병이 없는 군은 -28.9% 대 -23.5%, 동반군은 -22.8% 대 -17.3%였습니다. 이는 모든 참가자가 치료를 유지했다고 가정한 efficacy estimand 결과입니다. 이상반응으로 인한 중단은 7.9% 대 3.9%로 레타트루타이드군이 높았습니다. [해석] 약물 간 직접 비교 3상 톱라인이며 승인 완료나 심혈관 사건 감소 증거는 아닙니다. 세부 논문은 추후 공개 예정입니다. 12/7자 미국 발표의 기존 12/8 피드 후보를 공식 본문으로 검토해 12/8 오전 회차에 12/9 지연 보완했으며 정확한 발표 시각은 미확인입니다.",
+      "highlight": "80주 전체 체중감량 25.7% 대 20.3% · 이상반응 중단 7.9% 대 3.9% · efficacy estimand·미승인 후보",
+      "sources": [
+        {
+          "label": "릴리 공식 TRIUMPH-5 톱라인",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+        }
+      ],
+      "published_date": "2026-12-07",
+      "tags": [
+        "비만",
+        "3상",
+        "직접 비교",
+        "톱라인",
+        "지연 보완"
+      ],
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "clinical_event": {
+        "type": "result",
+        "evidence": "회사 3상 톱라인 결과. 등록처 최초 공개/변경 아님."
+      },
+      "clinical": {
+        "sponsor": "Eli Lilly",
+        "conditions": [
+          "비만",
+          "제2형 당뇨병 동반 또는 비동반"
+        ],
+        "phase": "3상",
+        "enrollment": 863,
+        "status": "톱라인 공개",
+        "primary_endpoint": "80주 기저 대비 체중 백분율 변화 우월성"
+      },
+      "published_at": null,
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:80cef449"
     }
   ],
   "coverage": [
@@ -1563,6 +1622,12 @@
       "status": "not_configured",
       "section": "news",
       "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "12/9 브라우저 지연 보완",
+      "status": "ok",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "reason": "릴리 공식 TRIUMPH-5 결과를 기존12/8 피드 후보와 대조해 02 임상에1건 보완. 원문시각 미확인."
     }
   ],
   "section_status": {
@@ -1570,7 +1635,8 @@
       "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "릴리 TRIUMPH-5 공식 결과1건 지연 보완. 신규 등록·필드변경 아님."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."

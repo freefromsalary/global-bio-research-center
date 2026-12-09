@@ -8660,6 +8660,112 @@
       "report_date": "2026-12-08",
       "slot": "PM",
       "id": "b4fb576bf2d6f8a1422fb333c3765ba2b04e7d38c8b86477beb9f1087f87486f"
+    },
+    {
+      "report_date": "2026-12-08",
+      "slot": "PM",
+      "id": "olix-hansoh-upfront-received-20261208pm",
+      "event_key": "olix:hansoh:two-sirna-sequences:upfront-received:20261208",
+      "section": "news",
+      "kind": "deal_payment",
+      "title": "[지연 보완] 올릭스, 한소제약 siRNA 서열 2종 계약금 수취 완료",
+      "company": "OliX / Hansoh Pharma",
+      "drug": "공개되지 않은 siRNA 서열 2종",
+      "summary": "[사실] 올릭스는 12월 8일 08:46 KST 공식 채널에서 한소제약과 체결한 특정 siRNA 서열 2종의 글로벌 개발·상업화 계약에 따른 계약금 수취 완료를 알렸습니다. 유전자 타깃 전체가 아니라 개별 서열을 사업화하는 계약이며 향후 개발·허가·상업화 마일스톤과 판매 연동 로열티는 조건부입니다. [해석] 이 게시물에는 수취 금액과 서열·표적명이 공개되지 않았습니다. OLX702A·릴리 계약금 또는 전체 잠재 계약규모와 혼동하면 안 됩니다. 12월 8일 오후 대상 사건을 12월 9일 지연 보완했으며 오늘 신규 사건으로 재게시하지 않습니다.",
+      "highlight": "12/8 08:46 KST 발표 · 계약금 실제 수취 · 금액·표적 미공개 · 12/8 오후 회차 지연 보완",
+      "sources": [
+        {
+          "label": "올릭스 공식 채널 원문",
+          "url": "https://t.me/olix_official/161"
+        }
+      ],
+      "published_at": "2026-12-07T23:46:02Z",
+      "published_date": "2026-12-08",
+      "tags": [
+        "올릭스",
+        "한소제약",
+        "siRNA",
+        "계약금 수취",
+        "지연 보완"
+      ],
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 75
+      },
+      "matched_keyword_groups": [
+        "olix"
+      ],
+      "nct": "",
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:1a604ff"
+    },
+    {
+      "report_date": "2026-12-08",
+      "slot": "PM",
+      "id": "gensight-lumevoq-cmc-update-20261208pm",
+      "event_key": "gensight:lumevoq:manufacturing-regulatory-update:20261208",
+      "section": "clinical",
+      "kind": "clinical_development_update",
+      "title": "[지연 보완] GenSight LUMEVOQ, 제조 비교성 계획 FDA 피드백—3상 개시 확정 아님",
+      "company": "GenSight Biologics",
+      "drug": "GS010 / LUMEVOQ / lenadogene nolparvovec",
+      "summary": "[사실] 12월 8일 07:30 CET 발표에서 GenSight는 Catalent 제조공정 이전에 따른 비교성 계획에 FDA의 긍정적 피드백과 실행 지침을 받았다고 설명했습니다. GMP 원액 제조는 완료됐고 전체 시험 결과는 2027년 1월, 비교성 검증은 2분기 완료 목표입니다. RECOVER 3상 설계는 12월 15일 FDA와 논의 예정이며 시험 개시는 2027년 하반기 목표를 유지했습니다. [해석] 제조·규제 준비 진전이며 신규 등록·환자 투여·효능 결과·판매허가가 아닙니다. 공식 PDF는 브라우저 본문 추출이 되지 않아 발행사 배포 채널의 동일 발표문을 확인했습니다. 12/8 오후 회차 지연 보완입니다.",
+      "highlight": "LHON 유전자치료 · 비교성 계획 피드백과 배치 출하·임상 개시 구분",
+      "sources": [
+        {
+          "label": "GenSight 공식 PDF",
+          "url": "https://www.gensight-biologics.com/wp-content/uploads/2026/12/GENSIGHT-BIOLOGICS-PR-Business-Updates-Dec-2026-vdef-1.pdf"
+        },
+        {
+          "label": "발행사 공식 배포문·브라우저 본문 확인",
+          "url": "https://www.webdisclosure.com/press-release/gensight-biologics-sa-epa-sight-inside-information-other-news-releases-hfjA3CIdLMG"
+        }
+      ],
+      "published_at": "2026-12-08T06:30:00Z",
+      "published_date": "2026-12-08",
+      "tags": [
+        "안과",
+        "LHON",
+        "CMC",
+        "규제",
+        "지연 보완"
+      ],
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 제조·규제 진행 발표. 등록처 신규/필드 변경으로 집계하지 않음."
+      },
+      "clinical": {
+        "sponsor": "GenSight Biologics",
+        "conditions": [
+          "레버 유전성 시신경병증(LHON)"
+        ],
+        "phase": "RECOVER 3상 준비",
+        "status": "2027년 하반기 개시 목표·미확정",
+        "primary_endpoint": "이번 제조 진행 발표에 새 효능 평가 결과 없음"
+      },
+      "nct": "",
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:69736039"
     }
   ],
   "display_mode": "research",
@@ -8667,7 +8773,7 @@
   "report_date": "2026-12-08",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-07T20:23:18.502Z",
+  "updated_at": "2026-12-09T00:31:49Z",
   "window": {
     "start": "2026-12-07T23:00:00.000Z",
     "end": "2026-12-08T07:00:00.000Z"
@@ -9027,14 +9133,22 @@
       "status": "not_configured",
       "section": "news",
       "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "12/9 브라우저 지연 보완",
+      "status": "ok",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "reason": "올릭스 계약금 수취 및 GenSight 제조·규제 진행을 원래12/8 PM에 보완. 오늘 신규 사건으로 재게시하지 않음."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "올릭스·한소 계약금 수취1건 지연 보완. 원문08:46KST, 금액미공개."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "GenSight 제조·규제 진행1건 지연 보완. 신규 등록/효능/허가 아님."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."

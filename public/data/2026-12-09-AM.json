@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-09",
+  "slot": "AM",
+  "status": "partial",
+  "updated_at": "2026-12-09T00:31:49Z",
+  "window": {
+    "start": "2026-12-08T07:00:00Z",
+    "end": "2026-12-08T23:00:00Z"
+  },
+  "items": [
+    {
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "id": "cytokinetics-medison-aficamten-20261209am",
+      "event_key": "cytokinetics:medison:aficamten-commercialization:20261208",
+      "section": "news",
+      "kind": "licensing",
+      "title": "Cytokinetics·Medison, MYQORZO 해외 상업화 계약—선급금 1억 달러",
+      "company": "Cytokinetics / Medison",
+      "drug": "aficamten / MYQORZO",
+      "summary": "[사실] 12월 8일 양사는 미국·일부 유럽 핵심시장 및 기존 중국·일본 협력 외 지역에서 MYQORZO 상업화 협력을 발표했습니다. 선급금은 1억 달러이고 추가 규제·상업화 마일스톤은 최대 4억8,500만 달러이며 순매출 로열티는 별도입니다. [해석] 최대 금액 전체가 확정 수취금은 아닙니다. 비폐쇄성 비후성심근병증 등 미래 적응증의 권리는 각 지역 승인 이후 적용되며, 이번 계약 자체가 신규 임상 결과나 해당 적응증 허가는 아닙니다.",
+      "highlight": "폐쇄성 비후성심근병증 치료제 해외 진출 확대 · 선급금과 조건부 마일스톤 구분",
+      "sources": [
+        {
+          "label": "Cytokinetics 공식 계약 발표",
+          "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/default.aspx"
+        }
+      ],
+      "published_date": "2026-12-08",
+      "tags": [
+        "심혈관",
+        "비후성심근병증",
+        "상업화",
+        "라이선스"
+      ],
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "계약·사업개발",
+        "priority": 95
+      },
+      "nct": "",
+      "published_at": null,
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:b8cdcbcf"
+    },
+    {
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "id": "abbvie-luna-full-results-20261209am",
+      "event_key": "abbvie:atogepant:luna-full-results:20261208",
+      "section": "news",
+      "kind": "clinical_result",
+      "title": "AbbVie, 월경 편두통 LUNA 3상 상세결과—EMA 심사와 승인 구분",
+      "company": "AbbVie",
+      "drug": "atogepant / AQUIPTA",
+      "nct": "NCT06806293",
+      "summary": "[사실] 468명을 무작위배정한 LUNA에서 월경 전후 편두통 일수 감소는 atogepant군 1.20일, 위약군 0.40일이었고 군간 차이는 0.80일이었습니다. 50% 이상 감소 반응률은 76.0% 대 32.0%, 월경 편두통 발작 소실은 29.7% 대 5.3%였습니다. 예상 월경 3일 전부터 7일간 60mg을 복용하는 방식을 3주기 평가했습니다. [해석] 9월 톱라인의 상세 후속 발표이며 완전히 새로운 임상으로 집계하지 않습니다. 회사는 새로운 안전성 신호가 없었다고 밝혔으며 해당 적응증은 EMA 심사 중입니다. 12월 12일 학회 발표는 예정 사항입니다.",
+      "highlight": "주요 지표 군간 차이 0.80일 · 기존 톱라인 후속 상세결과 · 월경 편두통 적응증 승인 아님",
+      "sources": [
+        {
+          "label": "AbbVie 공식 상세결과",
+          "url": "https://news.abbvie.com/2026-12-08-AbbVie-Presents-Full-Phase-3-LUNA-Results-Showing-3-in-4-Women-on-AQUIPTA-R-atogepant-Had-at-Least-50-Fewer-Menstrual-Migraine-Days"
+        }
+      ],
+      "published_date": "2026-12-08",
+      "tags": [
+        "편두통",
+        "3상",
+        "상세 후속",
+        "EMA 심사"
+      ],
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "published_at": null,
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:14fb4a70"
+    },
+    {
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "id": "gsk-oxford-alliance-20261209am",
+      "event_key": "gsk:oxford:strategic-research-alliance:20261208",
+      "section": "news",
+      "kind": "research_collaboration",
+      "title": "GSK·옥스퍼드, 100명 이상 연구진 참여하는 전략적 연구동맹 공식화",
+      "company": "GSK / University of Oxford",
+      "drug": "",
+      "summary": "[사실] GSK는 12월 8일 옥스퍼드와 실험의학·암 예방·신경퇴행·계산모델링·통계 및 AI 연구를 묶는 전략적 연구동맹을 발표했습니다. 100명 이상 연구진과 1억 파운드 이상의 투자가 관련 프로그램을 지원해 왔다고 설명했습니다. 궤양성대장염 실험의학 연구의 첫 환자 투여도 언급했습니다. [해석] 지난 5년간 확대된 협력을 공식화한 것으로, 1억 파운드 전액을 오늘 새로 지급한 계약금이라고 볼 수 없습니다. 특정 MASH 자산 도입이나 임상 효능 성공 발표는 아닙니다.",
+      "highlight": "기존 다수 협력을 전략적 연구동맹으로 묶음 · 1억 파운드 이상은 관련 프로그램 투자 규모",
+      "sources": [
+        {
+          "label": "GSK 공식 연구동맹 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/"
+        }
+      ],
+      "published_date": "2026-12-08",
+      "tags": [
+        "GSK",
+        "연구 협력",
+        "사업개발",
+        "AI"
+      ],
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "matched_keyword_groups": [
+        "gsk"
+      ],
+      "nct": "",
+      "published_at": null,
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:8f930564"
+    },
+    {
+      "report_date": "2026-12-09",
+      "slot": "AM",
+      "id": "gilead-chai-discovery-20261209am",
+      "event_key": "gilead:chai:ai-drug-design-partnership:20261208",
+      "section": "news",
+      "kind": "research_collaboration",
+      "title": "Gilead·Chai Discovery, AI 항체 설계를 초기 연구개발에 적용하는 협력",
+      "company": "Gilead Sciences / Chai Discovery",
+      "drug": "Chai-3 (AI 설계 플랫폼)",
+      "summary": "[사실] Chai는 Gilead의 실험실 평가 이후 AI 분자설계 플랫폼을 초기 연구개발 프로그램에 적용하는 협력을 발표했습니다. 평가에서 높은 결합 친화도와 Gilead가 선택한 에피토프에 대한 특이성이 관찰됐다고 회사는 설명했습니다. [해석] 초기 신약발굴 플랫폼 협력이며 사람에서의 임상 효능이나 특정 MASH 치료제 기술이전은 아닙니다. 공개 발표문에 계약금·마일스톤 금액과 구체적인 개발 자산은 제시되지 않았습니다.",
+      "highlight": "Gilead BD · AI 항체설계 연구 협력 · 금전 조건·특정 약물 미공개",
+      "sources": [
+        {
+          "label": "Chai Discovery 공식 발표",
+          "url": "https://www.chaidiscovery.com/news/gilead-partnership"
+        },
+        {
+          "label": "공식 Business Wire 배포문 재전재·08:00 EST",
+          "url": "https://finance.yahoo.com/healthcare/articles/chai-discovery-announces-partnership-gilead-130000579.html"
+        }
+      ],
+      "published_at": "2026-12-08T13:00:00Z",
+      "published_date": "2026-12-08",
+      "tags": [
+        "Gilead",
+        "BD",
+        "AI",
+        "항체 설계"
+      ],
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "matched_keyword_groups": [
+        "gilead"
+      ],
+      "nct": "",
+      "collected_at": "2026-12-09T00:31:49Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-09T00:31:49Z"
+      },
+      "content_hash": "fnv1a:e659147c"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "Cytokinetics / Medison",
+      "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/default.aspx",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/2026-12-08-AbbVie-Presents-Full-Phase-3-LUNA-Results-Showing-3-in-4-Women-on-AQUIPTA-R-atogepant-Had-at-Least-50-Fewer-Menstrual-Migraine-Days",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK / University of Oxford",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead Sciences / Chai Discovery",
+      "url": "https://www.chaidiscovery.com/news/gilead-partnership",
+      "status": "ok",
+      "reason": "공식 원문 본문·날짜 확인 및 한국어 항목 작성. 날짜만 있는 원문은 published_at=null; 정확한 시각 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "partial",
+      "reason": "목록 최신11/12. DD18·DD01 신규 발표를 이 목록에서 확인하지 못함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "최신12/8 08:46 계약금 수취는12/8 PM에 지연 보완. 12/9 AM 신규로 재게시 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "12/8 금융가이던스 컨콜 예고 확인. 비만자산 신규 데이터로 분류 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "Oxford동맹 본문 추가 검증. MASH 신약 도입과 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 파이프라인 확인. 이전 구조화 스냅샷 변경검증 없어 신규 임상으로 미발행.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 뉴스룸",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "목록 Loading Results 상태. 합법 대체 공식 상대방 Chai 홈페이지에서 협력 본문 검증.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "failed",
+      "reason": "브라우저 본문이 비어 개별 공고 검증 실패. 채용 없음으로 판단하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "failed",
+      "reason": "브라우저 본문이 비어 개별 공고 검증 실패. 채용 없음으로 판단하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "failed",
+      "reason": "브라우저 본문이 비어 개별 공고 검증 실패. 채용 없음으로 판단하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "공식 채용 진입페이지 열람. 개별 공고 본문·최초 게시일·전체 신규 대조 미완료. 기존 재수집 공고는 새 소식으로 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "Google 공개 LinkedIn 탐색",
+      "url": "https://www.google.com/search?q=%28DD18+OR+zabopegdutide+OR+OLX702A%29+site%3Alinkedin.com+after%3A2026-12-07",
+      "status": "partial",
+      "reason": "검색어 (DD18 OR zabopegdutide OR OLX702A) site:linkedin.com after:2026-12-07. 기존 OLX702A CSR 후속 검색결과 확인, 개별 LinkedIn 원문 미검토라 새 소셜로 미발행.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=DD18%20OR%20zabopegdutide%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 시도했으나 glossary만 표시. 최초 공개일·이전 구조화 스냅샷 대조 미완료. 신규 0건 주장 안 함.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈페이지 일부만 표시. 회사별 기간 공시 검색 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "검색어 올릭스 실제 검색, 국내147건 목록 확인. 동명이물 포함; 출원인·공개/등록일·권리변동을 대조하지 못해 신규 특허로 미발행.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "일반 글로벌 웹·영/불문 직무 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "기업 미지정 바이오·제약 12/8, 비만/MASH, 영문 연구직·프랑스어 기술직 검색 병행. 검색결과만으로 채용/계약 검증 완료 처리 안 함.",
+      "method": "web_search",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    },
+    {
+      "source": "상장기업 확장·국가별 등록처·전체 회사 뉴스룸",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "not_checked",
+      "reason": "이번 회차 거래소별 신규기업 확장, 국가별 등록처 비교, 위에 기재하지 않은 기업 뉴스룸·IR 전수 점검 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-09T00:31:49Z",
+      "report_date": "2026-12-09",
+      "slot": "AM"
+    }
+  ],
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "공식 브라우저 검증 뉴스4건. 날짜만 제공된 발표는 정확한 시각 미확인. 전체 기업 조사 완료 아님."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "이번 오전 신규 등록·주요 변경 검증 미완료. 소식 없음과 다름. 누락됐던 릴리 결과와 GenSight 진행 발표는12/8 원래 회차에 지연 보완."
+    },
+    "social": {
+      "status": "partial",
+      "message": "23개 공식 채용 진입페이지 점검. 일부 본문 실패 및 개별 공고 날짜 검증 미완료로 새 채용 미발행. 기존 Arrowhead 재게시 제외."
+    }
+  }
+}
