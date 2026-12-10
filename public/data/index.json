@@ -1,20 +1,19 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T02:01:05Z",
+  "updated_at": "2026-12-10T11:13:49.067Z",
   "reports": [
-    {
-      "date": "2026-12-10",
-      "slot": "AM",
-      "file": "2026-12-10-AM.json",
-      "count": 4,
-      "status": "partial",
-      "updated_at": "2026-12-10T02:01:05Z"
-    },
     {
       "date": "2026-12-10",
       "slot": "PM",
       "file": "2026-12-10-PM.json",
       "count": 167,
+      "status": "partial"
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "AM",
+      "file": "2026-12-10-AM.json",
+      "count": 37,
       "status": "partial"
     },
     {
