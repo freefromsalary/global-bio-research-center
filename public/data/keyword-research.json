@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T07:09:30Z",
+  "updated_at": "2026-12-10T02:01:05Z",
   "status": "partial",
   "items": [
     {
@@ -325,6 +325,61 @@
       },
       "content_hash": "fnv1a:1a604ff",
       "origin": "keyword_research"
+    },
+    {
+      "report_date": "2026-12-10",
+      "slot": "AM",
+      "nct": "",
+      "published_at": "2026-12-09T07:10:00Z",
+      "published_date": "2026-12-09",
+      "collected_at": "2026-12-10T02:01:05Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-10T02:01:05Z"
+      },
+      "id": "keyword-dd-metsera-termination-notice-20261210am",
+      "event_key": "dd:metsera:oral-obesity-license-termination-notice:20261209",
+      "section": "news",
+      "kind": "licensing",
+      "title": "디앤디, 멧세라 경구 비만약 계약 해지 통지—권리 반환은 확정 후",
+      "company": "D&D Pharmatech / 디앤디파마텍 / Metsera / Pfizer",
+      "drug": "경구용 비만치료제 기술",
+      "summary": "[사실] 디앤디파마텍은 12월 9일 멧세라의 계약상 개발 의무 불이행을 사유로 경구용 비만치료제 기술이전 계약 해지권 행사 통지를 발송했다고 공시했습니다. 대상 계약 총액은 5억8,650만 달러이며, 해지가 확정되면 기술 권리 반환 의무가 발생합니다. 기수령 계약금·마일스톤 1,200만 달러는 해지 시에도 반환 의무가 없다고 밝혔습니다. [해석] 통지로 절차가 시작된 것이며 해지나 권리 회수가 이미 완료된 것은 아닙니다. 상대방 이의 제기에 따라 효력·시점·내용이 달라질 수 있습니다. 총 계약액은 기존 잠재 계약 규모로, 신규 현금 유출이나 반환액이 아닙니다. 기사 최초 보도는 12/9 16:10 KST이며 공시의 정확한 접수 시각은 확인하지 못했습니다.",
+      "highlight": "해지 통지≠해지 확정 · 기존 총 계약액 5.865억 달러 · 기수령 1,200만 달러 반환 의무 없음",
+      "tags": [
+        "비만",
+        "경구",
+        "디앤디파마텍",
+        "화이자",
+        "멧세라",
+        "권리변경",
+        "해지 통지"
+      ],
+      "sources": [
+        {
+          "label": "DART 공식 해지청구권 행사 통지",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900388"
+        },
+        {
+          "label": "조선비즈 12/9 16:10 공개 보도",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/09/WDEZAW5RXVC73BW43CZP3ADDDI/"
+        }
+      ],
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "계약·사업개발",
+        "priority": 100
+      },
+      "content_hash": "fnv1a:8e36a3e4",
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "dd",
+        "pfizer"
+      ]
     }
   ],
   "coverage": [
@@ -2814,6 +2869,146 @@
       "checked_at": "2026-12-09T07:09:30Z",
       "report_date": "2026-12-09",
       "slot": "PM"
+    },
+    {
+      "source": "D&D 홈페이지",
+      "url": "https://www.ddpharmatech.com/",
+      "status": "failed",
+      "reason": "DNS 이름 확인 실패. DART 공식 공시를 합법 대체 원문으로 확인.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "DART 디앤디 공시",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900388",
+      "status": "ok",
+      "reason": "회사별 검색 및 공시 본문 검증. 계약해지 통지와 확정 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX 공식 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "최신 12/9 13:36 리포트 재소개. 기존 CSR·계약금 수취 반복 제외. 전체 코드·특허 조사 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "목록 최신 12/8 가이던스 설명회 예고. 멧세라 관련 디앤디 공시 별도 검증. 비만 자산 전수 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "최신12/9 ASH 포트폴리오 예고. MASH/BD 신규 확인 못함, 12/8 Oxford 반복 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results 상태로 목록 확인 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "12/9 Allergan 수상 홍보 제외. 기존 LUNA 반복 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현 파이프라인 확인. 이전 스냅샷 차이 검증 없어 신규로 미집계.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "Google 관심 키워드",
+      "url": "https://www.google.com/search?q=%22DD18%22+OR+%22zabopegdutide%22+OR+%22OLX702A%22+after%3A2026-12-08",
+      "status": "partial",
+      "reason": "DD18/zabopegdutide/OLX702A 검색에서 멧세라 해지 통지 발견·공시 검증. 다른 동명코드·과거 CSR 재노출 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "공개 LinkedIn",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com+%22MASH%22+%22December%22+%222026%22",
+      "status": "partial",
+      "reason": "검색 결과 본문 로딩 불완전. 개별 소셜 게시물·시각 검증 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?intr=DD01",
+      "status": "partial",
+      "reason": "DD01 검색 시도, glossary 위주 본문. 최초공개일·스냅샷 비교 미완료. 신규0건으로 해석하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "실시간 목록 확인, 별도 공시 검색 화면 오류. 디앤디는 DART에서 대체검증.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "홈페이지 접근 확인. 출원인·키워드별 검색 및 공개·등록·권리변경 대조 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "not_checked",
+      "reason": "전체 상장사·모든 IR/컨콜 Q&A·국가별 등록처·X 원문·모든 키워드/특허 전수 확인 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-10T02:01:05Z",
+      "report_date": "2026-12-10",
+      "slot": "AM"
     }
   ],
   "sessions": [
@@ -5756,6 +5951,156 @@
       ],
       "new_keyword_item_count": 0,
       "summary": "관심 기업 공식 출처·일반검색·공개 LinkedIn·등록처·KIND/DART·KIPRIS를 부분 점검. OLIX13:36 리포트 재소개는 새 사건 아님으로 제외. 이번 확인 범위에서 발행 가능한 신규 키워드0건, 미확인 영역 있음. Inventiva MASH 중요 지연은 오전 회차에 보완."
+    },
+    {
+      "report_date": "2026-12-10",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-10T02:01:05Z",
+      "coverage": [
+        {
+          "source": "D&D 홈페이지",
+          "url": "https://www.ddpharmatech.com/",
+          "status": "failed",
+          "reason": "DNS 이름 확인 실패. DART 공식 공시를 합법 대체 원문으로 확인.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "DART 디앤디 공시",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900388",
+          "status": "ok",
+          "reason": "회사별 검색 및 공시 본문 검증. 계약해지 통지와 확정 구분.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "최신 12/9 13:36 리포트 재소개. 기존 CSR·계약금 수취 반복 제외. 전체 코드·특허 조사 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "Pfizer 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "목록 최신 12/8 가이던스 설명회 예고. 멧세라 관련 디앤디 공시 별도 검증. 비만 자산 전수 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "GSK",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "partial",
+          "reason": "최신12/9 ASH 포트폴리오 예고. MASH/BD 신규 확인 못함, 12/8 Oxford 반복 제외.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "Gilead",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "Loading Results 상태로 목록 확인 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "AbbVie",
+          "url": "https://news.abbvie.com/",
+          "status": "partial",
+          "reason": "12/9 Allergan 수상 홍보 제외. 기존 LUNA 반복 제외.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "Madrigal",
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "status": "partial",
+          "reason": "현 파이프라인 확인. 이전 스냅샷 차이 검증 없어 신규로 미집계.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "Google 관심 키워드",
+          "url": "https://www.google.com/search?q=%22DD18%22+OR+%22zabopegdutide%22+OR+%22OLX702A%22+after%3A2026-12-08",
+          "status": "partial",
+          "reason": "DD18/zabopegdutide/OLX702A 검색에서 멧세라 해지 통지 발견·공시 검증. 다른 동명코드·과거 CSR 재노출 제외.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "공개 LinkedIn",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com+%22MASH%22+%22December%22+%222026%22",
+          "status": "partial",
+          "reason": "검색 결과 본문 로딩 불완전. 개별 소셜 게시물·시각 검증 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?intr=DD01",
+          "status": "partial",
+          "reason": "DD01 검색 시도, glossary 위주 본문. 최초공개일·스냅샷 비교 미완료. 신규0건으로 해석하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "실시간 목록 확인, 별도 공시 검색 화면 오류. 디앤디는 DART에서 대체검증.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "홈페이지 접근 확인. 출원인·키워드별 검색 및 공개·등록·권리변경 대조 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "미점검 범위",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+          "status": "not_checked",
+          "reason": "전체 상장사·모든 IR/컨콜 Q&A·국가별 등록처·X 원문·모든 키워드/특허 전수 확인 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-10T02:01:05Z",
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        }
+      ],
+      "new_keyword_item_count": 1,
+      "summary": "디앤디·멧세라 경구 비만약 해지권 행사 통지 1건 공식 공시 검증. 해지 확정·권리 회수 완료와 구분. 일부 소셜·등록처·특허 미확인."
     }
   ]
 }
