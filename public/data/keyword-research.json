@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T15:59:32Z",
+  "updated_at": "2026-12-11T00:02:48Z",
   "status": "partial",
   "items": [
     {
@@ -379,6 +379,52 @@
       "matched_keyword_groups": [
         "dd",
         "pfizer"
+      ]
+    },
+    {
+      "report_date": "2026-12-11",
+      "slot": "AM",
+      "section": "news",
+      "nct": "",
+      "published_at": null,
+      "published_date": "2026-12-10",
+      "collected_at": "2026-12-11T00:02:48Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-11T00:02:48Z"
+      },
+      "id": "keyword-abbvie-latentlabs-ai-20261211am",
+      "event_key": "abbvie:latentlabs:ai-biologics-partnership:20261210",
+      "kind": "partnership",
+      "title": "AbbVie·Latent Labs, AI 바이오의약 설계 협력 계약—금액·개별 표적 미공개",
+      "company": "AbbVie / Latent Labs",
+      "drug": "개별 후보물질 미공개",
+      "summary": "[사실] AbbVie는 면역학·신경과학·항암 분야의 신규 바이오의약 설계에 Latent Labs의 AI 모델·에이전트를 사용하는 전략적 협력을 발표했습니다. AbbVie 전용 모델을 만들고 양사 과학자가 공동 연구할 계획입니다. [해석] 특정 약물 도입이나 임상 결과 발표가 아닌 연구 플랫폼 협력입니다. 공식 발표에 계약금·마일스톤·개별 표적과 후보·개발 일정은 공개되지 않았습니다. AI 활용만으로 후보의 효능이나 개발 성공을 판단할 수 없습니다. 전날 오후 제목만 발견했던 건을 이번 회차 공식 본문 검증 후 채택했습니다.",
+      "highlight": "AbbVie BD 관심사 · 면역/신경/항암 AI 설계 협력 · 개별 자산·금전조건 미공개",
+      "tags": [
+        "BD",
+        "AI",
+        "바이오의약",
+        "연구협력",
+        "금액 미공개"
+      ],
+      "sources": [
+        {
+          "label": "AbbVie 공식 협력 발표·12/10",
+          "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics"
+        }
+      ],
+      "content_hash": "fnv1a:619fd340",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "abbvie"
       ]
     }
   ],
@@ -3149,6 +3195,146 @@
       "checked_at": "2026-12-10T15:59:32Z",
       "report_date": "2026-12-10",
       "slot": "PM"
+    },
+    {
+      "source": "D&D 홈페이지",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "failed",
+      "reason": "DNS 확인 실패. DART 회사별 검색으로 대체.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "DART 디앤디",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "ok",
+      "reason": "회사명 실제검색 최신12/9 해지권 행사 통지. 기존 오전발행 사건 반복 제외. 해지확정으로 갱신하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX 공식 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "기존 CSR·한소 계약금 수취·삼성증권 리포트 재소개까지 본문 확인. 반복 제외. 표시시간은 브라우저 시간대에 따라 달라 정밀시각 재생성 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "목록 최신12/8 가이던스 설명회 예고. 비만 자산 전수 원문조사 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "목록 최신12/9 ASH 발표예고. 기존Oxford동맹 반복 제외. MASH/BD 전수 소식없음 의미 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results 상태. 실제 신규 목록 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "status": "ok",
+      "reason": "공식 협력 계약 본문 실제 검증. 개별 자산·금액 미공개. 날짜만 표시되어 published_at은 null.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 resmetirom 및 병용 파이프라인 확인. 이전 스냅샷 대조 없어 신규 변화로 집계하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "공개 LinkedIn 검색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28DD18+OR+UCN2+OR+OLX702A%29+after%3A2026-12-09",
+      "status": "partial",
+      "reason": "관심코드 공개 검색에서 축구 무관 결과 관찰·제외. 개별 관련 게시물 원문 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 본문 glossary만 표시. 최초공개·주요필드 스냅샷 대조 미완료. 임상 신규0건으로 해석하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈페이지·12/12 예정 작업 공지 확인. 관심 기업별 구간 공시 검색 미완료. 디앤디DART대체.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍 실제검색 국내22건·해외영문4건 표시. 경구제형 관련 회사 출원인과 과거 출원번호 확인. 공개·등록·권리이전 날짜 비교 미완료로 신규 특허 발행 안함. Adimab IL18 등 무관 결과 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "기업미지정 일반검색·관심코드·영불 연구직·X",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/10 biotech/pharma licensing/results, DD18/UCN2/OLX702A, research technician organoid, technicien recherche biologie cuir chevelu, 공개X를 검색. 과거 공고·마감일을 신규일로 오인하지 않음. 세계전체 전수검사 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "not_checked",
+      "reason": "공식 상장사 목록별 북미·유럽·아시아 후보 확장, 모든 기업 IR/실적·컨콜 Q&A, 국가별 등록처·X개별원문·모든 특허 출원인 전수 대조 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
     }
   ],
   "sessions": [
@@ -6391,6 +6577,156 @@
       ],
       "new_keyword_item_count": 0,
       "summary": "지연 부분 점검. 디앤디 DART 최신은 오전 반영한12/9 해지 통지로 중복 제외. 추가 발행할 검증 완료 신규는 없으나 소셜·특허·등록처·일부기업 본문/시각 미확인으로 소식 없음 판정 아님."
+    },
+    {
+      "report_date": "2026-12-11",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-11T00:02:48Z",
+      "coverage": [
+        {
+          "source": "D&D 홈페이지",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+          "status": "failed",
+          "reason": "DNS 확인 실패. DART 회사별 검색으로 대체.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "DART 디앤디",
+          "url": "https://dart.fss.or.kr/dsab001/main.do",
+          "status": "ok",
+          "reason": "회사명 실제검색 최신12/9 해지권 행사 통지. 기존 오전발행 사건 반복 제외. 해지확정으로 갱신하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "기존 CSR·한소 계약금 수취·삼성증권 리포트 재소개까지 본문 확인. 반복 제외. 표시시간은 브라우저 시간대에 따라 달라 정밀시각 재생성 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "목록 최신12/8 가이던스 설명회 예고. 비만 자산 전수 원문조사 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "GSK",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "partial",
+          "reason": "목록 최신12/9 ASH 발표예고. 기존Oxford동맹 반복 제외. MASH/BD 전수 소식없음 의미 아님.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "Gilead",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "Loading Results 상태. 실제 신규 목록 미확인.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "AbbVie",
+          "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+          "status": "ok",
+          "reason": "공식 협력 계약 본문 실제 검증. 개별 자산·금액 미공개. 날짜만 표시되어 published_at은 null.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "Madrigal",
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "status": "partial",
+          "reason": "현재 resmetirom 및 병용 파이프라인 확인. 이전 스냅샷 대조 없어 신규 변화로 집계하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "공개 LinkedIn 검색",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28DD18+OR+UCN2+OR+OLX702A%29+after%3A2026-12-09",
+          "status": "partial",
+          "reason": "관심코드 공개 검색에서 축구 무관 결과 관찰·제외. 개별 관련 게시물 원문 미확인.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "검색 본문 glossary만 표시. 최초공개·주요필드 스냅샷 대조 미완료. 임상 신규0건으로 해석하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "홈페이지·12/12 예정 작업 공지 확인. 관심 기업별 구간 공시 검색 미완료. 디앤디DART대체.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 실제검색 국내22건·해외영문4건 표시. 경구제형 관련 회사 출원인과 과거 출원번호 확인. 공개·등록·권리이전 날짜 비교 미완료로 신규 특허 발행 안함. Adimab IL18 등 무관 결과 제외.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "기업미지정 일반검색·관심코드·영불 연구직·X",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/10 biotech/pharma licensing/results, DD18/UCN2/OLX702A, research technician organoid, technicien recherche biologie cuir chevelu, 공개X를 검색. 과거 공고·마감일을 신규일로 오인하지 않음. 세계전체 전수검사 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "미점검 범위",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+          "status": "not_checked",
+          "reason": "공식 상장사 목록별 북미·유럽·아시아 후보 확장, 모든 기업 IR/실적·컨콜 Q&A, 국가별 등록처·X개별원문·모든 특허 출원인 전수 대조 미완료.",
+          "method": "browser",
+          "checked_at": "2026-12-11T00:02:48Z",
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        }
+      ],
+      "new_keyword_item_count": 1,
+      "summary": "AbbVie·Latent Labs AI 바이오의약 설계 협력1건 공식 검증. 개별자산·금전조건 미공개. 디앤디 해지통지·올릭스 기존소식 중복 제외. 일부 등록처·소셜·특허 대조 미완료."
     }
   ]
 }

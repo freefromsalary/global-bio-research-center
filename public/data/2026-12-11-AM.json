@@ -1,0 +1,686 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-11",
+  "slot": "AM",
+  "status": "partial",
+  "updated_at": "2026-12-11T00:02:48Z",
+  "window": {
+    "start": "2026-12-10T07:00:00Z",
+    "end": "2026-12-10T23:00:00Z"
+  },
+  "items": [
+    {
+      "report_date": "2026-12-11",
+      "slot": "AM",
+      "section": "news",
+      "nct": "",
+      "published_at": null,
+      "published_date": "2026-12-10",
+      "collected_at": "2026-12-11T00:02:48Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-11T00:02:48Z"
+      },
+      "id": "bms-halia-acquisition-20261211am",
+      "event_key": "bms:halia:acquisition-agreement:20261210",
+      "kind": "acquisition",
+      "title": "BMS, Halia 인수 계약—종결 시 현금 18억 달러·추가 조건부 지급",
+      "company": "Bristol Myers Squibb / Halia Therapeutics",
+      "drug": "ofirnoflast / HT-6184",
+      "summary": "[사실] BMS는 Halia를 종결 시 현금 18억 달러(통상 조정 적용)에 인수하고 별도 미래 지급을 더하는 계약을 발표했습니다. 핵심 자산 ofirnoflast는 NEK7을 통해 NLRP3 인플라마솜 조립을 억제하는 경구 후보로 저위험 골수형성이상증후군(LR-MDS)을 겨냥합니다. [해석] 인수 계약 체결이며 거래 종결은 아닙니다. 독점규제 대기 등 조건이 남아 있습니다. 기존 단일군 2a상 활성 신호와 연말 2b상 개시 계획은 허가나 무작위 비교 효능 입증이 아닙니다. 18억 달러에 추가 지급 전부가 포함된 것으로 읽으면 안 되며 추가액은 공개되지 않았습니다.",
+      "highlight": "현금 18억 달러는 종결 조건부 · 추가 미래 지급 별도 · NEK7/NLRP3 저해제·LR-MDS",
+      "tags": [
+        "인수",
+        "NLRP3",
+        "NEK7",
+        "MDS",
+        "거래 미종결"
+      ],
+      "sources": [
+        {
+          "label": "BMS 공식 인수 계약 발표",
+          "url": "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx"
+        }
+      ],
+      "content_hash": "fnv1a:cc5142aa",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-12-11",
+      "slot": "AM",
+      "section": "news",
+      "nct": "",
+      "published_at": "2026-12-10T12:30:00Z",
+      "published_date": "2026-12-10",
+      "collected_at": "2026-12-11T00:02:48Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-11T00:02:48Z"
+      },
+      "id": "acimmune-kiniksa-nlrp3-20261211am",
+      "event_key": "acimmune:kiniksa:nlrp3-license:20261210",
+      "kind": "licensing",
+      "title": "AC Immune·Kiniksa, NLRP3 라이선스—선급금 4,800만 스위스프랑",
+      "company": "AC Immune / Kiniksa Pharmaceuticals",
+      "drug": "KPL-630 / ACI-19764",
+      "summary": "[사실] Kiniksa는 경구 NLRP3 저해제 KPL-630(구 ACI-19764) 등 포트폴리오의 전 적응증 글로벌 권리를 도입합니다. 선급금은 CHF 4,800만, 단기 마일스톤 CHF 1,050만이며 추가 조건부 임상·규제·판매 마일스톤은 최대 CHF 6억3,850만, 로열티는 최대 10%입니다. [해석] 단기 합계 CHF 5,850만 전부가 선급금은 아닙니다. 심혈관 적응증 2상 개념입증 시험은 계획 단계이며 특정 질환명은 공개하지 않았습니다. 기존 건강인 1상에서 내약성·IL-1β 억제·중추 노출을 재확인한 것으로 심혈관 임상 성공을 뜻하지 않습니다. FDA 허가 약물이 아니며 고위험 심혈관 1b상 코호트 데이터는 2027년 예상입니다. 설명회 안내는 확인했으나 Q&A는 미검토입니다.",
+      "highlight": "선급 CHF4,800만 + 단기 CHF1,050만 구분 · 심혈관 2상 계획·아직 결과 아님",
+      "tags": [
+        "심혈관",
+        "NLRP3",
+        "라이선스",
+        "2상 계획",
+        "1상"
+      ],
+      "sources": [
+        {
+          "label": "AC Immune 공식 배포문·12/10 07:30 ET",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html"
+        }
+      ],
+      "content_hash": "fnv1a:16fc8804",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "계약·사업개발",
+        "priority": 95
+      }
+    },
+    {
+      "report_date": "2026-12-11",
+      "slot": "AM",
+      "section": "news",
+      "nct": "",
+      "published_at": "2026-12-10T14:16:00Z",
+      "published_date": "2026-12-10",
+      "collected_at": "2026-12-11T00:02:48Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-11T00:02:48Z"
+      },
+      "id": "rani-innovent-picankibart-20261211am",
+      "event_key": "rani:innovent:picankibart-license-options:20261210",
+      "kind": "licensing",
+      "title": "Rani·Innovent, 경구 항체 라이선스—100만 달러 지급과 8개 옵션 구분",
+      "company": "Rani Therapeutics / Innovent Biologics",
+      "drug": "picankibart / IBI112 / RaniPill HC",
+      "summary": "[사실] Rani는 picankibart(항 IL-23p19 항체)를 RaniPill HC와 결합하는 경구 제품의 중화권 외 독점 개발·상업화 권리를 도입하며 Innovent에 선급금 100만 달러를 지급합니다. Innovent는 별도 최대 8개 표적에 대해 5년 옵션을 보유하며, 모두 행사하고 조건을 달성할 경우 Rani가 받을 옵션료·개발·판매 마일스톤은 표적당 최대 1억8,000만 달러, 합계 최대 14억4,000만 달러입니다. [해석] 현금 지급 방향이 다른 두 거래를 구분해야 합니다. 14억4,000만 달러가 확정 선급금은 아닙니다. 중국에서 승인된 것은 기존 주사제이며 새 경구 제품의 허가·분기별 복용 효과가 입증된 것은 아닙니다. 계약은 18개월 내 IND 제출 의무를 포함합니다.",
+      "highlight": "Rani→Innovent 선급100만 달러 · 반대방향 8개 옵션 최대14.4억 달러는 조건부 · 경구제품 미허가",
+      "tags": [
+        "경구 항체",
+        "IL-23p19",
+        "라이선스",
+        "옵션",
+        "건선"
+      ],
+      "sources": [
+        {
+          "label": "Rani 공식 발표·12/10 09:16 ET",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419204/0/en/rani-therapeutics-announces-exclusive-license-agreement-with-innovent-biologics-for-ranipill-delivery-of-picankibart-and-concurrent-innovent-option-to-license-the-ranipill-technolo.html"
+        },
+        {
+          "label": "SEC 8-K·100만 달러 및 옵션 조건",
+          "url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526492745/d140203d8k.htm"
+        }
+      ],
+      "content_hash": "fnv1a:33fb0c59",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-12-11",
+      "slot": "AM",
+      "section": "news",
+      "nct": "",
+      "published_at": null,
+      "published_date": "2026-12-10",
+      "collected_at": "2026-12-11T00:02:48Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-11T00:02:48Z"
+      },
+      "id": "abbvie-latentlabs-ai-20261211am",
+      "event_key": "abbvie:latentlabs:ai-biologics-partnership:20261210",
+      "kind": "partnership",
+      "title": "AbbVie·Latent Labs, AI 바이오의약 설계 협력 계약—금액·개별 표적 미공개",
+      "company": "AbbVie / Latent Labs",
+      "drug": "개별 후보물질 미공개",
+      "summary": "[사실] AbbVie는 면역학·신경과학·항암 분야의 신규 바이오의약 설계에 Latent Labs의 AI 모델·에이전트를 사용하는 전략적 협력을 발표했습니다. AbbVie 전용 모델을 만들고 양사 과학자가 공동 연구할 계획입니다. [해석] 특정 약물 도입이나 임상 결과 발표가 아닌 연구 플랫폼 협력입니다. 공식 발표에 계약금·마일스톤·개별 표적과 후보·개발 일정은 공개되지 않았습니다. AI 활용만으로 후보의 효능이나 개발 성공을 판단할 수 없습니다. 전날 오후 제목만 발견했던 건을 이번 회차 공식 본문 검증 후 채택했습니다.",
+      "highlight": "AbbVie BD 관심사 · 면역/신경/항암 AI 설계 협력 · 개별 자산·금전조건 미공개",
+      "tags": [
+        "BD",
+        "AI",
+        "바이오의약",
+        "연구협력",
+        "금액 미공개"
+      ],
+      "sources": [
+        {
+          "label": "AbbVie 공식 협력 발표·12/10",
+          "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics"
+        }
+      ],
+      "content_hash": "fnv1a:619fd340",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "id": "amsterdamumc-tumor-organoid-technician-firstseen-20261211am",
+      "event_key": "job:amsterdamumc:research-technician-tumor-immunology",
+      "content_hash": "fnv1a:d51aefb9",
+      "report_date": "2026-12-11",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "[현재 공고·신규 아님] Amsterdam UMC, 종양 오가노이드 연구 Technician",
+      "summary": "[사실] Amsterdam UMC Research BV가 환자 유래 대장암 오가노이드·면역세포 공동배양 연구를 지원할 Research Technician을 모집합니다. HLO 또는 관련 생의학 석사 수준 학력과 조직배양 역량을 요구하며, CRISPR-Cas9·바코딩 경험을 우대합니다. 관련 경력 2년 초과를 선호하되 주니어 지원도 가능합니다. 주36시간·12개월 계약이며 지원 마감은 2026년 12월16일입니다. [해석] 최초 게시일은 확인하지 못했습니다. 오늘 새로 올라온 공고나 거래·조직 확대 신호가 아닌 첫 발견한 현재 공고로 기록하며 이후 회차에 반복 게시하지 않습니다.",
+      "highlight": "Amsterdam UMC Research BV · 대장암 오가노이드/종양면역 · 조직배양 전문가·CRISPR 우대 · 최초 게시일 미확인",
+      "company": "Amsterdam UMC Research BV",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인",
+        "오가노이드",
+        "종양면역",
+        "조직배양"
+      ],
+      "sources": [
+        {
+          "label": "Amsterdam UMC 공식 직무·자격·마감일",
+          "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-11T00:02:48Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-11T00:02:48Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "job": {
+        "id": "research-technician--tumor-immunology",
+        "field": "환자 유래 대장암 오가노이드·종양면역 공동배양",
+        "expertise": "조직배양·HLO/관련 석사 수준; CRISPR-Cas9·바코딩 우대; 경력2년 초과 선호(주니어 가능)",
+        "first_posted_at": null,
+        "first_seen_at": "2026-12-11T00:02:48Z",
+        "deadline": "2026-12-16",
+        "temporal_status": "current_listing",
+        "status": "active"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "Bristol Myers Squibb / Halia Therapeutics",
+      "url": "https://news.bms.com/news/corporate-financial/2026/Bristol-Myers-Squibb-to-Acquire-Halia-Therapeutics/default.aspx",
+      "status": "ok",
+      "reason": "공식 계약 원문 실제 브라우저 검증·한국어 사실/해석 작성. 금전조건·개발계획과 완료 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "AC Immune / Kiniksa Pharmaceuticals",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+      "status": "ok",
+      "reason": "공식 계약 원문 실제 브라우저 검증·한국어 사실/해석 작성. 금전조건·개발계획과 완료 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Rani Therapeutics / Innovent Biologics",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419204/0/en/rani-therapeutics-announces-exclusive-license-agreement-with-innovent-biologics-for-ranipill-delivery-of-picankibart-and-concurrent-innovent-option-to-license-the-ranipill-technolo.html",
+      "status": "ok",
+      "reason": "공식 계약 원문 실제 브라우저 검증·한국어 사실/해석 작성. 금전조건·개발계획과 완료 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie / Latent Labs",
+      "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "status": "ok",
+      "reason": "공식 계약 원문 실제 브라우저 검증·한국어 사실/해석 작성. 금전조건·개발계획과 완료 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Amsterdam UMC Research BV",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
+      "status": "ok",
+      "reason": "공식 직무·자격·마감일 검증. 전체73회차 공고URL 중복 대조. 최초게시일 미확인 현재공고로만 기록.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D 홈페이지",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "status": "failed",
+      "reason": "DNS 확인 실패. DART 회사별 검색으로 대체.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "DART 디앤디",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "ok",
+      "reason": "회사명 실제검색 최신12/9 해지권 행사 통지. 기존 오전발행 사건 반복 제외. 해지확정으로 갱신하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX 공식 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "기존 CSR·한소 계약금 수취·삼성증권 리포트 재소개까지 본문 확인. 반복 제외. 표시시간은 브라우저 시간대에 따라 달라 정밀시각 재생성 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "목록 최신12/8 가이던스 설명회 예고. 비만 자산 전수 원문조사 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "목록 최신12/9 ASH 발표예고. 기존Oxford동맹 반복 제외. MASH/BD 전수 소식없음 의미 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results 상태. 실제 신규 목록 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "status": "ok",
+      "reason": "공식 협력 계약 본문 실제 검증. 개별 자산·금액 미공개. 날짜만 표시되어 published_at은 null.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 resmetirom 및 병용 파이프라인 확인. 이전 스냅샷 대조 없어 신규 변화로 집계하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "공개 LinkedIn 검색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28DD18+OR+UCN2+OR+OLX702A%29+after%3A2026-12-09",
+      "status": "partial",
+      "reason": "관심코드 공개 검색에서 축구 무관 결과 관찰·제외. 개별 관련 게시물 원문 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 본문 glossary만 표시. 최초공개·주요필드 스냅샷 대조 미완료. 임상 신규0건으로 해석하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈페이지·12/12 예정 작업 공지 확인. 관심 기업별 구간 공시 검색 미완료. 디앤디DART대체.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍 실제검색 국내22건·해외영문4건 표시. 경구제형 관련 회사 출원인과 과거 출원번호 확인. 공개·등록·권리이전 날짜 비교 미완료로 신규 특허 발행 안함. Adimab IL18 등 무관 결과 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "기업미지정 일반검색·관심코드·영불 연구직·X",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/10 biotech/pharma licensing/results, DD18/UCN2/OLX702A, research technician organoid, technicien recherche biologie cuir chevelu, 공개X를 검색. 과거 공고·마감일을 신규일로 오인하지 않음. 세계전체 전수검사 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "not_checked",
+      "reason": "공식 상장사 목록별 북미·유럽·아시아 후보 확장, 모든 기업 IR/실적·컨콜 Q&A, 국가별 등록처·X개별원문·모든 특허 출원인 전수 대조 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "partial",
+      "reason": "이번회차 브라우저 본문 빈화면. 개별 공고 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "partial",
+      "reason": "이번회차 브라우저 본문 빈화면. 개별 공고 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "partial",
+      "reason": "이번회차 브라우저 본문 빈화면. 개별 공고 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "partial",
+      "reason": "이번회차 브라우저 본문84자만 표시. 개별 공고 미확인.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "이번회차 공식 창구 본문 접근 확인. 개별 모든 공고의 최초게시일 검증은 미완료. 이미 취합한Arrowhead 공고 재발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    },
+    {
+      "source": "Lilly IR 뉴스목록",
+      "url": "https://investor.lilly.com/news-releases",
+      "status": "failed",
+      "reason": "Page Not Found 표시. 컨콜 전체 검증 미완료.",
+      "method": "browser",
+      "checked_at": "2026-12-11T00:02:48Z",
+      "report_date": "2026-12-11",
+      "slot": "AM"
+    }
+  ],
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "공식 원문 한국어 검증4건.08시회차 지연생성. 모든기업 실적/컨콜 Q&A 미완료."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "직접 검증 신규 임상 항목 미발행. 등록처 최초공개·스냅샷 비교 미완료로 임상소식 없음 판정 아님. KPL-630 2상계획은 계약 뉴스에 기록."
+    },
+    "social": {
+      "status": "partial",
+      "message": "공식 채용창구23개 방문·일부 본문미확인. Amsterdam UMC 현재공고1건 첫 발견, 최초게시일 미확인으로 신규 공고 아님."
+    }
+  }
+}

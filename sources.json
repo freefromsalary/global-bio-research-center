@@ -420,6 +420,14 @@
       "section": "news",
       "enabled": false,
       "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "name": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "company": "Amsterdam UMC Research BV",
+      "section": "social",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
+      "enabled": false,
+      "reason": "공식 웹 원문 검토 대상. 오가노이드·세포생물학 연구직. 서버 어댑터 미연결. 최초게시일 미확인 공고 반복 발행 금지."
     }
   ]
 }
