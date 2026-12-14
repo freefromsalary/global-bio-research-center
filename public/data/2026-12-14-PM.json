@@ -788,32 +788,176 @@
     },
     {
       "section": "news",
-      "kind": "news",
-      "title": "Ainnocence reports 21.2% of designs out-binding the reference antibody across 3,248 wet-lab tests",
-      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): 43 of 45 measured campaigns delivered a lead that beats the reference, with gains from 2.1× to 13.1× against named clinical and marketed assets. The company is publishing the criterion and the denominator behind each figure.",
-      "company": "",
+      "kind": "company_research_update",
+      "title": "Ainnocence: 항체 설계 결합력 수치 공개, 임상 성공률과 구분 필요",
+      "summary": "[사실] Ainnocence 공식 사이트와 회사가 BioSpace에 제공한 유료 홍보 원문에서 실험한 3,248개 설계 중 690개(21.2%)가 같은 실험의 기준 항체보다 높은 결합력을 보였다고 밝혔다. 비교 가능한 45개 캠페인 중 43개는 우수 결합 선도물질을 확보했다. 회사는 전체 88개 프로그램 중 평가 가능한 일부 친화도 개선 캠페인에 대한 수치임을 명시했다. [해석] 결합 친화도는 기능적 효능·개발 적합성·사람 임상 성공률과 다르다. 17개 de novo 프로그램의 측정 선도 결합력은 공개되지 않았다. 독립 검증이나 동료심사 결과로 취급하지 않는다. [날짜] BioSpace 게재는 12/14이나 본문 기준일은 12/3으로, 오늘 새 임상 데이터가 아니다.",
+      "company": "Ainnocence",
       "drug": "",
       "nct": "",
-      "tags": "피드 원문 · 분석 전",
+      "tags": [
+        "AI 신약개발",
+        "항체",
+        "기업 제공 홍보",
+        "기존 데이터 후속 게재",
+        "지연 확인"
+      ],
       "sources": [
         {
-          "label": "BioSpace 바이오 산업 뉴스",
+          "label": "Ainnocence 공식 수치",
+          "url": "https://ainnocence.com/"
+        },
+        {
+          "label": "BioSpace · 회사 제공 Sponsored 원문",
           "url": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests"
         }
       ],
-      "published_at": "2026-12-14T05:00:00.000Z",
+      "published_at": null,
       "infographic": null,
       "event_key": "2525200ee8a398285cb3095e8eb57f6a0a8bf6e8f2fb283283b890cc7dd6a482",
-      "content_hash": "320329461f1fcbbf103f20e072acec859a586323b722a2d2df64e31f2d425bf1",
-      "collected_at": "2026-12-14T10:37:48.264Z",
+      "content_hash": "fnv1a:9445932e",
+      "collected_at": "2026-12-14T12:42:32Z",
       "research": {
         "topics": [],
         "category": "산업 뉴스",
-        "priority": 0
+        "priority": 15
       },
       "report_date": "2026-12-14",
       "slot": "PM",
-      "id": "80cea5c7cfdaf7493ba33f6862b7aeb13c59d4df5332f53e4baf3fd483fa8e44"
+      "id": "80cea5c7cfdaf7493ba33f6862b7aeb13c59d4df5332f53e4baf3fd483fa8e44",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T12:42:32Z"
+      },
+      "highlight": "회사 자체 실험 집계 · 21.2% 설계 히트율 · 임상·신약 성공률 아님",
+      "published_date": "2026-12-14",
+      "event_date": "2026-12-03"
+    },
+    {
+      "report_date": "2026-12-14",
+      "slot": "PM",
+      "collected_at": "2026-12-14T12:42:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T12:42:32Z"
+      },
+      "id": "olix-olx301a-medsafe-20261214",
+      "event_key": "olix:olx301a:medsafe-ind-approval:20261214",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "올릭스 OLX301A: 뉴질랜드 Medsafe 승인, 2a상 첫 투여 준비",
+      "summary": "[사실] 올릭스는 12월 14일 OLX301A의 뉴질랜드 Medsafe 임상시험계획 승인을 발표했다. 11월 HDEC 윤리심의 승인에 추가된 규제 승인으로, 호주·뉴질랜드에서 임상 2a상 개시를 위한 필수 절차를 마쳤다고 밝혔다. 지도모양위축(GA)을 동반한 노인성 황반변성이 대상이며 현지 기관과 첫 환자 투여를 준비 중이다. [해석] 승인과 실제 첫 투여·유효성 결과는 구분해야 한다. 회사 진행 발표이며 등록처 신규 등록 또는 이전 스냅샷 대비 변경으로 집계하지 않는다. [시각] 공식 채널 15:18 KST 게시, 21시 이후 지연 확인. 공식 소통의 OLX301X 표기는 뉴스룸 OLX301A와 불일치해 신규 자산 별칭으로 추가하지 않았다.",
+      "highlight": "올릭스 · GA 동반 AMD · 뉴질랜드 윤리·규제 승인 완료 · 첫 투여는 준비 단계",
+      "company": "OliX Pharmaceuticals / 올릭스",
+      "drug": "OLX301A",
+      "nct": "",
+      "tags": [
+        "올릭스",
+        "OLX301A",
+        "안과",
+        "GA",
+        "Medsafe",
+        "임상 진행",
+        "지연 확인"
+      ],
+      "sources": [
+        {
+          "label": "올릭스 공식 뉴스룸 · 12/14",
+          "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=583&page=1&code=news"
+        },
+        {
+          "label": "올릭스 공식 소통 · 15:18 KST",
+          "url": "https://t.me/olix_official/164"
+        }
+      ],
+      "published_at": "2026-12-14T06:18:50Z",
+      "published_date": "2026-12-14",
+      "clinical": {
+        "sponsor": "OliX Pharmaceuticals",
+        "conditions": [
+          "지도모양위축(GA)을 동반한 노인성 황반변성"
+        ],
+        "phases": [
+          "2a상"
+        ],
+        "status": "호주·뉴질랜드 개시 승인 완료 · 첫 투여 준비",
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "OLX301A"
+          }
+        ]
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 공식 12/14 뉴스룸·소통 본문. Medsafe 승인 발표이며 등록처 신규·필드 변경 판정 아님."
+      },
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "규제",
+        "priority": 95
+      },
+      "content_hash": "fnv1a:5dd25c96"
+    },
+    {
+      "report_date": "2026-12-14",
+      "slot": "PM",
+      "collected_at": "2026-12-14T12:42:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T12:42:32Z"
+      },
+      "id": "utrecht-research-technician-ipsc-pancreatic-islets-firstseen-20261214",
+      "event_key": "utrecht:job:pluripotent-cell-culture-pancreatic-islets",
+      "section": "social",
+      "kind": "job",
+      "title": "[현재 공고·신규 아님] 위트레흐트대: iPSC·췌장섬·오가노이드 연구 테크니션",
+      "summary": "[사실] 위트레흐트대학교 Levato 연구그룹은 당뇨병 연구용 iPSC·iPSC 유래 췌장섬 및 혈관세포 모델을 만들고 유지할 연구 테크니션을 찾는다. 세포배양·분자생물학·조직학·현미경·시설 품질관리와 학생 지원이 업무다. 생명과학·바이오메디컬·바이오테크 학사 또는 석사, 실제 iPSC 배양 경험, 영어 능력을 요구하며 췌장섬 경험은 우대다. 주 36~40시간, 1년 계약 후 평가에 따라 총 2년까지 연장 가능하다. 마감은 공식 화면 2027년 1월 7일. [시점] 최초 게시일 미제공으로 현재 열려 있는 공고이며, 12/14 야간 첫 발견을 오후 회차에 보완 기록했다. 당일 신규 채용·기업 거래 신호로 집계하지 않는다.",
+      "highlight": "위트레흐트대 · 당뇨·재생의학 · iPSC 배양 실무자 · 최초 게시일 미확인",
+      "company": "Utrecht University / 위트레흐트대학교",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "현재 공고",
+        "신규 아님",
+        "오가노이드",
+        "iPSC",
+        "당뇨병",
+        "췌장섬",
+        "지연 발견"
+      ],
+      "sources": [
+        {
+          "label": "위트레흐트대학교 공식 채용",
+          "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
+        }
+      ],
+      "published_at": null,
+      "first_discovered_at": "2026-12-14T12:42:32Z",
+      "job": {
+        "id": "research-technician-in-pluripotent-cell-culture-and-pancreatic-islets",
+        "field": "당뇨병·재생의학 / 줄기세포·췌장섬·오가노이드",
+        "expertise": "생명과학 관련 학·석사, 세포배양 및 iPSC 배양 실무, 영어; 췌장섬 경험 우대",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing",
+        "first_seen_at": "2026-12-14T12:42:32Z",
+        "application_deadline": "2027-01-07"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:131fb256"
     }
   ],
   "display_mode": "research",
@@ -821,10 +965,10 @@
   "report_date": "2026-12-14",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-14T10:39:08.198Z",
+  "updated_at": "2026-12-14T12:44:49Z",
   "window": {
-    "start": "2026-12-13T23:00:00.000Z",
-    "end": "2026-12-14T07:00:00.000Z"
+    "start": "2026-12-13T23:00:00Z",
+    "end": "2026-12-14T07:00:00Z"
   },
   "coverage": [
     {
@@ -1548,17 +1692,465 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. 오가노이드·세포생물학 연구직. 서버 어댑터 미연결. 최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "브라우저에서 본문이 비어 결과 미확인. 신규 공고 없음 판정 아님."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "브라우저에서 본문이 비어 결과 미확인. 신규 공고 없음 판정 아님."
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "브라우저에서 본문이 비어 결과 미확인. 신규 공고 없음 판정 아님."
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·게시일 전수 대조 미완료. 홈페이지 방문만으로 수집 완료라 표시하지 않음."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
+      "section": "social",
+      "status": "partial",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "reason": "공식 주소에서 메뉴만 확인. 공고 본문·유효성 미확인."
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "url": "https://www.ddpharmatech.com/",
+      "status": "failed",
+      "reason": "트래픽 오류 페이지로 이동 후 브라우저 차단. 공시 대체 화면 확인, 회사별 실제 검색 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "OliX 공식 뉴스룸",
+      "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=583&page=1&code=news",
+      "status": "ok",
+      "reason": "OLX301A Medsafe 승인 본문 직접 검토. 임상 첫 투여·결과와 구분.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "OliX 공식 소통",
+      "url": "https://t.me/olix_official/164",
+      "status": "ok",
+      "reason": "15:18 KST 게시 datetime 확인. OLX301X 오기 가능 표기는 별칭 추가 안 함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Ainnocence 공식",
+      "url": "https://ainnocence.com/",
+      "status": "ok",
+      "reason": "3,248개 설계·21.2%·43/45 수치 확인. 회사 주장·결합력 데이터임.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "BioSpace 회사 제공 Sponsored",
+      "url": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests",
+      "status": "ok",
+      "reason": "본문12/3·게재12/14 구분. 독립 취재·임상 성공률로 해석 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Utrecht 공식 연구직",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets",
+      "status": "ok",
+      "reason": "직무·자격·조건·마감1/7 직접 확인. 최초 게시일 미확인 현재 공고·신규 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신 목록12/8 가이던스 행사 예고. 비만 신규 확인 못함. 모든 자산·문서 점검 완료 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 뉴스룸",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "본문 목록 로딩 미완료. MASH·BD 소식 없음 판정 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead 공식 뉴스룸",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results 상태. 개별 MASH·BD 신규 미확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "AbbVie 공식 뉴스룸",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "목록12/12 DLBCL·12/10 AI협력 확인. 기존 사건 반복 제외. MASH·BD 전수 확인 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 파이프라인",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "resmetirom·병용 개발 현황 확인. 이전 스냅샷 대조 없어 신규 변화 집계 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials 관심코드",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX301A",
+      "status": "partial",
+      "reason": "용어집만 표시. 개별 등록·주요 필드 비교 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈 최근 공시만 확인. 회사별 구간 공시 검색 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "partial",
+      "reason": "회사별 검색 화면 확인. 실제 기업 검색 미완료. 초기 빈 결과를 공시 없음으로 판정하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "검색 진입 화면만 확인. 출원인별 실제 검색·공개/등록/권리변화 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "공개 LinkedIn 검색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28zabopegdutide+OR+DD18+OR+OLX301A%29+after%3A2026-12-13",
+      "status": "partial",
+      "reason": "관심코드 날짜 검색, 무관 프로필 제외. 채택할 개별 게시물 미확보.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "공개 X 검색",
+      "url": "https://www.google.com/search?q=site%3Ax.com+%28biotech+OR+pharma%29+after%3A2026-12-13",
+      "status": "partial",
+      "reason": "검색 본문 미완전. 개별 게시물 미확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Nasdaq 상장 기업군",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "failed",
+      "reason": "브라우저 본문 시간초과. 북미 전수 확장 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "KRX 상장 기업군",
+      "url": "https://kind.krx.co.kr/corpgeneral/corpList.do",
+      "status": "failed",
+      "reason": "서비스 이용 불편 안내. 아시아 전수 확장 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "HKEX 상장 기업군",
+      "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities",
+      "status": "partial",
+      "reason": "본문 빈 화면. 개별 상장사 전수 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://trialsearch.who.int/",
+      "status": "not_checked",
+      "reason": "CTIS·WHO·국가별 등록처, 모든 기업 IR/컨콜 Q&A·국가별 공시·특허를 전수 확인하지 못함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "일반 웹·기업명 없는 직무 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/14 biotech/pharma 결과·licensing·ASH, obesity/MASH/ophthalmology, D&D/OliX/zabopegdutide, research technician organoid 및 프랑스어 technicien biologie 검색. Nxera·AbbVie 거래 종결 발표17:31KST는 당일 오후 마감 이후여서 이 회차 제외.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "DART 디앤디 실제 회사 검색",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:44:49Z",
+      "query": "디앤디파마텍",
+      "reason": "회사명 입력 후 검색 결과 최신12/9 경구 기술이전 해지청구권 행사 통지 확인. 기존 사건 반복 제외. 계약 해지 확정으로 갱신하지 않음."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "Ainnocence 회사 제공 연구 수치를 한국어 검토. 게재12/14·본문12/3 구분. 전체 기업·실적·컨콜 검증 미완료."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "OLX301A 뉴질랜드 Medsafe 승인1건 공식 검증. 회사 진행 발표이며 등록 신규·필드 변경 집계 아님. 국가별 등록처 전수 대조 미완료."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "Utrecht iPSC·췌장섬 연구직1건 첫 발견·공식 본문 확인. 최초 게시일 미확인 현재 공고이며 신규 채용 아님. 24개 기존 공식 채용 창구 진입 확인, 개별 공고 검증은 일부 미완료."
     }
   }
 }

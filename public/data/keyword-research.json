@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T04:15:18Z",
+  "updated_at": "2026-12-14T12:44:49Z",
   "status": "partial",
   "items": [
     {
@@ -425,6 +425,80 @@
       "origin": "keyword_research",
       "matched_keyword_groups": [
         "abbvie"
+      ]
+    },
+    {
+      "report_date": "2026-12-14",
+      "slot": "PM",
+      "collected_at": "2026-12-14T12:42:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T12:42:32Z"
+      },
+      "id": "olix-olx301a-medsafe-20261214",
+      "event_key": "olix:olx301a:medsafe-ind-approval:20261214",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "올릭스 OLX301A: 뉴질랜드 Medsafe 승인, 2a상 첫 투여 준비",
+      "summary": "[사실] 올릭스는 12월 14일 OLX301A의 뉴질랜드 Medsafe 임상시험계획 승인을 발표했다. 11월 HDEC 윤리심의 승인에 추가된 규제 승인으로, 호주·뉴질랜드에서 임상 2a상 개시를 위한 필수 절차를 마쳤다고 밝혔다. 지도모양위축(GA)을 동반한 노인성 황반변성이 대상이며 현지 기관과 첫 환자 투여를 준비 중이다. [해석] 승인과 실제 첫 투여·유효성 결과는 구분해야 한다. 회사 진행 발표이며 등록처 신규 등록 또는 이전 스냅샷 대비 변경으로 집계하지 않는다. [시각] 공식 채널 15:18 KST 게시, 21시 이후 지연 확인. 공식 소통의 OLX301X 표기는 뉴스룸 OLX301A와 불일치해 신규 자산 별칭으로 추가하지 않았다.",
+      "highlight": "올릭스 · GA 동반 AMD · 뉴질랜드 윤리·규제 승인 완료 · 첫 투여는 준비 단계",
+      "company": "OliX Pharmaceuticals / 올릭스",
+      "drug": "OLX301A",
+      "nct": "",
+      "tags": [
+        "올릭스",
+        "OLX301A",
+        "안과",
+        "GA",
+        "Medsafe",
+        "임상 진행",
+        "지연 확인"
+      ],
+      "sources": [
+        {
+          "label": "올릭스 공식 뉴스룸 · 12/14",
+          "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=583&page=1&code=news"
+        },
+        {
+          "label": "올릭스 공식 소통 · 15:18 KST",
+          "url": "https://t.me/olix_official/164"
+        }
+      ],
+      "published_at": "2026-12-14T06:18:50Z",
+      "published_date": "2026-12-14",
+      "clinical": {
+        "sponsor": "OliX Pharmaceuticals",
+        "conditions": [
+          "지도모양위축(GA)을 동반한 노인성 황반변성"
+        ],
+        "phases": [
+          "2a상"
+        ],
+        "status": "호주·뉴질랜드 개시 승인 완료 · 첫 투여 준비",
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "OLX301A"
+          }
+        ]
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 공식 12/14 뉴스룸·소통 본문. Medsafe 승인 발표이며 등록처 신규·필드 변경 판정 아님."
+      },
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "규제",
+        "priority": 95
+      },
+      "content_hash": "fnv1a:5dd25c96",
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "olix"
       ]
     }
   ],
@@ -3359,6 +3433,155 @@
       "reason": "DD18·UCN2·OLX702A·zabopegdutide·MASH·관심기업 날짜 검색. 검증 가능한 신규 미확보. KIPRIS·KIND·등록처 스냅샷 비교·LinkedIn 개별 원문 미완료.",
       "checked_at": "2026-12-14T04:15:18Z",
       "method": "browser_and_web_search"
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "url": "https://www.ddpharmatech.com/",
+      "status": "failed",
+      "reason": "트래픽 오류 페이지로 이동 후 브라우저 차단. 공시 대체 화면 확인, 회사별 실제 검색 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "OliX 공식 뉴스룸",
+      "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=583&page=1&code=news",
+      "status": "ok",
+      "reason": "OLX301A Medsafe 승인 본문 직접 검토. 임상 첫 투여·결과와 구분.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "OliX 공식 소통",
+      "url": "https://t.me/olix_official/164",
+      "status": "ok",
+      "reason": "15:18 KST 게시 datetime 확인. OLX301X 오기 가능 표기는 별칭 추가 안 함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신 목록12/8 가이던스 행사 예고. 비만 신규 확인 못함. 모든 자산·문서 점검 완료 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 뉴스룸",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "본문 목록 로딩 미완료. MASH·BD 소식 없음 판정 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead 공식 뉴스룸",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results 상태. 개별 MASH·BD 신규 미확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "AbbVie 공식 뉴스룸",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "목록12/12 DLBCL·12/10 AI협력 확인. 기존 사건 반복 제외. MASH·BD 전수 확인 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 파이프라인",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "resmetirom·병용 개발 현황 확인. 이전 스냅샷 대조 없어 신규 변화 집계 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials 관심코드",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX301A",
+      "status": "partial",
+      "reason": "용어집만 표시. 개별 등록·주요 필드 비교 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈 최근 공시만 확인. 회사별 구간 공시 검색 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "partial",
+      "reason": "회사별 검색 화면 확인. 실제 기업 검색 미완료. 초기 빈 결과를 공시 없음으로 판정하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "검색 진입 화면만 확인. 출원인별 실제 검색·공개/등록/권리변화 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "공개 LinkedIn 검색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28zabopegdutide+OR+DD18+OR+OLX301A%29+after%3A2026-12-13",
+      "status": "partial",
+      "reason": "관심코드 날짜 검색, 무관 프로필 제외. 채택할 개별 게시물 미확보.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "일반 웹·기업명 없는 직무 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/14 biotech/pharma 결과·licensing·ASH, obesity/MASH/ophthalmology, D&D/OliX/zabopegdutide, research technician organoid 및 프랑스어 technicien biologie 검색. Nxera·AbbVie 거래 종결 발표17:31KST는 당일 오후 마감 이후여서 이 회차 제외.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-14T12:42:32Z",
+      "report_date": "2026-12-14",
+      "slot": "PM"
+    },
+    {
+      "source": "DART 디앤디 실제 회사 검색",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-14T12:44:49Z",
+      "query": "디앤디파마텍",
+      "reason": "회사명 입력 후 검색 결과 최신12/9 경구 기술이전 해지청구권 행사 통지 확인. 기존 사건 반복 제외. 계약 해지 확정으로 갱신하지 않음."
     }
   ],
   "sessions": [
@@ -6951,6 +7174,245 @@
       ],
       "new_keyword_item_count": 0,
       "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+    },
+    {
+      "report_date": "2026-12-14",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-14T12:44:49Z",
+      "coverage": [
+        {
+          "source": "D&D 공식 홈페이지",
+          "url": "https://www.ddpharmatech.com/",
+          "status": "failed",
+          "reason": "트래픽 오류 페이지로 이동 후 브라우저 차단. 공시 대체 화면 확인, 회사별 실제 검색 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "OliX 공식 뉴스룸",
+          "url": "https://www.olixpharma.com/pr/news.php?ptype=view&idx=583&page=1&code=news",
+          "status": "ok",
+          "reason": "OLX301A Medsafe 승인 본문 직접 검토. 임상 첫 투여·결과와 구분.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "OliX 공식 소통",
+          "url": "https://t.me/olix_official/164",
+          "status": "ok",
+          "reason": "15:18 KST 게시 datetime 확인. OLX301X 오기 가능 표기는 별칭 추가 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "Ainnocence 공식",
+          "url": "https://ainnocence.com/",
+          "status": "ok",
+          "reason": "3,248개 설계·21.2%·43/45 수치 확인. 회사 주장·결합력 데이터임.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "BioSpace 회사 제공 Sponsored",
+          "url": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests",
+          "status": "ok",
+          "reason": "본문12/3·게재12/14 구분. 독립 취재·임상 성공률로 해석 안함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "Utrecht 공식 연구직",
+          "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets",
+          "status": "ok",
+          "reason": "직무·자격·조건·마감1/7 직접 확인. 최초 게시일 미확인 현재 공고·신규 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "최신 목록12/8 가이던스 행사 예고. 비만 신규 확인 못함. 모든 자산·문서 점검 완료 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "GSK 공식 뉴스룸",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "partial",
+          "reason": "본문 목록 로딩 미완료. MASH·BD 소식 없음 판정 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "Gilead 공식 뉴스룸",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "Loading Results 상태. 개별 MASH·BD 신규 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "AbbVie 공식 뉴스룸",
+          "url": "https://news.abbvie.com/",
+          "status": "partial",
+          "reason": "목록12/12 DLBCL·12/10 AI협력 확인. 기존 사건 반복 제외. MASH·BD 전수 확인 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "Madrigal 공식 파이프라인",
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "status": "partial",
+          "reason": "resmetirom·병용 개발 현황 확인. 이전 스냅샷 대조 없어 신규 변화 집계 안함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "ClinicalTrials 관심코드",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX301A",
+          "status": "partial",
+          "reason": "용어집만 표시. 개별 등록·주요 필드 비교 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "홈 최근 공시만 확인. 회사별 구간 공시 검색 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/dsab001/main.do",
+          "status": "partial",
+          "reason": "회사별 검색 화면 확인. 실제 기업 검색 미완료. 초기 빈 결과를 공시 없음으로 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "검색 진입 화면만 확인. 출원인별 실제 검색·공개/등록/권리변화 대조 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "공개 LinkedIn 검색",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28zabopegdutide+OR+DD18+OR+OLX301A%29+after%3A2026-12-13",
+          "status": "partial",
+          "reason": "관심코드 날짜 검색, 무관 프로필 제외. 채택할 개별 게시물 미확보.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "공개 X 검색",
+          "url": "https://www.google.com/search?q=site%3Ax.com+%28biotech+OR+pharma%29+after%3A2026-12-13",
+          "status": "partial",
+          "reason": "검색 본문 미완전. 개별 게시물 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "Nasdaq 상장 기업군",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+          "status": "failed",
+          "reason": "브라우저 본문 시간초과. 북미 전수 확장 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "KRX 상장 기업군",
+          "url": "https://kind.krx.co.kr/corpgeneral/corpList.do",
+          "status": "failed",
+          "reason": "서비스 이용 불편 안내. 아시아 전수 확장 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "HKEX 상장 기업군",
+          "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities",
+          "status": "partial",
+          "reason": "본문 빈 화면. 개별 상장사 전수 대조 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "미점검 범위",
+          "url": "https://trialsearch.who.int/",
+          "status": "not_checked",
+          "reason": "CTIS·WHO·국가별 등록처, 모든 기업 IR/컨콜 Q&A·국가별 공시·특허를 전수 확인하지 못함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "일반 웹·기업명 없는 직무 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/14 biotech/pharma 결과·licensing·ASH, obesity/MASH/ophthalmology, D&D/OliX/zabopegdutide, research technician organoid 및 프랑스어 technicien biologie 검색. Nxera·AbbVie 거래 종결 발표17:31KST는 당일 오후 마감 이후여서 이 회차 제외.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-14T12:42:32Z",
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "DART 디앤디 실제 회사 검색",
+          "url": "https://dart.fss.or.kr/dsab001/main.do",
+          "status": "ok",
+          "method": "browser",
+          "checked_at": "2026-12-14T12:44:49Z",
+          "query": "디앤디파마텍",
+          "reason": "회사명 입력 후 검색 결과 최신12/9 경구 기술이전 해지청구권 행사 통지 확인. 기존 사건 반복 제외. 계약 해지 확정으로 갱신하지 않음."
+        }
+      ],
+      "new_keyword_item_count": 1,
+      "summary": "OLX301A 뉴질랜드 Medsafe 승인1건 공식 원문 검증. 윤리승인·첫 투여·등록처 신규와 구분. DD 홈페이지 접근 실패, 일부 공시·특허·등록처·소셜 검색 미완료."
     }
   ]
 }
