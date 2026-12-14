@@ -1019,6 +1019,123 @@
       "report_date": "2026-12-12",
       "slot": "AM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "id": "lilly-orforglipron-t2d-approval-20261211",
+      "event_key": "lilly:orforglipron:t2d-approval:20261211",
+      "content_hash": "fnv1a:4be6788d",
+      "report_date": "2026-12-12",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory_approval",
+      "title": "릴리: 경구 GLP-1 Foundayo, 미국 성인 2형 당뇨병 적응증 승인",
+      "summary": "[사실] 릴리는 FDA가 1일 1회 경구 소분자 GLP-1 작용제 orforglipron의 성인 2형 당뇨병 혈당조절 적응증을 승인했다고 발표했다. 기존 비만 승인에 추가된 적응증이다. ACHIEVE-3에서 17.2mg의 A1C 감소는 1.9%p, 체중 감소는 8.2%로, 경구 세마글루타이드 14mg의 1.5%p·5.3%와 비교됐다. 세마글루타이드 25mg은 시험하지 않았다. [해석] 경구 비만·당뇨 시장 경쟁을 확대하는 규제 사건이다. 이번 발표를 심혈관 사건 감소 적응증 승인으로 해석하지 않는다. 갑상선 종양 경고와 위장관 이상반응 등 안전성 제약이 있다.",
+      "highlight": "당뇨 적응증 확대 · 경구 경쟁 강화 · 고용량 세마글루타이드와 직접 비교 아님",
+      "company": "Eli Lilly",
+      "drug": "orforglipron / Foundayo",
+      "nct": "NCT06045221",
+      "tags": [
+        "대사",
+        "기업 공식 발표"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+        }
+      ],
+      "published_at": "2026-12-11T20:44:00Z",
+      "published_date": "2026-12-11",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "규제",
+        "priority": 85
+      }
+    },
+    {
+      "id": "evaxion-evx04-phase1-delay-20261211",
+      "event_key": "evaxion:evx04:phase1-delay:20261211",
+      "content_hash": "fnv1a:b683fff7",
+      "report_date": "2026-12-12",
+      "slot": "AM",
+      "section": "news",
+      "kind": "development_update",
+      "title": "Evaxion: AML 백신 EVX-04, 2026년 1상 신청 계획 지연",
+      "summary": "[사실] SEC 제출 보도자료에서 Evaxion은 EVX-04의 새 표적 검증 데이터를 추가 평가하고 있으며, 해당 데이터를 ASH에서 발표하지 않고 1상 개시 신청도 2026년에는 제출하지 않을 것으로 밝혔다. 회사는 현금 소진 시점을 2027년 말 무렵으로 유지했다. [해석] 전임상 검증과 임상 진입 일정의 후퇴다. 이미 진행 중인 사람 임상의 실패나 프로그램 중단이 확정된 것은 아니다. 새 제출 시점은 제시되지 않았다.",
+      "highlight": "새 표적 데이터 추가 평가 · ASH 발표 제외 · 1상 신청 지연",
+      "company": "Evaxion",
+      "drug": "EVX-04",
+      "nct": "",
+      "tags": [
+        "기업 공식 발표"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326008012/exh_991.htm"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-11",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 55
+      }
+    },
+    {
+      "id": "nurix-nx5948-ash-webcast-announcement-20261211",
+      "event_key": "nurix:nx5948:ash-webcast-announcement:20261211",
+      "content_hash": "fnv1a:1ef57a80",
+      "report_date": "2026-12-12",
+      "slot": "AM",
+      "section": "news",
+      "kind": "conference_call_announcement",
+      "title": "Nurix: NX-5948 ASH 데이터·개발 전략 설명 웹캐스트 예고",
+      "summary": "[사실] Nurix는 BTK 분해제 bexobrutideg의 CLL/SLL 임상 데이터를 다루는 웹캐스트를 미국 중부시간 12월 14일 20:15에 개최한다고 예고했다. 한국시간으로 12월 15일 11:15이다. [해석] 투자자 설명·질의응답을 확인할 일정으로 보존한다. 이 항목 자체는 새 임상 결과가 아니며, 아직 열리지 않은 웹캐스트를 청취한 것으로 처리하지 않는다. 이후 공개된 결과는 별도 후속 항목으로 구분했다.",
+      "highlight": "컨콜 일정: 12/15 11:15 KST · 데이터 발표와 행사 청취 구분",
+      "company": "Nurix Therapeutics / Roche",
+      "drug": "bexobrutideg / NX-5948",
+      "nct": "NCT05131022",
+      "tags": [
+        "컨콜 예고"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3419835/0/en/index.html"
+        }
+      ],
+      "published_at": "2026-12-11T12:00:00Z",
+      "published_date": "2026-12-11",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "실적·컨콜",
+        "priority": 55
+      }
     }
   ],
   "display_mode": "research",
@@ -1026,7 +1143,7 @@
   "report_date": "2026-12-12",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-12T12:17:29.133Z",
+  "updated_at": "2026-12-14T04:15:18Z",
   "window": {
     "start": "2026-12-11T07:00:00.000Z",
     "end": "2026-12-11T23:00:00.000Z"
@@ -1392,17 +1509,51 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. 오가노이드·세포생물학 연구직. 서버 어댑터 미연결. 최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "12/14 지연 복구 · 일반 웹 검색 및 공식 원문 브라우저 검증",
+      "status": "partial",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "web_search_and_browser",
+      "reason": "2026-12-12 AM 구간 소급 조사·한국어 분석 3건 보강. 발행일과 KST 회차 구분. 전체 상장사·국가별 등록처 전수 검증 아님."
+    },
+    {
+      "source": "Eli Lilly",
+      "url": "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 발행 시각 KST 환산."
+    },
+    {
+      "source": "Evaxion",
+      "url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326008012/exh_991.htm",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 날짜만 확인되어 시각 null·회차 경계 미확정."
+    },
+    {
+      "source": "Nurix Therapeutics / Roche",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419835/0/en/index.html",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 발행 시각 KST 환산."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "지연 복구: 원문 검토·한국어 분석 3건 보강. 실제 생성 2026-12-14T04:15:18Z."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "이 구간 대사·심혈관·신장·안과 신규·실질 변경 직접 검증 미완료. 등록부 기준자료를 새 소식으로 발행하지 않았습니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "12/14 릴리·로슈 공식 채용 화면을 소급 점검했으나 이 회차 최초 게시일이 확인된 새 공고는 미확보. LinkedIn·X·모든 회사 검증 미완료. Arrowhead 반복 공고는 신규 발행하지 않습니다."
     }
   }
 }

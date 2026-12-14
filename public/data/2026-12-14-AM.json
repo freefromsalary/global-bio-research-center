@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "legend-lb2501-expanded-ash-20261213",
+      "event_key": "legend:lb2501:expanded-ash:20261213",
+      "content_hash": "fnv1a:6c089420",
+      "report_date": "2026-12-14",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_result",
+      "title": "Legend: in vivo CAR-T LB2501 1상 확대 결과, 전체 23명과 용량군 구분",
+      "summary": "[사실] 중국 1상 LB2501의 재발·불응 B세포 비호지킨림프종 23명에서 ORR은 65.2%, CR은 56.5%였다. 용량군 DL2의 9명은 ORR·CR 모두 100%였으나 전체 환자 결과는 아니다. 중앙 추적은 5.7개월이다. CRS는 18/23명에서 나타났고 4등급 1건을 포함했다. 치료 관련 중대 이상반응 2건은 회복됐으며 관련 사망은 없었다. [해석] 초기 소수 환자 자료로 기존 CAR-T 대비 우월성을 판단할 수 없다. 미국 1/2상은 별도 개발 단계이며 본 자료는 중국 1상 결과다.",
+      "highlight": "전체 ORR 65.2% · DL2 9명 100%를 전체 성적으로 오인 금지",
+      "company": "Legend Biotech",
+      "drug": "LB2501",
+      "nct": "NCT07002112",
+      "tags": [
+        "임상 결과"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/13/3420358/0/en/legend-biotech-presents-expanded-lb2501-data-at-ash-2026-showing-early-clinical-activity-of-cd19-cd20-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-b-cell-non-hodgkin-lymp.html"
+        }
+      ],
+      "published_at": "2026-12-13T14:00:00Z",
+      "published_date": "2026-12-13",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 55
+      }
+    },
+    {
+      "id": "nurix-nx5948-phase1-ash-update-20261213",
+      "event_key": "nurix:nx5948:phase1-ash-update:20261213",
+      "content_hash": "fnv1a:55ff2ffd",
+      "report_date": "2026-12-14",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_result",
+      "title": "Nurix: BTK 분해제 bexobrutideg, CLL/SLL 1상 반응 지속성 업데이트",
+      "summary": "[사실] 공유결합 BTK 억제제 치료 경험이 있는 CLL/SLL 환자 중 반응 평가 가능 66명에서 ORR 83.3%(55명), CR 3명이 보고됐다. PFS 분석 68명의 18개월 PFS는 54.0%였다. 재발·불응 안전성 분석 82명에서 3등급 이상 이상반응은 56.1%, 중대 이상반응은 32.9%였다. [해석] 1상 단일군 자료로 장기 반응 가능성을 보여주지만 비교 임상이나 3상 성공은 아니다. 용량제한독성이 없다는 표현을 이상반응이 없다는 뜻으로 해석하지 않는다. 예정된 웹캐스트와 결과 보도자료를 분리해 기록했다.",
+      "highlight": "ORR 83.3% · 18개월 PFS 54.0% · 1상·단일군 한계",
+      "company": "Nurix Therapeutics / Roche",
+      "drug": "bexobrutideg / NX-5948",
+      "nct": "NCT05131022",
+      "tags": [
+        "임상 결과"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/13/3420364/0/en/nurix-therapeutics-presents-updated-phase-1-data-at-ash-2026-demonstrating-durable-responses-to-bexobrutideg-in-relapsed-or-refractory-cll-sll-and-encouraging-activity-in-treatment.html"
+        }
+      ],
+      "published_at": "2026-12-13T14:02:00Z",
+      "published_date": "2026-12-13",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 55
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "12/14 지연 복구 · 일반 웹 검색 및 공식 원문 브라우저 검증",
+      "status": "partial",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "web_search_and_browser",
+      "reason": "2026-12-14 AM 구간 소급 조사·한국어 분석 2건 보강. 발행일과 KST 회차 구분. 전체 상장사·국가별 등록처 전수 검증 아님."
+    },
+    {
+      "source": "Legend Biotech",
+      "url": "https://www.globenewswire.com/news-release/2026/12/13/3420358/0/en/legend-biotech-presents-expanded-lb2501-data-at-ash-2026-showing-early-clinical-activity-of-cd19-cd20-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-b-cell-non-hodgkin-lymp.html",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 발행 시각 KST 환산."
+    },
+    {
+      "source": "Nurix Therapeutics / Roche",
+      "url": "https://www.globenewswire.com/news-release/2026/12/13/3420364/0/en/nurix-therapeutics-presents-updated-phase-1-data-at-ash-2026-demonstrating-durable-responses-to-bexobrutideg-in-relapsed-or-refractory-cll-sll-and-encouraging-activity-in-treatment.html",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 발행 시각 KST 환산."
+    }
+  ],
+  "display_mode": "research",
+  "report_date": "2026-12-14",
+  "slot": "AM",
+  "status": "partial",
+  "updated_at": "2026-12-14T04:15:18Z",
+  "window": {
+    "start": "2026-12-13T07:00:00.000Z",
+    "end": "2026-12-13T23:00:00.000Z"
+  },
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "지연 복구: 원문 검토·한국어 분석 2건 보강. 실제 생성 2026-12-14T04:15:18Z."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "이 구간 대사·심혈관·신장·안과 신규·실질 변경 직접 검증 미완료. 등록부 기준자료를 새 소식으로 발행하지 않았습니다."
+    },
+    "social": {
+      "status": "partial",
+      "message": "12/14 릴리·로슈 공식 채용 화면을 소급 점검했으나 이 회차 최초 게시일이 확인된 새 공고는 미확보. LinkedIn·X·모든 회사 검증 미완료. Arrowhead 반복 공고는 신규 발행하지 않습니다."
+    }
+  }
+}

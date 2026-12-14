@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T00:02:48Z",
+  "updated_at": "2026-12-14T04:15:18Z",
   "status": "partial",
   "items": [
     {
@@ -3335,6 +3335,30 @@
       "checked_at": "2026-12-11T00:02:48Z",
       "report_date": "2026-12-11",
       "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "12/14 브라우저 목록 확인. 최신12/8 가이던스 행사 예고. 구간 내 비만 신규 미확보. 다른 채널 전수 조사 아님.",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser_and_web_search"
+    },
+    {
+      "source": "OliX 공식 채널",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "12/14 브라우저 최신12/9까지 확인. CSR·한소 계약금 기존 사건 반복 제외. 이후 소식 없음 보장은 아님.",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser_and_web_search"
+    },
+    {
+      "source": "관심 키워드 일반 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "DD18·UCN2·OLX702A·zabopegdutide·MASH·관심기업 날짜 검색. 검증 가능한 신규 미확보. KIPRIS·KIND·등록처 스냅샷 비교·LinkedIn 개별 원문 미완료.",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser_and_web_search"
     }
   ],
   "sessions": [
@@ -6727,6 +6751,206 @@
       ],
       "new_keyword_item_count": 1,
       "summary": "AbbVie·Latent Labs AI 바이오의약 설계 협력1건 공식 검증. 개별자산·금전조건 미공개. 디앤디 해지통지·올릭스 기존소식 중복 제외. 일부 등록처·소셜·특허 대조 미완료."
+    },
+    {
+      "report_date": "2026-12-12",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "coverage": [
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "12/14 브라우저 목록 확인. 최신12/8 가이던스 행사 예고. 구간 내 비만 신규 미확보. 다른 채널 전수 조사 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "12/14 브라우저 최신12/9까지 확인. CSR·한소 계약금 기존 사건 반복 제외. 이후 소식 없음 보장은 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "관심 키워드 일반 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "DD18·UCN2·OLX702A·zabopegdutide·MASH·관심기업 날짜 검색. 검증 가능한 신규 미확보. KIPRIS·KIND·등록처 스냅샷 비교·LinkedIn 개별 원문 미완료.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+    },
+    {
+      "report_date": "2026-12-12",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "coverage": [
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "12/14 브라우저 목록 확인. 최신12/8 가이던스 행사 예고. 구간 내 비만 신규 미확보. 다른 채널 전수 조사 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "12/14 브라우저 최신12/9까지 확인. CSR·한소 계약금 기존 사건 반복 제외. 이후 소식 없음 보장은 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "관심 키워드 일반 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "DD18·UCN2·OLX702A·zabopegdutide·MASH·관심기업 날짜 검색. 검증 가능한 신규 미확보. KIPRIS·KIND·등록처 스냅샷 비교·LinkedIn 개별 원문 미완료.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+    },
+    {
+      "report_date": "2026-12-13",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "coverage": [
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "12/14 브라우저 목록 확인. 최신12/8 가이던스 행사 예고. 구간 내 비만 신규 미확보. 다른 채널 전수 조사 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "12/14 브라우저 최신12/9까지 확인. CSR·한소 계약금 기존 사건 반복 제외. 이후 소식 없음 보장은 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "관심 키워드 일반 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "DD18·UCN2·OLX702A·zabopegdutide·MASH·관심기업 날짜 검색. 검증 가능한 신규 미확보. KIPRIS·KIND·등록처 스냅샷 비교·LinkedIn 개별 원문 미완료.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+    },
+    {
+      "report_date": "2026-12-13",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "coverage": [
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "12/14 브라우저 목록 확인. 최신12/8 가이던스 행사 예고. 구간 내 비만 신규 미확보. 다른 채널 전수 조사 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "12/14 브라우저 최신12/9까지 확인. CSR·한소 계약금 기존 사건 반복 제외. 이후 소식 없음 보장은 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "관심 키워드 일반 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "DD18·UCN2·OLX702A·zabopegdutide·MASH·관심기업 날짜 검색. 검증 가능한 신규 미확보. KIPRIS·KIND·등록처 스냅샷 비교·LinkedIn 개별 원문 미완료.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+    },
+    {
+      "report_date": "2026-12-14",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "coverage": [
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "12/14 브라우저 목록 확인. 최신12/8 가이던스 행사 예고. 구간 내 비만 신규 미확보. 다른 채널 전수 조사 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "OliX 공식 채널",
+          "url": "https://t.me/s/olix_official",
+          "status": "partial",
+          "reason": "12/14 브라우저 최신12/9까지 확인. CSR·한소 계약금 기존 사건 반복 제외. 이후 소식 없음 보장은 아님.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "관심 키워드 일반 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "DD18·UCN2·OLX702A·zabopegdutide·MASH·관심기업 날짜 검색. 검증 가능한 신규 미확보. KIPRIS·KIND·등록처 스냅샷 비교·LinkedIn 개별 원문 미완료.",
+          "checked_at": "2026-12-14T04:15:18Z",
+          "method": "browser_and_web_search",
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
     }
   ]
 }

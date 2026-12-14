@@ -1046,6 +1046,136 @@
       "report_date": "2026-12-13",
       "slot": "AM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "id": "abbvie-epcoritamab-epcore-dlbcl4-primary-20261212",
+      "event_key": "abbvie:epcoritamab:epcore-dlbcl4-primary:20261212",
+      "content_hash": "fnv1a:fb869d89",
+      "report_date": "2026-12-13",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_result",
+      "title": "AbbVie: EPCORE DLBCL-4 3상 PFS 개선, OS는 미성숙",
+      "summary": "[사실] 재발·불응 DLBCL에서 epcoritamab·lenalidomide 병용은 R-GemOx 대비 진행 또는 사망 위험을 낮췄다. 미국 분석 PFS HR 0.40, 비미국 분석 0.44이며 완전관해율은 51.4% 대 28.3%였다. OS는 미성숙하고 HR 0.998로 생존 이득은 아직 확인되지 않았다. 3·4등급 이상반응은 89.0% 대 74.4%, 같은 등급 감염은 28.9% 대 9.4%였다. [해석] PFS 효능과 감염 위험을 함께 평가해야 한다. 이 병용요법은 연구 단계이며 이번 발표가 허가를 의미하지 않는다. 원문은 날짜만 제공해 정확한 시각은 미확인이다.",
+      "highlight": "PFS 개선 · OS 이득 미확인 · 중증 감염 증가",
+      "company": "AbbVie / Genmab",
+      "drug": "epcoritamab + lenalidomide",
+      "nct": "NCT06508658",
+      "tags": [
+        "임상 결과"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-12",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 55
+      }
+    },
+    {
+      "id": "bms-iberdomide-excaliber-pfs-20261212",
+      "event_key": "bms:iberdomide:excaliber-pfs:20261212",
+      "content_hash": "fnv1a:32a2f937",
+      "report_date": "2026-12-13",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_result",
+      "title": "BMS: EXCALIBER 3상, iberdomide 병용 PFS 42.1개월",
+      "summary": "[사실] 재발·불응 다발골수종 800명 대상 EXCALIBER에서 iberdomide·daratumumab·dexamethasone은 daratumumab·bortezomib·dexamethasone 대비 중앙 PFS 42.1개월 대 19.7개월, HR 0.49를 보였다. MRD 음성 완전반응은 40.3% 대 23.5%였다. 3·4등급 호중구감소는 81.6% 대 12.4%, 감염은 43.7% 대 21.2%였다. [해석] 기존 MRD 기반 가속승인을 뒷받침하는 확증 PFS 결과다. 오늘 새로 허가됐다는 뜻은 아니며, OS 개선도 이 수치로 단정하지 않는다. 항-CD38 불응 환자는 제외되어 적용 범위를 구분해야 한다.",
+      "highlight": "확증 PFS HR 0.49 · 감염·호중구감소 부담 점검",
+      "company": "Bristol Myers Squibb",
+      "drug": "iberdomide / ZENBEXUS",
+      "nct": "NCT04975997",
+      "tags": [
+        "임상 결과"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://news.bms.com/news/corporate-financial/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx"
+        }
+      ],
+      "published_at": "2026-12-12T13:30:00Z",
+      "published_date": "2026-12-12",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 55
+      }
+    },
+    {
+      "id": "city-city-fxi-phase1-ash-20261212",
+      "event_key": "city:city-fxi:phase1-ash:20261212",
+      "content_hash": "fnv1a:ece89570",
+      "report_date": "2026-12-13",
+      "slot": "AM",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "title": "City Therapeutics: 혈전증 RNAi CITY-FXI 1상, FXI 억제 약력학 공개",
+      "summary": "[사실] CITY-FXI 1상에서 건강인 15·50·150mg군(각 6명)의 평균 FXI 감소는 61%·79%·88%였다. 유전성 혈전 위험 300mg군은 계획 8명 중 7명 투약 시점에서 평균 95% 감소를 보였다. 눈가림 안전성 집계에서 중대·중증 이상반응이나 중단은 없었다. [해석] 응고인자 억제의 초기 약력학 자료이며 실제 혈전 예방 효과를 입증한 결과는 아니다. 6개월 간격 300mg 유지 효과는 모델링이다. 무릎관절 수술 환자 2상은 2027년 중반 계획으로 아직 결과가 없다. 함께 발표한 CITY-TFR2는 비임상 자료다.",
+      "highlight": "회사: City · 혈전색전 예방 후보 · 1상 안전성·FXI 약력학",
+      "company": "City Therapeutics",
+      "drug": "CITY-FXI",
+      "nct": "",
+      "tags": [
+        "심혈관",
+        "임상 결과"
+      ],
+      "sources": [
+        {
+          "label": "기업 공식 발표 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html"
+        }
+      ],
+      "published_at": "2026-12-12T20:00:00Z",
+      "published_date": "2026-12-12",
+      "collected_at": "2026-12-14T04:15:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-14T04:15:18Z"
+      },
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 85
+      },
+      "clinical": {
+        "sponsor": "City Therapeutics",
+        "conditions": [
+          "혈전색전질환"
+        ],
+        "phase": "1상",
+        "primary_endpoint": "안전성·내약성·FXI 약력학",
+        "brief_summary": "건강인·유전성 혈전 위험 성인의 단회·다회 용량상승 연구"
+      },
+      "clinical_event": {
+        "type": "result",
+        "evidence": "기업 ASH 결과 발표 본문 검증. 등록처 신규·필드 변경으로 집계하지 않음."
+      }
     }
   ],
   "display_mode": "research",
@@ -1053,7 +1183,7 @@
   "report_date": "2026-12-13",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-13T09:57:34.517Z",
+  "updated_at": "2026-12-14T04:15:18Z",
   "window": {
     "start": "2026-12-12T07:00:00.000Z",
     "end": "2026-12-12T23:00:00.000Z"
@@ -1425,17 +1555,51 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. 오가노이드·세포생물학 연구직. 서버 어댑터 미연결. 최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "12/14 지연 복구 · 일반 웹 검색 및 공식 원문 브라우저 검증",
+      "status": "partial",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "web_search_and_browser",
+      "reason": "2026-12-13 AM 구간 소급 조사·한국어 분석 3건 보강. 발행일과 KST 회차 구분. 전체 상장사·국가별 등록처 전수 검증 아님."
+    },
+    {
+      "source": "AbbVie / Genmab",
+      "url": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 날짜만 확인되어 시각 null·회차 경계 미확정."
+    },
+    {
+      "source": "Bristol Myers Squibb",
+      "url": "https://news.bms.com/news/corporate-financial/2026/ZENBEXUS-iberdomide-in-Combination-with-Daratumumab-and-Dexamethasone-ZDd-More-than-Doubled-Progression-Free-Survival-in-Relapsed-and-Refractory-Multiple-Myeloma-in-Phase-3-EXCALIBER-RRMM-Trial/default.aspx",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 발행 시각 KST 환산."
+    },
+    {
+      "source": "City Therapeutics",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420327/0/en/city-therapeutics-presents-phase-1-data-for-city-fxi-and-nonclinical-data-for-city-tfr2-at-ash.html",
+      "status": "ok",
+      "checked_at": "2026-12-14T04:15:18Z",
+      "method": "browser",
+      "reason": "본문 직접 검토·한국어 사실/해석 분리. 발행 시각 KST 환산."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "지연 복구: 원문 검토·한국어 분석 2건 보강. 실제 생성 2026-12-14T04:15:18Z."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "CITY-FXI 1상 결과 검토. 등록 신규·단순 갱신으로 집계하지 않습니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "12/14 릴리·로슈 공식 채용 화면을 소급 점검했으나 이 회차 최초 게시일이 확인된 새 공고는 미확보. LinkedIn·X·모든 회사 검증 미완료. Arrowhead 반복 공고는 신규 발행하지 않습니다."
     }
   }
 }

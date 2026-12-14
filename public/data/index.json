@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T22:26:52.823Z",
+  "updated_at": "2026-12-14T04:15:18Z",
   "reports": [
     {
       "date": "2026-12-14",
@@ -10,32 +10,49 @@
       "status": "partial"
     },
     {
+      "date": "2026-12-14",
+      "slot": "AM",
+      "file": "2026-12-14-AM.json",
+      "count": 2,
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "briefing_count": 2
+    },
+    {
       "date": "2026-12-13",
       "slot": "PM",
       "file": "2026-12-13-PM.json",
       "count": 20,
-      "status": "partial"
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "briefing_count": 0
     },
     {
       "date": "2026-12-13",
       "slot": "AM",
       "file": "2026-12-13-AM.json",
-      "count": 29,
-      "status": "partial"
+      "count": 32,
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "briefing_count": 3
     },
     {
       "date": "2026-12-12",
       "slot": "PM",
       "file": "2026-12-12-PM.json",
       "count": 192,
-      "status": "partial"
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "briefing_count": 0
     },
     {
       "date": "2026-12-12",
       "slot": "AM",
       "file": "2026-12-12-AM.json",
-      "count": 28,
-      "status": "partial"
+      "count": 31,
+      "status": "partial",
+      "updated_at": "2026-12-14T04:15:18Z",
+      "briefing_count": 3
     },
     {
       "date": "2026-12-11",
