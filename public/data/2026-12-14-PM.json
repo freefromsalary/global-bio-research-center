@@ -23,7 +23,7 @@
       "infographic": null,
       "event_key": "60aaa2f2cdcc56c925841bd9c9c0a10bb109f10e57a588de8d219f4f19738556",
       "content_hash": "45e0810e5bb6e6ce6577048ce1ca6b1c48bbb7bae5f15fd820bacbf8d64c23c0",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5175155007",
         "first_posted_at": null,
@@ -62,7 +62,7 @@
       "infographic": null,
       "event_key": "e07cca18aaa6b5df8224aad0244bdbac6cc97653ff000e8997aee170034400ec",
       "content_hash": "644f552bae219867d9e06ebf2fcb5fb7147049e53d6d3877b6b20e93b96fa4d8",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5266183007",
         "first_posted_at": null,
@@ -101,7 +101,7 @@
       "infographic": null,
       "event_key": "326189ed961dbac6369e395d8aa4730d7a153dca9b8e14e2e8c442e718df8f5b",
       "content_hash": "da3cdc236f328bf52119086f38248a8e4762676b798acc92e329417f45244225",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5296264007",
         "first_posted_at": null,
@@ -140,7 +140,7 @@
       "infographic": null,
       "event_key": "82f52d45f5c54b3c906f0435f77bf2eaf6787b6221fc54999ac052d27ea737a5",
       "content_hash": "a1dad32b12e0e8866cf604f10bf0cf5c6445dba0e8e5a68ae5bbf6e300d28859",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5280910007",
         "first_posted_at": null,
@@ -179,7 +179,7 @@
       "infographic": null,
       "event_key": "ad081be5dd882333ff9900babad0b34e153cc415f09ad3f7b56db7481037c799",
       "content_hash": "6ce6c9840f51a56b28908969db231d41593c537e55ab7265be758038fa2519b5",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5281925007",
         "first_posted_at": null,
@@ -218,7 +218,7 @@
       "infographic": null,
       "event_key": "b516b31c26f806d8318fa7576d2c6bd53b6258c4804f48b94bfccc9ba8d4ca97",
       "content_hash": "a88ea2d82f73b45ef7843d33bf2caf273c4e20d16edb8bc602454a9fb6eb390a",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5133490007",
         "first_posted_at": null,
@@ -257,7 +257,7 @@
       "infographic": null,
       "event_key": "781dca8923050940f573583dd9af85deeed68a6d99ab15ffc202512c7b7eedc4",
       "content_hash": "b51049cd177d220ceda7a78478889bd5ff9bb7a2dd1ab5de949a8205e1905e0d",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5301262007",
         "first_posted_at": null,
@@ -296,7 +296,7 @@
       "infographic": null,
       "event_key": "9ca56364c4c0cfaa06feeb6ce2d5bc0fdce817c5b7a28908be3deb37c6b746fd",
       "content_hash": "9a089457fc8c89b8b64952ac92b04e28f785ecfb48d7385f5a8889bcbe7cd472",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.843Z",
       "job": {
         "id": "5321074007",
         "first_posted_at": null,
@@ -338,7 +338,7 @@
       "infographic": null,
       "event_key": "67bc06883c461e18aa1392331fde0caec0c01f1c6163d0eab0793fcbb54c824a",
       "content_hash": "2362a35f276448c29607e1e8a53c2afb11a7d9ca177ba346beae06c4c5916c7e",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5124573007",
         "first_posted_at": null,
@@ -380,7 +380,7 @@
       "infographic": null,
       "event_key": "15d112b13ef5bb78fde9cace802431232ef6403d4901c26854c9cde7711898e3",
       "content_hash": "f50ec36fe51d2e0de68cdf6468ac1717db888d15f48b678eaa5da838357cbe92",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5279189007",
         "first_posted_at": null,
@@ -419,7 +419,7 @@
       "infographic": null,
       "event_key": "1ade48591c8951f621f71a9b99debad24b2480998a3131828a9f64c436f6e363",
       "content_hash": "066aef0d1b87c15b52554a3f08884d6a5dc2f3630ce607bf338c46f1d6e230b3",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5221763007",
         "first_posted_at": null,
@@ -458,7 +458,7 @@
       "infographic": null,
       "event_key": "63d0ecdb40842b5fe15f8480b781cf6fdf94811450c85f757a7be0cd1bfee825",
       "content_hash": "58ffc99ee85d286c4056248d990593af2f9a18a62e2b5883f8d8dcbe4c8f22ba",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5321024007",
         "first_posted_at": null,
@@ -497,7 +497,7 @@
       "infographic": null,
       "event_key": "7403253f0b19fea611416bcc652a48df3e314a6deda33f51b60c24e23e8966ed",
       "content_hash": "27cc15ff72e3003add94dfae3cbffbac740f3f91babdd165aaea76f515ea8b30",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5232760007",
         "first_posted_at": null,
@@ -536,7 +536,7 @@
       "infographic": null,
       "event_key": "e26da7f285cc675fb58ab0607eb8c62ce949b116c0aa86a92ddc271a47965758",
       "content_hash": "cdeb1a9d2ed37c2fdb811a99c9121f04246265f80fd633fc2f38cdebacc69abf",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5269941007",
         "first_posted_at": null,
@@ -575,7 +575,7 @@
       "infographic": null,
       "event_key": "34fc398d0acda291b4d93641774a062f22183141cdd97cec8cf82457559316ff",
       "content_hash": "3fae9400e9d0745f8c7b5129642ec3312693dceb3cf6fa6d91f164cbfeb2d374",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5271926007",
         "first_posted_at": null,
@@ -614,7 +614,7 @@
       "infographic": null,
       "event_key": "9145b0361fa703e51b85bfa7355b9ddaed07e99b337f9122933672738d676fcd",
       "content_hash": "529eac16c15dc9ec8ff0a0413cf1efd195cfd6888fac37a6decc1a8a22e4f7cf",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5189599007",
         "first_posted_at": null,
@@ -653,7 +653,7 @@
       "infographic": null,
       "event_key": "1b8a7d2ca1074be3be73d0be85e1de3c57f595d0d5461827fd40d1c526eabace",
       "content_hash": "970787ce5a4ebb122f3c1a10294c882abfc918ca6141689ff2337d9b815a5045",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5265643007",
         "first_posted_at": null,
@@ -692,7 +692,7 @@
       "infographic": null,
       "event_key": "052dd007782f747ccdc6b5bfaff3ba317e447b36657cb1c5de5c524723ccecbb",
       "content_hash": "cccfdd202ec6284ec9975f82e53e8d708d2fbcd5b1bdbf7fb85b15dd69d153d1",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5323277007",
         "first_posted_at": null,
@@ -731,7 +731,7 @@
       "infographic": null,
       "event_key": "3c7ed519a820e632dcd677261f42d919d1fd734e0fb604eb56393933d39a2862",
       "content_hash": "098b04ce2dbf1d4174b080dded61dd6eda42e39c6e27092f74c4f466f90d4ab2",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5265558007",
         "first_posted_at": null,
@@ -770,7 +770,7 @@
       "infographic": null,
       "event_key": "3ffc4b8816b1f270ae6bfd2623efdff099441125ddb0bbf86b1a8115140879f0",
       "content_hash": "c61afca28eee50b3d44a8bfd84e74e44386b6ec28bb095a4aeb3dfa0acf46185",
-      "collected_at": "2026-12-13T22:26:52.542Z",
+      "collected_at": "2026-12-14T10:39:07.844Z",
       "job": {
         "id": "5301335007",
         "first_posted_at": null,
@@ -785,6 +785,35 @@
       "report_date": "2026-12-14",
       "slot": "PM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "Ainnocence reports 21.2% of designs out-binding the reference antibody across 3,248 wet-lab tests",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): 43 of 45 measured campaigns delivered a lead that beats the reference, with gains from 2.1× to 13.1× against named clinical and marketed assets. The company is publishing the criterion and the denominator behind each figure.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioSpace 바이오 산업 뉴스",
+          "url": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests"
+        }
+      ],
+      "published_at": "2026-12-14T05:00:00.000Z",
+      "infographic": null,
+      "event_key": "2525200ee8a398285cb3095e8eb57f6a0a8bf6e8f2fb283283b890cc7dd6a482",
+      "content_hash": "320329461f1fcbbf103f20e072acec859a586323b722a2d2df64e31f2d425bf1",
+      "collected_at": "2026-12-14T10:37:48.264Z",
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 0
+      },
+      "report_date": "2026-12-14",
+      "slot": "PM",
+      "id": "80cea5c7cfdaf7493ba33f6862b7aeb13c59d4df5332f53e4baf3fd483fa8e44"
     }
   ],
   "display_mode": "research",
@@ -792,7 +821,7 @@
   "report_date": "2026-12-14",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-13T22:26:52.823Z",
+  "updated_at": "2026-12-14T10:39:08.198Z",
   "window": {
     "start": "2026-12-13T23:00:00.000Z",
     "end": "2026-12-14T07:00:00.000Z"
@@ -894,6 +923,367 @@
       "section": "social",
       "count": 20,
       "checked_at": "2026-12-13T22:26:52.542Z"
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "SBP 공식 공시",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "DART 국내 공시",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "ANZCTR",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "EU CTIS",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "WHO ICTRP",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "한국 CRIS",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "중국 ChiCTR",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "일본 jRCT",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Novo 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Roche 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "GSK 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "웹 검색·공식 원문 확인 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "공식 웹 원문 검토 대상. 피부·두피·모낭·세포생물학 등 바이오 연구직 포함. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "공식 웹 원문 검토 대상. 오가노이드·세포생물학 연구직. 서버 어댑터 미연결. 최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "BioSpace 바이오 산업 뉴스",
+      "status": "ok",
+      "section": "news",
+      "count": 1,
+      "checked_at": "2026-12-14T10:37:48.270Z"
+    },
+    {
+      "source": "BioPharma Dive 산업 뉴스",
+      "status": "ok",
+      "section": "news",
+      "count": 0,
+      "checked_at": "2026-12-14T10:37:48.366Z"
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "status": "ok",
+      "section": "social",
+      "count": 0,
+      "checked_at": "2026-12-14T10:37:48.433Z"
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "status": "failed",
+      "section": "news",
+      "reason": "The operation was aborted due to timeout"
+    },
+    {
+      "source": "GlobeNewswire 바이오 전체 기업",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "GlobeNewswire 제약 전체 기업",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 404"
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "ClinicalTrials.gov 대사",
+      "status": "ok",
+      "section": "clinical",
+      "count": 87,
+      "checked_at": "2026-12-14T10:39:07.441Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 심혈관·신장",
+      "status": "ok",
+      "section": "clinical",
+      "count": 139,
+      "checked_at": "2026-12-14T10:39:07.687Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 안과",
+      "status": "ok",
+      "section": "clinical",
+      "count": 4,
+      "checked_at": "2026-12-14T10:39:07.725Z"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "status": "ok",
+      "section": "social",
+      "count": 20,
+      "checked_at": "2026-12-14T10:39:07.844Z"
     },
     {
       "source": "Novo 공식 IR·실적·발표자료",
