@@ -91,9 +91,12 @@ async function load(){
       }));result.push(...batch);
     }
     reports=result;rows=briefingRows(reports.flatMap(r=>r.items||[]));
-    if(reports[0]){$('#date').value=reports[0].report_date;slot=reports[0].slot;}
+    const available=[...reports].sort((a,b)=>b.report_date.localeCompare(a.report_date)||b.slot.localeCompare(a.slot));
+    const initial=available.find(r=>(r.items||[]).some(i=>i.editorial_review?.status==='reviewed'))||available[0];
+    if(initial){$('#date').value=initial.report_date;slot=initial.slot;}
+    if(initial&&available[0]!==initial){$('#caption').dataset.latestPending='최신 회차는 원문 검토 대기 중입니다. 최근 검토된 보고서를 표시합니다.';}
     else $('#date').value=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-    syncSlots();render();
+    syncSlots();render();if(initial&&available[0]!==initial)$('#status').textContent+=' · 최신 회차 검토 미완료: 최근 검토된 보고서 표시';
   }catch(e){$('#status').textContent=e.message;}
 }
 function syncSlots(){$('#slots').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.slot===slot));}

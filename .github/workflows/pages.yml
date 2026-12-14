@@ -37,14 +37,15 @@ jobs:
         env:
           SCHEDULE: ${{ github.event.schedule }}
         run: |
-          echo "REPORT_DATE=$(TZ=Asia/Seoul date +%F)" >> "$GITHUB_ENV"
-          if [ "$SCHEDULE" = '0 23 * * *' ]; then
-            echo 'SLOT=AM' >> "$GITHUB_ENV"
-          elif [ "$SCHEDULE" = '0 7 * * *' ]; then
+          HOUR=$(TZ=Asia/Seoul date +%H)
+          if [ "$HOUR" -lt 8 ]; then
+            echo "REPORT_DATE=$(TZ=Asia/Seoul date -d yesterday +%F)" >> "$GITHUB_ENV"
             echo 'SLOT=PM' >> "$GITHUB_ENV"
-          elif [ "$(TZ=Asia/Seoul date +%H)" -lt 16 ]; then
+          elif [ "$HOUR" -lt 16 ]; then
+            echo "REPORT_DATE=$(TZ=Asia/Seoul date +%F)" >> "$GITHUB_ENV"
             echo 'SLOT=AM' >> "$GITHUB_ENV"
           else
+            echo "REPORT_DATE=$(TZ=Asia/Seoul date +%F)" >> "$GITHUB_ENV"
             echo 'SLOT=PM' >> "$GITHUB_ENV"
           fi
       - name: Collect official sources
