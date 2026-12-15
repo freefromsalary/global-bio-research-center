@@ -1,0 +1,669 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-15",
+  "slot": "AM",
+  "items": [
+    {
+      "report_date": "2026-12-15",
+      "slot": "AM",
+      "collected_at": "2026-12-15T00:45:56Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-15T00:45:56Z"
+      },
+      "section": "news",
+      "kind": "license_closing",
+      "title": "Nxera·AbbVie: EP4 도입 계약 종결·선급금 1억 달러 수령",
+      "summary": "[사실] Nxera는 NXE0033744를 포함한 EP4 작용제 프로그램의 AbbVie 글로벌 독점 라이선스가 12월 3일 종결됐고 선급금 1억 달러를 수령했다고 12월 14일 발표했다. 최초 계약 발표는 11월 4일이었다. 추가 개발·상업 마일스톤은 최대 13억7천만 달러이며 매출 로열티가 별도다. 선급금은 감사인 협의를 전제로 4분기 수익 인식이 예상된다. [해석] 새 계약 체결이 아니라 기존 계약의 종결·현금 유입 후속 확인이다. 잠재 마일스톤을 확정 매출에 합산하지 않는다. NXE0033744는 IBD용 경구·장 표적 EP4 작용제로 MASH 자산은 아니지만 AbbVie 사업개발 맥락에 해당한다. 한국시간 12/14 17:31 발표로 오늘 오전 구간에 배정했다.",
+      "company": "Nxera Pharma / AbbVie",
+      "drug": "NXE0033744 / EP4 agonist",
+      "nct": "",
+      "highlight": "종결일 12/3 · 선급금 $100m 수령 · 최대 $1.37bn은 조건부",
+      "published_at": "2026-12-14T08:31:00Z",
+      "event_date": "2026-12-03",
+      "sources": [
+        {
+          "label": "Nxera 공식 배포 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420446/0/en/nxera-pharma-announces-closing-of-global-license-agreement-with-abbvie-and-receipt-of-us-100-million-upfront-payment.html"
+        }
+      ],
+      "tags": [
+        "AbbVie",
+        "BD",
+        "라이선스 종결",
+        "선급금",
+        "IBD"
+      ],
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "id": "nxera-abbvie-ep4-license-closing-upfront-20261214",
+      "event_key": "nxera:abbvie:ep4-license-closing-upfront:20261214",
+      "content_hash": "fnv1a:f1f3732",
+      "published_date": "2026-12-14"
+    },
+    {
+      "report_date": "2026-12-15",
+      "slot": "AM",
+      "collected_at": "2026-12-15T00:45:56Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-15T00:45:56Z"
+      },
+      "section": "news",
+      "kind": "clinical_result",
+      "title": "AbbVie: RINVOQ HS 3상, 16주 HiSCR50 48.9% 대 27.7%",
+      "summary": "[사실] 생물학적 제제에 반응이 부족하거나 내약성이 없는 중등도·중증 화농성 한선염 환자 1,329명의 Step-Up HS 3상에서 upadacitinib 30mg은 16주 HiSCR50 48.9%, 위약은 27.7%였다(p<0.001). HiSCR75는 32.8% 대 16.5%이며 순위화 이차 평가변수도 충족했다고 밝혔다. 전체 이상반응은 62.1% 대 57.1%, 중대 이상반응은 3.6% 대 3.8%였다. [해석] 기존 치료 경험 환자의 추가 경구 치료 가능성을 보여주지만 HS 적응증은 미승인이다. 이번 16주 요약으로 장기 안전성·허가를 확정하지 않는다. JAK 계열의 감염·혈전 등 경고도 유지된다. 원문 날짜는 12/14이나 정확한 발표 시각은 미확인이므로 회차 경계는 확정하지 않았다.",
+      "company": "AbbVie",
+      "drug": "upadacitinib / RINVOQ",
+      "nct": "NCT05889182",
+      "highlight": "16주 3상 효능 개선 · HS 적응증 미승인 · 장기 자료 추가 필요",
+      "published_at": null,
+      "sources": [
+        {
+          "label": "AbbVie 공식 뉴스룸",
+          "url": "https://news.abbvie.com/2026-12-14-AbbVies-Upadacitinib-RINVOQ-R-Succeeds-at-Week-16-in-Phase-3-Study-of-Patients-with-Moderate-to-Severe-Hidradenitis-Suppurativa-Where-Limited-Treatment-Options-Exist"
+        }
+      ],
+      "tags": [
+        "3상",
+        "HS",
+        "화농성 한선염",
+        "JAK"
+      ],
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 35
+      },
+      "id": "abbvie-upadacitinib-stepup-hs-week16-20261214",
+      "event_key": "abbvie:upadacitinib:stepup-hs-week16:20261214",
+      "content_hash": "fnv1a:72c1e1cd",
+      "published_date": "2026-12-14"
+    },
+    {
+      "report_date": "2026-12-15",
+      "slot": "AM",
+      "collected_at": "2026-12-15T00:45:56Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-15T00:45:56Z"
+      },
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "EyePoint: DURAVYU DME 3상, 독립 안전성 위원회가 변경 없이 지속 권고",
+      "summary": "[사실] EyePoint는 눈가림 중간 안전성 자료를 검토한 독립 DSMC가 당뇨병성 황반부종(DME) 3상 COMO·CAPRI를 프로토콜 변경 없이 지속하도록 권고했다고 발표했다. 두 시험은 총 551명 등록을 마쳤고 DURAVYU 2.7mg 6개월 간격 투여와 허가 용법 aflibercept를 비교한다. 주평가변수는 52·56주 혼합 시점 평균 최대교정시력 변화의 비열등성이다. 톱라인은 2027년 4분기 초 예정이라고 밝혔다. [해석] 정기 안전성 검토의 지속 권고로, 3상 유효성 성공·비열등성 입증이나 허가가 아니다. 회사가 설명한 보충 주사 기준 변경은 기존 변경의 재설명이며 오늘 등록처 필드 변경으로 집계하지 않는다. 임상 진행 발표로 보존한다.",
+      "company": "EyePoint",
+      "drug": "vorolanib intravitreal insert / DURAVYU",
+      "nct": "NCT07449936 / NCT07449923",
+      "highlight": "DME · COMO·CAPRI 총551명 · 안전성 지속 권고이며 유효성 결과 아님",
+      "published_at": "2026-12-14T12:00:00Z",
+      "sources": [
+        {
+          "label": "EyePoint 공식 배포 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420558/0/en/eyepoint-announces-positive-dsmc-recommendation-for-pivotal-phase-3-trials-of-duravyu-in-diabetic-macular-edema-dme.html"
+        }
+      ],
+      "tags": [
+        "안과",
+        "당뇨병성 황반부종",
+        "DME",
+        "DSMC",
+        "NCT07449936",
+        "NCT07449923"
+      ],
+      "research": {
+        "topics": [
+          "대사",
+          "안과"
+        ],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "clinical": {
+        "sponsor": "EyePoint",
+        "conditions": [
+          "당뇨병성 황반부종(DME)"
+        ],
+        "phases": [
+          "PHASE3"
+        ],
+        "status": "총551명 등록 완료 · 눈가림 시험 진행",
+        "enrollment": {
+          "count": 551
+        },
+        "primary_outcomes": [
+          {
+            "measure": "52·56주 혼합 시점 평균 BCVA 변화의 aflibercept 대비 비열등성"
+          }
+        ],
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "DURAVYU 2.7 mg / aflibercept"
+          }
+        ]
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 12/14 DSMC 발표. 정기 안전성 권고이며 등록 신규·주요필드 변화 증거 아님."
+      },
+      "id": "eyepoint-duravyu-como-capri-dsmc-20261214",
+      "event_key": "eyepoint:duravyu:como-capri:dsmc:20261214",
+      "content_hash": "fnv1a:7a329ecd",
+      "published_date": "2026-12-14"
+    },
+    {
+      "report_date": "2026-12-15",
+      "slot": "AM",
+      "collected_at": "2026-12-15T00:45:56Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-15T00:45:56Z"
+      },
+      "section": "news",
+      "kind": "asset_sale_agreement",
+      "title": "Arrowhead: 우선심사권 2억1천만 달러 매각 계약, 종결은 조건부",
+      "summary": "[사실] Arrowhead는 희귀소아질환 우선심사권(PRV)을 2억1천만 달러에 매각하는 계약을 발표했다. 원래 plozasiran의 중증 고중성지방혈증(sHTG) 적응증 확대 신청에 사용할 계획이었으나, STAR 시범 프로그램 참여로 PRV 없이 6개월 우선심사 대상이 될 수 있어 매각한다고 설명했다. 거래 종결은 HSR 대기기간 및 통상 조건 충족에 달려 있다. [해석] 재무·규제 전략 사건이며 매각대금 수령 완료나 sHTG 허가를 뜻하지 않는다. 2027년 2분기 sHTG 출시는 성공적인 신청·심사·승인에 달린 회사 목표다. SEC 첨부 발표일은 12/14이며 정확한 발표 시각은 미확인이다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "plozasiran / REDEMPLO",
+      "nct": "",
+      "highlight": "PRV $210m 매각 계약 · 조건부 종결 · sHTG 허가 확정 아님",
+      "published_at": null,
+      "sources": [
+        {
+          "label": "Arrowhead SEC 공시 첨부 원문",
+          "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-202612148kex991.htm"
+        }
+      ],
+      "tags": [
+        "대사",
+        "심혈관",
+        "PRV",
+        "STAR",
+        "sHTG",
+        "거래 계약"
+      ],
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "id": "arrowhead-prv-sale-agreement-20261214",
+      "event_key": "arrowhead:prv-sale-agreement:20261214",
+      "content_hash": "fnv1a:c5f0b693",
+      "published_date": "2026-12-14"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "브라우저 본문이 비어 공고 목록 미확인. 공고 없음 판정 아님."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "브라우저 본문이 비어 공고 목록 미확인. 공고 없음 판정 아님."
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "브라우저 본문이 비어 공고 목록 미확인. 공고 없음 판정 아님."
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "브라우저 본문이 비어 공고 목록 미확인. 공고 없음 판정 아님."
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "공식 채용 진입 화면 확인. 개별 공고·최초 게시일 전체 대조는 미완료. 기존 취합 공고는 재발행하지 않음."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
+      "status": "partial",
+      "section": "social",
+      "method": "browser",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "reason": "기존 공고 주소에서 메뉴·다른 최근 공고만 확인. 기존 공고 본문 유효성 미확인."
+    },
+    {
+      "source": "Nxera 공식 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420446/0/en/nxera-pharma-announces-closing-of-global-license-agreement-with-abbvie-and-receipt-of-us-100-million-upfront-payment.html",
+      "status": "ok",
+      "reason": "본문·회사·금액·시각 검증. 12/3 종결과 12/14 공개 구분.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie 공식 결과",
+      "url": "https://news.abbvie.com/2026-12-14-AbbVies-Upadacitinib-RINVOQ-R-Succeeds-at-Week-16-in-Phase-3-Study-of-Patients-with-Moderate-to-Severe-Hidradenitis-Suppurativa-Where-Limited-Treatment-Options-Exist",
+      "status": "ok",
+      "reason": "3상 효과·안전성·NCT·미승인 여부 직접 검증. 시각 미확인 null.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "EyePoint 공식 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420558/0/en/eyepoint-announces-positive-dsmc-recommendation-for-pivotal-phase-3-trials-of-duravyu-in-diabetic-macular-edema-dme.html",
+      "status": "ok",
+      "reason": "DSMC 지속 권고·총551명·NCT2건 검증. 3상 유효성 성공으로 표현하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 SEC 첨부",
+      "url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-202612148kex991.htm",
+      "status": "ok",
+      "reason": "PRV 매각 계약·조건부 종결·STAR 맥락 검증. 수령 완료로 표현하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "AnaptysBio SEC 공시",
+      "url": "https://www.sec.gov/Archives/edgar/data/1370053/000119312526495615/anab-20261214.htm",
+      "status": "ok",
+      "reason": "본문 확인. 12/11 Vanda CRL에 대한12/14 파트너 재공시로 새 FDA 결정으로 발행하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "url": "https://www.ddpharmatech.com/",
+      "status": "failed",
+      "reason": "브라우저 접근 차단·트래픽 오류. DART 회사별 검색으로 대체.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "OliX 공식 소통",
+      "url": "https://t.me/s/olix_official",
+      "status": "partial",
+      "reason": "최신 OLX301A Medsafe 승인 기존12/14PM 사건 반복 제외. OLX301X 표기는 새코드 별칭 확정 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신 목록12/12 ELREXFIO 결과 확인. 관심 비만 자산 신규 본문 미확보. 모든 파이프라인 점검 완료 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 뉴스룸",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "목록 로딩 불완전. MASH·BD 신규 유무 미확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 공식 뉴스룸",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results. MASH·BD 뉴스 없음 판정 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 파이프라인",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 파이프라인 본문 확인. 구조화 이전 비교 없어 신규 변경으로 집계 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov 관심코드 검색",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 화면 용어집만 표시. 최초 공개일·필드 스냅샷 비교 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈 최근공시 목록 확인. 08시 이후 공시를 오전 구간에 배정 안함. 기업별 과거구간 검색 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "DART 디앤디 실제 검색",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "ok",
+      "reason": "디앤디파마텍 입력 후 실제 회사 검색. 최신12/9 해지청구권 행사 통지. 기존 사건 반복 제외, 계약 해지 확정으로 표현 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS 디앤디 실제 검색",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍 검색 국내22·해외영문4 확인. 경구 제형 등 출원인·번호 확인. 공개일/등록일/권리이전 비교 미완료. Adimab IL18 무관 항목 제외.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "공개 LinkedIn 관심코드 검색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28DD18+OR+UCN2+OR+zabopegdutide+OR+OLX702A%29+after%3A2026-12-14",
+      "status": "partial",
+      "reason": "브라우저 검색 결과 일치 없음. 전체 LinkedIn에 관련 소식 없음 판정 아님. 웹 탐색의 OliX 회사 페이지는 기존 CSR 언급이므로 반복 제외.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "Nasdaq 기업군",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "failed",
+      "reason": "브라우저 본문 시간초과. 북미 상장사 전체 확장 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "KRX 기업군",
+      "url": "https://kind.krx.co.kr/corpgeneral/corpList.do",
+      "status": "failed",
+      "reason": "서비스 이용 불편 안내. 한국 상장사 전체 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "HKEX 기업군",
+      "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities",
+      "status": "partial",
+      "reason": "시장·필터 화면 확인, 개별 바이오 상장기업 전체 조사 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "일반 웹·독립 매체·연구 직무 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "기업 미지정 12/14 biotech/pharma·MASH·obesity·ophthalmology·licensing·실적 검색. Ophthalmology Times·Nasdaq 교차검증, 영문 organoid research technician·프랑스어 technicien recherche biologie·공개X 탐색. Utrecht 기존 공고 중복 제외. 다른 직무는 공식 원문 미검토로 발행 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://trialsearch.who.int/",
+      "status": "not_checked",
+      "reason": "WHO·CTIS·국가별 등록처, 모든 기업 IR·실적·컨콜 Q&A, 유럽·아시아 기업 전체 및 소셜·특허 출원인 전수 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T00:45:56Z",
+      "report_date": "2026-12-15",
+      "slot": "AM"
+    }
+  ],
+  "updated_at": "2026-12-15T00:45:56Z",
+  "status": "partial",
+  "window": {
+    "start": "2026-12-14T07:00:00Z",
+    "end": "2026-12-14T23:00:00Z"
+  },
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "공식 본문 검토3건: Nxera·AbbVie 계약 종결, RINVOQ HS3상, Arrowhead PRV 매각 계약. 날짜만 제공된 원문은 시각 null·회차 경계 미확정. 실적·컨콜 전수조사 미완료."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "DURAVYU DME3상 DSMC 지속 권고1건. 유효성 결과·신규 등록·오늘 주요필드 변경 아님. 등록처별 스냅샷 전수 대조 미완료."
+    },
+    "social": {
+      "status": "partial",
+      "message": "25개 공식 채용 창구 진입 확인, 다수 공고 목록·날짜 검증 미완료. 기존 Utrecht·Arrowhead 공고 반복 제외. 검증된 신규 채용 미확보는 전체 채용 없음 의미 아님."
+    }
+  }
+}
