@@ -1,15 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T00:45:56Z",
+  "updated_at": "2026-12-15T03:00:16.609Z",
   "reports": [
     {
       "date": "2026-12-15",
       "slot": "AM",
       "file": "2026-12-15-AM.json",
-      "count": 4,
-      "briefing_count": 4,
-      "status": "partial",
-      "updated_at": "2026-12-15T00:45:56Z"
+      "count": 179,
+      "status": "partial"
     },
     {
       "date": "2026-12-14",
