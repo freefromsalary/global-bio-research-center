@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T00:45:56Z",
+  "updated_at": "2026-12-15T14:28:37Z",
   "status": "partial",
   "items": [
     {
@@ -3839,6 +3839,206 @@
       "checked_at": "2026-12-15T00:45:56Z",
       "report_date": "2026-12-15",
       "slot": "AM"
+    },
+    {
+      "source": "HK이노엔 DART 공식 공시",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900089",
+      "status": "ok",
+      "reason": "공식 본문·상대방·계약기간·비공개 금액·조건부 수익 검증. 허가·출시로 표현 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "url": "https://www.ddpharmatech.com/",
+      "status": "failed",
+      "reason": "브라우저 차단·트래픽 오류. DART 실제 회사 검색으로 대체.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "DART 디앤디 실제 검색",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "ok",
+      "reason": "최신12/15 주주명부 기준일 설정은 단순 행정 공시로 제외. 12/9 경구계약 해지청구 통지는 기존 사건 반복 제외.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "DART 올릭스 검색",
+      "url": "https://dart.fss.or.kr/dsab001/main.do",
+      "status": "partial",
+      "reason": "회사명 변경 후 기존 디앤디 결과가 남아 올릭스 검색 성공으로 집계하지 않음. 공식 소통 대체 확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "OliX 공식 소통",
+      "url": "https://t.me/olix_official/165",
+      "status": "ok",
+      "reason": "17:29:46 KST 추가 투자 발표 본문·datetime 검증. 16시 이후여서 오후 구간 신규로 넣지 않고 후속 대기 후보로 보존. 공식 뉴스룸584는 트래픽 오류.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 IR",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "partial",
+      "reason": "최신 목록12/12 ELREXFIO 확인. 관심 비만 자산 신규 원문 미확보. 12/15 미국 컨콜은 이 회차 구간 이후 일정.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 IR",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "status": "partial",
+      "reason": "목록 로딩 불완전. MASH·BD 뉴스 없음 판정 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead 공식 IR",
+      "url": "https://www.gilead.com/news",
+      "status": "partial",
+      "reason": "Loading Results 상태. MASH·BD 개별 원문 미확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "AbbVie 공식 IR",
+      "url": "https://news.abbvie.com/",
+      "status": "partial",
+      "reason": "12/14 RINVOQ 등 기존 사건 목록 확인·반복 제외. MASH·BD 전수 검증 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 파이프라인",
+      "url": "https://www.madrigalpharma.com/pipeline/",
+      "status": "partial",
+      "reason": "현재 파이프라인 본문 확인. 이전 스냅샷 대조 없어 실질 신규 변화 판정 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials 관심코드 검색",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "검색 화면 용어집만 표시. 최초공개·주요필드 비교 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "status": "partial",
+      "reason": "홈 로딩 불완전. 구간 기업별 공시 전체 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS 디앤디 실제 검색",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍 실제검색 국내22·해외영문4 확인. 공개·등록·권리이전 날짜 대조 미완료로 신규 특허 발행 안함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "공개 LinkedIn 관심코드 검색",
+      "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28DD18+OR+UCN2+OR+zabopegdutide+OR+OLX702A%29+after%3A2026-12-14",
+      "status": "partial",
+      "reason": "DD18와 동명인 무관 직무 프로필 제외. 개별 관련 게시물 미검증.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "Nasdaq 기업군",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+      "status": "partial",
+      "reason": "NBI 지수 개요 화면 확인. 개별 북미 기업군 전수 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "KRX 기업군",
+      "url": "https://kind.krx.co.kr/corpgeneral/corpList.do",
+      "status": "failed",
+      "reason": "서비스 이용 불편 안내. 개별 상장사 확장 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "HKEX 기업군",
+      "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities",
+      "status": "partial",
+      "reason": "빈 본문. 아시아 기업 전체 대조 미완료.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "기업미지정 일반 웹·직무·공개 소셜 검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/15 biotech/pharma licensing·trial·MASH·obesity·ophthalmology, DD/OliX, research technician organoid, 프랑스어 technicien biologie 및 공개 LinkedIn/X 탐색. 단순 기존 기사 재게재·MASH 동명 마케팅 회사 제외. 채용 개별 공식 원문 미검증.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "Chugai 공식 PDF",
+      "url": "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261215_eGlofitamab_STARGLO_NDA.pdf&rep=130%2C1313&src=%5B%250%5D%2C%5B%251%5D",
+      "status": "failed",
+      "reason": "실제 브라우저 PDF 이동·내보내기 중 도구 응답 장기 지연 후 실행 만료. 필수 브라우저 본문 검증 완료 못해 발행 제외. 이 확인 지연으로 보고서 생성도 지연됨.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "미점검 범위",
+      "url": "https://trialsearch.who.int/",
+      "status": "not_checked",
+      "reason": "국가별 임상 등록처·모든 상장사 IR/실적/컨콜·특허 출원인 전수 대조 미완료. 서버 기본 수집과 별개 로컬 조사.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-15T10:01:53Z",
+      "report_date": "2026-12-15",
+      "slot": "PM"
     }
   ],
   "sessions": [
@@ -7890,6 +8090,229 @@
       ],
       "summary": "AbbVie·Nxera EP4 계약 종결·선급금 수령1건 확인. 기존 계약의 실질 후속이며 MASH 자산이 아니라 AbbVie BD 맥락. OliX·D&D 기존 사건 반복 제외. 등록처·소셜·특허 날짜 비교 등 일부 미완료.",
       "new_keyword_item_count": 1
+    },
+    {
+      "report_date": "2026-12-15",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-15T14:28:37Z",
+      "coverage": [
+        {
+          "source": "HK이노엔 DART 공식 공시",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900089",
+          "status": "ok",
+          "reason": "공식 본문·상대방·계약기간·비공개 금액·조건부 수익 검증. 허가·출시로 표현 안함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "D&D 공식 홈페이지",
+          "url": "https://www.ddpharmatech.com/",
+          "status": "failed",
+          "reason": "브라우저 차단·트래픽 오류. DART 실제 회사 검색으로 대체.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "DART 디앤디 실제 검색",
+          "url": "https://dart.fss.or.kr/dsab001/main.do",
+          "status": "ok",
+          "reason": "최신12/15 주주명부 기준일 설정은 단순 행정 공시로 제외. 12/9 경구계약 해지청구 통지는 기존 사건 반복 제외.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "DART 올릭스 검색",
+          "url": "https://dart.fss.or.kr/dsab001/main.do",
+          "status": "partial",
+          "reason": "회사명 변경 후 기존 디앤디 결과가 남아 올릭스 검색 성공으로 집계하지 않음. 공식 소통 대체 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "OliX 공식 소통",
+          "url": "https://t.me/olix_official/165",
+          "status": "ok",
+          "reason": "17:29:46 KST 추가 투자 발표 본문·datetime 검증. 16시 이후여서 오후 구간 신규로 넣지 않고 후속 대기 후보로 보존. 공식 뉴스룸584는 트래픽 오류.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "Pfizer 공식 IR",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "partial",
+          "reason": "최신 목록12/12 ELREXFIO 확인. 관심 비만 자산 신규 원문 미확보. 12/15 미국 컨콜은 이 회차 구간 이후 일정.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "GSK 공식 IR",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "status": "partial",
+          "reason": "목록 로딩 불완전. MASH·BD 뉴스 없음 판정 안함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "Gilead 공식 IR",
+          "url": "https://www.gilead.com/news",
+          "status": "partial",
+          "reason": "Loading Results 상태. MASH·BD 개별 원문 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "AbbVie 공식 IR",
+          "url": "https://news.abbvie.com/",
+          "status": "partial",
+          "reason": "12/14 RINVOQ 등 기존 사건 목록 확인·반복 제외. MASH·BD 전수 검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "Madrigal 공식 파이프라인",
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "status": "partial",
+          "reason": "현재 파이프라인 본문 확인. 이전 스냅샷 대조 없어 실질 신규 변화 판정 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "ClinicalTrials 관심코드 검색",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "검색 화면 용어집만 표시. 최초공개·주요필드 비교 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "status": "partial",
+          "reason": "홈 로딩 불완전. 구간 기업별 공시 전체 대조 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 디앤디 실제 검색",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 실제검색 국내22·해외영문4 확인. 공개·등록·권리이전 날짜 대조 미완료로 신규 특허 발행 안함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "공개 LinkedIn 관심코드 검색",
+          "url": "https://www.google.com/search?q=site%3Alinkedin.com+%28DD18+OR+UCN2+OR+zabopegdutide+OR+OLX702A%29+after%3A2026-12-14",
+          "status": "partial",
+          "reason": "DD18와 동명인 무관 직무 프로필 제외. 개별 관련 게시물 미검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "Nasdaq 기업군",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NBI",
+          "status": "partial",
+          "reason": "NBI 지수 개요 화면 확인. 개별 북미 기업군 전수 대조 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "KRX 기업군",
+          "url": "https://kind.krx.co.kr/corpgeneral/corpList.do",
+          "status": "failed",
+          "reason": "서비스 이용 불편 안내. 개별 상장사 확장 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "HKEX 기업군",
+          "url": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities",
+          "status": "partial",
+          "reason": "빈 본문. 아시아 기업 전체 대조 미완료.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "기업미지정 일반 웹·직무·공개 소셜 검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/15 biotech/pharma licensing·trial·MASH·obesity·ophthalmology, DD/OliX, research technician organoid, 프랑스어 technicien biologie 및 공개 LinkedIn/X 탐색. 단순 기존 기사 재게재·MASH 동명 마케팅 회사 제외. 채용 개별 공식 원문 미검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "Chugai 공식 PDF",
+          "url": "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261215_eGlofitamab_STARGLO_NDA.pdf&rep=130%2C1313&src=%5B%250%5D%2C%5B%251%5D",
+          "status": "failed",
+          "reason": "실제 브라우저 PDF 이동·내보내기 중 도구 응답 장기 지연 후 실행 만료. 필수 브라우저 본문 검증 완료 못해 발행 제외. 이 확인 지연으로 보고서 생성도 지연됨.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "미점검 범위",
+          "url": "https://trialsearch.who.int/",
+          "status": "not_checked",
+          "reason": "국가별 임상 등록처·모든 상장사 IR/실적/컨콜·특허 출원인 전수 대조 미완료. 서버 기본 수집과 별개 로컬 조사.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-15T10:01:53Z",
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "08~16 구간에 발행할 관심 키워드 실질 신규 원문 미확보. D&D 행정 공시·기존 사건 제외. 올릭스 BOLD·Weiss 추가투자는 공식17:29 발표로 마감 이후 후보에 보존. 공시·임상·특허·소셜 일부 미검증 및 PDF 확인 지연."
+    }
+  ],
+  "pending_after_cutoff": [
+    {
+      "event_key": "olix:bold-weiss:additional-investment:20261215",
+      "title": "올릭스 공식 채널: BOLD·Weiss 추가 투자 발표",
+      "source_url": "https://t.me/olix_official/165",
+      "published_at": "2026-12-15T08:29:46Z",
+      "collected_at": "2026-12-15T10:01:53Z",
+      "suggested_report_date": "2026-12-16",
+      "suggested_slot": "AM",
+      "status": "candidate_after_cutoff",
+      "note": "공식 본문 총450억원 주장 확인. 16시 이후 발표여서12/15PM 제외. 회사 뉴스룸584트래픽오류. 405억원 증자 기사와 금액 차이 있어 각 공시·증권 종류·납입 여부 대조 후 다음회차 발행. 완료·납입으로 단정 금지."
     }
   ]
 }
