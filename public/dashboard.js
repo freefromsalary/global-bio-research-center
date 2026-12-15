@@ -2,6 +2,7 @@ import {jobFacts,clinicalFacts,highlights} from './card-briefs.js?v=20261105-5';
 import {classifyResearch,orderResearch,consolidateResearch} from './research-policy.js?v=20261105-5';
 import {sectionNames,searchItems,latestVersions,clinicalVisible,clinicalLabels,clinicalFieldLabels} from './archive.js?v=20261105-5';
 const $=s=>document.querySelector(s);let rows=[],reports=[],slot='PM',section='all',history=false,page=1;
+let loading=false,indexStamp='',followLatest=true;
 function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
 function url(s){try{const u=new URL(s);return u.protocol==='https:'?u.href:null;}catch{return null;}}
 function selected(){const found=searchItems(rows,{date:$('#date').value,slot,section,query:$('#query').value}).filter(i=>clinicalVisible(i,$('#clinicalScope').value)),rank={news:0,clinical:1,social:2};return orderResearch((history?found:consolidateResearch(latestVersions(found))).filter(i=>!$('#topic').value||(i.research||classifyResearch(i)).topics.includes($('#topic').value)),$('#sort').value).sort((a,b)=>rank[a.section]-rank[b.section]);}
@@ -81,7 +82,10 @@ function briefingRows(items){
     return true;
   });
 }
-async function load(){
+async function load({preserveSelection=false}={}){
+  if(loading)return;
+  loading=true;
+  const selectedDate=$('#date').value,selectedSlot=slot;
   try{
     const index=await read('data/index.json'),result=[];
     for(let i=0;i<index.reports.length;i+=6){
@@ -93,15 +97,26 @@ async function load(){
     reports=result;rows=briefingRows(reports.flatMap(r=>r.items||[]));
     const available=[...reports].sort((a,b)=>b.report_date.localeCompare(a.report_date)||b.slot.localeCompare(a.slot));
     const initial=available.find(r=>(r.items||[]).some(i=>i.editorial_review?.status==='reviewed'))||available[0];
-    if(initial){$('#date').value=initial.report_date;slot=initial.slot;}
+    if(preserveSelection&&selectedDate){$('#date').value=selectedDate;slot=selectedSlot;}
+    else if(initial){$('#date').value=initial.report_date;slot=initial.slot;}
     if(initial&&available[0]!==initial){$('#caption').dataset.latestPending='최신 회차는 원문 검토 대기 중입니다. 최근 검토된 보고서를 표시합니다.';}
-    else $('#date').value=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-    syncSlots();render();if(initial&&available[0]!==initial)$('#status').textContent+=' · 최신 회차 검토 미완료: 최근 검토된 보고서 표시';
+    else if(!initial&&!selectedDate)$('#date').value=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+    indexStamp=JSON.stringify(index);
+    syncSlots();render();if(!preserveSelection&&initial&&available[0]!==initial)$('#status').textContent+=' · 최신 회차 검토 미완료: 최근 검토된 보고서 표시';
   }catch(e){$('#status').textContent=e.message;}
+  finally{loading=false;}
+}
+async function checkForUpdates(){
+  if(document.hidden||loading)return;
+  try{const index=await read('data/index.json');if(JSON.stringify(index)!==indexStamp)await load({preserveSelection:!followLatest});}
+  catch(e){console.warn('최신 보고서 확인 실패: 현재 표시 자료를 유지합니다.',e);}
 }
 function syncSlots(){$('#slots').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.slot===slot));}
-$('#slots').onclick=e=>{if(!e.target.dataset.slot)return;page=1;slot=e.target.dataset.slot;syncSlots();render();};$('#sections').onclick=e=>{if(!e.target.dataset.section)return;page=1;section=e.target.dataset.section;$('#sections').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.section===section));render();};$('#date').onchange=()=>{page=1;render();};$('#query').oninput=()=>{page=1;render();};$('#refresh').onclick=load;$('#versions').onclick=()=>{history=!history;page=1;$('#versions').classList.toggle('active',history);render();};
+$('#slots').onclick=e=>{if(!e.target.dataset.slot)return;followLatest=false;page=1;slot=e.target.dataset.slot;syncSlots();render();};$('#sections').onclick=e=>{if(!e.target.dataset.section)return;page=1;section=e.target.dataset.section;$('#sections').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.section===section));render();};$('#date').onchange=()=>{followLatest=false;page=1;render();};$('#query').oninput=()=>{page=1;render();};$('#refresh').onclick=()=>{followLatest=true;return load();};$('#versions').onclick=()=>{history=!history;page=1;$('#versions').classList.toggle('active',history);render();};
 $('#sort').onchange=()=>{page=1;render();};$('#topic').onchange=()=>{page=1;render();};
 $('#clinicalScope').onchange=()=>{page=1;render();};
 $('#export').onclick=()=>{const blob=new Blob([JSON.stringify({exported_at:new Date().toISOString(),items:selected()},null,2)],{type:'application/json'}),a=el('a');a.href=URL.createObjectURL(blob);a.download=`bio-${$('#date').value}-${slot}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};await load();
+setInterval(checkForUpdates,60000);
+window.addEventListener('focus',checkForUpdates);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkForUpdates();});
 
