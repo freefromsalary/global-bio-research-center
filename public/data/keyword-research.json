@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T14:28:37Z",
+  "updated_at": "2026-12-16T00:03:15Z",
   "status": "partial",
   "items": [
     {
@@ -4039,6 +4039,36 @@
       "checked_at": "2026-12-15T10:01:53Z",
       "report_date": "2026-12-15",
       "slot": "PM"
+    },
+    {
+      "source": "실제 브라우저 필수 검증",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full",
+      "status": "failed",
+      "reason": "IAB 브라우저 제공되지 않음. Chrome 창은 탐지했으나 대시보드 창 최소화 오류 및 다른 Chrome 창 활성화 실패로 공식 원문 탐색 불가. 검색 결과만으로 reviewed 처리하지 않음.",
+      "method": "browser_attempt",
+      "checked_at": "2026-12-16T00:03:15Z",
+      "report_date": "2026-12-16",
+      "slot": "AM"
+    },
+    {
+      "source": "검색 후보",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "Pfizer 2027 가이던스, Novavax Matrix-M 추가 옵션, OliX 투자 증권별 금액 대조 후보 발견. 브라우저 원문·아카이브 대조 미완료로 발행 안함. 뉴스 없음이 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-16T00:03:15Z",
+      "report_date": "2026-12-16",
+      "slot": "AM"
+    },
+    {
+      "source": "나머지 관심 출처·채용·임상·특허",
+      "url": "https://clinicaltrials.gov/",
+      "status": "not_checked",
+      "reason": "필수 브라우저 사용 장애로 이번 회차 직접 검증 미완료. 전수 조사·신규0건 판정 안함.",
+      "method": "not_checked",
+      "checked_at": "2026-12-16T00:03:15Z",
+      "report_date": "2026-12-16",
+      "slot": "AM"
     }
   ],
   "sessions": [
@@ -8300,6 +8330,46 @@
       ],
       "new_keyword_item_count": 0,
       "summary": "08~16 구간에 발행할 관심 키워드 실질 신규 원문 미확보. D&D 행정 공시·기존 사건 제외. 올릭스 BOLD·Weiss 추가투자는 공식17:29 발표로 마감 이후 후보에 보존. 공시·임상·특허·소셜 일부 미검증 및 PDF 확인 지연."
+    },
+    {
+      "report_date": "2026-12-16",
+      "slot": "AM",
+      "status": "failed",
+      "updated_at": "2026-12-16T00:03:15Z",
+      "coverage": [
+        {
+          "source": "실제 브라우저 필수 검증",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full",
+          "status": "failed",
+          "reason": "IAB 브라우저 제공되지 않음. Chrome 창은 탐지했으나 대시보드 창 최소화 오류 및 다른 Chrome 창 활성화 실패로 공식 원문 탐색 불가. 검색 결과만으로 reviewed 처리하지 않음.",
+          "method": "browser_attempt",
+          "checked_at": "2026-12-16T00:03:15Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "검색 후보",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "Pfizer 2027 가이던스, Novavax Matrix-M 추가 옵션, OliX 투자 증권별 금액 대조 후보 발견. 브라우저 원문·아카이브 대조 미완료로 발행 안함. 뉴스 없음이 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-16T00:03:15Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "나머지 관심 출처·채용·임상·특허",
+          "url": "https://clinicaltrials.gov/",
+          "status": "not_checked",
+          "reason": "필수 브라우저 사용 장애로 이번 회차 직접 검증 미완료. 전수 조사·신규0건 판정 안함.",
+          "method": "not_checked",
+          "checked_at": "2026-12-16T00:03:15Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        }
+      ],
+      "summary": "브라우저 연결·창 활성화 장애로 필수 원문 검증 실패. 신규가 없는 것이 아니라 발행 검증 미완료. 기존 자료·올릭스 후속 후보 보존.",
+      "new_keyword_item_count": 0
     }
   ],
   "pending_after_cutoff": [
