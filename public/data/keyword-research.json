@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T00:03:15Z",
+  "updated_at": "2026-12-16T07:04:12Z",
   "status": "partial",
   "items": [
     {
@@ -4069,6 +4069,36 @@
       "checked_at": "2026-12-16T00:03:15Z",
       "report_date": "2026-12-16",
       "slot": "AM"
+    },
+    {
+      "source": "실제 브라우저",
+      "url": "https://freefromsalary.github.io/global-bio-research-center/",
+      "status": "failed",
+      "reason": "연결 브라우저 목록 없음. Chrome 대시보드·다른 창 모두 최소화 상태로 도구가 접근 거부. 복원 API는 현재 도구에 제공되지 않음. 오전과 동일한 필수 브라우저 검증 장애 지속.",
+      "method": "browser_attempt",
+      "checked_at": "2026-12-16T07:04:12Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "일반 웹 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/16 글로벌 biotech/pharma/trial/licensing, 디앤디·올릭스 및 연구직 검색. D&D IR 공시 20261216900187·Telix BLA 재제출 후보 발견. 공식 브라우저 검증 불가로 발행 보류. PHO 직무의12/16은 마감일이므로 신규 게시일로 집계하지 않음.",
+      "method": "web_search",
+      "checked_at": "2026-12-16T07:04:12Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "공식 기업·채용·등록처·LinkedIn·KIND/DART·KIPRIS",
+      "url": "https://dart.fss.or.kr/",
+      "status": "not_checked",
+      "reason": "이번 회차 공식 본문 브라우저 검증 미완료. 소식 없음 또는 신규0건 확정 아님.",
+      "method": "not_checked",
+      "checked_at": "2026-12-16T07:04:12Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
     }
   ],
   "sessions": [
@@ -8369,6 +8399,46 @@
         }
       ],
       "summary": "브라우저 연결·창 활성화 장애로 필수 원문 검증 실패. 신규가 없는 것이 아니라 발행 검증 미완료. 기존 자료·올릭스 후속 후보 보존.",
+      "new_keyword_item_count": 0
+    },
+    {
+      "report_date": "2026-12-16",
+      "slot": "PM",
+      "status": "failed",
+      "updated_at": "2026-12-16T07:04:12Z",
+      "coverage": [
+        {
+          "source": "실제 브라우저",
+          "url": "https://freefromsalary.github.io/global-bio-research-center/",
+          "status": "failed",
+          "reason": "연결 브라우저 목록 없음. Chrome 대시보드·다른 창 모두 최소화 상태로 도구가 접근 거부. 복원 API는 현재 도구에 제공되지 않음. 오전과 동일한 필수 브라우저 검증 장애 지속.",
+          "method": "browser_attempt",
+          "checked_at": "2026-12-16T07:04:12Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "일반 웹 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/16 글로벌 biotech/pharma/trial/licensing, 디앤디·올릭스 및 연구직 검색. D&D IR 공시 20261216900187·Telix BLA 재제출 후보 발견. 공식 브라우저 검증 불가로 발행 보류. PHO 직무의12/16은 마감일이므로 신규 게시일로 집계하지 않음.",
+          "method": "web_search",
+          "checked_at": "2026-12-16T07:04:12Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "공식 기업·채용·등록처·LinkedIn·KIND/DART·KIPRIS",
+          "url": "https://dart.fss.or.kr/",
+          "status": "not_checked",
+          "reason": "이번 회차 공식 본문 브라우저 검증 미완료. 소식 없음 또는 신규0건 확정 아님.",
+          "method": "not_checked",
+          "checked_at": "2026-12-16T07:04:12Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        }
+      ],
+      "summary": "오전과 같은 브라우저 접근 장애가 지속돼 필수 원문 검증·신규 발행 미완료. 기존 자료 보존.",
       "new_keyword_item_count": 0
     }
   ],
