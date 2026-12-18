@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T01:35:06Z",
+  "updated_at": "2026-12-18T01:50:08Z",
   "status": "partial",
   "items": [
     {
@@ -641,15 +641,15 @@
     {
       "id": "ddpharmatech-ndr-notice-20261216",
       "event_key": "ddpharmatech:ndr-notice:20261216",
-      "content_hash": "fnv1a:2c48264b",
+      "content_hash": "fnv1a:a6d7942f",
       "report_date": "2026-12-16",
       "slot": "PM",
       "section": "news",
       "kind": "investor_event",
       "title": "디앤디파마텍: 12/23 MASH·비만 개발·사업화 현황 NDR 예고",
-      "summary": "[사실] 12/16 공시는 12/23 09~18시 서울 여의도에서 국내 기관투자자 대상 대면 NDR을 개최한다고 안내했다. 주요 내용은 MASH·비만 치료제 개발 및 사업화 현황이며, KB증권 후원·IR 자료 게재예정일12/17이다. [해석] 예정된 IR 행사 공시다. DD01 계약 체결, DD18 임상 진입 또는 새로운 유효성 결과가 확정됐다는 근거가 아니다. 실제 배포 자료·발언에서 확인되는 실질 후속만 별도로 추가해야 한다. [시점] 공시일만 확인해 정확한 발행시각은 null이며 국내 공시 회차로 소급 배정했다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "summary": "[사실] 12/16 공시는 12/23 09~18시 서울 여의도에서 국내 기관투자자 대상 대면 NDR을 개최한다고 안내했다. 주요 내용은 MASH·비만 치료제 개발 및 사업화 현황이며, KB증권 후원·IR 자료 게재예정일12/17이다. [해석] 예정된 IR 행사 공시다. 기술이전 계약 체결, 특정 후보의 임상 진입 또는 새로운 유효성 결과가 확정됐다는 근거가 아니다. 실제 배포 자료·발언에서 확인되는 실질 후속만 별도로 추가해야 한다. [시점] 공시일만 확인해 정확한 발행시각은 null이며 국내 공시 회차로 소급 배정했다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
       "company": "디앤디파마텍",
-      "drug": "DD01 / DD18 등 회사 파이프라인",
+      "drug": null,
       "nct": null,
       "tags": [
         "대사",
@@ -679,8 +679,7 @@
       },
       "origin": "keyword_research",
       "matched_keyword_groups": [
-        "dd",
-        "ucn2"
+        "dd"
       ]
     },
     {
@@ -722,6 +721,325 @@
       "origin": "keyword_research",
       "matched_keyword_groups": [
         "gsk"
+      ]
+    },
+    {
+      "id": "patent-ep4849614a1",
+      "event_key": "patent:publication:EP4849614A1",
+      "report_date": "2026-12-09",
+      "slot": "PM",
+      "section": "news",
+      "kind": "patent_publication",
+      "title": "Neurocrine, 장기지속 CRFR2 작용제 유럽 특허 공개 — UCN2 기전 추적",
+      "summary": "[사실] Neurocrine Biosciences를 출원인으로 표시하는 유럽 공개문헌 EP4849614A1은 12/9 공개됐다. 지방산 접합 CRFR2 작용제 펩타이드 및 비만·근감소·심혈관·신장 질환 등에 대한 용도를 다룬다. UCN2의 짧은 작용시간을 개선하려는 설계와 체지방 감소·근육 유지 관련 전임상 기술이 기재돼 있다. [해석] 공개출원 문헌이며 등록 특허·임상 진입·사람에서의 효능 입증을 의미하지 않는다. DD18 또는 GUB-UCN2와 동일 자산이라고 확인된 것도 아니다. [검증 범위] 공개문헌 본문과 공개일은 브라우저에서 확인했다. EPO 공식 등록부는 보안 확인 화면으로 법적 상태·권리이전의 최신 검증은 미완료다. 이 문헌의 유럽 공개를 최초 글로벌 발명 공개로 해석하지 않는다. [시점] 공개일만 확인되어 정확시각 null, 12/9 오후에 날짜 단위로 소급 배정했으며 12/18 지연 발견했다.",
+      "company": "Neurocrine Biosciences",
+      "drug": "UCN / CRFR2 작용제 연구",
+      "nct": null,
+      "tags": [
+        "UCN2",
+        "공개특허",
+        "등록 아님",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "유럽 공개특허 본문 · Google Patents",
+          "url": "https://patents.google.com/patent/EP4849614A1/en"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-09",
+      "collected_at": "2026-12-18T01:50:08Z",
+      "infographic": null,
+      "highlight": "12/9 유럽 공개문헌 · UCN2/CRFR2 경쟁기술, DD18과 동일 자산 아님",
+      "patent": {
+        "publication_number": "EP4849614A1",
+        "publication_date": "2026-12-09",
+        "filing_date": "2025-04-17",
+        "event": "publication",
+        "legal_status_verified": false
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "특허·경쟁기술",
+        "priority": 80
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "ucn2"
+      ],
+      "content_hash": "fnv1a:ccec76b4"
+    },
+    {
+      "id": "patent-ep4849615a1",
+      "event_key": "patent:publication:EP4849615A1",
+      "report_date": "2026-12-09",
+      "slot": "PM",
+      "section": "news",
+      "kind": "patent_publication",
+      "title": "Neurocrine, 화학적 변형 UCN 계열 펩타이드 유럽 특허 공개",
+      "summary": "[사실] Neurocrine Biosciences를 출원인으로 표시하는 유럽 공개문헌 EP4849615A1은 12/9 공개됐다. UCN/CRFR2 배경과 화학적으로 변형한 펩타이드 구조·제형·용도를 다룬다. UCN 계열의 짧은 반감기와 지속 투여의 한계를 개선하려는 경쟁기술 관점에서 추적할 문헌이다. [해석] 공개출원 문헌이며 등록 특허·임상 진입·사람에서의 효능 입증을 의미하지 않는다. DD18 또는 GUB-UCN2와 동일 자산이라고 확인된 것도 아니다. [검증 범위] 공개문헌 본문과 공개일은 브라우저에서 확인했다. EPO 공식 등록부는 보안 확인 화면으로 법적 상태·권리이전의 최신 검증은 미완료다. 이 문헌의 유럽 공개를 최초 글로벌 발명 공개로 해석하지 않는다. [시점] 공개일만 확인되어 정확시각 null, 12/9 오후에 날짜 단위로 소급 배정했으며 12/18 지연 발견했다.",
+      "company": "Neurocrine Biosciences",
+      "drug": "UCN / CRFR2 작용제 연구",
+      "nct": null,
+      "tags": [
+        "UCN2",
+        "공개특허",
+        "등록 아님",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "유럽 공개특허 본문 · Google Patents",
+          "url": "https://patents.google.com/patent/EP4849615A1/en"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-09",
+      "collected_at": "2026-12-18T01:50:08Z",
+      "infographic": null,
+      "highlight": "12/9 유럽 공개문헌 · 화학적 변형 펩타이드 구조·용도 추적",
+      "patent": {
+        "publication_number": "EP4849615A1",
+        "publication_date": "2026-12-09",
+        "filing_date": "2025-09-18",
+        "event": "publication",
+        "legal_status_verified": false
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "특허·경쟁기술",
+        "priority": 80
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "ucn2"
+      ],
+      "content_hash": "fnv1a:d9cf9cfe"
+    },
+    {
+      "id": "job-pfizer-4969397",
+      "event_key": "job:pfizer:4969397",
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "화이자, 글로벌 비만 Medical Affairs 총괄 부사장 채용",
+      "summary": "[회사·직무] 미국 Collegeville·뉴욕·Cambridge 근무의 정규직 부사장급 직무. 비만 포트폴리오와 자산별 의학 전략, 근거 창출 및 국가별 Medical 팀 협업을 총괄한다. MD·PharmD·PhD 등 박사급 학위와 장기간의 제약 Medical Affairs 경험을 요구하며 비만 전문성을 우대한다. 평균 주 2.5일 이상 출근하는 하이브리드 근무와 미국 영구 근무 자격이 명시돼 있다. 브라우저에는 'Posted 4 Days Ago'만 표시되어 정확한 최초 게시일을 확정하지 않았다. [시점] 12/18 처음 확인한 현재 공고로, 오늘 새로 게시됐다는 뜻은 아니다. [해석] 채용 사실이며 신규 계약·임상 성공의 증거로 해석하지 않는다.",
+      "company": "Pfizer",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "현재 공고",
+        "최초 발견",
+        "신규 게시 아님"
+      ],
+      "sources": [
+        {
+          "label": "공식 채용 상세",
+          "url": "https://www.pfizer.com/about/careers/job/4969397"
+        }
+      ],
+      "published_at": null,
+      "published_date": null,
+      "collected_at": "2026-12-18T01:50:08Z",
+      "first_discovered_at": "2026-12-18T01:50:08Z",
+      "infographic": null,
+      "job": {
+        "id": "4969397",
+        "field": "비만 / 글로벌 Medical Affairs 전략·근거 창출",
+        "expertise": "MD·PharmD·PhD 등 박사급, 제약 Medical Affairs 경력 MD 9년 초과 또는 PharmD/PhD 10년 초과, 비만 분야 경험 우대",
+        "displayed_date": null,
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "highlight": "Pfizer · 비만 / 글로벌 Medical Affairs 전략·근거 창출 — MD·PharmD·PhD 등 박사급, 제약 Medical Affairs 경력 MD 9년 초과 또는 PharmD/PhD 10년 초과, 비만 분야 경험 우대",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:a07932b9",
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "pfizer"
+      ]
+    },
+    {
+      "section": "clinical",
+      "kind": "trial",
+      "title": "화이자 berobenatide VESPER-6 3상, 모집 종료·실제 등록 991명 반영",
+      "summary": "[사실·등록부 대조] 공식 등록부는 12/11 갱신본에서 '진행 중·모집 종료'와 실제 등록 991명을 표시한다. 아카이브의 이전 구조화 스냅샷은 '모집 중·954명 예정'이었다. 과체중·비만 성인의 월 1회 PF-08653944 피하주사 3상이며 최초 공개일은 5/19다. 모집 종료는 시험 완료·성공을 뜻하지 않으며 결과는 아직 게시되지 않았다. 정확한 공개시각이 없어 기존 지연 수집 회차(12/12 오후)를 보존했다. [지연 보완] 12/18 원문 재검토해 기존 후보를 한국어 분석으로 보강했다.",
+      "company": "Pfizer",
+      "drug": "Berobenatide (PF-08653944)",
+      "nct": "NCT07595549",
+      "tags": "대사 · 레지스트리",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov 원본",
+          "url": "https://clinicaltrials.gov/study/NCT07595549"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "clinical": {
+        "version": 1,
+        "conditions": [
+          "비만",
+          "과체중·비만",
+          "과체중"
+        ],
+        "first_posted_date": "2026-05-19",
+        "last_updated_date": "2026-12-11",
+        "results_first_posted_date": null,
+        "study_type": "INTERVENTIONAL",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "enrollment": {
+          "count": 991,
+          "type": "ACTUAL"
+        },
+        "primary_outcomes": [
+          {
+            "measure": "Percent change from baseline in body weight",
+            "timeFrame": "Baseline, Week 72"
+          }
+        ],
+        "interventions": [
+          {
+            "name": "PF-08653944",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor_class": "INDUSTRY"
+      },
+      "event_key": "1d1afc2d1947fc6567d05292535d565122f9850de92741dcf2a36e518173a23a",
+      "content_hash": "fnv1a:5c6149a6",
+      "collected_at": "2026-12-18T01:50:08Z",
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 100
+      },
+      "clinical_event": {
+        "type": "important_change",
+        "changed_fields": [
+          "status",
+          "enrollment"
+        ],
+        "changes": [
+          {
+            "field": "status",
+            "before": "RECRUITING",
+            "after": "ACTIVE_NOT_RECRUITING"
+          },
+          {
+            "field": "enrollment",
+            "before": {
+              "count": 954,
+              "type": "ESTIMATED"
+            },
+            "after": {
+              "count": 991,
+              "type": "ACTUAL"
+            }
+          }
+        ],
+        "note": "현재 원문과 이전 구조화 스냅샷을 대조한 변경. 임상 성공 발표 아님.",
+        "verification": {
+          "checked_at": "2026-12-18T01:50:08Z",
+          "current_url": "https://clinicaltrials.gov/study/NCT07595549",
+          "prior_snapshot": [
+            {
+              "id": "13bac3319aaef00fbdd7cf377197349de9c485ec1ee7cb9e614472dc8cd639fb",
+              "report_date": "2026-11-06",
+              "slot": "AM",
+              "clinical": {
+                "version": 1,
+                "conditions": [
+                  "Obesity",
+                  "Overweight and/or Obesity",
+                  "Overweight"
+                ],
+                "first_posted_date": "2026-05-19",
+                "last_updated_date": "2026-11-05",
+                "results_first_posted_date": null,
+                "study_type": "INTERVENTIONAL",
+                "status": "RECRUITING",
+                "phases": [
+                  "PHASE3"
+                ],
+                "enrollment": {
+                  "count": 954,
+                  "type": "ESTIMATED"
+                },
+                "primary_outcomes": [
+                  {
+                    "measure": "Percent change from baseline in body weight",
+                    "timeFrame": "Baseline, Week 72"
+                  }
+                ],
+                "interventions": [
+                  {
+                    "name": "PF-08653944",
+                    "type": "DRUG"
+                  },
+                  {
+                    "name": "Placebo",
+                    "type": "OTHER"
+                  }
+                ],
+                "sponsor_class": "INDUSTRY"
+              }
+            }
+          ],
+          "first_posted_date": "2026-05-19"
+        }
+      },
+      "report_date": "2026-12-12",
+      "slot": "PM",
+      "id": "cb31ccfd261367f82b9b9e7e1771ebd5a293b746d50597e073ab3016fc149ccf",
+      "highlight": "기존 3상 모집 종료 · 954명 예정→991명 실제, 결과 미게시",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser_and_prior_snapshot",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "pfizer"
       ]
     }
   ],
@@ -4285,6 +4603,162 @@
       "checked_at": "2026-12-18T00:51:52Z",
       "report_date": "2026-12-16",
       "slot": "AM"
+    },
+    {
+      "source": "공식 채용 상세 검증",
+      "url": "https://careers.loreal.com/",
+      "status": "ok",
+      "reason": "로레알 requisition 261395·261398·262086 및 Pfizer4969397 상세 직무·자격 직접 확인. 전체87보고서7160항목과 공고ID·URL 대조, 중복 없음. 현재 공고로 최초 발견일 기록, 최초 게시일 미확정.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "공식 채용 검색 범위",
+      "url": "https://www.pfizer.com/about/careers",
+      "status": "partial",
+      "reason": "Lilly·Pfizer·Roche·Genentech·BMS·GSK·Novo·Alnylam·Ionis·Merck·Altimmune·Boehringer·AZ·Novartis·Sanofi·Amgen·Gilead·Regeneron·Vertex·J&J·Madrigal·Arrowhead·L’Oréal·Utrecht·AmsterdamUMC 공식 창구 방문 및 기업 미지정 영·불문 연구직 검색. 동적 목록·일부 본문 미노출을 전수 채용 검증으로 집계하지 않음. 기존 Arrowhead·Utrecht, 마감 지난 PHO·Amsterdam 공고 반복 제외.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "ClinicalTrials.gov 개별 원문·이전 스냅샷",
+      "url": "https://clinicaltrials.gov/",
+      "status": "ok",
+      "reason": "ABBV-295·zovaglutide·SAL0150·ecnoglutide·berobenatide·survodutide 에너지시험·AZD4954·elecoglipron·enicepatide 9건 직접검토. 신규 최초공개일과 기존모집·완료 상태변경 구분. 변경 5건은 이전 구조화 스냅샷 첨부. ABBV-295·ecnoglutide는 공식 버전1/2도 직접 대조. CAR-T자가면역 시험은 우선질환 비해당으로 제외. 429 발생 후 일괄조회 중단, 지연 재조회 성공.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "ClinicalTrials.gov 관심코드 검색",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD01%20OR%20DD18%20OR%20UCN2%20OR%20OLX702A%20OR%20OLX75016",
+      "status": "ok",
+      "reason": "21검색결과 중 GUB-UCN2·DD01 연구와 동명이물 구분. GUB-UCN2 NCT07702890 개별본문은 최초7/14·최종9/10, 기존자료로 신규 발행 제외. 검색 결과를 모든 별칭·국가 등록부 전수 부재 증거로 사용하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "ANZCTR 올릭스 건강인·환자 등록본",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "status": "ok",
+      "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "CTIS GUB-UCN2 실제 검색",
+      "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+      "status": "ok",
+      "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "WHO ICTRP 실제 관심코드 검색",
+      "url": "https://trialsearch.who.int/",
+      "status": "partial",
+      "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "CRIS 올릭스 실제 검색",
+      "url": "https://cris.nih.go.kr/cris/index/index.do",
+      "status": "ok",
+      "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "jRCT 및 공식 대체 포털",
+      "url": "https://jrct.mhlw.go.jp/",
+      "status": "failed",
+      "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "ChiCTR 검색",
+      "url": "https://www.chictr.org.cn/searchproj.html",
+      "status": "failed",
+      "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "Google Patents UCN2·관심기업 기간 검색",
+      "url": "https://patents.google.com/",
+      "status": "ok",
+      "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
+    },
+    {
+      "source": "EPO 공식 법적 등록부",
+      "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+      "status": "failed",
+      "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      }
     }
   ],
   "sessions": [
@@ -4661,9 +5135,145 @@
     },
     {
       "report_date": "2026-12-05",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-18T01:50:08Z",
+      "coverage": [
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "AM"
+        }
+      ],
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
+      "new_keyword_item_count": 0
+    },
+    {
+      "report_date": "2026-12-05",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-05T11:58:26Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "디앤디 공식 언론보도",
@@ -4945,16 +5555,142 @@
           "checked_at": "2026-12-05T11:58:26Z",
           "report_date": "2026-12-05",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-05",
+          "slot": "PM"
         }
       ],
-      "summary": "브라우저 검증 경로 제한으로 미완료. 디앤디 공식 목록 확인과 일반 웹 검색은 수행했으나 관심 자산·공시·특허·채용의 필수 원문 검증은 완료하지 못했습니다. 검증 후 발행한 신규 항목은 없으며 실제 새 소식 0건을 뜻하지 않습니다.",
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
       "new_keyword_item_count": 0
     },
     {
       "report_date": "2026-12-06",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-06T06:30:09Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "브라우저 필수 원문 검증",
@@ -5360,15 +6096,278 @@
           "checked_at": "2026-12-06T06:30:09Z",
           "report_date": "2026-12-06",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "AM"
         }
       ],
-      "summary": "지연 조사: 일반 웹 후보 탐색은 수행했으나 브라우저 창 활성화 실패로 필수 원문검증을 완료하지 못했습니다. 신규 소식 없음으로 판정하지 않았습니다."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
+      "new_keyword_item_count": 0
+    },
+    {
+      "report_date": "2026-12-06",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-18T01:50:08Z",
+      "coverage": [
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-06",
+          "slot": "PM"
+        }
+      ],
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
+      "new_keyword_item_count": 0
     },
     {
       "report_date": "2026-12-07",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-07T16:27:34Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "필수 브라우저 원문 검증",
@@ -6115,16 +7114,142 @@
           "checked_at": "2026-12-07T16:27:34Z",
           "reason": "biotech pharma December6/7 2026 clinical approval licensing; OliX/DND December7; Praxis/Harmony AES; Avenzo VelaVigo ESMO. Avenzo12/4자료는12/7신규에서제외. Oryzon12/7자료는회차내정확시각미확인으로제외. 예정일을결과로집계안함.",
           "backfill": true
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "AM"
         }
       ],
-      "summary": "지연보강:관심기업공식목록을재점검했으나오전구간신규키워드발행항목은추가확인못함. 전체신규0건판정아님.",
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
       "new_keyword_item_count": 0
     },
     {
       "report_date": "2026-12-07",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-07T16:27:34Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "DART 올릭스 CSR 공시",
@@ -6466,16 +7591,142 @@
           "checked_at": "2026-12-07T16:27:34Z",
           "reason": "biotech pharma December6/7 2026 clinical approval licensing; OliX/DND December7; Praxis/Harmony AES; Avenzo VelaVigo ESMO. Avenzo12/4자료는12/7신규에서제외. Oryzon12/7자료는회차내정확시각미확인으로제외. 예정일을결과로집계안함.",
           "backfill": true
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-07",
+          "slot": "PM"
         }
       ],
-      "summary": "지연보강:올릭스OLX702A 1상CSR수령공시와공식발표를검증. 안전성결과이며MASH효능·2상확정·릴리옵션과구분.공시·특허·개별채용전수검증은미완료.",
+      "summary": "올릭스 OLX702A 1상 CSR 수령—안전성·내약성 결과 공개 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
       "new_keyword_item_count": 1
     },
     {
       "report_date": "2026-12-08",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-08T00:17:23Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Eupraxia 공식 결과",
@@ -6856,16 +8107,285 @@
           "checked_at": "2026-12-08T00:17:23Z",
           "report_date": "2026-12-08",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "AM"
         }
       ],
-      "summary": "관심기업공식발표재점검.올릭스CSR는12/7PM기존건으로중복제외,12/8 08:46 한소계약금수취공지새후보는08시구간밖으로오후검토대상.공시·특허·개별채용미확인범위존재.",
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
       "new_keyword_item_count": 0
+    },
+    {
+      "report_date": "2026-12-08",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-18T01:50:08Z",
+      "coverage": [
+        {
+          "source": "올릭스 공식 채널",
+          "url": "https://t.me/olix_official/161",
+          "status": "ok",
+          "checked_at": "2026-12-09T00:31:49Z",
+          "reason": "원래12/8 오후 사건 지연 보완"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-08",
+          "slot": "PM"
+        }
+      ],
+      "summary": "[지연 보완] 올릭스, 한소제약 siRNA 서열 2종 계약금 수취 완료 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
+      "new_keyword_item_count": 1
     },
     {
       "report_date": "2026-12-09",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-09T00:31:49Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Cytokinetics / Medison",
@@ -7026,33 +8546,142 @@
           "checked_at": "2026-12-09T00:31:49Z",
           "report_date": "2026-12-09",
           "slot": "AM"
-        }
-      ],
-      "summary": "GSK·Oxford 연구동맹, Gilead·Chai AI협력2건 공식 원문 검증. D&D·Pfizer·Madrigal, 공개소셜·등록처·특허 점검은 부분 확인. 과거 올릭스 수취는12/8 PM에 보완.",
-      "new_keyword_item_count": 2
-    },
-    {
-      "report_date": "2026-12-08",
-      "slot": "PM",
-      "status": "partial",
-      "updated_at": "2026-12-09T00:31:49Z",
-      "coverage": [
+        },
         {
-          "source": "올릭스 공식 채널",
-          "url": "https://t.me/olix_official/161",
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
           "status": "ok",
-          "checked_at": "2026-12-09T00:31:49Z",
-          "reason": "원래12/8 오후 사건 지연 보완"
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "AM"
         }
       ],
-      "summary": "12/9 지연 보완: 올릭스·한소 siRNA서열2종 계약금 수취. 발표12/8 08:46KST. 금액미공개. 해당 오후 전체 조사 완료 아님.",
-      "new_keyword_item_count": 1
+      "summary": "GSK·옥스퍼드, 100명 이상 연구진 참여하는 전략적 연구동맹 공식화 / Gilead·Chai Discovery, AI 항체 설계를 초기 연구개발에 적용하는 협력 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
+      "new_keyword_item_count": 2
     },
     {
       "report_date": "2026-12-09",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-09T07:09:30Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "OliX 공식 채널",
@@ -7223,16 +8852,142 @@
           "checked_at": "2026-12-09T07:09:30Z",
           "report_date": "2026-12-09",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-09",
+          "slot": "PM"
         }
       ],
-      "new_keyword_item_count": 0,
-      "summary": "관심 기업 공식 출처·일반검색·공개 LinkedIn·등록처·KIND/DART·KIPRIS를 부분 점검. OLIX13:36 리포트 재소개는 새 사건 아님으로 제외. 이번 확인 범위에서 발행 가능한 신규 키워드0건, 미확인 영역 있음. Inventiva MASH 중요 지연은 오전 회차에 보완."
+      "new_keyword_item_count": 2,
+      "summary": "Neurocrine, 장기지속 CRFR2 작용제 유럽 특허 공개 — UCN2 기전 추적 / Neurocrine, 화학적 변형 UCN 계열 펩타이드 유럽 특허 공개 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-10",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-10T02:01:05Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "D&D 홈페이지",
@@ -7373,16 +9128,142 @@
           "checked_at": "2026-12-10T02:01:05Z",
           "report_date": "2026-12-10",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "AM"
         }
       ],
       "new_keyword_item_count": 1,
-      "summary": "디앤디·멧세라 경구 비만약 해지권 행사 통지 1건 공식 공시 검증. 해지 확정·권리 회수 완료와 구분. 일부 소셜·등록처·특허 미확인."
+      "summary": "디앤디, 멧세라 경구 비만약 계약 해지 통지—권리 반환은 확정 후 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-10",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-10T15:59:32Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "D&D",
@@ -7523,16 +9404,142 @@
           "checked_at": "2026-12-10T15:59:32Z",
           "report_date": "2026-12-10",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-10",
+          "slot": "PM"
         }
       ],
       "new_keyword_item_count": 0,
-      "summary": "지연 부분 점검. 디앤디 DART 최신은 오전 반영한12/9 해지 통지로 중복 제외. 추가 발행할 검증 완료 신규는 없으나 소셜·특허·등록처·일부기업 본문/시각 미확인으로 소식 없음 판정 아님."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-11",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-11T00:02:48Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "D&D 홈페이지",
@@ -7673,16 +9680,278 @@
           "checked_at": "2026-12-11T00:02:48Z",
           "report_date": "2026-12-11",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "AM"
         }
       ],
       "new_keyword_item_count": 1,
-      "summary": "AbbVie·Latent Labs AI 바이오의약 설계 협력1건 공식 검증. 개별자산·금전조건 미공개. 디앤디 해지통지·올릭스 기존소식 중복 제외. 일부 등록처·소셜·특허 대조 미완료."
+      "summary": "AbbVie·Latent Labs, AI 바이오의약 설계 협력 계약—금액·개별 표적 미공개 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
+    },
+    {
+      "report_date": "2026-12-11",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-18T01:50:08Z",
+      "coverage": [
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-11",
+          "slot": "PM"
+        }
+      ],
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
+      "new_keyword_item_count": 0
     },
     {
       "report_date": "2026-12-12",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-14T04:15:18Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Pfizer 공식 뉴스룸",
@@ -7713,16 +9982,142 @@
           "method": "browser_and_web_search",
           "report_date": "2026-12-12",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "AM"
         }
       ],
       "new_keyword_item_count": 0,
-      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-12",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-14T04:15:18Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Pfizer 공식 뉴스룸",
@@ -7753,16 +10148,142 @@
           "method": "browser_and_web_search",
           "report_date": "2026-12-12",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-12",
+          "slot": "PM"
         }
       ],
-      "new_keyword_item_count": 0,
-      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+      "new_keyword_item_count": 1,
+      "summary": "화이자 berobenatide VESPER-6 3상, 모집 종료·실제 등록 991명 반영 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-13",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-14T04:15:18Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Pfizer 공식 뉴스룸",
@@ -7793,16 +10314,142 @@
           "method": "browser_and_web_search",
           "report_date": "2026-12-13",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "AM"
         }
       ],
       "new_keyword_item_count": 0,
-      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-13",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-14T04:15:18Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Pfizer 공식 뉴스룸",
@@ -7833,16 +10480,142 @@
           "method": "browser_and_web_search",
           "report_date": "2026-12-13",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-13",
+          "slot": "PM"
         }
       ],
       "new_keyword_item_count": 0,
-      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-14",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-14T04:15:18Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Pfizer 공식 뉴스룸",
@@ -7873,16 +10646,142 @@
           "method": "browser_and_web_search",
           "report_date": "2026-12-14",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "AM"
         }
       ],
       "new_keyword_item_count": 0,
-      "summary": "12/14 소급 점검: 관심 키워드 신규 원문 미확보. 기존 자료 유지·반복 제외. 공시·특허·등록처·소셜 전체 검증 미완료이며 소식 없음 판정은 아닙니다."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-14",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-14T12:44:49Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "D&D 공식 홈페이지",
@@ -8112,16 +11011,142 @@
           "checked_at": "2026-12-14T12:44:49Z",
           "query": "디앤디파마텍",
           "reason": "회사명 입력 후 검색 결과 최신12/9 경구 기술이전 해지청구권 행사 통지 확인. 기존 사건 반복 제외. 계약 해지 확정으로 갱신하지 않음."
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-14",
+          "slot": "PM"
         }
       ],
       "new_keyword_item_count": 1,
-      "summary": "OLX301A 뉴질랜드 Medsafe 승인1건 공식 원문 검증. 윤리승인·첫 투여·등록처 신규와 구분. DD 홈페이지 접근 실패, 일부 공시·특허·등록처·소셜 검색 미완료."
+      "summary": "올릭스 OLX301A: 뉴질랜드 Medsafe 승인, 2a상 첫 투여 준비 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-15",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-15T00:45:56Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "Nxera 공식 발표",
@@ -8332,16 +11357,142 @@
           "checked_at": "2026-12-15T00:45:56Z",
           "report_date": "2026-12-15",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "AM"
         }
       ],
-      "summary": "AbbVie·Nxera EP4 계약 종결·선급금 수령1건 확인. 기존 계약의 실질 후속이며 MASH 자산이 아니라 AbbVie BD 맥락. OliX·D&D 기존 사건 반복 제외. 등록처·소셜·특허 날짜 비교 등 일부 미완료.",
+      "summary": "Nxera·AbbVie: EP4 도입 계약 종결·선급금 1억 달러 수령 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
       "new_keyword_item_count": 1
     },
     {
       "report_date": "2026-12-15",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-15T14:28:37Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "HK이노엔 DART 공식 공시",
@@ -8542,16 +11693,142 @@
           "checked_at": "2026-12-15T10:01:53Z",
           "report_date": "2026-12-15",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-15",
+          "slot": "PM"
         }
       ],
       "new_keyword_item_count": 0,
-      "summary": "08~16 구간에 발행할 관심 키워드 실질 신규 원문 미확보. D&D 행정 공시·기존 사건 제외. 올릭스 BOLD·Weiss 추가투자는 공식17:29 발표로 마감 이후 후보에 보존. 공시·임상·특허·소셜 일부 미검증 및 PDF 확인 지연."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-16",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-18T01:35:06Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "실제 브라우저 필수 검증",
@@ -8662,16 +11939,142 @@
           "checked_at": "2026-12-18T01:35:06Z",
           "report_date": "2026-12-16",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "AM"
         }
       ],
-      "summary": "화이자: 2027년 매출 580억~610억 달러 전망, 특허 만료 영향 반영 지연 보완. 다른 출처·특허·등록처·채용 검증 일부 미완료.",
+      "summary": "올릭스, BOLD·Weiss 총 450억원 추가 투자 유치 발표 / 화이자: 2027년 매출 580억~610억 달러 전망, 특허 만료 영향 반영 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
       "new_keyword_item_count": 2
     },
     {
       "report_date": "2026-12-16",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-18T01:35:06Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "coverage": [
         {
           "source": "실제 브라우저",
@@ -8772,9 +12175,135 @@
           "checked_at": "2026-12-18T01:35:06Z",
           "report_date": "2026-12-16",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-16",
+          "slot": "PM"
         }
       ],
-      "summary": "디앤디파마텍: 12/23 MASH·비만 개발·사업화 현황 NDR 예고 지연 보완. 다른 출처·특허·등록처·채용 검증 일부 미완료.",
+      "summary": "디앤디파마텍: 12/23 MASH·비만 개발·사업화 현황 NDR 예고 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다.",
       "new_keyword_item_count": 1
     },
     {
@@ -8840,12 +12369,138 @@
           "checked_at": "2026-12-18T01:35:06Z",
           "report_date": "2026-12-17",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "AM"
         }
       ],
       "status": "partial",
-      "updated_at": "2026-12-18T01:35:06Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "new_keyword_item_count": 1,
-      "summary": "GSK, Clement 인수 계약: TSLP×IL-33 이중항체 CMT-133 확보 추진 지연 보완. 다른 출처·특허·등록처·채용 검증 일부 미완료."
+      "summary": "GSK, Clement 인수 계약: TSLP×IL-33 이중항체 CMT-133 확보 추진 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-17",
@@ -8920,12 +12575,138 @@
           "checked_at": "2026-12-18T01:35:06Z",
           "report_date": "2026-12-17",
           "slot": "PM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-17",
+          "slot": "PM"
         }
       ],
       "status": "partial",
-      "updated_at": "2026-12-18T01:35:06Z",
+      "updated_at": "2026-12-18T01:50:08Z",
       "new_keyword_item_count": 0,
-      "summary": "해당 회차 관심 그룹의 추가 실질 신규 원문 미확보. 기존 투자 기사 재게재·행사 홍보·동명이물 제외. 전수 신규0건 확정은 아니며 일부 출처 검증 미완료."
+      "summary": "검증된 추가 핵심 항목 미확보. 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-18",
@@ -8990,12 +12771,138 @@
           "checked_at": "2026-12-18T01:35:06Z",
           "report_date": "2026-12-18",
           "slot": "AM"
+        },
+        {
+          "source": "ANZCTR 올릭스 건강인·환자 등록본",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "status": "ok",
+          "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "CTIS GUB-UCN2 실제 검색",
+          "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+          "status": "ok",
+          "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "WHO ICTRP 실제 관심코드 검색",
+          "url": "https://trialsearch.who.int/",
+          "status": "partial",
+          "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "CRIS 올릭스 실제 검색",
+          "url": "https://cris.nih.go.kr/cris/index/index.do",
+          "status": "ok",
+          "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "jRCT 및 공식 대체 포털",
+          "url": "https://jrct.mhlw.go.jp/",
+          "status": "failed",
+          "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "ChiCTR 검색",
+          "url": "https://www.chictr.org.cn/searchproj.html",
+          "status": "failed",
+          "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 실제 검색 및 동적 화면 오류",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "디앤디파마텍 국내22·해외영문4 확인. 검색식·정렬 변경 뒤에도 이전 결과가 남아 새 검색 성공으로 집계 안 함. 출원일을 공개일로 쓰지 않음. Google Patents 기간 검색으로 합법 보완, 권리이전 전수검증 아님.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "Google Patents UCN2·관심기업 기간 검색",
+          "url": "https://patents.google.com/",
+          "status": "ok",
+          "reason": "12/5~18 소급 점검을 위해 공개일2026/12/4~19 검색. D&D Pharmatech/UCN2/zabopegdutide/OLX702A/DD18에서 Neurocrine EP4849614A1·EP4849615A1(12/9) 두 공개문헌 본문·날짜 검증. Gubra12/4는 구간이전, DD18합금·Olix Computing 광학문헌은 동명이물 제외. 별도12/12~18 resmetirom, Pfizer obesity, GSK MASH, Gilead MASH, AbbVie MASH 검색 각결과없음. 복합검색 오류를 무소식으로 기록하지 않고 검색식 분리 재검증.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 공식 법적 등록부",
+          "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+          "status": "failed",
+          "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+          "method": "browser_and_web_search",
+          "checked_at": "2026-12-18T01:50:08Z",
+          "retrospective_window": {
+            "from": "2026-12-05",
+            "through": "2026-12-18"
+          },
+          "report_date": "2026-12-18",
+          "slot": "AM"
         }
       ],
       "status": "partial",
-      "updated_at": "2026-12-18T01:35:06Z",
-      "new_keyword_item_count": 0,
-      "summary": "해당 회차 관심 그룹의 추가 실질 신규 원문 미확보. 기존 투자 기사 재게재·행사 홍보·동명이물 제외. 전수 신규0건 확정은 아니며 일부 출처 검증 미완료."
+      "updated_at": "2026-12-18T01:50:08Z",
+      "new_keyword_item_count": 1,
+      "summary": "화이자, 글로벌 비만 Medical Affairs 총괄 부사장 채용 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     }
   ],
   "pending_after_cutoff": [

@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T01:35:06Z",
+  "updated_at": "2026-12-18T01:50:08Z",
   "reports": [
     {
       "date": "2026-12-18",
       "slot": "AM",
       "file": "2026-12-18-AM.json",
-      "count": 1,
-      "briefing_count": 1,
+      "count": 5,
+      "briefing_count": 5,
       "status": "partial",
-      "updated_at": "2026-12-18T01:35:06Z"
+      "updated_at": "2026-12-18T01:50:08Z"
     },
     {
       "date": "2026-12-17",
@@ -17,8 +17,8 @@
       "file": "2026-12-17-PM.json",
       "count": 163,
       "status": "partial",
-      "briefing_count": 2,
-      "updated_at": "2026-12-18T01:35:06Z"
+      "briefing_count": 5,
+      "updated_at": "2026-12-18T01:50:08Z"
     },
     {
       "date": "2026-12-17",
@@ -35,8 +35,8 @@
       "file": "2026-12-16-PM.json",
       "count": 163,
       "status": "partial",
-      "briefing_count": 2,
-      "updated_at": "2026-12-18T01:35:06Z"
+      "briefing_count": 4,
+      "updated_at": "2026-12-18T01:50:08Z"
     },
     {
       "date": "2026-12-16",
@@ -52,7 +52,9 @@
       "slot": "PM",
       "file": "2026-12-15-PM.json",
       "count": 162,
-      "status": "partial"
+      "status": "partial",
+      "briefing_count": 3,
+      "updated_at": "2026-12-18T01:50:08Z"
     },
     {
       "date": "2026-12-15",
@@ -103,8 +105,8 @@
       "file": "2026-12-12-PM.json",
       "count": 192,
       "status": "partial",
-      "updated_at": "2026-12-14T04:15:18Z",
-      "briefing_count": 0
+      "updated_at": "2026-12-18T01:50:08Z",
+      "briefing_count": 1
     },
     {
       "date": "2026-12-12",
@@ -120,7 +122,9 @@
       "slot": "PM",
       "file": "2026-12-11-PM.json",
       "count": 176,
-      "status": "partial"
+      "status": "partial",
+      "briefing_count": 1,
+      "updated_at": "2026-12-18T01:50:08Z"
     },
     {
       "date": "2026-12-11",
@@ -148,9 +152,10 @@
       "date": "2026-12-09",
       "slot": "PM",
       "file": "2026-12-09-PM.json",
-      "count": 163,
+      "count": 165,
       "status": "partial",
-      "updated_at": "2026-12-09T07:09:30Z"
+      "updated_at": "2026-12-18T01:50:08Z",
+      "briefing_count": 2
     },
     {
       "date": "2026-12-09",
@@ -190,6 +195,15 @@
       "count": 17,
       "status": "partial",
       "updated_at": "2026-12-07T16:27:34Z"
+    },
+    {
+      "date": "2026-12-06",
+      "slot": "PM",
+      "file": "2026-12-06-PM.json",
+      "count": 0,
+      "briefing_count": 0,
+      "status": "partial",
+      "updated_at": "2026-12-18T01:50:08Z"
     },
     {
       "date": "2026-12-06",

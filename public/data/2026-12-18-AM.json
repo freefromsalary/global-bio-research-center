@@ -74,6 +74,214 @@
         "changed_fields": [],
         "note": "회사 결과·규제 발표이며 등록처 신규 아님"
       }
+    },
+    {
+      "id": "job-loreal-261395",
+      "event_key": "job:loreal:261395",
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "로레알, 모발·두피 재생 선임 연구원 채용",
+      "summary": "[회사·직무] 미국 뉴저지 Clark의 정규직 Senior Scientist II. 모발 성장·모낭 재생·두피 활성물질 탐색을 이끌고 2D/3D 세포 모델, 생체외 모낭·오가노이드와 단일세포·공간 오믹스 등을 활용한다. 관련 박사와 3~6년 이상 또는 석사와 7~10년 이상 연구 경험을 요구한다. 미국 근무 자격이 필요하며 비자 지원은 제공하지 않는다고 명시한다. [시점] 원문 표시일 2026-12-01이며 최초 게시일로 단정하지 않는다. 12/18 처음 확인한 현재 공고로, 오늘 새로 게시됐다는 뜻은 아니다. [해석] 채용 사실이며 신규 계약·임상 성공의 증거로 해석하지 않는다.",
+      "company": "L’Oréal",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "현재 공고",
+        "최초 발견",
+        "신규 게시 아님"
+      ],
+      "sources": [
+        {
+          "label": "공식 채용 상세",
+          "url": "https://careers.loreal.com/en/job/clark/senior-scientist-ii-hair-and-scalp-regeneration-l-oreal-research-and-innovation/3456/47068927552"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-18T01:50:08Z",
+      "first_discovered_at": "2026-12-18T01:50:08Z",
+      "infographic": null,
+      "job": {
+        "id": "261395",
+        "field": "모낭·두피 재생 / 세포·조직 생물학",
+        "expertise": "관련 박사와 연구 경력 3~6년 이상 또는 석사와 7~10년 이상 경력, 모낭·오가노이드 실험 및 오믹스 분석 전문가",
+        "displayed_date": "2026-12-01",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "highlight": "L’Oréal · 모낭·두피 재생 / 세포·조직 생물학 — 관련 박사와 연구 경력 3~6년 이상 또는 석사와 7~10년 이상 경력, 모낭·오가노이드 실험 및 오믹스 분석 전문가",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "research": {
+        "topics": [
+          "바이오 연구"
+        ],
+        "category": "채용·업계",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:0ff67497"
+    },
+    {
+      "id": "job-loreal-261398",
+      "event_key": "job:loreal:261398",
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "로레알, AI 분자설계·디지털 생물학 선임 연구원 채용",
+      "summary": "[회사·직무] 미국 뉴저지 Clark의 정규직 Senior Scientist I. 피부·모발 활성물질 개발을 위해 AI/ML·다중오믹스 기반 표적 탐색과 세포실험 검증을 결합한다. 관련 박사와 1~3년 또는 석사와 2~5년 이상의 경험 및 Python/R 역량을 요구한다. 미국 근무 자격이 필요하며 비자 지원은 제공하지 않는다고 명시한다. [시점] 원문 표시일 2026-12-01이며 최초 게시일로 단정하지 않는다. 12/18 처음 확인한 현재 공고로, 오늘 새로 게시됐다는 뜻은 아니다. [해석] 채용 사실이며 신규 계약·임상 성공의 증거로 해석하지 않는다.",
+      "company": "L’Oréal",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "현재 공고",
+        "최초 발견",
+        "신규 게시 아님"
+      ],
+      "sources": [
+        {
+          "label": "공식 채용 상세",
+          "url": "https://careers.loreal.com/en/job/clark/senior-scientist-i-digital-biology-and-ai-molecular-design-l-oreal-research-and-innovation/3456/47068927808"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-18T01:50:08Z",
+      "first_discovered_at": "2026-12-18T01:50:08Z",
+      "infographic": null,
+      "job": {
+        "id": "261398",
+        "field": "AI 분자설계 / 계산생물학·실험 검증",
+        "expertise": "계산생물학·생물정보학 등 박사와 1~3년 또는 석사와 2~5년 이상 경력, Python/R·다중오믹스·세포실험 전문가",
+        "displayed_date": "2026-12-01",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "highlight": "L’Oréal · AI 분자설계 / 계산생물학·실험 검증 — 계산생물학·생물정보학 등 박사와 1~3년 또는 석사와 2~5년 이상 경력, Python/R·다중오믹스·세포실험 전문가",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "research": {
+        "topics": [
+          "바이오 연구"
+        ],
+        "category": "채용·업계",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:f2dbb284"
+    },
+    {
+      "id": "job-loreal-262086",
+      "event_key": "job:loreal:262086",
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "로레알, 공간·단일세포 다중오믹스 생물정보학 연구원 채용",
+      "summary": "[회사·직무] 프랑스 Aulnay-sous-Bois의 12개월 전일제 계약직. 단일세포·단일핵 전사체, 공간전사체 및 DNA 메틸화 데이터를 통합하고 재현 가능한 분석 파이프라인을 구축한다. 관련 박사 또는 석사·공학학위와 3년 이상 실무 경험, R/Python 및 Seurat/Scanpy 등을 요구한다. 영어가 필요하고 프랑스어는 우대한다. [시점] 원문 표시일 2026-12-01이며 최초 게시일로 단정하지 않는다. 12/18 처음 확인한 현재 공고로, 오늘 새로 게시됐다는 뜻은 아니다. [해석] 채용 사실이며 신규 계약·임상 성공의 증거로 해석하지 않는다.",
+      "company": "L’Oréal",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "현재 공고",
+        "최초 발견",
+        "신규 게시 아님"
+      ],
+      "sources": [
+        {
+          "label": "공식 채용 상세",
+          "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/cdd-12-mois-bioinformatician-spatial-and-single-cell-multi-omics/3456/47175096960"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-01",
+      "collected_at": "2026-12-18T01:50:08Z",
+      "first_discovered_at": "2026-12-18T01:50:08Z",
+      "infographic": null,
+      "job": {
+        "id": "262086",
+        "field": "단일세포·공간 다중오믹스 / 생물정보학",
+        "expertise": "관련 박사 또는 석사·공학학위와 3년 이상 실무 경험, R/Python·Seurat/Scanpy·공간전사체 분석 전문가",
+        "displayed_date": "2026-12-01",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "highlight": "L’Oréal · 단일세포·공간 다중오믹스 / 생물정보학 — 관련 박사 또는 석사·공학학위와 3년 이상 실무 경험, R/Python·Seurat/Scanpy·공간전사체 분석 전문가",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "research": {
+        "topics": [
+          "바이오 연구"
+        ],
+        "category": "채용·업계",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:5bbe5925"
+    },
+    {
+      "id": "job-pfizer-4969397",
+      "event_key": "job:pfizer:4969397",
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "화이자, 글로벌 비만 Medical Affairs 총괄 부사장 채용",
+      "summary": "[회사·직무] 미국 Collegeville·뉴욕·Cambridge 근무의 정규직 부사장급 직무. 비만 포트폴리오와 자산별 의학 전략, 근거 창출 및 국가별 Medical 팀 협업을 총괄한다. MD·PharmD·PhD 등 박사급 학위와 장기간의 제약 Medical Affairs 경험을 요구하며 비만 전문성을 우대한다. 평균 주 2.5일 이상 출근하는 하이브리드 근무와 미국 영구 근무 자격이 명시돼 있다. 브라우저에는 'Posted 4 Days Ago'만 표시되어 정확한 최초 게시일을 확정하지 않았다. [시점] 12/18 처음 확인한 현재 공고로, 오늘 새로 게시됐다는 뜻은 아니다. [해석] 채용 사실이며 신규 계약·임상 성공의 증거로 해석하지 않는다.",
+      "company": "Pfizer",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "현재 공고",
+        "최초 발견",
+        "신규 게시 아님"
+      ],
+      "sources": [
+        {
+          "label": "공식 채용 상세",
+          "url": "https://www.pfizer.com/about/careers/job/4969397"
+        }
+      ],
+      "published_at": null,
+      "published_date": null,
+      "collected_at": "2026-12-18T01:50:08Z",
+      "first_discovered_at": "2026-12-18T01:50:08Z",
+      "infographic": null,
+      "job": {
+        "id": "4969397",
+        "field": "비만 / 글로벌 Medical Affairs 전략·근거 창출",
+        "expertise": "MD·PharmD·PhD 등 박사급, 제약 Medical Affairs 경력 MD 9년 초과 또는 PharmD/PhD 10년 초과, 비만 분야 경험 우대",
+        "displayed_date": null,
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "highlight": "Pfizer · 비만 / 글로벌 Medical Affairs 전략·근거 창출 — MD·PharmD·PhD 등 박사급, 제약 Medical Affairs 경력 MD 9년 초과 또는 PharmD/PhD 10년 초과, 비만 분야 경험 우대",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:a07932b9"
     }
   ],
   "coverage": [
@@ -136,9 +344,37 @@
       "checked_at": "2026-12-18T01:35:06Z",
       "report_date": "2026-12-18",
       "slot": "AM"
+    },
+    {
+      "source": "공식 채용 상세 검증",
+      "url": "https://careers.loreal.com/",
+      "status": "ok",
+      "reason": "로레알 requisition 261395·261398·262086 및 Pfizer4969397 상세 직무·자격 직접 확인. 전체87보고서7160항목과 공고ID·URL 대조, 중복 없음. 현재 공고로 최초 발견일 기록, 최초 게시일 미확정.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM"
+    },
+    {
+      "source": "공식 채용 검색 범위",
+      "url": "https://www.pfizer.com/about/careers",
+      "status": "partial",
+      "reason": "Lilly·Pfizer·Roche·Genentech·BMS·GSK·Novo·Alnylam·Ionis·Merck·Altimmune·Boehringer·AZ·Novartis·Sanofi·Amgen·Gilead·Regeneron·Vertex·J&J·Madrigal·Arrowhead·L’Oréal·Utrecht·AmsterdamUMC 공식 창구 방문 및 기업 미지정 영·불문 연구직 검색. 동적 목록·일부 본문 미노출을 전수 채용 검증으로 집계하지 않음. 기존 Arrowhead·Utrecht, 마감 지난 PHO·Amsterdam 공고 반복 제외.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM"
     }
   ],
-  "updated_at": "2026-12-18T01:35:06Z",
+  "updated_at": "2026-12-18T01:50:08Z",
   "status": "partial",
   "section_status": {
     "news": {
@@ -151,7 +387,7 @@
     },
     "social": {
       "status": "partial",
-      "message": "기존 채용 재게시를 제외했습니다. 이 회차 추가 공식 공고·최초게시일 검증은 미완료이며 채용이 없다는 의미는 아닙니다."
+      "message": "공식 상세 검증 채용4건을 처음 수록했습니다. 게시일·발견일을 구분하며 기존 채용은 반복하지 않습니다."
     }
   },
   "window": {

@@ -28,12 +28,13 @@ function render(){
  const prev=make('button','이전'),next=make('button','다음');prev.disabled=page===1;next.disabled=page>=pages;prev.onclick=()=>{page--;render();};next.onclick=()=>{page++;render();};$('#keywordPagination').replaceChildren(prev,make('span',page+' / '+pages),next);
  $('#keywordCoverage').replaceChildren(make('p',research.updated_at?'별도 조사 저장: '+research.updated_at:'별도 키워드 수집은 아직 시작 전입니다. 지금 표시되는 내용은 검토된 기존 브리핑에서 선별합니다.'),...(research.coverage||[]).map(c=>make('p',(c.status||'미확인')+' · '+c.source+' — '+(c.reason||''))),...failures.map(f=>make('p','읽기 실패: '+f)));
 }
-async function json(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error(path+' ('+r.status+')');return r.json();}
+async function json(path){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const r=await fetch(path,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error(path+' ('+r.status+')');return await r.json();}finally{clearTimeout(timer);}}
 async function load(){try{
  $('#keywordStatus').textContent='관심 키워드와 아카이브를 불러오는 중입니다.';
  const [dict,index]=await Promise.all([json('data/keyword-watchlist.json'),json('data/index.json')]);groups=dict.groups;research={sources:dict.sources};
  try{research={...research,...await json('data/keyword-research.json')};}catch(e){failures.push('별도 키워드 조사 파일');}
- const reports=[];failures=failures.filter(f=>f==='별도 키워드 조사 파일');for(let k=0;k<index.reports.length;k+=6){const batch=await Promise.allSettled(index.reports.slice(k,k+6).map(r=>{if(!/^\d{4}-\d{2}-\d{2}-(AM|PM)\.json$/.test(r.file))throw Error('잘못된 경로');return json('data/'+r.file);}));batch.forEach((x,j)=>x.status==='fulfilled'?reports.push(x.value):failures.push(index.reports[k+j].file));}
+ items=[...(research.items||[])];render();$('#keywordStatus').textContent='별도 키워드 조사 '+items.length+'건 표시 · 과거 브리핑을 추가로 불러오는 중입니다.';
+ const reports=[];failures=failures.filter(f=>f==='별도 키워드 조사 파일');for(let k=0;k<index.reports.length;k+=6){const batch=await Promise.allSettled(index.reports.slice(k,k+6).map(r=>{if(!/^\d{4}-\d{2}-\d{2}-(AM|PM)\.json$/.test(r.file))throw Error('잘못된 경로');return json('data/'+r.file);}));batch.forEach((x,j)=>x.status==='fulfilled'?reports.push(x.value):failures.push(index.reports[k+j].file));items=[...reports.flatMap(r=>r.items||[]),...(research.items||[])];render();$('#keywordStatus').textContent='브리핑 '+reports.length+'회차 + 별도 키워드 '+(research.items?.length||0)+'건 · 과거 자료 추가 로딩 중';}
  items=[...reports.flatMap(r=>r.items||[]),...(research.items||[])];
  $('#keywordStatus').textContent='검토된 브리핑 '+reports.length+'회차 + 별도 키워드 조사 '+(research.items?.length||0)+'건 · 한/영·코드 별칭 연동'+(failures.length?' · 일부 읽기 실패':'');render();
  }catch(e){$('#keywordStatus').textContent='불러오지 못했습니다: '+e.message;}}

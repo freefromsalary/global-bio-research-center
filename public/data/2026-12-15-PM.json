@@ -4,7 +4,7 @@
   "report_date": "2026-12-15",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-15T16:39:37.837Z",
+  "updated_at": "2026-12-18T01:50:08Z",
   "window": {
     "start": "2026-12-14T23:00:00.000Z",
     "end": "2026-12-15T07:00:00.000Z"
@@ -2406,8 +2406,8 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT07995533 · A Study to Investigate the Effects of Elecoglipron in Adult Participants With Obesity or Overweight With or Without Type 2 Diabetes Mellitus",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-15\n상태: NOT_YET_RECRUITING / 단계: PHASE2\n질환: Obesity, Overweight, Type 2 Diabetes Mellitus\n등록 규모: 144 (ESTIMATED)\n주요 평가변수: Percent change in body weight\n등록처 갱신일: 2026-12-15 (정확한 게시 시각 미제공)",
+      "title": "아스트라제네카, 경구 elecoglipron ONEGIN 비만 2상 신규 등록",
+      "summary": "[사실·등록부 대조] 최초 공개일은 12/15이다. 비만·과체중 성인 144명 계획의 무작위·이중눈가림·위약대조 2상으로, 제2형 당뇨병 유무를 모두 포함한다. 경구 elecoglipron 1일 1회 투여 두 용량과 위약을 비교하며 주 평가변수는 46주 체중 변화율이다. 모집 전이고 시작 예정일은 2027/1/22다. 등록 사실이며 임상 진입 완료·유효성 성공과 구분한다. [지연 보완] 12/18 원문 재검토해 기존 후보를 한국어 분석으로 보강했다.",
       "company": "AstraZeneca",
       "drug": "Elecoglipron, Placebo",
       "nct": "NCT07995533",
@@ -2423,9 +2423,9 @@
       "clinical": {
         "version": 1,
         "conditions": [
-          "Obesity",
-          "Overweight",
-          "Type 2 Diabetes Mellitus"
+          "비만",
+          "과체중",
+          "제2형 당뇨병"
         ],
         "first_posted_date": "2026-12-15",
         "last_updated_date": "2026-12-15",
@@ -2458,24 +2458,36 @@
         "sponsor_class": "INDUSTRY"
       },
       "event_key": "bb5cd33bed6686fa3f63f1f8202c8c2a6fe55a38651737b397c3292ae47c1c0a",
-      "content_hash": "04f659052c55c307f5291dec085751d7aa2ea361536432b51b47bb2c1554598a",
-      "collected_at": "2026-12-15T16:39:35.919Z",
+      "content_hash": "fnv1a:2a7e039e",
+      "collected_at": "2026-12-18T01:50:08Z",
       "research": {
         "topics": [
           "대사"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 85
       },
       "clinical_event": {
         "type": "new_registration",
         "changed_fields": [],
         "date_precision": "day",
-        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
+        "note": "공식 최초 공개일 직접 확인. 정확한 시각 미제공.",
+        "verification": {
+          "checked_at": "2026-12-18T01:50:08Z",
+          "current_url": "https://clinicaltrials.gov/study/NCT07995533",
+          "prior_snapshot": [],
+          "first_posted_date": "2026-12-15"
+        }
       },
       "report_date": "2026-12-15",
       "slot": "PM",
-      "id": "73fae8c41e7a50c7b7276fed552be01b601906ef2741f927e503001c5e6f140a"
+      "id": "73fae8c41e7a50c7b7276fed552be01b601906ef2741f927e503001c5e6f140a",
+      "highlight": "12/15 최초 공개 · 경구 2상 144명 계획, 46주 체중 평가",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser_and_prior_snapshot",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      }
     },
     {
       "section": "clinical",
@@ -6329,8 +6341,8 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT06980428 · A Study to Investigate Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of AZD4954 in Healthy Adult Participants With or Without Elevated Lipoprotein (a) (Lp[a]) Levels, and Participants With Dyslipidemia",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2025-05-20\n상태: COMPLETED / 단계: PHASE1\n질환: Healthy Participants, Dyslipidemia\n등록 규모: 155 (ACTUAL)\n주요 평가변수: Part A: Number of participants with Adverse Events (AEs) and Serious Adverse Events (SAEs); Part B: Number of participants with AEs and SAEs\n등록처 갱신일: 2026-12-15 (정확한 게시 시각 미제공)",
+      "title": "아스트라제네카 AZD4954 Lp(a) 1상 완료·실제 등록 155명 확인",
+      "summary": "[사실·등록부 대조] 12/15 갱신본은 기존 AZD4954 첫 인체 1상을 '완료'로 표시하고 실제 등록 155명을 기록한다. 이전 구조화 스냅샷은 모집 중·171명 예정이었다. 건강인 및 Lp(a) 상승·이상지질혈증 참가자에서 단회·반복 용량의 안전성·약동학·약력학을 평가했다. 실제 완료일은 12/8이며 등록부 결과는 미게시다. Lp(a) 감소 효과·심혈관 사건 감소가 입증됐다는 의미는 아니다. [지연 보완] 12/18 원문 재검토해 기존 후보를 한국어 분석으로 보강했다.",
       "company": "AstraZeneca",
       "drug": "AZD4954, Placebo",
       "nct": "NCT06980428",
@@ -6346,8 +6358,8 @@
       "clinical": {
         "version": 1,
         "conditions": [
-          "Healthy Participants",
-          "Dyslipidemia"
+          "건강인",
+          "이상지질혈증"
         ],
         "first_posted_date": "2025-05-20",
         "last_updated_date": "2026-12-15",
@@ -6384,14 +6396,15 @@
         "sponsor_class": "INDUSTRY"
       },
       "event_key": "6c637c96fe1dbb20abb82903341189710830ad119f0c4ad792b21ecdd794c4ec",
-      "content_hash": "2641d22b7ea831d11239ed41550aefc1fd841390a0fadd152556579ddd6d0d78",
-      "collected_at": "2026-12-15T16:39:37.108Z",
+      "content_hash": "fnv1a:fa3995ca",
+      "collected_at": "2026-12-18T01:50:08Z",
       "research": {
         "topics": [
+          "대사",
           "심혈관"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 85
       },
       "clinical_event": {
         "type": "important_change",
@@ -6417,11 +6430,65 @@
             }
           }
         ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
+        "note": "현재 원문과 이전 구조화 스냅샷을 대조한 변경. 임상 성공 발표 아님.",
+        "verification": {
+          "checked_at": "2026-12-18T01:50:08Z",
+          "current_url": "https://clinicaltrials.gov/study/NCT06980428",
+          "prior_snapshot": [
+            {
+              "id": "fe0cc0f102731b1d3074b496f670f6890a4d8e3e5b08f2cf570c03ced5fa4678",
+              "report_date": "2026-11-05",
+              "slot": "AM",
+              "clinical": {
+                "version": 1,
+                "first_posted_date": "2025-05-20",
+                "last_updated_date": "2026-11-02",
+                "results_first_posted_date": null,
+                "study_type": "INTERVENTIONAL",
+                "status": "RECRUITING",
+                "phases": [
+                  "PHASE1"
+                ],
+                "enrollment": {
+                  "count": 171,
+                  "type": "ESTIMATED"
+                },
+                "primary_outcomes": [
+                  {
+                    "measure": "Part A: Number of participants with Adverse Events (AEs) and Serious Adverse Events (SAEs)",
+                    "timeFrame": "From Screening (Day -28 to Day -2) to Follow-up visit (Up to Day 29±2 days)"
+                  },
+                  {
+                    "measure": "Part B: Number of participants with AEs and SAEs",
+                    "timeFrame": "From Screening (Day -28 to Day -2) to Follow-up visit (Up to Day 49±2 days)"
+                  }
+                ],
+                "interventions": [
+                  {
+                    "name": "AZD4954",
+                    "type": "DRUG"
+                  },
+                  {
+                    "name": "Placebo",
+                    "type": "DRUG"
+                  }
+                ],
+                "sponsor_class": "INDUSTRY"
+              }
+            }
+          ],
+          "first_posted_date": "2025-05-20"
+        }
       },
       "report_date": "2026-12-15",
       "slot": "PM",
-      "id": "f83a9cb8d45b42448ba3fb584ae7db7e5627b7ad6e519d28a7f4a4a5e1c0f70b"
+      "id": "f83a9cb8d45b42448ba3fb584ae7db7e5627b7ad6e519d28a7f4a4a5e1c0f70b",
+      "highlight": "1상 완료 · 171명 예정→155명 실제, 효능 수치 미게시",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser_and_prior_snapshot",
+        "reviewed_at": "2026-12-18T01:50:08Z"
+      }
     },
     {
       "section": "clinical",
@@ -12273,6 +12340,132 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "ClinicalTrials.gov 개별 원문·이전 스냅샷",
+      "url": "https://clinicaltrials.gov/",
+      "status": "ok",
+      "reason": "ABBV-295·zovaglutide·SAL0150·ecnoglutide·berobenatide·survodutide 에너지시험·AZD4954·elecoglipron·enicepatide 9건 직접검토. 신규 최초공개일과 기존모집·완료 상태변경 구분. 변경 5건은 이전 구조화 스냅샷 첨부. ABBV-295·ecnoglutide는 공식 버전1/2도 직접 대조. CAR-T자가면역 시험은 우선질환 비해당으로 제외. 429 발생 후 일괄조회 중단, 지연 재조회 성공.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov 관심코드 검색",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD01%20OR%20DD18%20OR%20UCN2%20OR%20OLX702A%20OR%20OLX75016",
+      "status": "ok",
+      "reason": "21검색결과 중 GUB-UCN2·DD01 연구와 동명이물 구분. GUB-UCN2 NCT07702890 개별본문은 최초7/14·최종9/10, 기존자료로 신규 발행 제외. 검색 결과를 모든 별칭·국가 등록부 전수 부재 증거로 사용하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "ANZCTR 올릭스 건강인·환자 등록본",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "status": "ok",
+      "reason": "ACTRN12624000023550(건강인) 최초2024/1/11·최종2025/9/20, ACTRN12624001111561(환자 포함 연계본) 최초2024/9/16·최종2026/9/22 직접 확인. 후자는 완료·실제31명. 12/5~18 신규나 변경으로 재발행 안 함. 회사CSR과 등록부 공개는 별개. 12/18~1/4 운영인력 부재 공지도 확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "CTIS GUB-UCN2 실제 검색",
+      "url": "https://euclinicaltrials.eu/ctis-public/search?lang=en",
+      "status": "ok",
+      "reason": "GUB-UCN2 검색1결과 CTIS2025-524921-42-00, 독일 모집 중, 결정일11/5·시작7/27. CTgov와 동일시험 교차등록으로 중복 발행 제외. 현재 상태만으로 12월 신규 변화 판정하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "WHO ICTRP 실제 관심코드 검색",
+      "url": "https://trialsearch.who.int/",
+      "status": "partial",
+      "reason": "UCN2 OR zabopegdutide OR OLX75016 OR DD18 검색7기록6시험. CTIS GUB-UCN2·HM17321·OLX75016 두 등록 및 과거 UCN2 연구 확인, 동일시험 병합. 제공기관 자료 최종수입12/14(일본12/7)로 12/15~18 최신성 보장 못함. 최초 검색 로딩 지연 후 결과 확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "CRIS 올릭스 실제 검색",
+      "url": "https://cris.nih.go.kr/cris/index/index.do",
+      "status": "ok",
+      "reason": "올릭스 검색 결과0건 확인. 해당 한글 검색식 범위의 결과이며 다른 별칭·전체 한국 임상 신규0건을 뜻하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "jRCT 및 공식 대체 포털",
+      "url": "https://jrct.mhlw.go.jp/",
+      "status": "failed",
+      "reason": "12/17 갱신 안내에서 12/4 이후 운영 중단 명시. 공식 대체 rctportal.mhlw.go.jp도12/17 13:55~미정 긴급 점검. 현재 등록본 검증 불가, 뉴스없음으로 처리 안 함.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "ChiCTR 검색",
+      "url": "https://www.chictr.org.cn/searchproj.html",
+      "status": "failed",
+      "reason": "공식 홈 방문 후 검색入口 이동 시 서버 보안차단 표시(12/18 10:47KST). 우회하지 않고 WHO·CTgov 교차등록으로 보완, 중국 전체 최신등록 미확인.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
+    },
+    {
+      "source": "EPO 공식 법적 등록부",
+      "url": "https://register.epo.org/espacenet/application?number=EP25724216",
+      "status": "failed",
+      "reason": "보안 확인 화면으로 최신 법적상태·권리이전 직접 확인 불가. Google Patents 공개문헌을 등록 완료로 오인하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T01:50:08Z",
+      "retrospective_window": {
+        "from": "2026-12-05",
+        "through": "2026-12-18"
+      },
+      "report_date": "2026-12-15",
+      "slot": "PM"
     }
   ],
   "section_status": {
@@ -12280,7 +12473,8 @@
       "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "원문·이전 스냅샷 대조를 마친 임상만 한국어로 보강했습니다. 신규 등록과 모집·완료 상태 변경, 결과 발표를 구분합니다."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
