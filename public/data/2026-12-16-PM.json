@@ -11252,6 +11252,86 @@
       "report_date": "2026-12-16",
       "slot": "PM",
       "id": "312241e19348bcb26ec5a98589128134f909808052f12117e4d6ff7b1ce69541"
+    },
+    {
+      "id": "ddpharmatech-ndr-notice-20261216",
+      "event_key": "ddpharmatech:ndr-notice:20261216",
+      "content_hash": "fnv1a:2c48264b",
+      "report_date": "2026-12-16",
+      "slot": "PM",
+      "section": "news",
+      "kind": "investor_event",
+      "title": "디앤디파마텍: 12/23 MASH·비만 개발·사업화 현황 NDR 예고",
+      "summary": "[사실] 12/16 공시는 12/23 09~18시 서울 여의도에서 국내 기관투자자 대상 대면 NDR을 개최한다고 안내했다. 주요 내용은 MASH·비만 치료제 개발 및 사업화 현황이며, KB증권 후원·IR 자료 게재예정일12/17이다. [해석] 예정된 IR 행사 공시다. DD01 계약 체결, DD18 임상 진입 또는 새로운 유효성 결과가 확정됐다는 근거가 아니다. 실제 배포 자료·발언에서 확인되는 실질 후속만 별도로 추가해야 한다. [시점] 공시일만 확인해 정확한 발행시각은 null이며 국내 공시 회차로 소급 배정했다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "디앤디파마텍",
+      "drug": "DD01 / DD18 등 회사 파이프라인",
+      "nct": null,
+      "tags": [
+        "대사",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900187"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "12/23 기관투자자 NDR 예정 · 임상 결과·기술이전 계약 발표와 구분",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "산업 뉴스",
+        "priority": 90
+      }
+    },
+    {
+      "id": "bayer-ribo-heart-sirna-license-20261216",
+      "event_key": "bayer:ribo:heart-sirna-license:20261216",
+      "content_hash": "fnv1a:7afc2ad8",
+      "report_date": "2026-12-16",
+      "slot": "PM",
+      "section": "news",
+      "kind": "license_agreement",
+      "title": "Bayer·Ribo: 심장 표적 siRNA 2개 프로그램 연구·라이선스 계약",
+      "summary": "[사실] Ribo 공식 본문은 Bayer와 심장 표적 siRNA2개 프로그램을 공동 연구하는 글로벌 계약을 발표했다. 선급·단기 지급 합계3400만 유로, 개발·규제·상업화 조건부 마일스톤 최대10억 유로와 매출 로열티가 포함된다. 추가6개 프로그램 확장 옵션은 별도다. [해석] 간 외 심장 전달 플랫폼의 사업개발 계약이며 임상 결과·신규 등록이 아니다. 3400만 유로 전액을 즉시 선급금으로, 10억 유로를 확정 매출로 표현하지 않는다. Bayer 페이지는 기자 접근 제한으로 Ribo 공식 상세 원문을 대체 확인했다. 원문 날짜만 확인해 발행시각은 null이다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "Bayer / Suzhou Ribo / Ribocure",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "심혈관",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://www.ribolia.com/en/media-center/ribo-newsroom/89"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "선급·단기 지급 합계3400만 유로 · 추가10억 유로는 조건부",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "계약·사업개발",
+        "priority": 90
+      }
     }
   ],
   "display_mode": "research",
@@ -11259,10 +11339,10 @@
   "report_date": "2026-12-16",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-16T17:41:44.441Z",
+  "updated_at": "2026-12-18T01:35:06Z",
   "window": {
     "start": "2026-12-15T23:00:00.000Z",
-    "end": "2026-12-16T07:00:00.000Z"
+    "end": "2026-12-16T07:00:00Z"
   },
   "coverage": [
     {
@@ -11998,17 +12078,90 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS 디앤디 검색",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "Bayer 원문",
+      "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+      "status": "failed",
+      "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "남은 확인 범위",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+      "method": "not_checked",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "디앤디파마텍",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900187",
+      "status": "ok",
+      "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
+    },
+    {
+      "source": "Bayer / Suzhou Ribo / Ribocure",
+      "url": "https://www.ribolia.com/en/media-center/ribo-newsroom/89",
+      "status": "ok",
+      "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-16",
+      "slot": "PM"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "원문 재검토 누락 보완 2건. 전체 후보·컨콜 검증은 아직 일부 미완료입니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "소급 검토에서 발행할 추가 임상 결과 원문을 확보하지 못했습니다. 등록처 전체 신규0건 판정은 아닙니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "기존 채용 재게시를 제외했습니다. 이 회차 추가 공식 공고·최초게시일 검증은 미완료이며 채용이 없다는 의미는 아닙니다."
     }
   }
 }

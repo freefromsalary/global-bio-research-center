@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:51:52Z",
+  "updated_at": "2026-12-18T01:35:06Z",
   "status": "partial",
   "items": [
     {
@@ -592,6 +592,136 @@
       "origin": "keyword_research",
       "matched_keyword_groups": [
         "olix"
+      ]
+    },
+    {
+      "id": "pfizer-2027-financial-guidance-20261215",
+      "event_key": "pfizer:2027-financial-guidance:20261215",
+      "content_hash": "fnv1a:98f56aa8",
+      "report_date": "2026-12-16",
+      "slot": "AM",
+      "section": "news",
+      "kind": "financial_guidance",
+      "title": "화이자: 2027년 매출 580억~610억 달러 전망, 특허 만료 영향 반영",
+      "summary": "[사실] 화이자는 2027년 매출 580억~610억 달러, 조정 희석 EPS 2.70~2.90달러를 제시했다. 2026년 전망은 유지했다. 특허·독점권 만료 제품의 매출 역풍 약50억 달러와 berobenatide 프로그램의 Blackstone 외부 연구개발 재원 약6억 달러를 가정에 반영했다. [해석] 비만 개발 재원이 전망에 포함됐다는 의미이며 약효·허가·추가 계약 확정은 아니다. 신규 출시·인수 제품 성장으로 전체 매출 감소를 상쇄하기는 어렵다는 전망이다. [컨콜] 12/15 08:30 EST 예정은 확인했으나 이 항목은 공식 보도자료 분석이며 Q&A 청취 결과가 아니다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "Pfizer",
+      "drug": "berobenatide",
+      "nct": null,
+      "tags": [
+        "대사",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full"
+        }
+      ],
+      "published_at": "2026-12-15T11:45:00Z",
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "2027 매출·EPS 전망 하락 · 비만 프로그램 공동개발 재원 약6억 달러 반영",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "실적·컨콜",
+        "priority": 90
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "pfizer"
+      ]
+    },
+    {
+      "id": "ddpharmatech-ndr-notice-20261216",
+      "event_key": "ddpharmatech:ndr-notice:20261216",
+      "content_hash": "fnv1a:2c48264b",
+      "report_date": "2026-12-16",
+      "slot": "PM",
+      "section": "news",
+      "kind": "investor_event",
+      "title": "디앤디파마텍: 12/23 MASH·비만 개발·사업화 현황 NDR 예고",
+      "summary": "[사실] 12/16 공시는 12/23 09~18시 서울 여의도에서 국내 기관투자자 대상 대면 NDR을 개최한다고 안내했다. 주요 내용은 MASH·비만 치료제 개발 및 사업화 현황이며, KB증권 후원·IR 자료 게재예정일12/17이다. [해석] 예정된 IR 행사 공시다. DD01 계약 체결, DD18 임상 진입 또는 새로운 유효성 결과가 확정됐다는 근거가 아니다. 실제 배포 자료·발언에서 확인되는 실질 후속만 별도로 추가해야 한다. [시점] 공시일만 확인해 정확한 발행시각은 null이며 국내 공시 회차로 소급 배정했다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "디앤디파마텍",
+      "drug": "DD01 / DD18 등 회사 파이프라인",
+      "nct": null,
+      "tags": [
+        "대사",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900187"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "12/23 기관투자자 NDR 예정 · 임상 결과·기술이전 계약 발표와 구분",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "산업 뉴스",
+        "priority": 90
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "dd",
+        "ucn2"
+      ]
+    },
+    {
+      "id": "gsk-clement-acquisition-agreement-20261216",
+      "event_key": "gsk:clement:acquisition-agreement:20261216",
+      "content_hash": "fnv1a:858574b5",
+      "report_date": "2026-12-17",
+      "slot": "AM",
+      "section": "news",
+      "kind": "acquisition_agreement",
+      "title": "GSK, Clement 인수 계약: TSLP×IL-33 이중항체 CMT-133 확보 추진",
+      "summary": "[사실] TCG Labs Soleil은 GSK가 Clement를 인수해 CMT-133의 글로벌 권리를 확보하는 확정 계약을 체결했다고12/16 발표했다. 선급금과 조건부 개발·규제·상업화 마일스톤 합계 잠재가치 약14억 달러에 판매 관련 지급이 추가된다. CMT-133은 COPD·천식 등을 겨냥한 장기지속 TSLP×IL-33 항체로 건강인 무작위·이중눈가림·위약대조 첫 인체1상에서 안전성·PK/PD를 평가한다. [해석] GSK BD 관심 범위에 해당하지만 MASH 거래는 아니다. 임상1상 후보에 대한 계약이며 환자 유효성·허가·인수 종결을 확정하지 않는다. 미국12/16 공개, 정확시각 미확인으로 null을 유지했다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "GSK / Clement Therapeutics / TCG Labs Soleil",
+      "drug": "CMT-133",
+      "nct": "NCT07926737",
+      "tags": [
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://www.tcglsoleil.com/news/tcg-labs-soleil-enters-agreement-with-gsk-for-acquisition-of-respiratory-disease-focused-portfolio-company-clement-therapeutics/"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "최대약14억 달러+판매 연동 지급 · 건강인1상 자산, 인수 종결과 구분",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 90
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "gsk"
       ]
     }
   ],
@@ -8421,7 +8551,7 @@
       "report_date": "2026-12-16",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-18T00:51:52Z",
+      "updated_at": "2026-12-18T01:35:06Z",
       "coverage": [
         {
           "source": "실제 브라우저 필수 검증",
@@ -8462,16 +8592,86 @@
           "checked_at": "2026-12-18T00:51:52Z",
           "report_date": "2026-12-16",
           "slot": "AM"
+        },
+        {
+          "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 디앤디 검색",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "Bayer 원문",
+          "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+          "status": "failed",
+          "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "남은 확인 범위",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+          "method": "not_checked",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "Pfizer",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
+        },
+        {
+          "source": "Kodiak Sciences",
+          "url": "https://kodiak.gcs-web.com/news-releases/news-release-details/keyzelodytm-ksi-101-meets-primary-and-key-secondary-endpoints",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
         }
       ],
-      "summary": "브라우저 장애 후 올릭스 추가 투자 발표1건 지연 보완. 다른 관심 출처 검증 미완료.",
-      "new_keyword_item_count": 1
+      "summary": "화이자: 2027년 매출 580억~610억 달러 전망, 특허 만료 영향 반영 지연 보완. 다른 출처·특허·등록처·채용 검증 일부 미완료.",
+      "new_keyword_item_count": 2
     },
     {
       "report_date": "2026-12-16",
       "slot": "PM",
-      "status": "failed",
-      "updated_at": "2026-12-16T07:04:12Z",
+      "status": "partial",
+      "updated_at": "2026-12-18T01:35:06Z",
       "coverage": [
         {
           "source": "실제 브라우저",
@@ -8502,10 +8702,300 @@
           "checked_at": "2026-12-16T07:04:12Z",
           "report_date": "2026-12-16",
           "slot": "PM"
+        },
+        {
+          "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 디앤디 검색",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "Bayer 원문",
+          "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+          "status": "failed",
+          "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "남은 확인 범위",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+          "method": "not_checked",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "디앤디파마텍",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900187",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
+        },
+        {
+          "source": "Bayer / Suzhou Ribo / Ribocure",
+          "url": "https://www.ribolia.com/en/media-center/ribo-newsroom/89",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-16",
+          "slot": "PM"
         }
       ],
-      "summary": "오전과 같은 브라우저 접근 장애가 지속돼 필수 원문 검증·신규 발행 미완료. 기존 자료 보존.",
-      "new_keyword_item_count": 0
+      "summary": "디앤디파마텍: 12/23 MASH·비만 개발·사업화 현황 NDR 예고 지연 보완. 다른 출처·특허·등록처·채용 검증 일부 미완료.",
+      "new_keyword_item_count": 1
+    },
+    {
+      "report_date": "2026-12-17",
+      "slot": "AM",
+      "coverage": [
+        {
+          "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 디앤디 검색",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "Bayer 원문",
+          "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+          "status": "failed",
+          "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "남은 확인 범위",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+          "method": "not_checked",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        },
+        {
+          "source": "GSK / Clement Therapeutics / TCG Labs Soleil",
+          "url": "https://www.tcglsoleil.com/news/tcg-labs-soleil-enters-agreement-with-gsk-for-acquisition-of-respiratory-disease-focused-portfolio-company-clement-therapeutics/",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "AM"
+        }
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-18T01:35:06Z",
+      "new_keyword_item_count": 1,
+      "summary": "GSK, Clement 인수 계약: TSLP×IL-33 이중항체 CMT-133 확보 추진 지연 보완. 다른 출처·특허·등록처·채용 검증 일부 미완료."
+    },
+    {
+      "report_date": "2026-12-17",
+      "slot": "PM",
+      "coverage": [
+        {
+          "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 디앤디 검색",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "Bayer 원문",
+          "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+          "status": "failed",
+          "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "남은 확인 범위",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+          "method": "not_checked",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "HK이노엔 / A. Menarini International Licensing",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        },
+        {
+          "source": "지투지바이오 / G.L. Pharma",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-17",
+          "slot": "PM"
+        }
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-18T01:35:06Z",
+      "new_keyword_item_count": 0,
+      "summary": "해당 회차 관심 그룹의 추가 실질 신규 원문 미확보. 기존 투자 기사 재게재·행사 홍보·동명이물 제외. 전수 신규0건 확정은 아니며 일부 출처 검증 미완료."
+    },
+    {
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "coverage": [
+        {
+          "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+          "status": "partial",
+          "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 디앤디 검색",
+          "url": "https://www.kipris.or.kr/",
+          "status": "partial",
+          "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "Bayer 원문",
+          "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+          "status": "failed",
+          "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "남은 확인 범위",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+          "method": "not_checked",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        },
+        {
+          "source": "Novo Nordisk",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+          "status": "ok",
+          "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+          "method": "browser",
+          "checked_at": "2026-12-18T01:35:06Z",
+          "report_date": "2026-12-18",
+          "slot": "AM"
+        }
+      ],
+      "status": "partial",
+      "updated_at": "2026-12-18T01:35:06Z",
+      "new_keyword_item_count": 0,
+      "summary": "해당 회차 관심 그룹의 추가 실질 신규 원문 미확보. 기존 투자 기사 재게재·행사 홍보·동명이물 제외. 전수 신규0건 확정은 아니며 일부 출처 검증 미완료."
     }
   ],
   "pending_after_cutoff": [

@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-18",
+  "slot": "AM",
+  "items": [
+    {
+      "id": "novo-cagrisema-fda-approval-20261217",
+      "event_key": "novo:cagrisema:fda-approval:20261217",
+      "content_hash": "fnv1a:fd3e2eb2",
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "section": "clinical",
+      "kind": "regulatory_approval",
+      "title": "노보, CagriSema 비만 치료제 Glemway FDA 승인 발표",
+      "summary": "[사실] 노보는12/17 17:15 ET에 주1회 semaglutide+cagrilintide 고정복합주사 Glemway의 미국 체중관리 승인을 발표했다. REDEFINE1은 당뇨병 없는 비만·과체중 성인3417명의68주3상이며, 회사가 제시한22.7% 감량은 치료에 모두 순응한다는 efficacy estimand다. 2027년1월 초 미국 출시를 예상한다. [해석] 다른 약물과 직접 비교한 결과가 아니다. semaglutide의 SELECT 심혈관 자료가 라벨에 포함돼도 복합제 자체의 주요 심혈관 사건 감소효과는 확립되지 않았다고 본문에 명시돼 있다. 이 항목은 회사 발행 승인 발표를 직접 확인한 것이며 FDA 라벨 독립 대조는 추가 필요하다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "Novo Nordisk",
+      "drug": "CagriSema / semaglutide+cagrilintide / Glemway",
+      "nct": null,
+      "tags": [
+        "대사",
+        "심혈관",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+        }
+      ],
+      "published_at": "2026-12-17T22:15:00Z",
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "성인 비만·동반질환 과체중 적응증 · 22.7%는 치료 순응 가정 추정치",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "규제",
+        "priority": 90
+      },
+      "clinical": {
+        "sponsor": "Novo Nordisk",
+        "conditions": [
+          "비만",
+          "체중 관련 동반질환이 있는 과체중"
+        ],
+        "phases": [
+          "PHASE3"
+        ],
+        "enrollment": {
+          "count": 3417
+        },
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "semaglutide/cagrilintide 최대2.4/2.4mg 주1회"
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "68주 체중 변화"
+          }
+        ]
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "changed_fields": [],
+        "note": "회사 결과·규제 발표이며 등록처 신규 아님"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-18",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-18",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS 디앤디 검색",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-18",
+      "slot": "AM"
+    },
+    {
+      "source": "Bayer 원문",
+      "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+      "status": "failed",
+      "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-18",
+      "slot": "AM"
+    },
+    {
+      "source": "남은 확인 범위",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+      "method": "not_checked",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-18",
+      "slot": "AM"
+    },
+    {
+      "source": "Novo Nordisk",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+      "status": "ok",
+      "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-18",
+      "slot": "AM"
+    }
+  ],
+  "updated_at": "2026-12-18T01:35:06Z",
+  "status": "partial",
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "원문 재검토 누락 보완 0건. 전체 후보·컨콜 검증은 아직 일부 미완료입니다."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "회사 공식 임상·규제 발표를 보완했습니다. 등록처 신규·필드변경과 구분합니다."
+    },
+    "social": {
+      "status": "partial",
+      "message": "기존 채용 재게시를 제외했습니다. 이 회차 추가 공식 공고·최초게시일 검증은 미완료이며 채용이 없다는 의미는 아닙니다."
+    }
+  },
+  "window": {
+    "start": "2026-12-17T07:00:00.000Z",
+    "end": "2026-12-17T23:00:00.000Z"
+  }
+}

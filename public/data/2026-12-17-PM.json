@@ -11487,6 +11487,80 @@
       "report_date": "2026-12-17",
       "slot": "PM",
       "id": "470c9ed3deed37b201d0d83aac71a005c3982e8db2026177b4a91c121bf3512a"
+    },
+    {
+      "id": "hkinno-n-menarini-europe-license-20261217",
+      "event_key": "hkinno-n:menarini:europe-license:20261217",
+      "content_hash": "fnv1a:812dc852",
+      "report_date": "2026-12-17",
+      "slot": "PM",
+      "section": "news",
+      "kind": "license_agreement",
+      "title": "HK이노엔·Menarini: 케이캡 유럽47개국 기술수출, 최대5.295억 유로",
+      "summary": "[사실] 12/17 공시는 케이캡 유럽47개국 기술이전·독점판매권 계약을 밝혔다. 최대5억2950만 유로(공시 환산 약7631억원)이며 공시상 계약금 전액이 단계별 마일스톤이고 순매출 연동 로열티는 별도다. 기간은 각 국가 최초발매 후20년이다. [해석] 일본 계약과 별개의 유럽 사건이다. 총액을 확정 선급금·매출로 쓰면 안 되며 임상·허가 실패나 개발 지연 시 수령하지 못할 수 있다. 계약 효력12/16과 한국시간 체결·공개12/17을 구분한다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "HK이노엔 / A. Menarini International Licensing",
+      "drug": "tegoprazan / 케이캡",
+      "nct": null,
+      "tags": [
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "최대 계약액 전액 단계별 마일스톤 · 확정 선급금 아님",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 90
+      }
+    },
+    {
+      "id": "g2gbio-glpharma-gb5001-europe-license-20261217",
+      "event_key": "g2gbio:glpharma:gb5001-europe-license:20261217",
+      "content_hash": "fnv1a:e9ee807f",
+      "report_date": "2026-12-17",
+      "slot": "PM",
+      "section": "news",
+      "kind": "license_agreement",
+      "title": "지투지바이오·G.L. Pharma: 장기지속 도네페질 유럽 라이선스 계약",
+      "summary": "[사실] 지투지바이오는12/17 1개월 장기지속 치매 후보GB-5001의 유럽 라이선스 계약을 공시했다. 선급금·개발·판매 마일스톤 합계 최대9200만 유로이며 세부조건은 비공개다. 상업화 후 순이익은 지투지40%·상대방60%로 분기 정산한다. [해석] 매출의40% 로열티가 아니라 순이익 배분이다. 허가·판매 성공과 마일스톤 조건이 남아 있어 최대액을 확정 수령으로 볼 수 없다. 국내·캐나다1상 완료 이력은 있으나 새 임상 결과 발표는 아니다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "지투지바이오 / G.L. Pharma",
+      "drug": "GB-5001 / donepezil",
+      "nct": null,
+      "tags": [
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "최대9200만 유로 · 상업화 후 순이익 배분40:60",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 90
+      }
     }
   ],
   "display_mode": "research",
@@ -11494,10 +11568,10 @@
   "report_date": "2026-12-17",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-17T13:54:51.029Z",
+  "updated_at": "2026-12-18T01:35:06Z",
   "window": {
     "start": "2026-12-16T23:00:00.000Z",
-    "end": "2026-12-17T07:00:00.000Z"
+    "end": "2026-12-17T07:00:00Z"
   },
   "coverage": [
     {
@@ -11866,17 +11940,90 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "PM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS 디앤디 검색",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "PM"
+    },
+    {
+      "source": "Bayer 원문",
+      "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+      "status": "failed",
+      "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "PM"
+    },
+    {
+      "source": "남은 확인 범위",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+      "method": "not_checked",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "PM"
+    },
+    {
+      "source": "HK이노엔 / A. Menarini International Licensing",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104",
+      "status": "ok",
+      "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "PM"
+    },
+    {
+      "source": "지투지바이오 / G.L. Pharma",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900259",
+      "status": "ok",
+      "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "PM"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "원문 재검토 누락 보완 2건. 전체 후보·컨콜 검증은 아직 일부 미완료입니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "소급 검토에서 발행할 추가 임상 결과 원문을 확보하지 못했습니다. 등록처 전체 신규0건 판정은 아닙니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "기존 채용 재게시를 제외했습니다. 이 회차 추가 공식 공고·최초게시일 검증은 미완료이며 채용이 없다는 의미는 아닙니다."
     }
   }
 }

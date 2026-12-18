@@ -1223,6 +1223,43 @@
       "report_date": "2026-12-17",
       "slot": "AM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "id": "gsk-clement-acquisition-agreement-20261216",
+      "event_key": "gsk:clement:acquisition-agreement:20261216",
+      "content_hash": "fnv1a:858574b5",
+      "report_date": "2026-12-17",
+      "slot": "AM",
+      "section": "news",
+      "kind": "acquisition_agreement",
+      "title": "GSK, Clement 인수 계약: TSLP×IL-33 이중항체 CMT-133 확보 추진",
+      "summary": "[사실] TCG Labs Soleil은 GSK가 Clement를 인수해 CMT-133의 글로벌 권리를 확보하는 확정 계약을 체결했다고12/16 발표했다. 선급금과 조건부 개발·규제·상업화 마일스톤 합계 잠재가치 약14억 달러에 판매 관련 지급이 추가된다. CMT-133은 COPD·천식 등을 겨냥한 장기지속 TSLP×IL-33 항체로 건강인 무작위·이중눈가림·위약대조 첫 인체1상에서 안전성·PK/PD를 평가한다. [해석] GSK BD 관심 범위에 해당하지만 MASH 거래는 아니다. 임상1상 후보에 대한 계약이며 환자 유효성·허가·인수 종결을 확정하지 않는다. 미국12/16 공개, 정확시각 미확인으로 null을 유지했다. [지연 보완] 원래 회차의 누락분을 2026-12-18에 원문 재확인해 저장했다.",
+      "company": "GSK / Clement Therapeutics / TCG Labs Soleil",
+      "drug": "CMT-133",
+      "nct": "NCT07926737",
+      "tags": [
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "공식 원문",
+          "url": "https://www.tcglsoleil.com/news/tcg-labs-soleil-enters-agreement-with-gsk-for-acquisition-of-respiratory-disease-focused-portfolio-company-clement-therapeutics/"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-18T01:35:06Z",
+      "infographic": null,
+      "highlight": "최대약14억 달러+판매 연동 지급 · 건강인1상 자산, 인수 종결과 구분",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T01:35:06Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 90
+      }
     }
   ],
   "display_mode": "research",
@@ -1230,7 +1267,7 @@
   "report_date": "2026-12-17",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-17T03:10:31.262Z",
+  "updated_at": "2026-12-18T01:35:06Z",
   "window": {
     "start": "2026-12-16T07:00:00.000Z",
     "end": "2026-12-16T23:00:00.000Z"
@@ -1602,17 +1639,80 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "소급 일반 웹·관심코드·공개 소셜 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/15~17 기업미지정 글로벌 검색·DD18/UCN2/OLX·Gilead/Madrigal/AbbVie MASH·BD·공개LinkedIn·채용 날짜 탐색. OLX 중고거래·D&D 게임·기존 재게재 제외. 전세계·전체채용 전수 검증 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20DD18%20OR%20OLX702A",
+      "status": "partial",
+      "reason": "실제 브라우저 검색 화면 접근. 최초공개일·이전 구조화 스냅샷 전수 대조 미완료. 신규등록0건 판정 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS 디앤디 검색",
+      "url": "https://www.kipris.or.kr/",
+      "status": "partial",
+      "reason": "실제 회사명 검색 국내22·해외영문4 확인. 기존 출원일2019~2021 등 확인. 소급 구간 공개·등록·권리이전 전수 대조 미완료로 새 특허 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "AM"
+    },
+    {
+      "source": "Bayer 원문",
+      "url": "https://www.bayer.com/media/en-us/bayer-strengthens-cardiovascular-pipeline-through-collaboration-with-ribo/",
+      "status": "failed",
+      "reason": "의학기자 자격확인 제한으로 진행 안함. 계약 상대방 Ribo 공식 상세 원문으로 대체.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "AM"
+    },
+    {
+      "source": "남은 확인 범위",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "모든 기업 채용 원문·전세계 등록처·KIND IR첨부·컨콜 Q&A·특허 권리이전 전수검토 미완료. 직접 검토하지 않은 기존 피드에 reviewed를 부여하지 않음.",
+      "method": "not_checked",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK / Clement Therapeutics / TCG Labs Soleil",
+      "url": "https://www.tcglsoleil.com/news/tcg-labs-soleil-enters-agreement-with-gsk-for-acquisition-of-respiratory-disease-focused-portfolio-company-clement-therapeutics/",
+      "status": "ok",
+      "reason": "회사·공시 공식 본문 브라우저 직접검토. 사실·해석·발표와사건 시점 구분, 한글 항목 지연보완.",
+      "method": "browser",
+      "checked_at": "2026-12-18T01:35:06Z",
+      "report_date": "2026-12-17",
+      "slot": "AM"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "원문 재검토 누락 보완 1건. 전체 후보·컨콜 검증은 아직 일부 미완료입니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "소급 검토에서 발행할 추가 임상 결과 원문을 확보하지 못했습니다. 등록처 전체 신규0건 판정은 아닙니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "기존 채용 재게시를 제외했습니다. 이 회차 추가 공식 공고·최초게시일 검증은 미완료이며 채용이 없다는 의미는 아닙니다."
     }
   }
 }
