@@ -282,6 +282,1144 @@
         "priority": 75
       },
       "content_hash": "fnv1a:a07932b9"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "Amid pipeline reprioritization, Adicet will oust 43% of workforce",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): Follow along as BioSpace tracks job cuts and restructuring initiatives.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioSpace 바이오 산업 뉴스",
+          "url": "https://www.biospace.com/biospace-layoff-tracker"
+        }
+      ],
+      "published_at": "2026-12-17T18:49:00.000Z",
+      "infographic": null,
+      "event_key": "7029bb8f99f1664891096d3d01901806b9eeddfe292c1ac415803eff165d9777",
+      "content_hash": "6430c0f4903d7a5666b442c93b7a35e5d91ecfc3b477ffd35f446b706c3bd5f2",
+      "collected_at": "2026-12-18T02:03:02.444Z",
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "0bf7c41d163ec565aac49cc6296fdecd77a293a53c06007d926e331c36268af7"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "EyePoint restructures again, cutting nearly 60% of workforce",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): EyePoint is focusing resources on advancing its lead asset, which the company is studying in a Phase 3 trial in diabetic macular edema. The biotech projects its latest workforce reduction will generate about $45 million in annualized savings.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioSpace 바이오 산업 뉴스",
+          "url": "https://www.biospace.com/job-trends/eyepoint-restructures-again-cutting-nearly-60-of-workforce"
+        }
+      ],
+      "published_at": "2026-12-17T15:54:10.000Z",
+      "infographic": null,
+      "event_key": "f1c14d0c35511f673f604d47640549d1fb4d4f9312122423028186901504285a",
+      "content_hash": "eda7cfa774579043d70b4da659c1db152c3156704a6b9544251b8f97d30216bf",
+      "collected_at": "2026-12-18T02:03:02.445Z",
+      "research": {
+        "topics": [
+          "대사",
+          "안과"
+        ],
+        "category": "임상개발",
+        "priority": 50
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "b2bb2b88b8dea95557a1db4b4c614d533651c30e39ebb848e3bc451091fa186a"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "Kidney cancer is ‘gating event’ for Merck, Moderna’s mRNA jab as bladder cancer trial continues",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): While Merck and Moderna’s mRNA-based cancer vaccine met the threshold for advancing to a final readout in bladder cancer, RBC Capital Markets analysts are looking to an imminent readout in renal cell carcinoma for evidence that the personalized treatment works more broadly across solid tumors.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioSpace 바이오 산업 뉴스",
+          "url": "https://www.biospace.com/drug-development/kidney-cancer-is-gating-event-for-merck-modernas-mrna-jab-as-bladder-cancer-trial-continues"
+        }
+      ],
+      "published_at": "2026-12-17T15:22:22.000Z",
+      "infographic": null,
+      "event_key": "c76e1db9feea2e17176d909d4e45a5cd25f7afdde061cd215709c818fefcea5e",
+      "content_hash": "88cb8c269beb89a57cbc6a0c32d9a42e8b3200ab781e711c7c5dd512b3f6c03b",
+      "collected_at": "2026-12-18T02:03:02.446Z",
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "7ee780e92887972bbd0dbac90864f6e5bf8ce9ab98b7b0cd7c4a400639c43c36"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "Airfield takes off with $285M, I&I bispecific licensed from China biotech",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): Airfield Bio has throttled up to deliver next-gen biologic therapies in immunology and inflammation—including a lead asset licensed from a Chinese biotech—with support from Johnson & Johnson’s venture capital firm in the wings.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioSpace 바이오 산업 뉴스",
+          "url": "https://www.biospace.com/business/airfield-takes-off-with-285m-i-i-bispecific-licensed-from-china-biotech"
+        }
+      ],
+      "published_at": "2026-12-17T15:06:30.000Z",
+      "infographic": null,
+      "event_key": "b3b28781a20d83d806744f49a00921c3f97026a963c1107df260da810a8fb0b6",
+      "content_hash": "09b41b5d92fdd60c2c1c45af9c555f37539977a3779a8024c4f18c52f3731bd9",
+      "collected_at": "2026-12-18T02:03:02.446Z",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 50
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "27621713e2335688f4db97ba328c48871c10cac52a2ff6e355f257471c52ea3b"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "NeoLIPA and the future of melanoma treatment in the neoadjuvant setting",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): In this episode of Denatured, presented by Lytix Biopharma, Jennifer Smith-Parker speaks to Dr. Henrik Jespersen, consultant medical oncologist, clinical lead for melanoma and research group leader at the Department of Oncology, Oslo University Hospital, and principal investigator of the NeoLIPA study. In this podcast we will evaluate the combination of ruxotemitide, an investigational treatment to help the immune system recognize cancer cells and Keytruda, in the neoadjuvant setting and what the NeoLIPA study could mean for the future treatment of resectable melanoma.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioSpace 바이오 산업 뉴스",
+          "url": "https://www.biospace.com/drug-development/neolipa-and-the-future-of-melanoma-treatment-in-the-neoadjuvant-setting"
+        }
+      ],
+      "published_at": "2026-12-17T14:10:00.000Z",
+      "infographic": null,
+      "event_key": "2836b9f67531fff2e221cf6d20771909f9da3765e42dcabab8d3d4976bb576b8",
+      "content_hash": "7e3fa85528a1637a41bd828172bba3201160f5af88dc88a8b3a1c338fd94cb4d",
+      "collected_at": "2026-12-18T02:03:02.446Z",
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "f75f66d8d19b3db1166ccb3ff0b83f24534f67b0608e8f92f98ba15814cb49ee"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "Terray takes home $157M in NVIDIA-backed series C to boost AI drug discovery platform",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): Terray Therapeutics’ EMMI platform, which the California biotech says can generate billions of data points on molecule-target interactions, has attracted partnerships with Bristol Myers Squibb, Gilead Sciences and more.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioSpace 바이오 산업 뉴스",
+          "url": "https://www.biospace.com/business/terray-takes-home-157m-in-nvidia-backed-series-c-to-boost-ai-drug-discovery-platform"
+        }
+      ],
+      "published_at": "2026-12-17T13:10:55.000Z",
+      "infographic": null,
+      "event_key": "8aedef2f5c180c65983200a948ba889c4a3f14b046edf0682db7b331184d607b",
+      "content_hash": "412bc99a83f073654b8ff4cde1a3c7b9b198a1d23eda499492365809453fcdb2",
+      "collected_at": "2026-12-18T02:03:02.446Z",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "cb0a83808227ccd3655bd149f7e4e5f2ace67f0fd04a2e0f02e0e561a9d5ac6b"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma &mdash; and added billions to both companies&#39; stock prices.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioPharma Dive 산업 뉴스",
+          "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/"
+        }
+      ],
+      "published_at": "2026-12-17T17:13:00.000Z",
+      "infographic": null,
+      "event_key": "8429c2e1da057c3dbcfedd729e7b1cd967f88daeddb8c1046ff8c2909dd017b1",
+      "content_hash": "37c6e4f42b6780eb5323db5e8bd22755d0ae95fb43ae2ae70af534343ffe14bf",
+      "collected_at": "2026-12-18T02:03:02.568Z",
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 20
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "4a6ae3d4e94a060b46aac99e0d7ed3640e9355b08b9c0d679e9a4c067a340b3a"
+    },
+    {
+      "section": "news",
+      "kind": "news",
+      "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): Armed with one of the year&rsquo;s larger venture funding rounds, the company joins a slew of biotechs in a race to find a better treatment for COPD.",
+      "company": "",
+      "drug": "",
+      "nct": "",
+      "tags": "피드 원문 · 분석 전",
+      "sources": [
+        {
+          "label": "BioPharma Dive 산업 뉴스",
+          "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/"
+        }
+      ],
+      "published_at": "2026-12-17T16:04:00.000Z",
+      "infographic": null,
+      "event_key": "9c3ee0a2a00cbaaea6453bc120783a3fab1ec197b45507272385b1cfd1a98002",
+      "content_hash": "ec15c7a5d2e73b8c120cae07d9d8c6a0e10f7e9a20be4a4727405154d81a6a06",
+      "collected_at": "2026-12-18T02:03:02.568Z",
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "fa85c0a25346dcd34ac9eb414c62b2e318aaf6990c7a94bcad021d1407c467fe"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Associate Director/ Director, Regulatory Affairs (Global Regulatory Advertising and Promotion)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5175155007?gh_jid=5175155007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "60aaa2f2cdcc56c925841bd9c9c0a10bb109f10e57a588de8d219f4f19738556",
+      "content_hash": "45e0810e5bb6e6ce6577048ce1ca6b1c48bbb7bae5f15fd820bacbf8d64c23c0",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5175155007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "860aedb285719fdc9e7cf9eb6c279b8cfd17ed31918ebff7023f20794623c4b2"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Associate Director, Medical Value, Evidence, and Outcomes (MVEO)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5266183007?gh_jid=5266183007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "e07cca18aaa6b5df8224aad0244bdbac6cc97653ff000e8997aee170034400ec",
+      "content_hash": "644f552bae219867d9e06ebf2fcb5fb7147049e53d6d3877b6b20e93b96fa4d8",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5266183007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "a22d2e18b41ed81ea34574e41937e09a0d21297b64e74c6613c9d7a78d21694b"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Associate Director, Regulatory Affairs (CMC)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5296264007?gh_jid=5296264007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "326189ed961dbac6369e395d8aa4730d7a153dca9b8e14e2e8c442e718df8f5b",
+      "content_hash": "da3cdc236f328bf52119086f38248a8e4762676b798acc92e329417f45244225",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5296264007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "c3057e29f9307bf0e7594f935c4afb2140d13b86db28f521ab34e969ae5d443d"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Associate Manufacturing Scientist I (3rd Shift)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5280910007?gh_jid=5280910007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "82f52d45f5c54b3c906f0435f77bf2eaf6787b6221fc54999ac052d27ea737a5",
+      "content_hash": "a1dad32b12e0e8866cf604f10bf0cf5c6445dba0e8e5a68ae5bbf6e300d28859",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5280910007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "85d4eb46dcb2e57360bcc1aa61f3ec6fbfcfe2803bb93e5598e9fc3e3fd702de"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Associate Manufacturing Scientist II (2nd Shift)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5281925007?gh_jid=5281925007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "ad081be5dd882333ff9900babad0b34e153cc415f09ad3f7b56db7481037c799",
+      "content_hash": "6ce6c9840f51a56b28908969db231d41593c537e55ab7265be758038fa2519b5",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5281925007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "5498b31d8424052b1e695e4223b562789112fcbd053d49bd7d9dc2f64dd722f1"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Associate Medical Director / Medical Director",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5133490007?gh_jid=5133490007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "b516b31c26f806d8318fa7576d2c6bd53b6258c4804f48b94bfccc9ba8d4ca97",
+      "content_hash": "a88ea2d82f73b45ef7843d33bf2caf273c4e20d16edb8bc602454a9fb6eb390a",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5133490007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "10314b602f4b3428cdd1c7eeb3a161af9450e24d1ec1d99ece330fa8ed25fb31"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Associate Scientist I, Mechanistic Pharmacology",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "781dca8923050940f573583dd9af85deeed68a6d99ab15ffc202512c7b7eedc4",
+      "content_hash": "b51049cd177d220ceda7a78478889bd5ff9bb7a2dd1ab5de949a8205e1905e0d",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5301262007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "7859717922a906073c5ceb96164e0e081356e45353b393d60bae2cfb1f89f264"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Cardiometabolic Medical Science Liaison",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "9ca56364c4c0cfaa06feeb6ce2d5bc0fdce817c5b7a28908be3deb37c6b746fd",
+      "content_hash": "9a089457fc8c89b8b64952ac92b04e28f785ecfb48d7385f5a8889bcbe7cd472",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5321074007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 30
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "5dd617e3df7cad9d7d6312d145098fe9a69147dba82abad1c7c0b61907438953"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Cardiometabolic Medical Science Liaison",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "67bc06883c461e18aa1392331fde0caec0c01f1c6163d0eab0793fcbb54c824a",
+      "content_hash": "2362a35f276448c29607e1e8a53c2afb11a7d9ca177ba346beae06c4c5916c7e",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5124573007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 30
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "2d4f743ac46cfbb4cbdfe6052d45c2596d380b0d927d64a9d189da0e80ad3ecd"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Director, Pharmacometrics & Clinical Pharmacology",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5279189007?gh_jid=5279189007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "15d112b13ef5bb78fde9cace802431232ef6403d4901c26854c9cde7711898e3",
+      "content_hash": "f50ec36fe51d2e0de68cdf6468ac1717db888d15f48b678eaa5da838357cbe92",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5279189007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "62f415371e94b0b154819762fb8671ceee69b14e4b8f174603c3adc4dd36a532"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Director, Regulatory Affairs (Labeling)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5221763007?gh_jid=5221763007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "1ade48591c8951f621f71a9b99debad24b2480998a3131828a9f64c436f6e363",
+      "content_hash": "066aef0d1b87c15b52554a3f08884d6a5dc2f3630ce607bf338c46f1d6e230b3",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5221763007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "aba4441f3d561bedd54de11e5e24bd0731fbd1ff0d029e3537b75d1ca4eee3b8"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "EU Medical Lead",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5326070007?gh_jid=5326070007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "ac61ba4bec08a2d5a2319018d44d9e2553c817a1316fc2e89e4b1e04e6f09474",
+      "content_hash": "a4de993dea3a1bb34651dd865c0d53b072c4385cafa893d233da4092c6a11135",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5326070007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "12faf9aeda4149d02510c65fc431f289881cfcc3ffc96b7a30a6a3d6d69bd3e4"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Manager, Medical Device Quality",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5321024007?gh_jid=5321024007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "63d0ecdb40842b5fe15f8480b781cf6fdf94811450c85f757a7be0cd1bfee825",
+      "content_hash": "58ffc99ee85d286c4056248d990593af2f9a18a62e2b5883f8d8dcbe4c8f22ba",
+      "collected_at": "2026-12-18T02:04:23.617Z",
+      "job": {
+        "id": "5321024007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "5a3bf6fc3d25b33ae8b4b8ed0bd518e81ed18ea9bcda582412c186dae664a3aa"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Manager, Medical Writing Quality",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5327642007?gh_jid=5327642007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "b81bc6c936c1c682646a446611a96d6330244020e8e9e789d131ba3633ed5dc6",
+      "content_hash": "37255fc9bf75233a14617c863b1d7dff8b8c029e39c33c3691f1bf0c2d23e9f7",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5327642007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "3673772402c83d2c1b33c9013fdc87a4ee32999c0b9116f1d5fde9ca80a4357e"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Manager, Regulatory Affairs",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5232760007?gh_jid=5232760007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "7403253f0b19fea611416bcc652a48df3e314a6deda33f51b60c24e23e8966ed",
+      "content_hash": "27cc15ff72e3003add94dfae3cbffbac740f3f91babdd165aaea76f515ea8b30",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5232760007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "458e040d28d12ca3acc18628fd0af042aab78772194b6f49021d0377b93922f4"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Clinical Research Associate",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5269941007?gh_jid=5269941007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "e26da7f285cc675fb58ab0607eb8c62ce949b116c0aa86a92ddc271a47965758",
+      "content_hash": "cdeb1a9d2ed37c2fdb811a99c9121f04246265f80fd633fc2f38cdebacc69abf",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5269941007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "dd4c3c2c56db8408a275c5b1dae13be3a07a82e33559ce6e6455e5cc26b43c40"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Director, Medical Capabilities",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5271926007?gh_jid=5271926007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "34fc398d0acda291b4d93641774a062f22183141cdd97cec8cf82457559316ff",
+      "content_hash": "3fae9400e9d0745f8c7b5129642ec3312693dceb3cf6fa6d91f164cbfeb2d374",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5271926007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "a37790b1a0edfe95059ad95568f8047334ac1bcbc93d8919388ac2050c174aeb"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Manager, Clinical and PV Quality Assurance (Inspection Readiness and Management)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5189599007?gh_jid=5189599007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "9145b0361fa703e51b85bfa7355b9ddaed07e99b337f9122933672738d676fcd",
+      "content_hash": "529eac16c15dc9ec8ff0a0413cf1efd195cfd6888fac37a6decc1a8a22e4f7cf",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5189599007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "a547a9d3e6325c2315130320c61d684edba389782099fb21e9c3940916b8514a"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Manager, Clinical Systems",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5327675007?gh_jid=5327675007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "689220a5f0f39fcc55c3a82fa016e8083a604aaeb7257ad32446d4cd4216d0b0",
+      "content_hash": "6d27f4500ba5df65e6c1543b5e6603a361e09e0f78b3b5f2e81b5f340e5f85da",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5327675007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "1d351d2c0852cc7e9f64293519579dff14cd00e2963e552e32898c7aef91c42c"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Manager, Medical Publications",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5265643007?gh_jid=5265643007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "1b8a7d2ca1074be3be73d0be85e1de3c57f595d0d5461827fd40d1c526eabace",
+      "content_hash": "970787ce5a4ebb122f3c1a10294c882abfc918ca6141689ff2337d9b815a5045",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5265643007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "f055f72c36a275fbfbfd8cff268806dcaa4ccd717ec8e7daa9215e90e40b3fd3"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Medical Science Liaison - West",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5323277007?gh_jid=5323277007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "052dd007782f747ccdc6b5bfaff3ba317e447b36657cb1c5de5c524723ccecbb",
+      "content_hash": "cccfdd202ec6284ec9975f82e53e8d708d2fbcd5b1bdbf7fb85b15dd69d153d1",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5323277007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "0cd9e6212814dbe1f7e456341bf0c36f7108ac227d530d8bcfb63f48517fce3e"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Scientist I, Discovery Pharmacology",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5265558007?gh_jid=5265558007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "3c7ed519a820e632dcd677261f42d919d1fd734e0fb604eb56393933d39a2862",
+      "content_hash": "098b04ce2dbf1d4174b080dded61dd6eda42e39c6e27092f74c4f466f90d4ab2",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5265558007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "49e40a9a658e1562cb97dbd24cbdf13c467f272fd96154ecb18e9486f6faa3f7"
+    },
+    {
+      "section": "social",
+      "kind": "job",
+      "title": "Senior Specialist, Quality Assurance (Client Partnership Quality Management)",
+      "summary": "공식 채용 페이지에서 현재 열람 가능한 공고입니다. 최초 공고일 미제공으로 이번 회차 신규 채용 또는 조직 확대 신호로 집계하지 않습니다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": "",
+      "nct": "",
+      "tags": [
+        "공식 채용",
+        "현재 공고",
+        "최초 공고일 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301335007?gh_jid=5301335007"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "event_key": "3ffc4b8816b1f270ae6bfd2623efdff099441125ddb0bbf86b1a8115140879f0",
+      "content_hash": "c61afca28eee50b3d44a8bfd84e74e44386b6ec28bb095a4aeb3dfa0acf46185",
+      "collected_at": "2026-12-18T02:04:23.618Z",
+      "job": {
+        "id": "5301335007",
+        "first_posted_at": null,
+        "status": "active",
+        "temporal_status": "current_listing"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 0
+      },
+      "report_date": "2026-12-18",
+      "slot": "AM",
+      "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
     }
   ],
   "coverage": [
@@ -372,22 +1510,386 @@
       },
       "report_date": "2026-12-18",
       "slot": "AM"
+    },
+    {
+      "source": "BioSpace 바이오 산업 뉴스",
+      "status": "ok",
+      "section": "news",
+      "count": 6,
+      "checked_at": "2026-12-18T02:03:02.447Z"
+    },
+    {
+      "source": "BioPharma Dive 산업 뉴스",
+      "status": "ok",
+      "section": "news",
+      "count": 2,
+      "checked_at": "2026-12-18T02:03:02.568Z"
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "status": "ok",
+      "section": "social",
+      "count": 0,
+      "checked_at": "2026-12-18T02:03:02.618Z"
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "status": "failed",
+      "section": "news",
+      "reason": "The operation was aborted due to timeout"
+    },
+    {
+      "source": "GlobeNewswire 바이오 전체 기업",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "GlobeNewswire 제약 전체 기업",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 404"
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "status": "failed",
+      "section": "news",
+      "reason": "HTTP 403"
+    },
+    {
+      "source": "ClinicalTrials.gov 대사",
+      "status": "ok",
+      "section": "clinical",
+      "count": 202,
+      "checked_at": "2026-12-18T02:04:22.211Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 심혈관·신장",
+      "status": "ok",
+      "section": "clinical",
+      "count": 360,
+      "checked_at": "2026-12-18T02:04:23.202Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 안과",
+      "status": "ok",
+      "section": "clinical",
+      "count": 24,
+      "checked_at": "2026-12-18T02:04:23.305Z"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "status": "ok",
+      "section": "social",
+      "count": 23,
+      "checked_at": "2026-12-18T02:04:23.618Z"
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "SBP 공식 공시",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "DART 국내 공시",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "ANZCTR",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "EU CTIS",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "WHO ICTRP",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "한국 CRIS",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "중국 ChiCTR",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "일본 jRCT",
+      "status": "not_configured",
+      "section": "clinical",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Novo 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "일반 웹 검색·원문 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Roche 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "GSK 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "정기 브리핑의 웹 검색·공식 공고 확인 대상. 서버 자동 수집 어댑터는 미연결."
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "웹 검색·공식 원문 확인 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "공식 웹 원문 검토 대상. 피부·두피·모낭·세포생물학 등 바이오 연구직 포함. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "status": "not_configured",
+      "section": "news",
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "공식 웹 원문 검토 대상. 오가노이드·세포생물학 연구직. 서버 어댑터 미연결. 최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "status": "not_configured",
+      "section": "social",
+      "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
     }
   ],
-  "updated_at": "2026-12-18T01:50:08Z",
+  "updated_at": "2026-12-18T02:04:24.004Z",
   "status": "partial",
   "section_status": {
     "news": {
-      "status": "partial",
-      "message": "원문 재검토 누락 보완 0건. 전체 후보·컨콜 검증은 아직 일부 미완료입니다."
+      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
     },
     "clinical": {
-      "status": "partial",
-      "message": "회사 공식 임상·규제 발표를 보완했습니다. 등록처 신규·필드변경과 구분합니다."
+      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
     },
     "social": {
-      "status": "partial",
-      "message": "공식 상세 검증 채용4건을 처음 수록했습니다. 게시일·발견일을 구분하며 기존 채용은 반복하지 않습니다."
+      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
     }
   },
   "window": {
