@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T07:04:12Z",
+  "updated_at": "2026-12-18T00:51:52Z",
   "status": "partial",
   "items": [
     {
@@ -546,6 +546,52 @@
       "origin": "keyword_research",
       "matched_keyword_groups": [
         "abbvie"
+      ]
+    },
+    {
+      "id": "olix-bold-weiss-20261215",
+      "event_key": "olix:bold-weiss:additional-investment:20261215",
+      "content_hash": "fnv1a:5d3e40fb",
+      "report_date": "2026-12-16",
+      "slot": "AM",
+      "section": "news",
+      "kind": "equity_investment",
+      "title": "올릭스, BOLD·Weiss 총 450억원 추가 투자 유치 발표",
+      "summary": "[사실] 올릭스는 12월 15일 공식 채널에서 로레알 그룹의 BOLD와 Weiss Asset Management로부터 총 450억원 규모의 추가 투자를 유치한다고 발표했다. 두 투자자는 2026년 6월 투자에도 참여했다. 회사는 피부·모발 공동연구와 손발톱 건강 분야 협력 이력을 설명했다. [해석] 기존 협력사의 추가 지분 투자 발표로, 새로운 기술이전 계약 체결·임상 성공의 증거는 아니다. 450억원은 회사 발표상 총액이며, 증권별 배정 조건·납입 완료는 이 항목에서 검증하지 않았다. [지연 보완] 12/15 17:29 KST 발표로 12/16 오전 구간에 해당하며 브라우저 장애로 누락돼 뒤늦게 보완했다.",
+      "company": "올릭스 / L’Oréal BOLD / Weiss Asset Management",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "올릭스",
+        "로레알",
+        "BOLD",
+        "Weiss",
+        "지분 투자",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "올릭스 공식 발표",
+          "url": "https://t.me/olix_official/165"
+        }
+      ],
+      "published_at": "2026-12-15T08:29:46Z",
+      "collected_at": "2026-12-18T00:51:52Z",
+      "infographic": null,
+      "highlight": "회사 발표 총450억원 추가 투자 · 납입 완료·신규 기술이전으로 단정하지 않음",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T00:51:52Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 75
+      },
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "olix"
       ]
     }
   ],
@@ -4099,6 +4145,16 @@
       "checked_at": "2026-12-16T07:04:12Z",
       "report_date": "2026-12-16",
       "slot": "PM"
+    },
+    {
+      "source": "올릭스 공식 IPR 채널",
+      "url": "https://t.me/olix_official/165",
+      "status": "ok",
+      "reason": "실제 브라우저에서 회사·추가 투자 총액·투자자·발표일 확인. 증권별 배정·납입 여부 미검증을 본문에 명시.",
+      "method": "browser",
+      "checked_at": "2026-12-18T00:51:52Z",
+      "report_date": "2026-12-16",
+      "slot": "AM"
     }
   ],
   "sessions": [
@@ -8364,8 +8420,8 @@
     {
       "report_date": "2026-12-16",
       "slot": "AM",
-      "status": "failed",
-      "updated_at": "2026-12-16T00:03:15Z",
+      "status": "partial",
+      "updated_at": "2026-12-18T00:51:52Z",
       "coverage": [
         {
           "source": "실제 브라우저 필수 검증",
@@ -8396,10 +8452,20 @@
           "checked_at": "2026-12-16T00:03:15Z",
           "report_date": "2026-12-16",
           "slot": "AM"
+        },
+        {
+          "source": "올릭스 공식 IPR 채널",
+          "url": "https://t.me/olix_official/165",
+          "status": "ok",
+          "reason": "실제 브라우저에서 회사·추가 투자 총액·투자자·발표일 확인. 증권별 배정·납입 여부 미검증을 본문에 명시.",
+          "method": "browser",
+          "checked_at": "2026-12-18T00:51:52Z",
+          "report_date": "2026-12-16",
+          "slot": "AM"
         }
       ],
-      "summary": "브라우저 연결·창 활성화 장애로 필수 원문 검증 실패. 신규가 없는 것이 아니라 발행 검증 미완료. 기존 자료·올릭스 후속 후보 보존.",
-      "new_keyword_item_count": 0
+      "summary": "브라우저 장애 후 올릭스 추가 투자 발표1건 지연 보완. 다른 관심 출처 검증 미완료.",
+      "new_keyword_item_count": 1
     },
     {
       "report_date": "2026-12-16",
@@ -8451,8 +8517,8 @@
       "collected_at": "2026-12-15T10:01:53Z",
       "suggested_report_date": "2026-12-16",
       "suggested_slot": "AM",
-      "status": "candidate_after_cutoff",
-      "note": "공식 본문 총450억원 주장 확인. 16시 이후 발표여서12/15PM 제외. 회사 뉴스룸584트래픽오류. 405억원 증자 기사와 금액 차이 있어 각 공시·증권 종류·납입 여부 대조 후 다음회차 발행. 완료·납입으로 단정 금지."
+      "status": "published_with_limitations",
+      "note": "회사 공식 발표450억원을 지연 보완. 증권별 조건·납입 미검증 명시."
     }
   ]
 }

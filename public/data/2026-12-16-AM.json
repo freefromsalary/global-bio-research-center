@@ -1952,6 +1952,48 @@
       "report_date": "2026-12-16",
       "slot": "AM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "id": "olix-bold-weiss-20261215",
+      "event_key": "olix:bold-weiss:additional-investment:20261215",
+      "content_hash": "fnv1a:5d3e40fb",
+      "report_date": "2026-12-16",
+      "slot": "AM",
+      "section": "news",
+      "kind": "equity_investment",
+      "title": "올릭스, BOLD·Weiss 총 450억원 추가 투자 유치 발표",
+      "summary": "[사실] 올릭스는 12월 15일 공식 채널에서 로레알 그룹의 BOLD와 Weiss Asset Management로부터 총 450억원 규모의 추가 투자를 유치한다고 발표했다. 두 투자자는 2026년 6월 투자에도 참여했다. 회사는 피부·모발 공동연구와 손발톱 건강 분야 협력 이력을 설명했다. [해석] 기존 협력사의 추가 지분 투자 발표로, 새로운 기술이전 계약 체결·임상 성공의 증거는 아니다. 450억원은 회사 발표상 총액이며, 증권별 배정 조건·납입 완료는 이 항목에서 검증하지 않았다. [지연 보완] 12/15 17:29 KST 발표로 12/16 오전 구간에 해당하며 브라우저 장애로 누락돼 뒤늦게 보완했다.",
+      "company": "올릭스 / L’Oréal BOLD / Weiss Asset Management",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "올릭스",
+        "로레알",
+        "BOLD",
+        "Weiss",
+        "지분 투자",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "올릭스 공식 발표",
+          "url": "https://t.me/olix_official/165"
+        }
+      ],
+      "published_at": "2026-12-15T08:29:46Z",
+      "collected_at": "2026-12-18T00:51:52Z",
+      "infographic": null,
+      "highlight": "회사 발표 총450억원 추가 투자 · 납입 완료·신규 기술이전으로 단정하지 않음",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-18T00:51:52Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 75
+      }
     }
   ],
   "display_mode": "research",
@@ -1959,7 +2001,7 @@
   "report_date": "2026-12-16",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-16T02:44:22.429Z",
+  "updated_at": "2026-12-18T00:51:52Z",
   "window": {
     "start": "2026-12-15T07:00:00.000Z",
     "end": "2026-12-15T23:00:00.000Z"
@@ -2337,11 +2379,22 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "올릭스 공식 IPR 채널",
+      "url": "https://t.me/olix_official/165",
+      "status": "ok",
+      "reason": "실제 브라우저에서 회사·추가 투자 총액·투자자·발표일 확인. 증권별 배정·납입 여부 미검증을 본문에 명시.",
+      "method": "browser",
+      "checked_at": "2026-12-18T00:51:52Z",
+      "report_date": "2026-12-16",
+      "slot": "AM"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "올릭스 공식 추가 투자 발표 지연 보완1건. 다른 후보의 원문 검증은 미완료."
     },
     "clinical": {
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
