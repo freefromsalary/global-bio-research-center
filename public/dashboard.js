@@ -61,7 +61,7 @@ function render(){
 
   const figure=$('#infographic');figure.hidden=!items.length;figure.replaceChildren();if(items.length){const counts=Object.keys(sectionNames).map(k=>items.filter(i=>i.section===k).length),labels=['GLOBAL NEWS','CLINICAL TRIALS','SOCIAL / CAREERS'];const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170"><rect width="1000" height="170" rx="12" fill="#eaf0e7"/>${counts.map((n,k)=>`<text x="${35+k*330}" y="43" font-family="sans-serif" font-size="12" fill="#6a7a72">${labels[k]}</text><text x="${35+k*330}" y="112" font-family="sans-serif" font-size="48" fill="#16745b">${n}</text>`).join('')}<text x="35" y="151" font-family="sans-serif" font-size="11" fill="#6a7a72">ARCHIVE COUNTS / NOT CLINICAL OUTCOMES</text></svg>`;const img=el('img');img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);img.alt=`보관 자료 수: 뉴스 ${counts[0]}건, 임상 ${counts[1]}건, 소셜·채용 ${counts[2]}건`;figure.append(img);}
 }
-async function read(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error(`보고서 불러오기 실패 (${r.status})`);return r.json();}
+async function read(path){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const r=await fetch(path,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error(`보고서 불러오기 실패 (${r.status})`);return await r.json();}finally{clearTimeout(timer);}}
 function briefingRows(items){
   const seenJobs = new Set();
   const sorted = [...items].sort((a,b) =>
@@ -89,10 +89,17 @@ async function load({preserveSelection=false}={}){
   try{
     const index=await read('data/index.json'),result=[];
     for(let i=0;i<index.reports.length;i+=6){
-      const batch=await Promise.all(index.reports.slice(i,i+6).map(r=>{
+      const batch=await Promise.allSettled(index.reports.slice(i,i+6).map(r=>{
         if(!/^\d{4}-\d{2}-\d{2}-(AM|PM)\.json$/.test(r.file))throw Error('잘못된 보고서 경로');
         return read('data/'+r.file);
-      }));result.push(...batch);
+      }));
+      for(const entry of batch){if(entry.status==='fulfilled')result.push(entry.value);else console.warn('일부 보고서를 불러오지 못했습니다.',entry.reason);}
+      if(result.length){
+        reports=[...result];rows=briefingRows(reports.flatMap(r=>r.items||[]));
+        if(i===0&&!preserveSelection){$('#date').value=result[0].report_date;slot=result[0].slot;}
+        syncSlots();render();
+        if(i+6<index.reports.length)$('#status').textContent+=' · 과거 자료를 추가로 불러오는 중입니다.';
+      }
     }
     reports=result;rows=briefingRows(reports.flatMap(r=>r.items||[]));
     const available=[...reports].sort((a,b)=>b.report_date.localeCompare(a.report_date)||b.slot.localeCompare(a.slot));
