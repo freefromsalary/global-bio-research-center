@@ -1877,9 +1877,33 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "일본 후생노동성 공식 대체 안내 재검증",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78019.html",
+      "status": "ok",
+      "reason": "실제 브라우저 본문 확인. jRCT 등 시스템을 부정접속 대응으로 일시 중단하고 재개 전 법정 절차는 관할 지방후생국에 지정 양식을 이메일로 접수하도록 안내. 이 대체 안내는 개별 시험 최신등록부가 아니므로 일본 신규 임상 부재나 개별 상태 확인으로 간주하지 않음.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T05:26:41Z"
+    },
+    {
+      "source": "ChiCTR 실제 코드 검색 재시도",
+      "url": "https://www.chictr.org.cn/searchproj.html",
+      "status": "failed",
+      "reason": "14:26KST 공식 검색 화면의 최신12/18 목록까지 접근 성공했으나 연구코드 DD18 입력 후 검색 실행에서 보안차단. 홈/검색화면 접근 성공과 실제 결과 검증을 구분. 검색엔진의 코드·등록처 탐색에도 채택 가능한 공식 개별 결과 미확보.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T05:26:41Z"
+    },
+    {
+      "source": "EPO 공식 대체 서비스 재시도",
+      "url": "https://data.epo.org/gpi/EP4849614A1",
+      "status": "failed",
+      "reason": "European Patent Register 재방문은 보안 확인, EPO GPI 대체는 HTTP 응답 오류. 공식 검색엔진 색인에서 두 공개번호의 법적 상태 원문 미확보. 공개일·출원인 확인과 등록·권리이전 최신 확인을 구분하며 미확정 법적 상태는 유지.",
+      "method": "browser_and_web_search",
+      "checked_at": "2026-12-18T05:26:41Z"
     }
   ],
-  "updated_at": "2026-12-18T02:04:24.004Z",
+  "updated_at": "2026-12-18T05:26:41Z",
   "status": "partial",
   "section_status": {
     "news": {
