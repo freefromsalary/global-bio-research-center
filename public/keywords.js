@@ -6,7 +6,7 @@ const reportDay=i=>i.report_date||kstDay(i.collected_at);
 function inPeriod(i){return ($('#keywordPeriod').value==='all'||reportDay(i)===$('#keywordDate').value)&&($('#keywordSlot').value==='all'||i.slot===$('#keywordSlot').value);}
 const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:null;}catch{return null;}};
 function link(label,url){const a=make('a',label);a.href=safe(url)||'#';a.target='_blank';a.rel='noopener noreferrer';return a;}
-function date(i){return i.published_at?new Date(i.published_at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):i.published_date||i.job?.displayed_date||i.report_date;}
+function date(i){return i.published_at?new Date(i.published_at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul'}):i.published_date||i.job?.displayed_date||i.clinical?.last_updated_date||'미확인';}
 function render(){
  const active=groups.find(g=>g.id===groupId),result=keywordResults(items.filter(inPeriod),groups,{groupId,query:$('#keywordQuery').value.trim(),kind:$('#keywordKind').value}),pages=Math.max(1,Math.ceil(result.length/15));page=Math.min(page,pages);
  $('#keywordDate').disabled=$('#keywordPeriod').value==='all';
