@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-19",
+  "slot": "PM",
+  "status": "partial",
+  "updated_at": "2026-12-19T09:12:47Z",
+  "window": {
+    "start": "2026-12-18T23:00:00Z",
+    "end": "2026-12-19T07:00:00Z"
+  },
+  "items": [
+    {
+      "id": "e30d88b996d9ec92d3f946890e2c97d0df8429e25169c095765550bba5d8a74b",
+      "event_key": "hansa-idefirix-ema-validation-20261219",
+      "content_hash": "a7ca54250a437bd203b0ff6d319f5f6f82c8bb01568f77792835c081067f5990",
+      "report_date": "2026-12-19",
+      "slot": "PM",
+      "section": "news",
+      "kind": "regulatory_update",
+      "title": "Idefirix 유럽 정식허가 전환 신청 접수 — SERB 500만 유로 지급 조건 충족",
+      "summary": "사실: Hansa는 EMA가 Idefirix(imlifidase)의 조건부 허가를 정식허가로 전환하는 신청의 형식적 적합성을 확인했다고 발표했다. CHMP 심사는 12/28 시작 예정이며 최종 정식허가가 내려진 것은 아니다. 이 접수는 SERB와의 기존 계약상 500만 유로 마일스톤을 발생시킨다. 기존 거래 총액 1억1500만 유로(선급금 1억1000만+이번 마일스톤 500만)와 신규 계약을 구분해야 한다. 미국 제조시설 CRL과 유럽 신청 접수는 별도 절차다. 시점: 사이트 표시 12/19 01:20의 시간대가 본문에 없어 정확한 UTC는 미확인, 실제 확인한 오후 회차에 배정했다.",
+      "company": "Hansa Biopharma / SERB Pharmaceuticals",
+      "drug": "imlifidase / Idefirix",
+      "nct": "",
+      "tags": [
+        "신장",
+        "신장이식",
+        "규제",
+        "EMA 신청접수"
+      ],
+      "sources": [
+        {
+          "label": "Hansa 공식 규제 공시",
+          "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe/"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-19",
+      "collected_at": "2026-12-19T09:12:47Z",
+      "infographic": null,
+      "highlight": "신청 접수는 최종 승인 아님 · 기존 계약 500만 유로 마일스톤",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-19T09:12:47Z"
+      },
+      "research": {
+        "topics": [
+          "심혈관·신장"
+        ],
+        "category": "규제",
+        "priority": 65
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "Hansa 공식 규제 공시",
+      "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+      "status": "ok",
+      "reason": "실제 브라우저 전체본문 및 명시23:40 CET 확인. 미국CRL과 EU신청접수를 별개사건으로 분류. CRL은12/19 07:40 KST로 오전회차 지연보강.",
+      "method": "browser",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "Hansa/SERB EMA 신청 접수",
+      "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe/",
+      "status": "ok",
+      "reason": "실제 공식본문·500만유로 기존계약 마일스톤·12/28 심사개시 예정 확인. 시간대미표기01:20을 UTC로 지어내지 않고 published_at=null, 발견오후에배정·불확실성명시.",
+      "method": "browser",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "status": "partial",
+      "reason": "브라우저에서11/3기준89개자산목록·공식PDF연결 확인. YP05002 검색입력/Enter 뒤 이전첫페이지가 유지되어 코드검증성공으로집계하지않음. 오늘기사의 DD15 확대기대는 신규개발확정으로 발행하지않음.",
+      "method": "browser",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "글로벌·관심코드 일반검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/19 biotech pharmaceutical clinical approval·DD18/OliX·Pfizer/GSK/Gilead/AbbVie/Madrigal MASH obesity 검색. Hansa규제공시발굴, 올릭스12:15 애널리스트기대·D&D07:01 해설은 확정신규원문없이 재발행하지않음.",
+      "method": "web_search",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "오후 서버 수집 저장 여부",
+      "url": "https://github.com/freefromsalary/global-bio-research-center/",
+      "status": "partial",
+      "reason": "18:10KST 최신main에12/19-PM파일404·index회차없음 확인. 오전과기존아카이브를보존해 별도오후보고서를생성. 서버수집미저장원인은이번조사에서확정하지않음.",
+      "method": "github_read",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "미완료 공식 출처",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "이번회차 모든등록기업채용·상장사확장·공개LinkedIn/X원문·국가임상등록처·KIND/DART·KIPRIS·EPO권리상태의직접검증미완료. 오전검토를오후검토로복사하지않으며 임상/채용/키워드 신규0건 확정아님.",
+      "method": "not_checked",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    }
+  ],
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "Hansa 유럽 정식허가 전환 신청접수1건 공식원문 검토. 정확한원문시간대미확인으로 발견회차배정. 오전FDA CRL은 오전회차별도보강."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "등록처별최초공개일·이전스냅샷비교미완료. 확인된신규0건으로해석하지않음."
+    },
+    "social": {
+      "status": "partial",
+      "message": "모든등록기업공식채용상세·공개소셜검증미완료. 같은공고를채우기위해재발행하지않음."
+    }
+  }
+}

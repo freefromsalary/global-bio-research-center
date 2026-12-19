@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T02:04:33Z",
+  "updated_at": "2026-12-19T09:12:47Z",
   "status": "partial",
   "items": [
     {
@@ -4893,6 +4893,66 @@
       "checked_at": "2026-12-19T02:04:33Z",
       "report_date": "2026-12-19",
       "slot": "AM"
+    },
+    {
+      "source": "Hansa 공식 규제 공시",
+      "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+      "status": "ok",
+      "reason": "실제 브라우저 전체본문 및 명시23:40 CET 확인. 미국CRL과 EU신청접수를 별개사건으로 분류. CRL은12/19 07:40 KST로 오전회차 지연보강.",
+      "method": "browser",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "Hansa/SERB EMA 신청 접수",
+      "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe/",
+      "status": "ok",
+      "reason": "실제 공식본문·500만유로 기존계약 마일스톤·12/28 심사개시 예정 확인. 시간대미표기01:20을 UTC로 지어내지 않고 published_at=null, 발견오후에배정·불확실성명시.",
+      "method": "browser",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 파이프라인",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "status": "partial",
+      "reason": "브라우저에서11/3기준89개자산목록·공식PDF연결 확인. YP05002 검색입력/Enter 뒤 이전첫페이지가 유지되어 코드검증성공으로집계하지않음. 오늘기사의 DD15 확대기대는 신규개발확정으로 발행하지않음.",
+      "method": "browser",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "글로벌·관심코드 일반검색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "12/19 biotech pharmaceutical clinical approval·DD18/OliX·Pfizer/GSK/Gilead/AbbVie/Madrigal MASH obesity 검색. Hansa규제공시발굴, 올릭스12:15 애널리스트기대·D&D07:01 해설은 확정신규원문없이 재발행하지않음.",
+      "method": "web_search",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "오후 서버 수집 저장 여부",
+      "url": "https://github.com/freefromsalary/global-bio-research-center/",
+      "status": "partial",
+      "reason": "18:10KST 최신main에12/19-PM파일404·index회차없음 확인. 오전과기존아카이브를보존해 별도오후보고서를생성. 서버수집미저장원인은이번조사에서확정하지않음.",
+      "method": "github_read",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
+    },
+    {
+      "source": "미완료 공식 출처",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "이번회차 모든등록기업채용·상장사확장·공개LinkedIn/X원문·국가임상등록처·KIND/DART·KIPRIS·EPO권리상태의직접검증미완료. 오전검토를오후검토로복사하지않으며 임상/채용/키워드 신규0건 확정아님.",
+      "method": "not_checked",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "PM"
     }
   ],
   "sessions": [
@@ -13181,6 +13241,76 @@
       ],
       "new_keyword_item_count": 0,
       "summary": "관심코드·MASH/BD 일반검색과 Pfizer/Gilead/Madrigal 공식 목록 재확인. 검증된 신규 키워드 항목 추가 없음. Pfizer 비만 브랜드 직무는 공식 목록만 확인·상세 검증 보류. D&D 홈페이지·EPO 접근 실패, KIND/KIPRIS/국가등록처 등 미점검을 무소식과 구분."
+    },
+    {
+      "report_date": "2026-12-19",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-19T09:12:47Z",
+      "coverage": [
+        {
+          "source": "Hansa 공식 규제 공시",
+          "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+          "status": "ok",
+          "reason": "실제 브라우저 전체본문 및 명시23:40 CET 확인. 미국CRL과 EU신청접수를 별개사건으로 분류. CRL은12/19 07:40 KST로 오전회차 지연보강.",
+          "method": "browser",
+          "checked_at": "2026-12-19T09:12:47Z",
+          "report_date": "2026-12-19",
+          "slot": "PM"
+        },
+        {
+          "source": "Hansa/SERB EMA 신청 접수",
+          "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe/",
+          "status": "ok",
+          "reason": "실제 공식본문·500만유로 기존계약 마일스톤·12/28 심사개시 예정 확인. 시간대미표기01:20을 UTC로 지어내지 않고 published_at=null, 발견오후에배정·불확실성명시.",
+          "method": "browser",
+          "checked_at": "2026-12-19T09:12:47Z",
+          "report_date": "2026-12-19",
+          "slot": "PM"
+        },
+        {
+          "source": "Pfizer 공식 파이프라인",
+          "url": "https://www.pfizer.com/science/drug-product-pipeline",
+          "status": "partial",
+          "reason": "브라우저에서11/3기준89개자산목록·공식PDF연결 확인. YP05002 검색입력/Enter 뒤 이전첫페이지가 유지되어 코드검증성공으로집계하지않음. 오늘기사의 DD15 확대기대는 신규개발확정으로 발행하지않음.",
+          "method": "browser",
+          "checked_at": "2026-12-19T09:12:47Z",
+          "report_date": "2026-12-19",
+          "slot": "PM"
+        },
+        {
+          "source": "글로벌·관심코드 일반검색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "12/19 biotech pharmaceutical clinical approval·DD18/OliX·Pfizer/GSK/Gilead/AbbVie/Madrigal MASH obesity 검색. Hansa규제공시발굴, 올릭스12:15 애널리스트기대·D&D07:01 해설은 확정신규원문없이 재발행하지않음.",
+          "method": "web_search",
+          "checked_at": "2026-12-19T09:12:47Z",
+          "report_date": "2026-12-19",
+          "slot": "PM"
+        },
+        {
+          "source": "오후 서버 수집 저장 여부",
+          "url": "https://github.com/freefromsalary/global-bio-research-center/",
+          "status": "partial",
+          "reason": "18:10KST 최신main에12/19-PM파일404·index회차없음 확인. 오전과기존아카이브를보존해 별도오후보고서를생성. 서버수집미저장원인은이번조사에서확정하지않음.",
+          "method": "github_read",
+          "checked_at": "2026-12-19T09:12:47Z",
+          "report_date": "2026-12-19",
+          "slot": "PM"
+        },
+        {
+          "source": "미완료 공식 출처",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "이번회차 모든등록기업채용·상장사확장·공개LinkedIn/X원문·국가임상등록처·KIND/DART·KIPRIS·EPO권리상태의직접검증미완료. 오전검토를오후검토로복사하지않으며 임상/채용/키워드 신규0건 확정아님.",
+          "method": "not_checked",
+          "checked_at": "2026-12-19T09:12:47Z",
+          "report_date": "2026-12-19",
+          "slot": "PM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "D&D/DD15·OliX/Lilly·Pfizer 비만·GSK/Gilead/AbbVie/Madrigal MASH/BD 일반탐색 및 Pfizer 공식파이프라인 방문. 기사기대·이전자료를신규로재발행하지않음. 신규검증키워드추가없음, 국가등록처·공시·특허·전체채용 직접검증은 미완료."
     }
   ],
   "pending_after_cutoff": [

@@ -1214,6 +1214,49 @@
       "report_date": "2026-12-19",
       "slot": "AM",
       "id": "2875150bb58b696703ab33797b4b2907e470fe725a064f358bff0a3d6873bf3f"
+    },
+    {
+      "id": "09d0dc49ef21b349fdae0713e36095333853e128c14c2f25b0013a3953485554",
+      "event_key": "hansa-imlifidase-fda-crl-20261218",
+      "content_hash": "d66a58e95ae517c7f82c1b180ae8fa723d41b79fe6cd36e6e22759d497e403d7",
+      "report_date": "2026-12-19",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory_update",
+      "title": "Hansa imlifidase 미국 허가 보류 — 제3자 제조시설 CGMP 지적",
+      "summary": "사실: Hansa는 12/18 23:40 CET(12/19 07:40 KST) FDA 보완요구서(CRL)를 받았다고 발표했다. 제3자 제조시설의 CGMP 준수 결함을 해소해야 현재 BLA 승인으로 이어질 수 있다. 회사에 따르면 임상 안전성·유효성 자료의 결함이나 추가 임상시험 요구는 포함되지 않았다. Type A 미팅을 요청해 보완 및 재제출 경로를 협의할 계획이다. 해석: 이번 심사 주기의 허가 보류이며 임상 실패나 영구 개발중단을 뜻하지 않는다. 재허가 시점은 확정되지 않았다. 오전 구간 소식을 오후 조사에서 지연 발견해 원래 12/19 오전 회차에 보강했다.",
+      "company": "Hansa Biopharma",
+      "drug": "imlifidase / Idefirix",
+      "nct": "",
+      "tags": [
+        "신장",
+        "신장이식",
+        "규제",
+        "FDA CRL"
+      ],
+      "sources": [
+        {
+          "label": "Hansa 공식 규제 공시",
+          "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/"
+        }
+      ],
+      "published_at": "2026-12-18T22:40:00Z",
+      "published_date": "2026-12-18",
+      "collected_at": "2026-12-19T09:12:47Z",
+      "infographic": null,
+      "highlight": "제조시설 CGMP 지적 · 회사는 추가 임상 요구 없다고 설명",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-19T09:12:47Z"
+      },
+      "research": {
+        "topics": [
+          "심혈관·신장"
+        ],
+        "category": "규제",
+        "priority": 85
+      }
     }
   ],
   "display_mode": "research",
@@ -1221,7 +1264,7 @@
   "report_date": "2026-12-19",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-19T02:04:33Z",
+  "updated_at": "2026-12-19T09:12:47Z",
   "window": {
     "start": "2026-12-18T07:00:00.000Z",
     "end": "2026-12-18T23:00:00.000Z"
@@ -1703,12 +1746,22 @@
       "checked_at": "2026-12-19T02:04:33Z",
       "report_date": "2026-12-19",
       "slot": "AM"
+    },
+    {
+      "source": "Hansa 공식 규제 공시",
+      "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/",
+      "status": "ok",
+      "reason": "실제 브라우저 전체본문 및 명시23:40 CET 확인. 미국CRL과 EU신청접수를 별개사건으로 분류. CRL은12/19 07:40 KST로 오전회차 지연보강.",
+      "method": "browser",
+      "checked_at": "2026-12-19T09:12:47Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
     }
   ],
   "section_status": {
     "news": {
       "status": "partial",
-      "message": "ZP6590 회사 후속설명 1건 공식 등록본과 본문 확인·한국어 분석 반영. 영문 미검토 후보는 보존. 모든 회사 원문 검토 완료는 아님."
+      "message": "ZP6590 회사 후속설명 1건 공식 등록본과 본문 확인·한국어 분석 반영. 영문 미검토 후보는 보존. 모든 회사 원문 검토 완료는 아님. 오후 원문 조사에서 Hansa 미국CRL(07:40KST) 지연 발견해 오전 회차에 보강."
     },
     "clinical": {
       "status": "partial",
