@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:26:41Z",
+  "updated_at": "2026-12-19T02:04:33Z",
   "status": "partial",
   "items": [
     {
@@ -4783,6 +4783,116 @@
       "reason": "European Patent Register 재방문은 보안 확인, EPO GPI 대체는 HTTP 응답 오류. 공식 검색엔진 색인에서 두 공개번호의 법적 상태 원문 미확보. 공개일·출원인 확인과 등록·권리이전 최신 확인을 구분하며 미확정 법적 상태는 유지.",
       "method": "browser_and_web_search",
       "checked_at": "2026-12-18T05:26:41Z"
+    },
+    {
+      "source": "ZP6590 공식 등록본 및 후속 취재",
+      "url": "https://clinicaltrials.gov/study/NCT07721597",
+      "status": "ok",
+      "reason": "공식 본문에서 일시중단·88명 예정·최종공개12/14·결과미게시 확인. BioSpace 12/18 09:39ET 기사와11:55ET 회사답변 추가 확인. 당일 신규 등록·변경으로 집계하지 않고 후속 뉴스 후보에 한국어 분석 병합.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "ok",
+      "reason": "최신 목록12/17 컨콜예고·12/16 TALZENNA·12/15 ELREXFIO/가이던스 확인. 이번 구간 신규 비만 원문 미확보. 전체 Pfizer 무소식 판정 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 공식 뉴스룸",
+      "url": "https://www.gilead.com/news-and-press/press-room",
+      "status": "ok",
+      "reason": "목록 최신12/14 HIV·12/12 anito-cel. 이번 목록에서 채택할 신규 MASH/BD 자료 미확보. 전체 출처 신규0건 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 IR",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "status": "ok",
+      "reason": "구형 주소404 후 공식메뉴로 복구. 최신12/17 유인보상·JPM참가 안내, 이전11/5 Rezdiffra 실사용자료 확인. 반복·단순 일정은 핵심 신규로 발행 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "url": "https://www.ddpharmatech.com/",
+      "status": "failed",
+      "reason": "브라우저 접근이 ERR_BLOCKED_BY_CLIENT로 실패. 일반검색의12/18 주가·기술이전 기대 보도는 확정계약이나 신규 임상진입 원문이 아니므로 발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "L’Oréal 공식 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "실제 공식 홈페이지 접근·Research & Innovation 분류 확인. 개별 신규공고 및 모든 아카이브 대조 미완료. 채용없음으로 판정 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 비만 브랜드 채용 후보4969714",
+      "url": "https://www.pfizer.com/about/careers/search-results",
+      "status": "partial",
+      "reason": "공식 목록에 Brand Marketing Lead, Obesity ICO(유럽·Walton Oaks) 존재 확인. Workday 상세는 존재하지않음, Pfizer 상세도 목록으로 리디렉션되어 본문·최초게시일 검증 불완전. 재게시판 내용만으로 검토완료·신규 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "EPO 법적 등록부",
+      "url": "https://register.epo.org/application?number=EP25724216",
+      "status": "failed",
+      "reason": "브라우저 재확인도 보안확인 화면. 이번 회차 공식 법적상태·권리이전 확인 불가. 공개문헌과 등록확정을 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "기업미지정 글로벌 및 관심코드 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "일반 글로벌 바이오/FDA/BD 및12/18 DD18·UCN2·OLX·Pfizer 비만·GSK/Gilead/AbbVie/Madrigal MASH/BD·공개LinkedIn 직무 탐색. 뉴스레터·주가 기대·이전 기사·재게재는 신규 사건에서 제외. 모든 회사 전수조사 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "미점검 공식 범위",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "이번 회차 KIND/DART·KIPRIS·ChiCTR·CTIS·WHO·CRIS·jRCT 및 나머지 등록기업 채용 공식 상세 방문·이전 임상스냅샷 대조 미완료. 기존 회차 확인을 오늘 완료로 재사용하지 않음.",
+      "method": "not_checked",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "일반 Chrome 검증 환경",
+      "url": "https://freefromsalary.github.io/global-bio-research-center/",
+      "status": "partial",
+      "reason": "대시보드 Chrome 창은 최소화되어 현재 자동화 인터페이스가 상태조회 실패. 본 회차 채택 원문은 별도 내장 브라우저로 확인했으며 일반 Chrome 검증 완료로 표시하지 않음.",
+      "method": "browser_environment",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
     }
   ],
   "sessions": [
@@ -12951,6 +13061,126 @@
       "updated_at": "2026-12-18T05:26:41Z",
       "new_keyword_item_count": 1,
       "summary": "화이자, 글로벌 비만 Medical Affairs 총괄 부사장 채용 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다. 14시대 재점검: 일본 중단·임시접수 조치는 후생노동성 공식 대체 안내로 확인. 중국 실제 코드검색·EPO 법적상태는 차단/오류로 여전히 미확정."
+    },
+    {
+      "report_date": "2026-12-19",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-19T02:04:33Z",
+      "coverage": [
+        {
+          "source": "ZP6590 공식 등록본 및 후속 취재",
+          "url": "https://clinicaltrials.gov/study/NCT07721597",
+          "status": "ok",
+          "reason": "공식 본문에서 일시중단·88명 예정·최종공개12/14·결과미게시 확인. BioSpace 12/18 09:39ET 기사와11:55ET 회사답변 추가 확인. 당일 신규 등록·변경으로 집계하지 않고 후속 뉴스 후보에 한국어 분석 병합.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "Pfizer 공식 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "status": "ok",
+          "reason": "최신 목록12/17 컨콜예고·12/16 TALZENNA·12/15 ELREXFIO/가이던스 확인. 이번 구간 신규 비만 원문 미확보. 전체 Pfizer 무소식 판정 아님.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "Gilead 공식 뉴스룸",
+          "url": "https://www.gilead.com/news-and-press/press-room",
+          "status": "ok",
+          "reason": "목록 최신12/14 HIV·12/12 anito-cel. 이번 목록에서 채택할 신규 MASH/BD 자료 미확보. 전체 출처 신규0건 아님.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "Madrigal 공식 IR",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "status": "ok",
+          "reason": "구형 주소404 후 공식메뉴로 복구. 최신12/17 유인보상·JPM참가 안내, 이전11/5 Rezdiffra 실사용자료 확인. 반복·단순 일정은 핵심 신규로 발행 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "D&D 공식 홈페이지",
+          "url": "https://www.ddpharmatech.com/",
+          "status": "failed",
+          "reason": "브라우저 접근이 ERR_BLOCKED_BY_CLIENT로 실패. 일반검색의12/18 주가·기술이전 기대 보도는 확정계약이나 신규 임상진입 원문이 아니므로 발행 제외.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "L’Oréal 공식 채용",
+          "url": "https://careers.loreal.com/",
+          "status": "partial",
+          "reason": "실제 공식 홈페이지 접근·Research & Innovation 분류 확인. 개별 신규공고 및 모든 아카이브 대조 미완료. 채용없음으로 판정 안함.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "Pfizer 비만 브랜드 채용 후보4969714",
+          "url": "https://www.pfizer.com/about/careers/search-results",
+          "status": "partial",
+          "reason": "공식 목록에 Brand Marketing Lead, Obesity ICO(유럽·Walton Oaks) 존재 확인. Workday 상세는 존재하지않음, Pfizer 상세도 목록으로 리디렉션되어 본문·최초게시일 검증 불완전. 재게시판 내용만으로 검토완료·신규 발행하지 않음.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "EPO 법적 등록부",
+          "url": "https://register.epo.org/application?number=EP25724216",
+          "status": "failed",
+          "reason": "브라우저 재확인도 보안확인 화면. 이번 회차 공식 법적상태·권리이전 확인 불가. 공개문헌과 등록확정을 구분.",
+          "method": "browser",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "기업미지정 글로벌 및 관심코드 탐색",
+          "url": "https://www.google.com/",
+          "status": "partial",
+          "reason": "일반 글로벌 바이오/FDA/BD 및12/18 DD18·UCN2·OLX·Pfizer 비만·GSK/Gilead/AbbVie/Madrigal MASH/BD·공개LinkedIn 직무 탐색. 뉴스레터·주가 기대·이전 기사·재게재는 신규 사건에서 제외. 모든 회사 전수조사 아님.",
+          "method": "web_search",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "미점검 공식 범위",
+          "url": "https://kind.krx.co.kr/",
+          "status": "not_checked",
+          "reason": "이번 회차 KIND/DART·KIPRIS·ChiCTR·CTIS·WHO·CRIS·jRCT 및 나머지 등록기업 채용 공식 상세 방문·이전 임상스냅샷 대조 미완료. 기존 회차 확인을 오늘 완료로 재사용하지 않음.",
+          "method": "not_checked",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        },
+        {
+          "source": "일반 Chrome 검증 환경",
+          "url": "https://freefromsalary.github.io/global-bio-research-center/",
+          "status": "partial",
+          "reason": "대시보드 Chrome 창은 최소화되어 현재 자동화 인터페이스가 상태조회 실패. 본 회차 채택 원문은 별도 내장 브라우저로 확인했으며 일반 Chrome 검증 완료로 표시하지 않음.",
+          "method": "browser_environment",
+          "checked_at": "2026-12-19T02:04:33Z",
+          "report_date": "2026-12-19",
+          "slot": "AM"
+        }
+      ],
+      "new_keyword_item_count": 0,
+      "summary": "관심코드·MASH/BD 일반검색과 Pfizer/Gilead/Madrigal 공식 목록 재확인. 검증된 신규 키워드 항목 추가 없음. Pfizer 비만 브랜드 직무는 공식 목록만 확인·상세 검증 보류. D&D 홈페이지·EPO 접근 실패, KIND/KIPRIS/국가등록처 등 미점검을 무소식과 구분."
     }
   ],
   "pending_after_cutoff": [

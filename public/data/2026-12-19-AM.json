@@ -60,34 +60,50 @@
     },
     {
       "section": "news",
-      "kind": "news",
-      "title": "Zealand suspends long-acting GIP trial for ‘strategic reasons’",
-      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): Zealand Pharma has paused a Phase 1 study of ZP6590, a GIP agonist designed to pair with other peptides, according to a federal database. The suspension follows a string of lukewarm obesity readouts for the biotech’s other assets.",
-      "company": "",
-      "drug": "",
-      "nct": "",
-      "tags": "피드 원문 · 분석 전",
+      "kind": "clinical_followup",
+      "title": "Zealand ZP6590 일시중단, 회사는 새 동물자료 검토가 배경이라고 설명",
+      "summary": "사실: Zealand의 장기지속 GIP 수용체 작용제 ZP6590 초기 1상(NCT07721597, 예정 88명)은 현재 일시중단(Suspended) 상태다. CTgov 최종 갱신 공개일은 12월 14일이고 사유는 의뢰자의 전략적 일시중단이다. 12월 18일 BioSpace 후속 취재에서 회사는 새 비임상 동물자료를 검토한 뒤 중단했다고 답했다. 해석: 12월 19일 신규 등록이나 당일 발생한 임상 변경이 아니라 기존 중단의 배경을 확인한 후속 보도다. 사람 대상 안전성 문제나 영구 개발중단으로 단정할 수 없으며 결과는 게시되지 않았다.",
+      "company": "Zealand Pharma",
+      "drug": "ZP6590",
+      "nct": "NCT07721597",
+      "tags": [
+        "대사",
+        "비만",
+        "GIP",
+        "일시중단",
+        "후속 보도"
+      ],
       "sources": [
         {
           "label": "BioSpace 바이오 산업 뉴스",
           "url": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons"
+        },
+        {
+          "label": "ClinicalTrials.gov 공식 등록본",
+          "url": "https://clinicaltrials.gov/study/NCT07721597"
         }
       ],
       "published_at": "2026-12-18T14:39:06.000Z",
       "infographic": null,
       "event_key": "ef826694917a2119096ac7fb6e9a275c6a1e9ffa7a86fce88e54787458e27aec",
-      "content_hash": "bc19f4c274318705a46eb672308a6d33aa30c26ebfaf1b2780f493762055c904",
-      "collected_at": "2026-12-19T01:58:07.124Z",
+      "content_hash": "98d8cc4227c3fe1b27d58c3c8d33b3bfa5bb687ce5c539e4e322ffae8931cfa1",
+      "collected_at": "2026-12-19T02:04:33Z",
       "research": {
         "topics": [
           "대사"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 65
       },
       "report_date": "2026-12-19",
       "slot": "AM",
-      "id": "66b67ec06d192712fad2901aa5745fddaea682988111020ee95b71fd7782a3b3"
+      "id": "66b67ec06d192712fad2901aa5745fddaea682988111020ee95b71fd7782a3b3",
+      "highlight": "등록부 중단 공개는 12/14, 회사 설명은 12/18 후속 보도 — 신규 등록·당일 중단으로 집계하지 않음",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-19T02:04:33Z"
+      }
     },
     {
       "section": "news",
@@ -1205,7 +1221,7 @@
   "report_date": "2026-12-19",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-19T01:59:27.541Z",
+  "updated_at": "2026-12-19T02:04:33Z",
   "window": {
     "start": "2026-12-18T07:00:00.000Z",
     "end": "2026-12-18T23:00:00.000Z"
@@ -1577,17 +1593,130 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "ZP6590 공식 등록본 및 후속 취재",
+      "url": "https://clinicaltrials.gov/study/NCT07721597",
+      "status": "ok",
+      "reason": "공식 본문에서 일시중단·88명 예정·최종공개12/14·결과미게시 확인. BioSpace 12/18 09:39ET 기사와11:55ET 회사답변 추가 확인. 당일 신규 등록·변경으로 집계하지 않고 후속 뉴스 후보에 한국어 분석 병합.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "status": "ok",
+      "reason": "최신 목록12/17 컨콜예고·12/16 TALZENNA·12/15 ELREXFIO/가이던스 확인. 이번 구간 신규 비만 원문 미확보. 전체 Pfizer 무소식 판정 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead 공식 뉴스룸",
+      "url": "https://www.gilead.com/news-and-press/press-room",
+      "status": "ok",
+      "reason": "목록 최신12/14 HIV·12/12 anito-cel. 이번 목록에서 채택할 신규 MASH/BD 자료 미확보. 전체 출처 신규0건 아님.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 IR",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "status": "ok",
+      "reason": "구형 주소404 후 공식메뉴로 복구. 최신12/17 유인보상·JPM참가 안내, 이전11/5 Rezdiffra 실사용자료 확인. 반복·단순 일정은 핵심 신규로 발행 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "url": "https://www.ddpharmatech.com/",
+      "status": "failed",
+      "reason": "브라우저 접근이 ERR_BLOCKED_BY_CLIENT로 실패. 일반검색의12/18 주가·기술이전 기대 보도는 확정계약이나 신규 임상진입 원문이 아니므로 발행 제외.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "L’Oréal 공식 채용",
+      "url": "https://careers.loreal.com/",
+      "status": "partial",
+      "reason": "실제 공식 홈페이지 접근·Research & Innovation 분류 확인. 개별 신규공고 및 모든 아카이브 대조 미완료. 채용없음으로 판정 안함.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 비만 브랜드 채용 후보4969714",
+      "url": "https://www.pfizer.com/about/careers/search-results",
+      "status": "partial",
+      "reason": "공식 목록에 Brand Marketing Lead, Obesity ICO(유럽·Walton Oaks) 존재 확인. Workday 상세는 존재하지않음, Pfizer 상세도 목록으로 리디렉션되어 본문·최초게시일 검증 불완전. 재게시판 내용만으로 검토완료·신규 발행하지 않음.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "EPO 법적 등록부",
+      "url": "https://register.epo.org/application?number=EP25724216",
+      "status": "failed",
+      "reason": "브라우저 재확인도 보안확인 화면. 이번 회차 공식 법적상태·권리이전 확인 불가. 공개문헌과 등록확정을 구분.",
+      "method": "browser",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "기업미지정 글로벌 및 관심코드 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "reason": "일반 글로벌 바이오/FDA/BD 및12/18 DD18·UCN2·OLX·Pfizer 비만·GSK/Gilead/AbbVie/Madrigal MASH/BD·공개LinkedIn 직무 탐색. 뉴스레터·주가 기대·이전 기사·재게재는 신규 사건에서 제외. 모든 회사 전수조사 아님.",
+      "method": "web_search",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "미점검 공식 범위",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "reason": "이번 회차 KIND/DART·KIPRIS·ChiCTR·CTIS·WHO·CRIS·jRCT 및 나머지 등록기업 채용 공식 상세 방문·이전 임상스냅샷 대조 미완료. 기존 회차 확인을 오늘 완료로 재사용하지 않음.",
+      "method": "not_checked",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
+    },
+    {
+      "source": "일반 Chrome 검증 환경",
+      "url": "https://freefromsalary.github.io/global-bio-research-center/",
+      "status": "partial",
+      "reason": "대시보드 Chrome 창은 최소화되어 현재 자동화 인터페이스가 상태조회 실패. 본 회차 채택 원문은 별도 내장 브라우저로 확인했으며 일반 Chrome 검증 완료로 표시하지 않음.",
+      "method": "browser_environment",
+      "checked_at": "2026-12-19T02:04:33Z",
+      "report_date": "2026-12-19",
+      "slot": "AM"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "status": "partial",
+      "message": "ZP6590 회사 후속설명 1건 공식 등록본과 본문 확인·한국어 분석 반영. 영문 미검토 후보는 보존. 모든 회사 원문 검토 완료는 아님."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "status": "partial",
+      "message": "ZP6590의 현재 중단 상태를 직접 확인했지만 12/14 기존 갱신이며 오늘 신규로 집계하지 않음. 국가등록처·이전 스냅샷 전수대조 미완료."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "status": "partial",
+      "message": "L’Oréal 공식홈·Pfizer 비만 브랜드 공고 목록 확인. Pfizer 상세 원문 미확보로 신규발행 보류. 기존 Arrowhead 공고의 재수집은 신규채용이 아님."
     }
   }
 }
