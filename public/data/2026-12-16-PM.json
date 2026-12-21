@@ -11398,6 +11398,87 @@
         "category": "계약·사업개발",
         "priority": 90
       }
+    },
+    {
+      "id": "lilly-foundayo-eu-approval-20261216",
+      "event_key": "lilly-foundayo-eu-approval-20261216",
+      "content_hash": "5293f8d28b3061cc96681dc22f74c9eae14c19dc1913b76266cb4e7f3a9dd003",
+      "report_date": "2026-12-16",
+      "slot": "PM",
+      "section": "news",
+      "kind": "regulatory",
+      "title": "릴리 Foundayo, 유럽서 체중관리·제2형 당뇨 허가 발표",
+      "summary": "릴리는 유럽위원회가 경구 소분자 GLP-1 작용제 Foundayo(orforglipron)의 성인 체중관리 및 제2형 당뇨 치료 판매허가를 부여했다고 12/16 발표했다. ATTAIN-1 최고용량 72주 체중감소는 치료 유지자 12.4%, 시험 완료 여부를 포함한 추정에서는 11.2%로 분석집단이 다르다. 국가별 가격·급여 절차에 따라 실제 공급 시점은 달라진다. 12/21 공식 상세 원문을 지연 검토했다. 원문에 정확한 발표 시각이 없어 published_at은 미확인, 12/16 오후에 배정한 과거 보강 자료다.",
+      "highlight": "유럽 판매허가 발표 · 국가별 가격·급여는 별도",
+      "company": "Eli Lilly",
+      "drug": "orforglipron / Foundayo",
+      "nct": "",
+      "tags": [
+        "대사",
+        "비만",
+        "당뇨",
+        "유럽 허가"
+      ],
+      "sources": [
+        {
+          "label": "회사 공식 배포 원문",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-21T04:18:45Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-21T04:18:45Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "규제",
+        "priority": 85
+      }
+    },
+    {
+      "id": "harmony-neurelis-acquisition-20261216",
+      "event_key": "harmony-neurelis-acquisition-20261216",
+      "report_date": "2026-12-16",
+      "slot": "PM",
+      "section": "news",
+      "kind": "acquisition",
+      "published_at": null,
+      "collected_at": "2026-12-21T04:18:45Z",
+      "infographic": null,
+      "title": "Harmony, Neurelis 인수 계약 — 확정 현금 5억8500만 달러·조건부 대금 별도",
+      "summary": "Harmony는 VALTOCO(diazepam 비강 스프레이)를 보유한 Neurelis 인수 계약을 12/16 발표했다. 종결 시 현금 5억8500만 달러와 매출·상업 마일스톤 최대 5억5000만 달러를 구분한다. 합계 최대 11억3500만 달러 외 일부 추가 로열티 성격 지급 가능성이 있다. 2027년 1분기 종결 예정으로 규제 등 선행조건이 남아 있다. WAKIX 의존도를 낮추고 간질 사업을 확장하려는 거래이며, 인수 완료나 개발 중 EPX-100 허가로 해석하지 않는다. 발표 당일 08:30 ET 컨콜은 안내만 확인했으며 Q&A 전문을 검토한 것은 아니다. 12/21 지연 보강, 원문 정확한 발표 시각은 미확인이다.",
+      "company": "Harmony Biosciences / Neurelis",
+      "drug": "VALTOCO / diazepam",
+      "nct": "",
+      "tags": [
+        "인수 계약",
+        "간질",
+        "CNS"
+      ],
+      "sources": [
+        {
+          "label": "Harmony 공식 인수 공시",
+          "url": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-acquire-neurelis-establishing-commercial"
+        }
+      ],
+      "highlight": "계약 체결과 종결 구분 · 확정금과 조건부 마일스톤 구분",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-21T04:18:45Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 85
+      },
+      "content_hash": "harmony-neurelis-585m-550m-20261221"
     }
   ],
   "display_mode": "research",
@@ -11405,7 +11486,7 @@
   "report_date": "2026-12-16",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-18T01:50:08Z",
+  "updated_at": "2026-12-21T04:18:45Z",
   "window": {
     "start": "2026-12-15T23:00:00.000Z",
     "end": "2026-12-16T07:00:00Z"
@@ -12022,6 +12103,14 @@
       },
       "report_date": "2026-12-16",
       "slot": "PM"
+    },
+    {
+      "source": "Eli Lilly",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-21T04:18:45Z",
+      "reason": "실패 피드의 공식 대체 원문에서 사실·일자 직접 검증. 기존 과거 회차에 지연 보강."
     }
   ],
   "section_status": {

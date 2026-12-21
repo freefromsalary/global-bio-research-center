@@ -23,47 +23,56 @@
       "name": "호주 TGA 공식 발표",
       "type": "rss",
       "section": "news",
-      "url": "https://www.tga.gov.au/feeds/article/media-releases.xml"
+      "url": "https://www.tga.gov.au/feeds/article/media-releases.xml",
+      "recovery_url": "https://www.tga.gov.au/news/media-releases"
     },
     {
       "name": "GlobeNewswire 바이오 전체 기업",
       "type": "rss",
       "section": "news",
-      "url": "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology"
+      "url": "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology",
+      "recovery_url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology"
     },
     {
       "name": "GlobeNewswire 제약 전체 기업",
       "type": "rss",
       "section": "news",
-      "url": "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals"
+      "url": "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals",
+      "recovery_url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals"
     },
     {
       "name": "Adaptive 공식 실적·뉴스",
       "company": "Adaptive Biotechnologies",
       "type": "rss",
       "section": "news",
-      "url": "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50"
+      "url": "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50",
+      "recovery_url": "https://investors.adaptivebiotech.com/"
     },
     {
       "name": "Harmony 공식 실적·뉴스",
       "company": "Harmony Biosciences",
       "type": "rss",
       "section": "news",
-      "url": "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50"
+      "url": "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50",
+      "recovery_url": "https://ir.harmonybiosciences.com/"
     },
     {
       "name": "Cytokinetics 공식 실적·뉴스",
       "company": "Cytokinetics",
       "type": "rss",
       "section": "news",
-      "url": "https://ir.cytokinetics.com/rss/news-releases.xml?items=50"
+      "url": "https://ir.cytokinetics.com/press-releases/",
+      "previous_url": "https://ir.cytokinetics.com/rss/news-releases.xml?items=50",
+      "enabled": false,
+      "reason": "기존 RSS 404. 정상 공식 보도자료 목록으로 주소 수정·브라우저 검토 대상. HTML을 RSS로 오인하여 수집하지 않음."
     },
     {
       "name": "Eli Lilly 공식 뉴스·실적",
       "company": "Eli Lilly",
       "type": "rss",
       "section": "news",
-      "url": "https://investor.lilly.com/rss/news-releases.xml?items=50"
+      "url": "https://investor.lilly.com/rss/news-releases.xml?items=50",
+      "recovery_url": "https://www.lilly.com/news/press-releases"
     },
     {
       "name": "Eli Lilly 공식 IR 행사·컨콜",

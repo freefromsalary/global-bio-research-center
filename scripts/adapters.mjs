@@ -20,7 +20,7 @@ export function clinicalItem(study,feed){
 export async function fetchRetry(url,format='json',fetcher=fetch){
   if(new URL(url).protocol!=='https:')throw Error('HTTPS required');
   for(let attempt=0;attempt<3;attempt++){
-    try{const r=await fetcher(url,{signal:AbortSignal.timeout(25000),headers:{Accept:format==='xml'?'application/rss+xml, application/xml':'application/json'}});
+    try{const r=await fetcher(url,{signal:AbortSignal.timeout(25000),headers:{Accept:format==='html'?'text/html, application/xhtml+xml':format==='xml'?'application/rss+xml, application/xml':'application/json'}});
       if(!r.ok)throw Object.assign(Error(`HTTP ${r.status}`),{permanent:r.status!==429&&r.status<500});
       const value=await r.text();if(value.length>5_000_000)throw Object.assign(Error('Source exceeds 5MB'),{permanent:true});return ['xml','html'].includes(format)?value:JSON.parse(value);
     }catch(e){if(e.permanent||attempt===2)throw e;await new Promise(r=>setTimeout(r,1000*2**attempt));}

@@ -909,7 +909,7 @@
   "report_date": "2026-12-21",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-21T01:58:24.796Z",
+  "updated_at": "2026-12-21T04:18:45Z",
   "window": {
     "start": "2026-12-20T07:00:00.000Z",
     "end": "2026-12-20T23:00:00.000Z"
@@ -1281,6 +1281,46 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지."
+    },
+    {
+      "source": "오류 복구 조사",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
+      "status": "partial",
+      "checked_at": "2026-12-21T04:18:45Z",
+      "method": "browser",
+      "reason": "Cytokinetics 공식목록 정상주소·Lilly 새뉴스룸/12월16일허가·GlobeNewswire 공식대체목록/12월18일권리반환 원문 확인. 과거2건은16PM/19AM에 보강. Adaptive/Harmony/TGA·전체국가등록처·나머지누락 전수복구는 완료아님. 기존실패기록보존."
+    },
+    {
+      "source": "Adaptive",
+      "url": "https://investors.adaptivebiotech.com/",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-21T04:18:45Z",
+      "reason": "공식 목록 최신12/11 ASH자료까지 확인. RSS차단과목록정상분리."
+    },
+    {
+      "source": "Harmony",
+      "url": "https://ir.harmonybiosciences.com/",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-21T04:18:45Z",
+      "reason": "공식목록·Neurelis 인수본문확인·12/16 과거회차보강."
+    },
+    {
+      "source": "TGA",
+      "url": "https://www.tga.gov.au/news/media-releases",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-21T04:18:45Z",
+      "reason": "브라우저정상접근·최신12/18 불법펩타이드단속목록 확인. RSS주소자체는공식RSS안내와일치."
+    },
+    {
+      "source": "GlobeNewswire 제약",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-21T04:18:45Z",
+      "reason": "공식제약목록정상·최신12/20 20:59ET Apeloa CDMO 홍보, 단순업무확장홍보·보상주식·대마할인광고는핵심발행제외."
     }
   ],
   "section_status": {

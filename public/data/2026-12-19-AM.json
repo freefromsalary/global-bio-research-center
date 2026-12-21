@@ -1257,6 +1257,44 @@
         "category": "규제",
         "priority": 85
       }
+    },
+    {
+      "id": "pharmala-ala002-us-rights-return-20261218",
+      "event_key": "pharmala-ala002-us-rights-return-20261218",
+      "content_hash": "a7e26e5ef0768dadec7bcda8f592ec3256f2164cf0c6524b7bbce926460794ac",
+      "report_date": "2026-12-19",
+      "slot": "AM",
+      "section": "news",
+      "kind": "licensing",
+      "title": "PharmAla, ALA-002 미국 권리 회수 — Jupiter와 라이선스 종료",
+      "summary": "공식 발표에 따르면 Jupiter와 Vibes의 12/17 합병 종결에 따라 ALA-002 미국 라이선스가 종료되고 권리가 PharmAla로 반환됐다. Jupiter는 현금 25만 달러와 35만 달러 상당의 우선주 10,758주를 지급하기로 했다. 현금과 주식 대가는 구분해야 하며, 임상 성공이나 신규 허가를 의미하지 않는다. 원문은 12/18 17:28 ET(12/19 07:28 KST), 12/21 지연 확인으로 원래 오전 회차에 보강했다.",
+      "highlight": "미국 권리 반환 · 현금 25만 달러와 우선주 35만 달러 구분",
+      "company": "PharmAla Biotech / Jupiter Neurosciences",
+      "drug": "ALA-002",
+      "nct": "",
+      "tags": [
+        "권리 반환",
+        "라이선스 종료"
+      ],
+      "sources": [
+        {
+          "label": "회사 공식 배포 원문",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/18/3424748/0/en/pharmala-announces-termination-of-license-agreement-with-jupiter-neurosciences-and-return-of-u-s-rights-to-ala-002.html"
+        }
+      ],
+      "published_at": "2026-12-18T22:28:00Z",
+      "collected_at": "2026-12-21T04:18:45Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-21T04:18:45Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 85
+      }
     }
   ],
   "display_mode": "research",
@@ -1264,7 +1302,7 @@
   "report_date": "2026-12-19",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-19T09:12:47Z",
+  "updated_at": "2026-12-21T04:18:45Z",
   "window": {
     "start": "2026-12-18T07:00:00.000Z",
     "end": "2026-12-18T23:00:00.000Z"
@@ -1756,6 +1794,14 @@
       "checked_at": "2026-12-19T09:12:47Z",
       "report_date": "2026-12-19",
       "slot": "AM"
+    },
+    {
+      "source": "PharmAla Biotech / Jupiter Neurosciences",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/18/3424748/0/en/pharmala-announces-termination-of-license-agreement-with-jupiter-neurosciences-and-return-of-u-s-rights-to-ala-002.html",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-21T04:18:45Z",
+      "reason": "실패 피드의 공식 대체 원문에서 사실·일자 직접 검증. 기존 과거 회차에 지연 보강."
     }
   ],
   "section_status": {

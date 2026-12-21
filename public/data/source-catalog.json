@@ -25,43 +25,50 @@
       "name": "호주 TGA 공식 발표",
       "section": "news",
       "url": "https://www.tga.gov.au/feeds/article/media-releases.xml",
-      "mode": "rss"
+      "mode": "rss",
+      "recovery_url": "https://www.tga.gov.au/news/media-releases"
     },
     {
       "name": "GlobeNewswire 바이오 전체 기업",
       "section": "news",
       "url": "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology",
-      "mode": "rss"
+      "mode": "rss",
+      "recovery_url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology"
     },
     {
       "name": "GlobeNewswire 제약 전체 기업",
       "section": "news",
       "url": "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals",
-      "mode": "rss"
+      "mode": "rss",
+      "recovery_url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals"
     },
     {
       "name": "Adaptive 공식 실적·뉴스",
       "section": "news",
       "url": "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50",
-      "mode": "rss"
+      "mode": "rss",
+      "recovery_url": "https://investors.adaptivebiotech.com/"
     },
     {
       "name": "Harmony 공식 실적·뉴스",
       "section": "news",
       "url": "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50",
-      "mode": "rss"
+      "mode": "rss",
+      "recovery_url": "https://ir.harmonybiosciences.com/"
     },
     {
       "name": "Cytokinetics 공식 실적·뉴스",
       "section": "news",
-      "url": "https://ir.cytokinetics.com/rss/news-releases.xml?items=50",
-      "mode": "rss"
+      "url": "https://ir.cytokinetics.com/press-releases/",
+      "mode": "web_review",
+      "previous_url": "https://ir.cytokinetics.com/rss/news-releases.xml?items=50"
     },
     {
       "name": "Eli Lilly 공식 뉴스·실적",
       "section": "news",
       "url": "https://investor.lilly.com/rss/news-releases.xml?items=50",
-      "mode": "rss"
+      "mode": "rss",
+      "recovery_url": "https://www.lilly.com/news/press-releases"
     },
     {
       "name": "Eli Lilly 공식 IR 행사·컨콜",
