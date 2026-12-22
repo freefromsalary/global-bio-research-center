@@ -3,7 +3,7 @@
   "report_date": "2026-12-22",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-22T16:46:10Z",
+  "updated_at": "2026-12-22T17:21:47Z",
   "window": {
     "start": "2026-12-21T23:00:00.000Z",
     "end": "2026-12-22T07:00:00.000Z"
@@ -10594,6 +10594,113 @@
         "priority": 45
       },
       "content_hash": "fnv1a:9fc5151d"
+    },
+    {
+      "id": "job-lilly-R-117415",
+      "event_key": "job:lilly:R-117415",
+      "company": "Eli Lilly",
+      "title": "릴리, CNS 비만 신약탐색 Advisor 모집 — 신경회로·대사 연구",
+      "summary": "[사실] 릴리 보스턴 CNS Obesity Research의 Advisor(공고 R-117415)는 신경회로와 말초 조직의 식욕·에너지 균형 조절을 연구하고, 표적 검증부터 개발후보 선정까지 신약탐색 프로젝트를 이끕니다. 신경과학·생리학·약리학·분자생물학 등 박사와 산업/학계 신약탐색 경력 3년 이상을 요구합니다. 비만 동물모델·약리·인크레틴/아밀린 생물학, 단일세포·공간전사체/단백체, 신경회로 도구·CRISPR 경험은 우대입니다.\n[날짜] 공식 본문에서 최초 게시일을 확인하지 못해 현재 공고·신규 아님으로 기록합니다. 12/22 오후 회차의 지연 보완이며 특정 신규 비만 에셋·임상 진입·제휴를 뜻하지 않습니다.",
+      "highlight": "회사: 릴리 | 분야: CNS 비만·신경회로·대사 신약탐색 | 박사·신약탐색 경력 3년 이상",
+      "job": {
+        "id": "R-117415",
+        "field": "CNS 비만·신경회로·대사 신약탐색",
+        "expertise": "관련 박사·산업/학계 신약탐색 경력 3년 이상; 비만 약리·인크레틴/아밀린·다중오믹스·신경회로 도구 경험 우대",
+        "displayed_date": null,
+        "status": "current_opening",
+        "posted_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "Lilly 공식 채용 · R-117415",
+          "url": "https://careers.lilly.com/it/it/job/R-117415/Advisor-Obesity-Research-Neuroscience-and-Metabolism"
+        }
+      ],
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "section": "social",
+      "kind": "job",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "비만",
+        "현재 공고 · 신규 아님",
+        "지연 보완"
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-22T17:21:47Z",
+      "updated_at": "2026-12-22T17:21:47Z",
+      "infographic": null,
+      "origin": "web_research",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T17:21:47Z",
+        "scope": "공식 원문 본문·공고ID·회사·직무·자격 확인,97회차 아카이브 ID/URL 대조"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:724f8268"
+    },
+    {
+      "id": "job-roche-202612-131891",
+      "event_key": "job:roche:202612-131891",
+      "company": "Roche",
+      "title": "로슈, 비만 환자 경험·참여 글로벌 책임자 모집 — 12/18 표시 공고",
+      "summary": "[사실] 로슈 Global Patient Experience & Reach Lead, Obesity(공고 202612-131891)는 비만 환자의 치료 여정 연구·행동 인사이트·비브랜드 질환 인식 캠페인·디지털 교육 및 환자단체 협력을 이끕니다. 경영·마케팅 커뮤니케이션·생명과학 등 대학 학위와 소비자 건강/헬스테크/제약·바이오 분야 환자 참여·브랜드 경험을 요구합니다. 행동과학·정성/정량 조사·환자 여정 분석, 옴니채널 캠페인 및 전문 영어 역량이 핵심입니다. Basel 또는 Welwyn 근무, 해외출장 25~30% 조건입니다.\n[날짜] 공식 Posted Date는 2026-12-18이며 최초 게시시각은 확인되지 않았습니다. 현재 공고를 지연 보완하며 오늘 신규로 집계하지 않습니다.\n[해석] 비만 포트폴리오의 환자 접점·질환 인식 역량 채용입니다. 특정 후보물질 허가나 출시 확정을 의미하지 않습니다.",
+      "highlight": "회사: 로슈 | 분야: 비만 환자 경험·참여·Medical Affairs | 환자 여정·행동 인사이트·옴니채널 전문가",
+      "published_date": "2026-12-18",
+      "job": {
+        "id": "202612-131891",
+        "field": "비만 환자 경험·환자 참여·질환 인식/Medical Affairs",
+        "expertise": "관련 대학 학위, 환자 참여·소비자 건강/헬스테크/제약 브랜드 경험; 행동과학·옴니채널 캠페인·전문 영어",
+        "displayed_date": "2026-12-18",
+        "status": "current_opening",
+        "posted_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "Roche 공식 채용 · 202612-131891",
+          "url": "https://careers.roche.com/global/en/job/202612-131891/Global-Patient-Experience-Reach-Lead-Obesity"
+        }
+      ],
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "section": "social",
+      "kind": "job",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "비만",
+        "현재 공고 · 신규 아님",
+        "지연 보완"
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-22T17:21:47Z",
+      "updated_at": "2026-12-22T17:21:47Z",
+      "infographic": null,
+      "origin": "web_research",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T17:21:47Z",
+        "scope": "공식 원문 본문·공고ID·회사·직무·자격 확인,97회차 아카이브 ID/URL 대조"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:8c02a8e5"
     }
   ],
   "display_mode": "research",
@@ -11407,6 +11514,26 @@
       "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield%2C-CT-Executive-Director%2C-Computational-Biology-Cardiovascular-Renal-Metabolic-Unit/1450004333/",
       "query": "metabolic 공식검색 → Google공식도메인대체탐색",
       "reason": "공식홈은정상이나검색결과모듈미표시. 공식jobs하위도메인의CRM계산생물학공고를찾았으나동의창제거후본문표시가비어재로딩해도확정하지못함. 후보발견과유효본문검증을구분하여발행제외."
+    },
+    {
+      "source": "Eli Lilly 개별 비만 채용 본문 검증",
+      "status": "ok",
+      "section": "social",
+      "checked_at": "2026-12-22T17:21:47Z",
+      "url": "https://careers.lilly.com/it/it/job/R-117415/Advisor-Obesity-Research-Neuroscience-and-Metabolism",
+      "query": "R-117415",
+      "count": 1,
+      "reason": "브라우저공식본문·직무·자격·공고ID확인.97회차ID/URL대조미취합. 표시일/최초게시시각미확인을구분하고현재공고로1회보완.전체기업공고전수검증아님."
+    },
+    {
+      "source": "Roche 개별 비만 채용 본문 검증",
+      "status": "ok",
+      "section": "social",
+      "checked_at": "2026-12-22T17:21:47Z",
+      "url": "https://careers.roche.com/global/en/job/202612-131891/Global-Patient-Experience-Reach-Lead-Obesity",
+      "query": "202612-131891",
+      "count": 1,
+      "reason": "브라우저공식본문·직무·자격·공고ID확인.97회차ID/URL대조미취합. 표시일/최초게시시각미확인을구분하고현재공고로1회보완.전체기업공고전수검증아님."
     }
   ],
   "section_status": {
@@ -11417,7 +11544,7 @@
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
     },
     "social": {
-      "message": "공식 채용 본문 검증 5건: 로레알 연구직2·마드리갈 임상/시판후연구2·머크 MASH임상개발1. 최초 게시시각 미확인 또는 과거표시공고는 현재 공고·지연보완으로 분리했으며 전체 아카이브 ID/URL 중복을 대조했습니다."
+      "message": "공식 채용 본문 검증 7건: 로레알2·마드리갈2·머크1·릴리1·로슈1. 현재 공고와 신규 게시를 구분하고 아카이브 공고ID/URL 중복을 대조했습니다."
     }
   },
   "editorial_audit": {
