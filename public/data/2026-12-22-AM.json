@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "report_date": "2026-12-22",
+  "slot": "AM",
+  "window": {
+    "start": "2026-12-21T07:00:00Z",
+    "end": "2026-12-21T23:00:00Z"
+  },
+  "status": "partial",
+  "updated_at": "2026-12-22T01:07:36Z",
+  "items": [
+    {
+      "id": "4ca9153287257a6f14bd5e5c22f5c5e8ddaf9a6ff3ce5052421a4c0c74e69efa",
+      "event_key": "abbvie-raynovent-license-20261221",
+      "content_hash": "42bcf3277be73a99e40029f8b7b1980cfa0e08f2207f9df8a124df88bbe5d36d",
+      "report_date": "2026-12-22",
+      "slot": "AM",
+      "section": "news",
+      "kind": "licensing",
+      "title": "애브비, Raynovent 비만 자산 도입 — 선급금 1.5억 달러·조건부 20.5억 달러",
+      "company": "AbbVie / Guangdong Raynovent",
+      "drug": "RAY1225 / ABBV-295",
+      "summary": "애브비는 GLP-1/GIP 펩타이드군(중국 3상 RAY1225 포함)의 중국 본토·홍콩·마카오·대만 외 독점 개발·제조·상업화 권리를 도입하는 계약을 발표했다. 선급금 1.5억 달러와 개발·허가·상업 조건부 마일스톤 최대20.5억 달러 및 로열티는 구분해야 한다. 회사가 제시한 중국 REBUILDING-2 9mg 격주투여 52주 체중감소22.24%(위약1.79%)는 타사 시험과 직접 비교할 수 없다. ABBV-295 아밀린 자산과 병용·복합제는 검토 가능성이지 확정 임상 성공이 아니다. 원문은12/21 날짜만 표시하여 정확한 시각은 미확인, 12/22 오전 발견 회차에 배정했다.",
+      "highlight": "선급1.5억 달러 · 최대20.5억 달러는 조건부 · 중화권 제외",
+      "nct": "",
+      "tags": [
+        "대사",
+        "비만 BD"
+      ],
+      "sources": [
+        {
+          "label": "회사 공식 원문",
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-21",
+      "collected_at": "2026-12-22T01:07:36Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T01:07:36Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "계약·사업개발",
+        "priority": 115
+      }
+    },
+    {
+      "id": "c8a7bd2ef7efe693998cfc1ad06e83e1a6242ec6559d7d6f628107d628f6c93d",
+      "event_key": "altimmune-pemvidutide-aud-btd-20261221",
+      "content_hash": "ec0a49a457c9e44f41e664ed4bedefc0f7e7fd9f7ca97c52dcac6488cd2d11eb",
+      "report_date": "2026-12-22",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory",
+      "title": "알티뮨 pemvidutide, 알코올사용장애 FDA 혁신치료제 지정",
+      "company": "Altimmune",
+      "drug": "pemvidutide",
+      "summary": "알티뮨은12/21 08:00 EST(한국22:00) pemvidutide가 알코올사용장애(AUD)에서 FDA 혁신치료제 지정을 받았다고 발표했다. 기존 MASH 지정과 다른 적응증의 규제 사건이다. 근거인 RECLAIM 2상24주 과음일수 감소는 주당4.20일 대 위약2.75일(차이1.45일,p=0.0014)로 7월 공개된 결과이며 이번 신규 결과가 아니다. 지정은 개발·심사 지원 제도로 품목허가·효능 확정을 뜻하지 않는다. 회사는 AUD 2상 종료 미팅 회의록을1월 받을 예정이라고 밝혔다.",
+      "highlight": "AUD 혁신치료제 지정 · 판매허가 아님",
+      "nct": "NCT06987513",
+      "tags": [
+        "대사",
+        "AUD 규제"
+      ],
+      "sources": [
+        {
+          "label": "회사 공식 원문",
+          "url": "https://ir.altimmune.com/news-releases/news-release-details/altimmune-receives-fda-breakthrough-therapy-designation-0"
+        }
+      ],
+      "published_at": "2026-12-21T13:00:00Z",
+      "published_date": "2026-12-21",
+      "collected_at": "2026-12-22T01:07:36Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T01:07:36Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "규제",
+        "priority": 95
+      }
+    },
+    {
+      "id": "9aae751e188b0a2de4575b7432be379de1fef66d2e91670d18b601f174cb26d0",
+      "event_key": "sana-sc451-ind-site-20261221",
+      "content_hash": "1033c28c89ee64c16ff21feef3d94ca93be4cf7c4d6e8248d16fb0918830dec2",
+      "report_date": "2026-12-22",
+      "slot": "AM",
+      "section": "clinical",
+      "kind": "company_clinical_update",
+      "title": "Sana SC451, 제1형 당뇨 1/2상 IND 통과·첫 시험기관 개설",
+      "company": "Sana Biotechnology",
+      "drug": "SC451",
+      "summary": "Sana는12/21 08:18 EST(한국22:18) SC451의 FDA IND 통과와 미국 첫 임상기관 개설을 발표했다. 유전자 변형 iPSC 유래 췌도세포로18~65세 제1형 당뇨 약12명을 평가하며,90~180일 혼합식사검사 최고 C-peptide의 기저 대비 변화와 인슐린 독립 비율 등을 확인할 예정이다. 기관 개설·모집 가능 상태는 첫 환자 투여나 치료 성공과 다르다. 면역억제 없이 혈당 정상화를 달성한다는 것은 개발 목표이며, UP421의 선행 환자 자료를 SC451 성적으로 옮겨 쓰지 않는다. 별도1억 달러 주식 조달은 임상결과와 구분한다. 회사 임상 진입 발표이며 등록처 최초 신규·스냅샷 변경 집계 대상이 아니다.",
+      "highlight": "IND 통과·기관 개설 · 첫 환자 투여나 결과 아님",
+      "nct": "",
+      "tags": [
+        "대사",
+        "제1형 당뇨"
+      ],
+      "sources": [
+        {
+          "label": "회사 공식 원문",
+          "url": "https://ir.sana.com/news-releases/news-release-details/sana-biotechnology-announces-fda-clearance-investigational-new-2"
+        }
+      ],
+      "published_at": "2026-12-21T13:18:00Z",
+      "published_date": "2026-12-21",
+      "collected_at": "2026-12-22T01:07:36Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T01:07:36Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 95
+      },
+      "clinical": {
+        "conditions": [
+          "제1형 당뇨"
+        ],
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "status": null,
+        "enrollment": {
+          "count": 12,
+          "type": "ESTIMATED"
+        },
+        "interventions": [
+          {
+            "name": "SC451",
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "primary_outcomes": [
+          {
+            "measure": "90~180일 혼합식사검사 최고 C-peptide의 기저 대비 변화",
+            "timeFrame": "90–180일"
+          }
+        ],
+        "first_posted_date": null
+      },
+      "clinical_event": {
+        "type": "company_update",
+        "label": "회사 임상 진입 발표 · 등록처 신규 아님"
+      }
+    },
+    {
+      "id": "2455fb6079adc2e56b9e229e9cbc1792eecade6cf2a984e04f567bf5beeeed67",
+      "event_key": "madrigal-rezdiffra-f4c-two-year-publication-20261221",
+      "content_hash": "7c53b14df2106855775245b452fcd4c19381f174b5b25eaf496b5517918ad92d",
+      "report_date": "2026-12-22",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_results",
+      "title": "마드리갈, 보상성 MASH 간경변 Rezdiffra 2년 연장연구 발표",
+      "company": "Madrigal Pharmaceuticals",
+      "drug": "resmetirom / Rezdiffra",
+      "summary": "마드리갈은12/21 MAESTRO-NAFLD-1 공개연장 연구의2년 자료가 Hepatology에 게재됐다고 발표했다. 최초 간경변 코호트180명 중122명이 치료 중단 기간 후 연장에 참여했다.2년 간경도 평균변화는-6.7kPa,25% 이상 감소 비율51%였으며 기저 임상적으로 유의한 문맥고혈압(CSPH) 환자의65%가 낮은 위험군으로 이동했다. 이는 공개연장·비침습 지표로 실제 간 관련 사건 감소나 무작위 비교 효능을 확정하지 않는다. F4c 적응증은 어느 지역에서도 승인되지 않았으며 무작위 MAESTRO-NASH OUTCOMES 확인이 필요하다. 정확한 원문 시각은 미확인으로12/22 오전 발견 회차에 배정했다.",
+      "highlight": "공개연장122명 · F4c 미허가 · 임상 사건 감소 확정 아님",
+      "nct": "",
+      "tags": [
+        "대사",
+        "MASH"
+      ],
+      "sources": [
+        {
+          "label": "회사 공식 원문",
+          "url": "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-announces-publication-positive-two-year-rezdiffra-data"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-21",
+      "collected_at": "2026-12-22T01:07:36Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T01:07:36Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 95
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "AbbVie / Guangdong Raynovent",
+      "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline",
+      "section": "news",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "공식 전체 본문·기업·사건·날짜 직접 검토. 정확한 시각 미제공은 null. 발표와 임상/권리 상태 및 해석 구분."
+    },
+    {
+      "source": "Altimmune",
+      "url": "https://ir.altimmune.com/news-releases/news-release-details/altimmune-receives-fda-breakthrough-therapy-designation-0",
+      "section": "news",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "공식 전체 본문·기업·사건·날짜 직접 검토. 정확한 시각 미제공은 null. 발표와 임상/권리 상태 및 해석 구분."
+    },
+    {
+      "source": "Sana Biotechnology",
+      "url": "https://ir.sana.com/news-releases/news-release-details/sana-biotechnology-announces-fda-clearance-investigational-new-2",
+      "section": "clinical",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "공식 전체 본문·기업·사건·날짜 직접 검토. 정확한 시각 미제공은 null. 발표와 임상/권리 상태 및 해석 구분."
+    },
+    {
+      "source": "Madrigal Pharmaceuticals",
+      "url": "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-announces-publication-positive-two-year-rezdiffra-data",
+      "section": "news",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "공식 전체 본문·기업·사건·날짜 직접 검토. 정확한 시각 미제공은 null. 발표와 임상/권리 상태 및 해석 구분."
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "url": "https://ddpharmatech.com/",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "복구된 브라우저에서 공식 홈·게시 목록 확인. 홈 최신11/12, DD18 11월예고를12월 신규로 재게시하지 않음. 오늘 확정 계약·임상진입 없음이라는 전수판정 아님."
+    },
+    {
+      "source": "별도 키워드 탐색",
+      "url": "https://www.google.com/",
+      "status": "partial",
+      "method": "web_search",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "DD18/UCN2/OliX/zabopegdutide·공개LinkedIn·GSK/Gilead/AbbVie/Madrigal MASH/BD 날짜탐색. 12/21 표시지만 본문이11월 예고인 재게재 제외. GSK-Zhifei 해지 후보는 중국 공시 직접확인 전으로 발행 보류."
+    },
+    {
+      "source": "브라우저 연결 복구",
+      "url": "https://ir.altimmune.com/",
+      "status": "ok",
+      "method": "browser",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "이전 실행의 브라우저 미연결에서 복구. 인터넷/브라우저 재연결 후 공식 원문4건 검토."
+    },
+    {
+      "source": "남은 확인 범위",
+      "url": "https://kind.krx.co.kr/",
+      "status": "not_checked",
+      "method": "not_checked",
+      "checked_at": "2026-12-22T01:07:36Z",
+      "reason": "모든 기업 채용·공개 소셜·KIND/DART·KIPRIS·국가등록처 전수/이전스냅샷대조는 미완료. 신규 소식 없음으로 판정하지 않음."
+    }
+  ],
+  "section_status": {
+    "news": {
+      "status": "partial",
+      "message": "공식 원문 검증·한국어 분석3건: 애브비 BD·알티뮨 규제·마드리갈 MASH 결과. 정확시각미확인은 null."
+    },
+    "clinical": {
+      "status": "partial",
+      "message": "SC451 회사 임상 진입 발표1건. 등록처 신규/첫환자/유효성 결과와 구분. 전체등록처검증미완료."
+    },
+    "social": {
+      "status": "partial",
+      "message": "중복공고 재발행 안함. 이번회차 채택 가능한 신규 공식채용 상세검증 미확보이며 전체채용없음 판정은 아님."
+    }
+  }
+}
