@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:45:32Z",
+  "updated_at": "2026-12-22T17:54:03Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -86,12 +86,13 @@
       "slot": "PM",
       "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "last_attempt_at": "2026-12-22T17:54:03Z",
       "attempted_routes": [
-        "이전 공식 진입 화면 확인"
+        "이전 공식 진입 화면 확인",
+        "site:careers.gene.com/us/en/job Genentech cardiovascular metabolism neural 202611-129355 202608-121328 → https://careers.gene.com/us/en/job/202611-129355/Computational-Applied-AI-Scientist (브라우저)"
       ],
-      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
-      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음. 202611-129355 제넨텍 심혈관·신장·대사 계산생물학 및 응용 AI 연구직. 본문·학위 요건·표시일 2026-11-25 확인. 97회차 공고 ID 일치 없음. 과거 공고로 12/22 신규 제외.",
+      "next_action": "다음 후보 202608-121328 공식 본문·표시일 및 중복 대조.",
       "next_retry_at": null
     },
     {
