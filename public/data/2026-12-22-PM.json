@@ -3,7 +3,7 @@
   "report_date": "2026-12-22",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-22T14:44:06.304Z",
+  "updated_at": "2026-12-22T14:47:23Z",
   "window": {
     "start": "2026-12-21T23:00:00.000Z",
     "end": "2026-12-22T07:00:00.000Z"
@@ -146,32 +146,68 @@
     },
     {
       "section": "news",
-      "kind": "news",
-      "title": "GSK halts enrollment for 5 ADC trials amid safety review",
-      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): The clinical pause includes all five Phase 3 trials of an antibody-drug conjugate that GSK licensed from Hansoh. The Big Pharma is reassessing dosing but hasn’t confirmed what safety signals prompted the pause.",
-      "company": "",
-      "drug": "",
-      "nct": "",
-      "tags": "피드 원문 · 분석 전",
+      "kind": "company_statement_report",
+      "title": "GSK mo-rez 임상 모집 일시중단 — 대변인 인용 보도·인과관계 미확정",
+      "summary": "[확인한 보도] BioSpace는 GSK 대변인에게서 B7-H4 표적 ADC mocertatug rezetecan(mo-rez)의 모든 시험 모집을 일시중단해 용량요법을 재평가한다는 답변을 받았다고 보도했다. 여기에는 난소암·자궁내막암 대상3상5건이 포함된다. 기존 투여 환자는 연구자 평가·상의를 거쳐 치료를 계속할 수 있다는 설명이다. [사실과 미확정 구분] 패혈증 사망 사례 관련 내용은 Fierce의 취재이며, 회사가 BioSpace에 구체적 사례 수·사망 수·약물 인과관계를 확인한 것은 아니다. 모집 일시중단을 개발 종료나 FDA가 명령한 임상보류로 바꿔 쓰지 않는다. [공식 배경 대조] GSK의10월 SEC공시에서 3상5건과 BEHOLD-1의45명 중3등급이상 치료관련 이상반응32명(71%)을 확인했지만, 이는 과거 자료이며 이번 사망 사례 수를 뜻하지 않는다. NCT07286266의 마지막 공개갱신도10/15로 이번 중단의 독립 확인 근거가 아니다. [시점]12/21자로 표시된 최초보도와12/22 11:43KST BioSpace후속보도를 대조한 지연 검토본이다.",
+      "company": "GSK / Hansoh Pharma",
+      "drug": "mocertatug rezetecan / mo-rez / GSK5733584 / HS-20089",
+      "nct": "NCT07286266",
+      "tags": [
+        "GSK",
+        "ADC",
+        "모집 일시중단",
+        "안전성 검토",
+        "인과관계 미확정",
+        "지연 검토"
+      ],
       "sources": [
         {
           "label": "BioSpace 바이오 산업 뉴스",
           "url": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review"
+        },
+        {
+          "label": "Fierce 원 취재·대변인 발언",
+          "url": "https://www.fiercebiotech.com/biotech/gsk-pauses-enrollment-much-hyped-adc-investigate-cases-fatal-sepsis"
+        },
+        {
+          "label": "GSK 공식 SEC공시 · 10월 배경자료",
+          "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009127/a3306a.htm"
+        },
+        {
+          "label": "ClinicalTrials.gov · 갱신시점 대조",
+          "url": "https://clinicaltrials.gov/study/NCT07286266"
         }
       ],
       "published_at": "2026-12-22T02:43:05.000Z",
       "infographic": null,
       "event_key": "cd0a28e24e95f8b6a0d81ea1675addcde719b0778ad3240d1ccee0eb90d93cc0",
-      "content_hash": "b578b8ed855015d0446486752eefe14432a8ae75f6026bc5fff7b74537e3d146",
+      "content_hash": "fnv1a:64e1ee02",
       "collected_at": "2026-12-22T14:42:46.004Z",
       "research": {
         "topics": [],
-        "category": "계약·사업개발",
-        "priority": 20
+        "category": "임상개발",
+        "priority": 80
       },
       "report_date": "2026-12-22",
       "slot": "PM",
-      "id": "b55490b8b2b753ec6700375612d6e962756064c35dae4df9f9589ca31e345ab5"
+      "id": "b55490b8b2b753ec6700375612d6e962756064c35dae4df9f9589ca31e345ab5",
+      "original_title": "GSK halts enrollment for 5 ADC trials amid safety review",
+      "original_summary": "출처 피드 발췌 (원문 언어 · 분석 전): The clinical pause includes all five Phase 3 trials of an antibody-drug conjugate that GSK licensed from Hansoh. The Big Pharma is reassessing dosing but hasn’t confirmed what safety signals prompted the pause.",
+      "highlight": "B7-H4 ADC mo-rez · 3상5건 포함 모집 일시중단 보도 · 사망 인과관계·FDA명령 미확정",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T14:47:23Z",
+        "scope": "독립매체 원문·직접 인용된 회사 대변인 답변과 공식SEC배경/등록처 날짜대조. 모집중단의 별도 공식공시 확인은 아님"
+      },
+      "verification": {
+        "status": "reported_company_statement",
+        "official_background_verified": true,
+        "pause_source": "BioSpace/Fierce의 GSK대변인 직접인용",
+        "sepsis_causality_confirmed": false,
+        "regulatory_hold_confirmed": false
+      },
+      "updated_at": "2026-12-22T14:47:23Z"
     },
     {
       "section": "social",
@@ -10996,11 +11032,18 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 브라우저 검토 대상;서버 자동수집 어댑터 미연결. 등록은매회전체검증완료를뜻하지 않음."
+    },
+    {
+      "source": "GSK mo-rez 회사대변인 인용 보도 대조",
+      "status": "ok",
+      "checked_at": "2026-12-22T14:47:23Z",
+      "url": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
+      "reason": "BioSpace 본문·12/21 21:43ET표시와Fierce12/21원취재를브라우저검토. GSK10월SEC공식발표로자산·5개3상·과거TRAE수치대조. NCT07286266마지막갱신10/15로확인. 모집중단은회사대변인인용보도로귀속하고패혈증사망인과관계·별도규제명령미확정명시. 별도공식모집중단공시를확인했다고하지않음."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "검토뉴스2건:올릭스공식해설과GSK mo-rez 모집일시중단의대변인인용보도. 안전성인과관계·공식공시검증범위를본문에구분했습니다."
     },
     "clinical": {
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
