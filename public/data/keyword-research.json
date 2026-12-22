@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T08:22:24Z",
+  "updated_at": "2026-12-22T10:50:43Z",
   "status": "partial",
   "items": [
     {
@@ -5540,10 +5540,13 @@
     },
     {
       "source": "KIND 공시 검색",
-      "status": "unverified",
+      "status": "ok",
       "checked_at": "2026-12-22T08:22:24Z",
       "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
-      "reason": "공식검색화면접속확인. 회사조건적용전0건은유효검색결과로채택하지않음. 오후기업별공시본문추가대조미완료."
+      "reason": "[추가검증완료] 기업명/코드조건검색에서디앤디최신12/18·올릭스최신12/15를확인.12/22표시공시없음.미입력초기0건과구분하여재검증.",
+      "original_status": "unverified",
+      "original_reason": "공식검색화면접속확인. 회사조건적용전0건은유효검색결과로채택하지않음. 오후기업별공시본문추가대조미완료.",
+      "resolved_at": "2026-12-22T10:50:43Z"
     },
     {
       "source": "LinkedIn OliX 공개기업게시",
@@ -5769,6 +5772,15 @@
       "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
       "checked_at": "2026-12-22T08:22:24Z",
       "reason": "공식채용경로접속확인.개별공고현재유효성·최초게시일및신규본문검증미완료.예전취합공고재게시하지않음."
+    },
+    {
+      "source": "KIND D&D347850·OliX226950 기업조건 재검증",
+      "status": "ok",
+      "checked_at": "2026-12-22T10:50:43Z",
+      "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+      "query": "디앤디파마텍(A347850);올릭스(A226950)",
+      "count": 0,
+      "reason": "실제 브라우저에서회사명입력·기업코드선택결과를확인. D&D전체101건최신12/18 16:01추가상장,올릭스전체85건최신12/15 17:23유상증자. 이기업조회표시범위에서12/22공시0건이며모든국내기업·비공개계약0건판정아님."
     }
   ],
   "sessions": [
@@ -14653,7 +14665,7 @@
       "report_date": "2026-12-22",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T08:22:24Z",
+      "updated_at": "2026-12-22T10:50:43Z",
       "coverage": [
         {
           "source": "글로벌·기업별 일반검색 및 실적/컨콜 탐색",
@@ -14711,10 +14723,13 @@
         },
         {
           "source": "KIND 공시 검색",
-          "status": "unverified",
+          "status": "ok",
           "checked_at": "2026-12-22T08:22:24Z",
           "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
-          "reason": "공식검색화면접속확인. 회사조건적용전0건은유효검색결과로채택하지않음. 오후기업별공시본문추가대조미완료."
+          "reason": "[추가검증완료] 기업명/코드조건검색에서디앤디최신12/18·올릭스최신12/15를확인.12/22표시공시없음.미입력초기0건과구분하여재검증.",
+          "original_status": "unverified",
+          "original_reason": "공식검색화면접속확인. 회사조건적용전0건은유효검색결과로채택하지않음. 오후기업별공시본문추가대조미완료.",
+          "resolved_at": "2026-12-22T10:50:43Z"
         },
         {
           "source": "LinkedIn OliX 공개기업게시",
@@ -14940,9 +14955,18 @@
           "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
           "checked_at": "2026-12-22T08:22:24Z",
           "reason": "공식채용경로접속확인.개별공고현재유효성·최초게시일및신규본문검증미완료.예전취합공고재게시하지않음."
+        },
+        {
+          "source": "KIND D&D347850·OliX226950 기업조건 재검증",
+          "status": "ok",
+          "checked_at": "2026-12-22T10:50:43Z",
+          "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+          "query": "디앤디파마텍(A347850);올릭스(A226950)",
+          "count": 0,
+          "reason": "실제 브라우저에서회사명입력·기업코드선택결과를확인. D&D전체101건최신12/18 16:01추가상장,올릭스전체85건최신12/15 17:23유상증자. 이기업조회표시범위에서12/22공시0건이며모든국내기업·비공개계약0건판정아님."
         }
       ],
-      "summary": "오후공식신규해설1건:올릭스10:04 siRNA간외전달설명·Amgen SEC조건대조.디앤디12/10서한과올릭스과거CSR·과거자금조달재게시제외.KIPRIS국내출원인·당일공개/등록검색0건.공시기업조건·국가별등록처·해외특허·개별채용추가검증미완료로전체신규0건판정안함."
+      "summary": "오후공식신규해설1건:올릭스10:04 siRNA간외전달설명·Amgen SEC조건대조.디앤디12/10서한과올릭스과거CSR·과거자금조달재게시제외.KIPRIS국내출원인·당일공개/등록검색0건.국가별등록처·해외특허·개별채용추가검증미완료로전체신규0건판정안함. KIND회사명·코드검색추가완료:디앤디·올릭스의12/22표시공시없음."
     }
   ],
   "pending_after_cutoff": [
