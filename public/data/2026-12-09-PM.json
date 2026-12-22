@@ -11916,7 +11916,7 @@
         "application_number": "EP25724216.4",
         "legal_status_source": "EPO Espacenet INPADOC",
         "legal_status_scope": "표시된 법적 이벤트 목록 확인; 공식 Register 전체 파일 검토 아님",
-        "legal_status_checked_at": "2026-12-22T05:12:06Z",
+        "legal_status_checked_at": "2026-12-22T16:43:34Z",
         "legal_status": "심사청구 기록 확인 · 표시목록상 등록/권리이전 없음",
         "legal_events": [
           {
@@ -11930,7 +11930,8 @@
             "effective_date": "2026-09-01",
             "description": "REQUEST FOR EXAMINATION FILED"
           }
-        ]
+        ],
+        "followup_note": "후속 브라우저 대조에서도 표시된 법적 이벤트는 심사청구 단계이며 신규 등록·권리이전 이벤트를 추가 확인하지 못했습니다. 표시목록 범위입니다."
       },
       "editorial_review": {
         "status": "reviewed",
@@ -11951,7 +11952,7 @@
         "ucn2"
       ],
       "content_hash": "fnv1a:f19d50fd",
-      "updated_at": "2026-12-22T05:12:06Z"
+      "updated_at": "2026-12-22T16:43:34Z"
     },
     {
       "id": "patent-ep4849615a1",
@@ -11999,7 +12000,7 @@
         "application_number": "EP25796325.6",
         "legal_status_source": "EPO Espacenet INPADOC",
         "legal_status_scope": "표시된 법적 이벤트 목록 확인; 공식 Register 전체 파일 검토 아님",
-        "legal_status_checked_at": "2026-12-22T05:12:06Z",
+        "legal_status_checked_at": "2026-12-22T16:43:34Z",
         "legal_status": "심사청구 기록 확인 · 표시목록상 등록/권리이전 없음",
         "legal_events": [
           {
@@ -12013,7 +12014,8 @@
             "effective_date": "2026-09-01",
             "description": "REQUEST FOR EXAMINATION FILED"
           }
-        ]
+        ],
+        "followup_note": "후속 브라우저 대조에서도 표시된 법적 이벤트는 심사청구 단계이며 신규 등록·권리이전 이벤트를 추가 확인하지 못했습니다. 표시목록 범위입니다."
       },
       "editorial_review": {
         "status": "reviewed",
@@ -12034,7 +12036,7 @@
         "ucn2"
       ],
       "content_hash": "fnv1a:737776c0",
-      "updated_at": "2026-12-22T05:12:06Z"
+      "updated_at": "2026-12-22T16:43:34Z"
     }
   ],
   "display_mode": "research",
@@ -12042,7 +12044,7 @@
   "report_date": "2026-12-09",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-22T05:12:06Z",
+  "updated_at": "2026-12-22T16:43:34Z",
   "window": {
     "start": "2026-12-08T23:00:00Z",
     "end": "2026-12-09T07:00:00Z"

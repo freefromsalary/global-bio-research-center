@@ -3,7 +3,7 @@
   "report_date": "2026-12-22",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-22T14:47:23Z",
+  "updated_at": "2026-12-22T16:43:34Z",
   "window": {
     "start": "2026-12-21T23:00:00.000Z",
     "end": "2026-12-22T07:00:00.000Z"
@@ -10318,6 +10318,114 @@
       "report_date": "2026-12-22",
       "slot": "PM",
       "id": "261fb37ada74a73800c3328eb24a43be0f190ab42e2628671eba80dc929cdd6d"
+    },
+    {
+      "id": "job-loreal-262348",
+      "event_key": "job:loreal:262348",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "section": "social",
+      "kind": "official_job",
+      "title": "로레알, 3D 피부 모델·세포 조직공학 연구직 — 12/18 표시 공고 지연 보완",
+      "summary": "[사실] 로레알은 프랑스 Aulnay-sous-Bois에서 High Tech Modelling Engineer(공고 262348)를 모집하고 있습니다. 본문은 세포·조직공학 연구자로서 차세대 3D 재구성 피부 모델을 개발하고 화장품 활성 성분의 반응을 평가하는 직무를 설명합니다. 1차 세포의 2D·3D 배양, RNA 추출·RT-qPCR·ELISA, 현미경 및 생물물리 측정, 문헌·특허 조사와 데이터 해석을 요구합니다. 영어·프랑스어로 협업할 수 있어야 합니다. 기간제·전일제이며 확인한 본문에는 필수 학위나 최소 경력 연수가 명시되지 않았습니다.\n[날짜] 공식 페이지 표시일은 2026-12-18입니다. 최초 게시시각은 확인되지 않았고, 이번 조사에서 늦게 발견한 현재 공고로 보완합니다. 12/22 신규 채용으로 집계하지 않습니다.\n[해석] 피부 대체시험·예측 생물학 연구 인력 수요의 단서입니다. 특정 약물 개발이나 기술이전 계약의 증거로 해석하지 않습니다.",
+      "company": "L’Oréal",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "바이오 연구",
+        "로레알",
+        "지연 발견",
+        "현재 공고 · 신규 아님"
+      ],
+      "sources": [
+        {
+          "label": "L’Oréal 공식 채용 · 공고 262348",
+          "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/high-tech-modelling-engineer/3456/47234010880"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-18",
+      "collected_at": "2026-12-22T16:43:34Z",
+      "updated_at": "2026-12-22T16:43:34Z",
+      "infographic": null,
+      "highlight": "회사: 로레알 | 분야: 3D 피부 모델·조직공학 | 역량: 2D/3D 세포배양·qPCR·ELISA | 표시일 12/18, 지연 발견",
+      "job": {
+        "id": "262348",
+        "field": "피부 조직공학·3D 재구성 피부 모델·세포/분자생물학",
+        "expertise": "1차 세포의 2D·3D 배양, 조직 모델 제작, RNA 추출·RT-qPCR·ELISA 실무와 영어·프랑스어 협업 역량",
+        "displayed_date": "2026-12-18",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "temporal_status": "late_discovery_current_listing",
+      "origin": "web_research",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T16:43:34Z",
+        "scope": "공식 공고 본문·ID·표시일·자격·조건 확인; 전체 97회차 ID/URL 중복 대조"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "content_hash": "fnv1a:a67b6862"
+    },
+    {
+      "id": "job-loreal-261687",
+      "event_key": "job:loreal:261687",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "section": "social",
+      "kind": "official_job",
+      "title": "로레알, 마이크로바이옴 연구 학생 보조직 — 12/11 표시 공고 지연 보완",
+      "summary": "[사실] 로레알 코펜하겐 Research & Innovation의 Research Student Assistant – Microbiome Discovery(공고 261687)는 Bioinnovation Institute에서 미생물군 연구를 지원하는 직무입니다. ELISA 기반 사이토카인·면역 바이오마커 분석 SOP 최적화, 프로바이오틱스 라이브러리의 면역 자극성 스크리닝, Caco2 세포배양과 액체취급 로봇 프로토콜 검증을 수행합니다. 관련 전공 석사 1학년 재학생과 기초 실험·통계·과학 영어 역량을 요구하며 포유류 세포배양·ELISA·로봇 경험은 우대사항입니다.\n[근무 조건] 본문은 2027년 2월 시작, 1년간 주 15시간(2일)이라고 설명합니다. 페이지 분류에는 Full-time도 표시돼 있어 서로 다릅니다. 지원 전 회사 확인이 필요한 조건으로 구분했습니다.\n[날짜] 공식 Date posted는 2026-12-11이며 최초 게시시각은 확인되지 않았습니다. 늦게 발견한 현재 공고로 보완하며 12/22 신규 채용으로 집계하지 않습니다.\n[해석] 바이오 연구직 검색은 제약사뿐 아니라 화장품 기업의 미생물·면역·세포 연구도 포함합니다. 신약 효능이나 거래 성립을 의미하지 않습니다.",
+      "company": "L’Oréal",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "바이오 연구",
+        "로레알",
+        "지연 발견",
+        "현재 공고 · 신규 아님"
+      ],
+      "sources": [
+        {
+          "label": "L’Oréal 공식 채용 · 공고 261687",
+          "url": "https://careers.loreal.com/en/job/copenhagen/research-student-assistant-microbiome-discovery/3456/47689309120"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-11",
+      "collected_at": "2026-12-22T16:43:34Z",
+      "updated_at": "2026-12-22T16:43:34Z",
+      "infographic": null,
+      "highlight": "회사: 로레알 | 분야: 마이크로바이옴·면역·세포배양 | 대상: 관련 석사 1학년 | 본문 주 15시간, 12/11 표시",
+      "job": {
+        "id": "261687",
+        "field": "마이크로바이옴·면역 바이오마커·고속 스크리닝·세포배양",
+        "expertise": "생명공학·미생물학·분자/세포생물학 등 석사 1학년 재학생, 기초 미생물/세포배양·통계·과학 영어; 포유류 세포배양·ELISA·액체취급 로봇 경험 우대",
+        "displayed_date": "2026-12-11",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "temporal_status": "late_discovery_current_listing",
+      "origin": "web_research",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T16:43:34Z",
+        "scope": "공식 공고 본문·ID·표시일·자격·조건 확인; 전체 97회차 ID/URL 중복 대조"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "content_hash": "fnv1a:b8b0adca"
     }
   ],
   "display_mode": "research",
@@ -11039,6 +11147,69 @@
       "checked_at": "2026-12-22T14:47:23Z",
       "url": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
       "reason": "BioSpace 본문·12/21 21:43ET표시와Fierce12/21원취재를브라우저검토. GSK10월SEC공식발표로자산·5개3상·과거TRAE수치대조. NCT07286266마지막갱신10/15로확인. 모집중단은회사대변인인용보도로귀속하고패혈증사망인과관계·별도규제명령미확정명시. 별도공식모집중단공시를확인했다고하지않음."
+    },
+    {
+      "source": "L’Oréal 연구직 개별 공고 262348·261687",
+      "section": "social",
+      "status": "ok",
+      "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/high-tech-modelling-engineer/3456/47234010880",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "count": 2,
+      "query": "공식 biology 검색 → 3D 피부 모델·Microbiome Discovery 본문",
+      "reason": "공식 본문·회사·공고ID·표시일·자격 확인 및 97회차 아카이브 ID/URL 대조. 12/18·12/11 표시 공고를 현재 공고·지연 발견으로 1회 보완. 261687 본문 주15시간과 메타데이터Full-time 불일치 명시. 전체 로레알 공고 전수 확인은 아님."
+    },
+    {
+      "source": "EPO INPADOC EP4849614A1·EP4849615A1 후속 대조",
+      "status": "ok",
+      "url": "https://worldwide.espacenet.com/publicationDetails/inpadoc?CC=EP&NR=4849615A1&KC=A1&FT=D&ND=&date=20261209&DB=&locale=",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "count": 0,
+      "query": "EP4849614A1 / EP4849615A1 법적 이벤트",
+      "reason": "두 건 모두 공식 표시 목록에서 STAA 11/6 심사청구, 17P 12/9 심사청구(효력9/1) 확인. 표시 목록에는 그 이후 등록·권리이전 이벤트가 없어 기존 12/9 항목의 확인시각·근거만 보강. 전체 특허군·Register 전체 파일·미반영 이벤트 부재를 보장하지 않음."
+    },
+    {
+      "source": "중국 CDE DD01·DD18 코드별 후속 검색",
+      "status": "ok",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+      "count": 0,
+      "query": "DD01; DD18 (각각 공식 검색)",
+      "reason": "각 코드 검색 결과 총0건을 실제 브라우저로 확인. ChiCTR와 다른 등록처이며 중국 전체·다른 코드/신청인·비공개 임상0건을 의미하지 않음."
+    },
+    {
+      "source": "CTIS GUB-UCN2 개별 등록 후속 대조",
+      "status": "ok",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524921-42-00",
+      "count": 0,
+      "query": "2025-524921-42-00 / GUB-UCN2",
+      "reason": "Gubra, 독일,1상·진행/모집중 확인. 결정일11/05/2026은5/11, 마지막갱신02/07/2026은7/2, 실제 시작7/27. 오늘 신규 등록/변경으로 발행하지 않음."
+    },
+    {
+      "source": "ANZCTR OLX75016 개별 등록 후속 대조",
+      "status": "ok",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "count": 0,
+      "query": "ACTRN12624001111561 / OLX75016",
+      "reason": "등록2024/9/16·최종갱신2026/9/22·Completed·최종31명 확인.12/18~1/4 신규/갱신처리 휴무 공지 있음. 과거 기준자료이며 오늘 신규 임상 아님."
+    },
+    {
+      "source": "일본 후생성 포털 관심 약물 후속",
+      "status": "failed",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "query": "berobenatide",
+      "reason": "공식홈은 정상 표시되나 검색 제출 후 CloudFront504 Gateway Timeout 실제 확인. 오전 개별 jRCT번호 검증은 보존하며 이번 검색 실패를 신규0건으로 해석하지 않음."
+    },
+    {
+      "source": "Pfizer 4969714 현재 공고 재검증",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+      "query": "4969714 공식 채용검색",
+      "reason": "원문URL은 공식검색목록으로 이동하고 번호 검색은 No jobs found. 현재 유효성을 확인하지 못해 발행 제외. 이것만으로 채용종료 확정하지 않음."
     }
   ],
   "section_status": {
@@ -11049,7 +11220,7 @@
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "message": "공식 본문 검증 채용 2건을 지연 보완했습니다. 로레알 피부 조직공학(표시12/18)·마이크로바이옴 학생 보조직(표시12/11)은 현재 공고이며 오늘 신규가 아닙니다. 공고ID/URL로 아카이브 중복을 대조했습니다."
     }
   },
   "editorial_audit": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T14:47:23Z",
+  "updated_at": "2026-12-22T16:43:34Z",
   "status": "partial",
   "items": [
     {
@@ -769,7 +769,7 @@
         "application_number": "EP25724216.4",
         "legal_status_source": "EPO Espacenet INPADOC",
         "legal_status_scope": "표시된 법적 이벤트 목록 확인; 공식 Register 전체 파일 검토 아님",
-        "legal_status_checked_at": "2026-12-22T05:12:06Z",
+        "legal_status_checked_at": "2026-12-22T16:43:34Z",
         "legal_status": "심사청구 기록 확인 · 표시목록상 등록/권리이전 없음",
         "legal_events": [
           {
@@ -783,7 +783,8 @@
             "effective_date": "2026-09-01",
             "description": "REQUEST FOR EXAMINATION FILED"
           }
-        ]
+        ],
+        "followup_note": "후속 브라우저 대조에서도 표시된 법적 이벤트는 심사청구 단계이며 신규 등록·권리이전 이벤트를 추가 확인하지 못했습니다. 표시목록 범위입니다."
       },
       "editorial_review": {
         "status": "reviewed",
@@ -804,7 +805,7 @@
         "ucn2"
       ],
       "content_hash": "fnv1a:f19d50fd",
-      "updated_at": "2026-12-22T05:12:06Z"
+      "updated_at": "2026-12-22T16:43:34Z"
     },
     {
       "id": "patent-ep4849615a1",
@@ -852,7 +853,7 @@
         "application_number": "EP25796325.6",
         "legal_status_source": "EPO Espacenet INPADOC",
         "legal_status_scope": "표시된 법적 이벤트 목록 확인; 공식 Register 전체 파일 검토 아님",
-        "legal_status_checked_at": "2026-12-22T05:12:06Z",
+        "legal_status_checked_at": "2026-12-22T16:43:34Z",
         "legal_status": "심사청구 기록 확인 · 표시목록상 등록/권리이전 없음",
         "legal_events": [
           {
@@ -866,7 +867,8 @@
             "effective_date": "2026-09-01",
             "description": "REQUEST FOR EXAMINATION FILED"
           }
-        ]
+        ],
+        "followup_note": "후속 브라우저 대조에서도 표시된 법적 이벤트는 심사청구 단계이며 신규 등록·권리이전 이벤트를 추가 확인하지 못했습니다. 표시목록 범위입니다."
       },
       "editorial_review": {
         "status": "reviewed",
@@ -887,7 +889,7 @@
         "ucn2"
       ],
       "content_hash": "fnv1a:737776c0",
-      "updated_at": "2026-12-22T05:12:06Z"
+      "updated_at": "2026-12-22T16:43:34Z"
     },
     {
       "id": "job-pfizer-4969397",
@@ -5788,6 +5790,50 @@
       "checked_at": "2026-12-22T14:47:23Z",
       "url": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
       "reason": "BioSpace 본문·12/21 21:43ET표시와Fierce12/21원취재를브라우저검토. GSK10월SEC공식발표로자산·5개3상·과거TRAE수치대조. NCT07286266마지막갱신10/15로확인. 모집중단은회사대변인인용보도로귀속하고패혈증사망인과관계·별도규제명령미확정명시. 별도공식모집중단공시를확인했다고하지않음. MASH또는신규BD사건이아니므로별도키워드신규항목은추가하지않음."
+    },
+    {
+      "source": "EPO INPADOC EP4849614A1·EP4849615A1 후속 대조",
+      "status": "ok",
+      "url": "https://worldwide.espacenet.com/publicationDetails/inpadoc?CC=EP&NR=4849615A1&KC=A1&FT=D&ND=&date=20261209&DB=&locale=",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "count": 0,
+      "query": "EP4849614A1 / EP4849615A1 법적 이벤트",
+      "reason": "두 건 모두 공식 표시 목록에서 STAA 11/6 심사청구, 17P 12/9 심사청구(효력9/1) 확인. 표시 목록에는 그 이후 등록·권리이전 이벤트가 없어 기존 12/9 항목의 확인시각·근거만 보강. 전체 특허군·Register 전체 파일·미반영 이벤트 부재를 보장하지 않음."
+    },
+    {
+      "source": "중국 CDE DD01·DD18 코드별 후속 검색",
+      "status": "ok",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+      "count": 0,
+      "query": "DD01; DD18 (각각 공식 검색)",
+      "reason": "각 코드 검색 결과 총0건을 실제 브라우저로 확인. ChiCTR와 다른 등록처이며 중국 전체·다른 코드/신청인·비공개 임상0건을 의미하지 않음."
+    },
+    {
+      "source": "CTIS GUB-UCN2 개별 등록 후속 대조",
+      "status": "ok",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524921-42-00",
+      "count": 0,
+      "query": "2025-524921-42-00 / GUB-UCN2",
+      "reason": "Gubra, 독일,1상·진행/모집중 확인. 결정일11/05/2026은5/11, 마지막갱신02/07/2026은7/2, 실제 시작7/27. 오늘 신규 등록/변경으로 발행하지 않음."
+    },
+    {
+      "source": "ANZCTR OLX75016 개별 등록 후속 대조",
+      "status": "ok",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "count": 0,
+      "query": "ACTRN12624001111561 / OLX75016",
+      "reason": "등록2024/9/16·최종갱신2026/9/22·Completed·최종31명 확인.12/18~1/4 신규/갱신처리 휴무 공지 있음. 과거 기준자료이며 오늘 신규 임상 아님."
+    },
+    {
+      "source": "일본 후생성 포털 관심 약물 후속",
+      "status": "failed",
+      "checked_at": "2026-12-22T16:43:34Z",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "query": "berobenatide",
+      "reason": "공식홈은 정상 표시되나 검색 제출 후 CloudFront504 Gateway Timeout 실제 확인. 오전 개별 jRCT번호 검증은 보존하며 이번 검색 실패를 신규0건으로 해석하지 않음."
     }
   ],
   "sessions": [
@@ -14672,7 +14718,7 @@
       "report_date": "2026-12-22",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T14:47:23Z",
+      "updated_at": "2026-12-22T16:43:34Z",
       "coverage": [
         {
           "source": "글로벌·기업별 일반검색 및 실적/컨콜 탐색",
@@ -14978,9 +15024,72 @@
           "checked_at": "2026-12-22T14:47:23Z",
           "url": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
           "reason": "BioSpace 본문·12/21 21:43ET표시와Fierce12/21원취재를브라우저검토. GSK10월SEC공식발표로자산·5개3상·과거TRAE수치대조. NCT07286266마지막갱신10/15로확인. 모집중단은회사대변인인용보도로귀속하고패혈증사망인과관계·별도규제명령미확정명시. 별도공식모집중단공시를확인했다고하지않음."
+        },
+        {
+          "source": "L’Oréal 연구직 개별 공고 262348·261687",
+          "section": "social",
+          "status": "ok",
+          "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/high-tech-modelling-engineer/3456/47234010880",
+          "checked_at": "2026-12-22T16:43:34Z",
+          "count": 2,
+          "query": "공식 biology 검색 → 3D 피부 모델·Microbiome Discovery 본문",
+          "reason": "공식 본문·회사·공고ID·표시일·자격 확인 및 97회차 아카이브 ID/URL 대조. 12/18·12/11 표시 공고를 현재 공고·지연 발견으로 1회 보완. 261687 본문 주15시간과 메타데이터Full-time 불일치 명시. 전체 로레알 공고 전수 확인은 아님."
+        },
+        {
+          "source": "EPO INPADOC EP4849614A1·EP4849615A1 후속 대조",
+          "status": "ok",
+          "url": "https://worldwide.espacenet.com/publicationDetails/inpadoc?CC=EP&NR=4849615A1&KC=A1&FT=D&ND=&date=20261209&DB=&locale=",
+          "checked_at": "2026-12-22T16:43:34Z",
+          "count": 0,
+          "query": "EP4849614A1 / EP4849615A1 법적 이벤트",
+          "reason": "두 건 모두 공식 표시 목록에서 STAA 11/6 심사청구, 17P 12/9 심사청구(효력9/1) 확인. 표시 목록에는 그 이후 등록·권리이전 이벤트가 없어 기존 12/9 항목의 확인시각·근거만 보강. 전체 특허군·Register 전체 파일·미반영 이벤트 부재를 보장하지 않음."
+        },
+        {
+          "source": "중국 CDE DD01·DD18 코드별 후속 검색",
+          "status": "ok",
+          "checked_at": "2026-12-22T16:43:34Z",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlist.dhtml",
+          "count": 0,
+          "query": "DD01; DD18 (각각 공식 검색)",
+          "reason": "각 코드 검색 결과 총0건을 실제 브라우저로 확인. ChiCTR와 다른 등록처이며 중국 전체·다른 코드/신청인·비공개 임상0건을 의미하지 않음."
+        },
+        {
+          "source": "CTIS GUB-UCN2 개별 등록 후속 대조",
+          "status": "ok",
+          "checked_at": "2026-12-22T16:43:34Z",
+          "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524921-42-00",
+          "count": 0,
+          "query": "2025-524921-42-00 / GUB-UCN2",
+          "reason": "Gubra, 독일,1상·진행/모집중 확인. 결정일11/05/2026은5/11, 마지막갱신02/07/2026은7/2, 실제 시작7/27. 오늘 신규 등록/변경으로 발행하지 않음."
+        },
+        {
+          "source": "ANZCTR OLX75016 개별 등록 후속 대조",
+          "status": "ok",
+          "checked_at": "2026-12-22T16:43:34Z",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "count": 0,
+          "query": "ACTRN12624001111561 / OLX75016",
+          "reason": "등록2024/9/16·최종갱신2026/9/22·Completed·최종31명 확인.12/18~1/4 신규/갱신처리 휴무 공지 있음. 과거 기준자료이며 오늘 신규 임상 아님."
+        },
+        {
+          "source": "일본 후생성 포털 관심 약물 후속",
+          "status": "failed",
+          "checked_at": "2026-12-22T16:43:34Z",
+          "url": "https://rctportal.mhlw.go.jp/",
+          "query": "berobenatide",
+          "reason": "공식홈은 정상 표시되나 검색 제출 후 CloudFront504 Gateway Timeout 실제 확인. 오전 개별 jRCT번호 검증은 보존하며 이번 검색 실패를 신규0건으로 해석하지 않음."
+        },
+        {
+          "source": "Pfizer 4969714 현재 공고 재검증",
+          "section": "social",
+          "status": "unverified",
+          "checked_at": "2026-12-22T16:43:34Z",
+          "url": "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+          "query": "4969714 공식 채용검색",
+          "reason": "원문URL은 공식검색목록으로 이동하고 번호 검색은 No jobs found. 현재 유효성을 확인하지 못해 발행 제외. 이것만으로 채용종료 확정하지 않음."
         }
       ],
-      "summary": "오후공식신규해설1건:올릭스10:04 siRNA간외전달설명·Amgen SEC조건대조.디앤디12/10서한과올릭스과거CSR·과거자금조달재게시제외.KIPRIS국내출원인·당일공개/등록검색0건.국가별등록처·해외특허·개별채용추가검증미완료로전체신규0건판정안함. KIND회사명·코드검색추가완료:디앤디·올릭스의12/22표시공시없음."
+      "summary": "오후공식신규해설1건:올릭스10:04 siRNA간외전달설명·Amgen SEC조건대조.디앤디12/10서한과올릭스과거CSR·과거자금조달재게시제외.KIPRIS국내출원인·당일공개/등록검색0건.국가별등록처·해외특허·개별채용추가검증미완료로전체신규0건판정안함. KIND회사명·코드검색추가완료:디앤디·올릭스의12/22표시공시없음. EPO2건·CTIS GUB-UCN2·ANZCTR OLX75016·CDE DD01/DD18후속 직접 대조 완료. 과거자료 재발행 제외;일본포털검색504는별도기록. 로레알연구직2건 본문검증·지연보완."
     }
   ],
   "pending_after_cutoff": [
