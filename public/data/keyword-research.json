@@ -5283,10 +5283,10 @@
     },
     {
       "source": "채용·공개LinkedIn·기업명 없는 직무 탐색",
-      "status": "unverified",
+      "status": "ok",
       "section": "social",
       "checked_at": "2026-12-22T01:34:36Z",
-      "reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+      "reason": "[이전 보류 해소] 최초게시일 미확정이어도 현재공고·신규아님으로12/22AM에1회발행. 과거08/16신규로소급하지 않음. 전체회사공고전수검증은아님. 이전보류사유는original_reason에보존.",
       "candidate": {
         "company": "Sanofi",
         "title": "Nucleic Acid Machine Learning Senior Scientist",
@@ -5295,7 +5295,11 @@
         "field": "백신R&D DNA/RNA설계·기계학습",
         "expertise": "관련 PhD와핵산설계/계산생물학3년이상;원문확인",
         "first_posted_at": null
-      }
+      },
+      "original_status": "unverified",
+      "original_reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+      "resolved_at": "2026-12-22T05:12:06Z",
+      "resolution": "Sanofi R2880665 공식본문검증·현재공고로12/22AM발행"
     },
     {
       "source": "국가 등록처·전체기업 채용·특허 법적상태",
@@ -5362,10 +5366,11 @@
       "source": "ChiCTR DD18 실제검색",
       "url": "https://www.chictr.org.cn/searchproj.html",
       "status": "failed",
-      "reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 우회없이대체등록처추가검증중.",
+      "reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 공식 CDE 별도등록처에서 DD01·DD18 각 코드검색0건으로 보완했으나 ChiCTR차단 자체는미해소. 별칭전체·중국전체0건으로일반화하지 않음.",
       "checked_at": "2026-12-22T05:12:06Z",
       "method": "browser",
-      "id": "remaining-source-review-20261222-5"
+      "id": "remaining-source-review-20261222-5",
+      "original_reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 우회없이대체등록처추가검증중."
     },
     {
       "source": "ANZCTR OLX75016 환자등록",
@@ -9348,7 +9353,7 @@
       "report_date": "2026-12-09",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-18T01:50:08Z",
+      "updated_at": "2026-12-22T05:12:06Z",
       "coverage": [
         {
           "source": "OliX 공식 채널",
@@ -9648,7 +9653,8 @@
         }
       ],
       "new_keyword_item_count": 2,
-      "summary": "Neurocrine, 장기지속 CRFR2 작용제 유럽 특허 공개 — UCN2 기전 추적 / Neurocrine, 화학적 변형 UCN 계열 펩타이드 유럽 특허 공개 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
+      "summary": "Neurocrine EP4849614A1·EP4849615A1 유럽 공개문헌2건.12/22 EPO 공식 Espacenet INPADOC에서심사청구이력보완;표시목록상등록·권리이전없음. 기존12/9공개사건에보강하며오늘신규로재발행하지 않음. EPO Register전체파일은미열람. 일본등록은후생성대체포털로보완,ChiCTR코드검색차단은남음.",
+      "previous_summary": "Neurocrine, 장기지속 CRFR2 작용제 유럽 특허 공개 — UCN2 기전 추적 / Neurocrine, 화학적 변형 UCN 계열 펩타이드 유럽 특허 공개 — 12/18 소급 등록처·특허 대조 결과를 추가했습니다. jRCT·일본 대체포털 중단, ChiCTR 검색 차단, EPO 법적상태 미확인을 보존합니다. 전 세계 신규0건 판정은 아닙니다."
     },
     {
       "report_date": "2026-12-10",
@@ -13932,10 +13938,10 @@
         },
         {
           "source": "채용·공개LinkedIn·기업명 없는 직무 탐색",
-          "status": "unverified",
+          "status": "ok",
           "section": "social",
           "checked_at": "2026-12-22T01:34:36Z",
-          "reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+          "reason": "[이전 보류 해소] 최초게시일 미확정이어도 현재공고·신규아님으로12/22AM에1회발행. 과거08/16신규로소급하지 않음. 전체회사공고전수검증은아님. 이전보류사유는original_reason에보존.",
           "candidate": {
             "company": "Sanofi",
             "title": "Nucleic Acid Machine Learning Senior Scientist",
@@ -13944,7 +13950,11 @@
             "field": "백신R&D DNA/RNA설계·기계학습",
             "expertise": "관련 PhD와핵산설계/계산생물학3년이상;원문확인",
             "first_posted_at": null
-          }
+          },
+          "original_status": "unverified",
+          "original_reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+          "resolved_at": "2026-12-22T05:12:06Z",
+          "resolution": "Sanofi R2880665 공식본문검증·현재공고로12/22AM발행"
         },
         {
           "source": "국가 등록처·전체기업 채용·특허 법적상태",
@@ -14011,10 +14021,11 @@
           "source": "ChiCTR DD18 실제검색",
           "url": "https://www.chictr.org.cn/searchproj.html",
           "status": "failed",
-          "reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 우회없이대체등록처추가검증중.",
+          "reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 공식 CDE 별도등록처에서 DD01·DD18 각 코드검색0건으로 보완했으나 ChiCTR차단 자체는미해소. 별칭전체·중국전체0건으로일반화하지 않음.",
           "checked_at": "2026-12-22T05:12:06Z",
           "method": "browser",
-          "id": "remaining-source-review-20261222-5"
+          "id": "remaining-source-review-20261222-5",
+          "original_reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 우회없이대체등록처추가검증중."
         },
         {
           "source": "ANZCTR OLX75016 환자등록",
@@ -14148,10 +14159,10 @@
         },
         {
           "source": "채용·공개LinkedIn·기업명 없는 직무 탐색",
-          "status": "unverified",
+          "status": "ok",
           "section": "social",
           "checked_at": "2026-12-22T01:34:36Z",
-          "reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+          "reason": "[이전 보류 해소] 최초게시일 미확정이어도 현재공고·신규아님으로12/22AM에1회발행. 과거08/16신규로소급하지 않음. 전체회사공고전수검증은아님. 이전보류사유는original_reason에보존.",
           "candidate": {
             "company": "Sanofi",
             "title": "Nucleic Acid Machine Learning Senior Scientist",
@@ -14160,7 +14171,11 @@
             "field": "백신R&D DNA/RNA설계·기계학습",
             "expertise": "관련 PhD와핵산설계/계산생물학3년이상;원문확인",
             "first_posted_at": null
-          }
+          },
+          "original_status": "unverified",
+          "original_reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+          "resolved_at": "2026-12-22T05:12:06Z",
+          "resolution": "Sanofi R2880665 공식본문검증·현재공고로12/22AM발행"
         },
         {
           "source": "국가 등록처·전체기업 채용·특허 법적상태",
@@ -14227,10 +14242,11 @@
           "source": "ChiCTR DD18 실제검색",
           "url": "https://www.chictr.org.cn/searchproj.html",
           "status": "failed",
-          "reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 우회없이대체등록처추가검증중.",
+          "reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 공식 CDE 별도등록처에서 DD01·DD18 각 코드검색0건으로 보완했으나 ChiCTR차단 자체는미해소. 별칭전체·중국전체0건으로일반화하지 않음.",
           "checked_at": "2026-12-22T05:12:06Z",
           "method": "browser",
-          "id": "remaining-source-review-20261222-5"
+          "id": "remaining-source-review-20261222-5",
+          "original_reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 우회없이대체등록처추가검증중."
         },
         {
           "source": "ANZCTR OLX75016 환자등록",
