@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-22T17:45:32Z",
+  "operation": {
+    "timezone": "Asia/Seoul",
+    "slots": [
+      "08:00",
+      "16:00"
+    ],
+    "resume_check_minutes": 10,
+    "scope": "뉴스·임상·채용·키워드 조사/편집/저장/배포/실제화면확인",
+    "preserve_existing_chatgpt_schedules": true
+  },
+  "policy": {
+    "temporary_error": "다음 점검 재시도; 동일장애 반복 시 다른 공식경로로 전환하고 다른 대기작업 우선",
+    "repeated_error_delay_minutes": [
+      30,
+      60
+    ],
+    "publication": "검증된 개별 항목을 중복제거해 보존·병합; 배포와 실제화면확인 완료 전 완료표시 금지",
+    "completion": "회차별 조사범위·확인0건·미확인·실패 구분. 외부장벽으로 확인못한 내용을 완료/소식없음으로 바꾸지 않음"
+  },
+  "tasks": [
+    {
+      "id": "jp-berobenatide-recovery",
+      "source": "일본 후생성 임상연구정보포털",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "query": "berobenatide; jRCT2031260689",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "현재 공식 검색·개별 상세 상태와 날짜 확인",
+      "status": "retry_wait",
+      "last_attempt_at": "2026-12-22T16:52:00Z",
+      "attempted_routes": [
+        "후생성 공식홈 정상·검색504",
+        "검색엔진의 공식목록 경로를 브라우저로 열었으나 탐색/포커스 시간초과"
+      ],
+      "evidence": "공식목록 검색 캐시는 11/18 기존 공고를 반환. 현재 상태의 독립 확인 근거로 승격하지 않음.",
+      "next_action": "새 연결에서 후생성 공식 검색 또는 개별 상세 재조회. jRCT 운영 공지/공식 대체 등록처와 날짜 대조. 과거11월등록을 신규로 발행하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "bi-1450004333-render",
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Executive-Director,-Computational-Biology-Cardiovascular-Renal-Metabolic-Unit/1450004333/",
+      "query": "1450004333; Executive Director Computational Biology CRM",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "개별 공식 공고의 실제 표시 본문·게시일·현재 유효성",
+      "status": "retry_wait",
+      "last_attempt_at": "2026-12-22T17:02:00Z",
+      "attempted_routes": [
+        "공식 careers 검색 모듈 미표시",
+        "공식 jobs 원문·정규화주소",
+        "쿠키 거부·재로딩 후 본문 비어 있음"
+      ],
+      "evidence": "검색도구는3일전본문을 반환하지만 실제 화면 표시 확인 미완료. 신규 발행하지 않음.",
+      "next_action": "공식 채용 검색·공식 언어판 또는 회사가 직접 연결한 채용 플랫폼에서 현재 본문 확인. 동일 빈화면 반복 대신 다른 미완료 기업 먼저 처리.",
+      "next_retry_at": null
+    },
+    {
+      "id": "pfizer-4969714-current",
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+      "query": "4969714; Brand Marketing Lead Obesity ICO",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 현재 공고 유효성 또는 공식 종료 안내",
+      "status": "retry_wait",
+      "last_attempt_at": "2026-12-22T17:11:15Z",
+      "attempted_routes": [
+        "원문이공식검색목록으로리디렉션",
+        "공고번호 공식 검색 No jobs found",
+        "대체 공식 Workday 검색"
+      ],
+      "evidence": "검색엔진4일전본문은 현재유효성 근거 아님. 종료확정 문구도 미확인.",
+      "next_action": "공식 검색/회사연결 채용플랫폼의 현행 공고 또는 명시적 종료 근거 대조. 전제 없는 종료/현재공고 단정 금지.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-0",
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-1",
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-2",
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-3",
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-4",
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-5",
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-6",
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-7",
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-8",
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-9",
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-10",
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-11",
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-12",
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-13",
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-14",
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-15",
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "career-review-16",
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "관련 대사/심혈관·신장/안과/바이오 연구/BD·Medical·임상·CMC 직무",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T08:22:24Z",
+      "attempted_routes": [
+        "이전 공식 진입 화면 확인"
+      ],
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
+      "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    }
+  ],
+  "completed_evidence": [
+    {
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "commit": "ed770a17348da99ab8bcef0f396a811b4afbad7b",
+      "workflow_run": 51121925433,
+      "pages_verified": true,
+      "reviewed_jobs": 7,
+      "notes": "로레알2·마드리갈2·MSD1·릴리1·로슈1, 필수 회사/분야/전문성 실제표시 확인. 별도 마드리갈 키워드2 포함."
+    },
+    {
+      "source": "EPO INPADOC",
+      "ids": [
+        "EP4849614A1",
+        "EP4849615A1"
+      ],
+      "checked_at": "2026-12-22T16:43:34Z",
+      "result": "표시목록 심사청구 단계 확인; 과거12/9자료 보강, 신규등록/권리이전아님."
+    },
+    {
+      "source": "GSK451853",
+      "checked_at": "2026-12-22T17:42:00Z",
+      "result": "공식 마감표시 확인하여 현재채용 발행제외."
+    },
+    {
+      "source": "Genentech202610-127373",
+      "checked_at": "2026-12-22T17:32:00Z",
+      "result": "공식10/23게시일, 최신회차신규로발행제외."
+    }
+  ]
+}
