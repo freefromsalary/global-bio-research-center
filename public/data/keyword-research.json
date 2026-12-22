@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T01:07:36Z",
+  "updated_at": "2026-12-22T01:37:17Z",
   "status": "partial",
   "items": [
     {
@@ -1131,6 +1131,58 @@
       "matched_keyword_groups": [
         "madrigal"
       ]
+    },
+    {
+      "event_key": "olix-lilly-sirna-context-clarification-20261221",
+      "section": "news",
+      "kind": "company_clarification",
+      "title": "올릭스, 릴리 siRNA 발언의 해석 범위 설명 — 자사 파이프라인 직접 지칭 아님",
+      "summary": "올릭스 공식 커뮤니케이션 채널은 12/21 13:10 KST 하나증권 리포트를 소개하면서, 릴리 Innovation Day의 일부 siRNA 발언이 올릭스 파이프라인을 직접 지칭한 것은 아니라고 설명했다. OLX702A의 향후 개발 전략은 계속 확인할 사안이며, 이 게시물은 신규 임상 결과·후속 임상 진입·계약 변경의 발표가 아니다. 로레알·릴리 협력에 대한 증권사 전망과 회사가 확인한 개발 사건을 구분해야 한다. 12/22 원문을 직접 재검토해 원래 12/21 오후 회차에 지연 보완했다.",
+      "company": "OliX Pharmaceuticals / Eli Lilly",
+      "drug": "OLX702A",
+      "nct": "",
+      "tags": [
+        "대사",
+        "MASH",
+        "siRNA",
+        "공식 설명",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "올릭스 공식 게시물 167",
+          "url": "https://t.me/s/olix_official/167"
+        }
+      ],
+      "published_at": "2026-12-21T04:10:42Z",
+      "highlight": "릴리 발언을 OLX702A 개발 결정으로 해석하지 않음 · 신규 임상·계약 아님",
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "기업·연구 설명",
+        "priority": 90
+      },
+      "matched_keyword_groups": [
+        "olix"
+      ],
+      "id": "2673d2f793e817d01296ee669e2581049d74861cffde757c1cba3e073e437ed1",
+      "content_hash": "e1b2ab55e7a654a796b346c0a933dc2a7d53869d8c786a642d83457ff854ba82",
+      "report_date": "2026-12-21",
+      "slot": "PM",
+      "collected_at": "2026-12-22T01:34:36Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-22T01:34:36Z",
+        "method": "official_original_in_browser"
+      },
+      "backfill": {
+        "generated_at": "2026-12-22T01:34:36Z",
+        "reason": "12/21 회차 한국어 원문 검토 누락 지연 보완",
+        "original_window_verified": true
+      },
+      "origin": "keyword_research"
     }
   ],
   "coverage": [
@@ -5111,6 +5163,98 @@
       "method": "not_checked",
       "checked_at": "2026-12-22T01:07:36Z",
       "reason": "모든 기업 채용·공개 소셜·KIND/DART·KIPRIS·국가등록처 전수/이전스냅샷대조는 미완료. 신규 소식 없음으로 판정하지 않음."
+    },
+    {
+      "source": "지연 보완 · 일반 글로벌·기업·실적/컨콜·대사/심혈관/안과 웹 검색",
+      "status": "ok",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "reason": "12/20~21 발행 후보를 원문 날짜와 대조. 12/21 오후16시 이후의 AbbVie/Raynovent·Altimmune·Sana는12/22AM 유지. PeptiDream/Lilly12/17·Adagene12/18·Hansa12/18·CNIC12/17 재게시 제외. 검색은 전수조사 아님."
+    },
+    {
+      "source": "올릭스 공식 텔레그램 · 게시물167",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "count": 1,
+      "url": "https://t.me/s/olix_official/167",
+      "reason": "공식 본문과 datetime 2026-12-21T04:10:42Z 직접 브라우저 확인. 신규 임상결과 아닌 해석 범위 설명."
+    },
+    {
+      "source": "SK바이오사이언스 공식 RSM01",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "count": 1,
+      "url": "https://www.skbioscience.com/kr/news/news_01_01?id=374&mode=2&page=1",
+      "reason": "브라우저 본문 확인. 공식 원문 날짜12/21,11:12당일 보도 교차검증. CTA≠첫 투약."
+    },
+    {
+      "source": "DART ABL001·JW중외제약",
+      "status": "ok",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "count": 2,
+      "url": "https://dart.fss.or.kr/",
+      "reason": "rcpNo20261221900202,20261221800415 브라우저 iframe 원문 확인. 청구일/입금일,IND승인/결과 구분."
+    },
+    {
+      "source": "D&D 공식 홈페이지",
+      "status": "ok",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "url": "https://ddpharmatech.com/",
+      "reason": "브라우저 뉴스목록 최신11/12,DD18게시11/5 확인. www접근실패 후 정상 non-www 공식주소 검증. 과거 DD01/DD18 기대기사 신규 제외."
+    },
+    {
+      "source": "KIND D&D347850·OliX226950",
+      "status": "ok",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+      "reason": "각 회사명/코드 검색 실제 실행. 디앤디 최신12/18추가상장,올릭스최신12/15유상증자. 12/21신규 계약·자산발표 공시 확인되지 않음. 기대·추천을 계약으로 해석하지 않음."
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 키워드 검색·Pfizer NCT07876531",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "url": "https://clinicaltrials.gov/study/NCT07876531",
+      "reason": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide 검색36건 표시. New배지가 붙은 NCT07876531 원문 첫공개2026-10-15·마지막갱신11/6이므로12/21신규 제외. 전체36건·국가별 전수변경판정 아님."
+    },
+    {
+      "source": "KIPRIS D&D·OliX 검색",
+      "status": "unverified",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "url": "https://www.kipris.or.kr/",
+      "reason": "브라우저 검색 정상. 디앤디파마텍 국내22건 목록,올릭스147건에는 LED 등 동명이물 포함. 결과 총수는 신규 특허 아님. 특정12/21공개·등록·권리이전 원문을 입증하지 못해 발행 제외. 출원인 법인·문헌별 날짜 확정 미완료."
+    },
+    {
+      "source": "채용·공개LinkedIn·기업명 없는 직무 탐색",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+      "candidate": {
+        "company": "Sanofi",
+        "title": "Nucleic Acid Machine Learning Senior Scientist",
+        "job_id": "R2880665",
+        "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/Nucleic-Acid-Machine-Learning-Senior-Scientist_R2880665",
+        "field": "백신R&D DNA/RNA설계·기계학습",
+        "expertise": "관련 PhD와핵산설계/계산생물학3년이상;원문확인",
+        "first_posted_at": null
+      }
+    },
+    {
+      "source": "국가 등록처·전체기업 채용·특허 법적상태",
+      "status": "unverified",
+      "checked_at": "2026-12-22T01:34:36Z",
+      "reason": "원래시간대 신규로 발행할 수 있는 근거를 이번 재조사에서 확보하지 못한 영역. 소식 없음으로 집계하지 않음. 기존 출처별 실패기록은 보존."
+    },
+    {
+      "source": "KIPRIS 국내 공개·등록일 한정 재검증",
+      "status": "ok",
+      "checked_at": "2026-12-22T01:37:17Z",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "query": "AP=[디앤디파마텍+올릭스]*(OPD=[20261220~20261221]+GD=[20261220~20261221])",
+      "count": 0,
+      "reason": "실제 브라우저 상세검색의 출원인·공개일·등록일 조건으로 재검색하여 결과0건 확인. 국내 해당 출원인/날짜 조건의 결과이며 해외 법적상태·모든 자회사/출원인 별칭·비공개출원을 포함한 전체 특허0건은 아님. 이전 광역검색 동명이물은 발행 제외."
     }
   ],
   "sessions": [
@@ -13547,6 +13691,208 @@
         }
       ],
       "summary": "별도 원문 조사로 애브비-Raynovent 비만 BD 계약·마드리갈 F4c MASH 2년 공개연장 자료2건 신규 반영. DD18·DD01 과거학회예고 재게재는 제외. 국내 공시·특허·전체채용·국가등록처는 검증범위를 남기며 전체 신규0건으로 오인하지 않음."
+    },
+    {
+      "report_date": "2026-12-21",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-22T01:37:17Z",
+      "coverage": [
+        {
+          "source": "지연 보완 · 일반 글로벌·기업·실적/컨콜·대사/심혈관/안과 웹 검색",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "reason": "12/20~21 발행 후보를 원문 날짜와 대조. 12/21 오후16시 이후의 AbbVie/Raynovent·Altimmune·Sana는12/22AM 유지. PeptiDream/Lilly12/17·Adagene12/18·Hansa12/18·CNIC12/17 재게시 제외. 검색은 전수조사 아님."
+        },
+        {
+          "source": "올릭스 공식 텔레그램 · 게시물167",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "count": 1,
+          "url": "https://t.me/s/olix_official/167",
+          "reason": "공식 본문과 datetime 2026-12-21T04:10:42Z 직접 브라우저 확인. 신규 임상결과 아닌 해석 범위 설명."
+        },
+        {
+          "source": "SK바이오사이언스 공식 RSM01",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "count": 1,
+          "url": "https://www.skbioscience.com/kr/news/news_01_01?id=374&mode=2&page=1",
+          "reason": "브라우저 본문 확인. 공식 원문 날짜12/21,11:12당일 보도 교차검증. CTA≠첫 투약."
+        },
+        {
+          "source": "DART ABL001·JW중외제약",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "count": 2,
+          "url": "https://dart.fss.or.kr/",
+          "reason": "rcpNo20261221900202,20261221800415 브라우저 iframe 원문 확인. 청구일/입금일,IND승인/결과 구분."
+        },
+        {
+          "source": "D&D 공식 홈페이지",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://ddpharmatech.com/",
+          "reason": "브라우저 뉴스목록 최신11/12,DD18게시11/5 확인. www접근실패 후 정상 non-www 공식주소 검증. 과거 DD01/DD18 기대기사 신규 제외."
+        },
+        {
+          "source": "KIND D&D347850·OliX226950",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+          "reason": "각 회사명/코드 검색 실제 실행. 디앤디 최신12/18추가상장,올릭스최신12/15유상증자. 12/21신규 계약·자산발표 공시 확인되지 않음. 기대·추천을 계약으로 해석하지 않음."
+        },
+        {
+          "source": "ClinicalTrials.gov 관심 키워드 검색·Pfizer NCT07876531",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://clinicaltrials.gov/study/NCT07876531",
+          "reason": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide 검색36건 표시. New배지가 붙은 NCT07876531 원문 첫공개2026-10-15·마지막갱신11/6이므로12/21신규 제외. 전체36건·국가별 전수변경판정 아님."
+        },
+        {
+          "source": "KIPRIS D&D·OliX 검색",
+          "status": "unverified",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://www.kipris.or.kr/",
+          "reason": "브라우저 검색 정상. 디앤디파마텍 국내22건 목록,올릭스147건에는 LED 등 동명이물 포함. 결과 총수는 신규 특허 아님. 특정12/21공개·등록·권리이전 원문을 입증하지 못해 발행 제외. 출원인 법인·문헌별 날짜 확정 미완료."
+        },
+        {
+          "source": "채용·공개LinkedIn·기업명 없는 직무 탐색",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+          "candidate": {
+            "company": "Sanofi",
+            "title": "Nucleic Acid Machine Learning Senior Scientist",
+            "job_id": "R2880665",
+            "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/Nucleic-Acid-Machine-Learning-Senior-Scientist_R2880665",
+            "field": "백신R&D DNA/RNA설계·기계학습",
+            "expertise": "관련 PhD와핵산설계/계산생물학3년이상;원문확인",
+            "first_posted_at": null
+          }
+        },
+        {
+          "source": "국가 등록처·전체기업 채용·특허 법적상태",
+          "status": "unverified",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "reason": "원래시간대 신규로 발행할 수 있는 근거를 이번 재조사에서 확보하지 못한 영역. 소식 없음으로 집계하지 않음. 기존 출처별 실패기록은 보존."
+        },
+        {
+          "source": "KIPRIS 국내 공개·등록일 한정 재검증",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:37:17Z",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+          "query": "AP=[디앤디파마텍+올릭스]*(OPD=[20261220~20261221]+GD=[20261220~20261221])",
+          "count": 0,
+          "reason": "실제 브라우저 상세검색의 출원인·공개일·등록일 조건으로 재검색하여 결과0건 확인. 국내 해당 출원인/날짜 조건의 결과이며 해외 법적상태·모든 자회사/출원인 별칭·비공개출원을 포함한 전체 특허0건은 아님. 이전 광역검색 동명이물은 발행 제외."
+        }
+      ],
+      "summary": "12/21 오전 지연 재조사: 해당구간 채택 신규0건. 디앤디 공식·KIND·CTgov관심자산 검색을 대조하고 과거 DD01/DD18·화이자시험(첫공개10/15)을 제외. KIPRIS 국내 출원인·공개/등록일12/20~21한정검색0건 확인. 해외권리상태 전체0건은 아님."
+    },
+    {
+      "report_date": "2026-12-21",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-22T01:37:17Z",
+      "coverage": [
+        {
+          "source": "지연 보완 · 일반 글로벌·기업·실적/컨콜·대사/심혈관/안과 웹 검색",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "reason": "12/20~21 발행 후보를 원문 날짜와 대조. 12/21 오후16시 이후의 AbbVie/Raynovent·Altimmune·Sana는12/22AM 유지. PeptiDream/Lilly12/17·Adagene12/18·Hansa12/18·CNIC12/17 재게시 제외. 검색은 전수조사 아님."
+        },
+        {
+          "source": "올릭스 공식 텔레그램 · 게시물167",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "count": 1,
+          "url": "https://t.me/s/olix_official/167",
+          "reason": "공식 본문과 datetime 2026-12-21T04:10:42Z 직접 브라우저 확인. 신규 임상결과 아닌 해석 범위 설명."
+        },
+        {
+          "source": "SK바이오사이언스 공식 RSM01",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "count": 1,
+          "url": "https://www.skbioscience.com/kr/news/news_01_01?id=374&mode=2&page=1",
+          "reason": "브라우저 본문 확인. 공식 원문 날짜12/21,11:12당일 보도 교차검증. CTA≠첫 투약."
+        },
+        {
+          "source": "DART ABL001·JW중외제약",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "count": 2,
+          "url": "https://dart.fss.or.kr/",
+          "reason": "rcpNo20261221900202,20261221800415 브라우저 iframe 원문 확인. 청구일/입금일,IND승인/결과 구분."
+        },
+        {
+          "source": "D&D 공식 홈페이지",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://ddpharmatech.com/",
+          "reason": "브라우저 뉴스목록 최신11/12,DD18게시11/5 확인. www접근실패 후 정상 non-www 공식주소 검증. 과거 DD01/DD18 기대기사 신규 제외."
+        },
+        {
+          "source": "KIND D&D347850·OliX226950",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+          "reason": "각 회사명/코드 검색 실제 실행. 디앤디 최신12/18추가상장,올릭스최신12/15유상증자. 12/21신규 계약·자산발표 공시 확인되지 않음. 기대·추천을 계약으로 해석하지 않음."
+        },
+        {
+          "source": "ClinicalTrials.gov 관심 키워드 검색·Pfizer NCT07876531",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://clinicaltrials.gov/study/NCT07876531",
+          "reason": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide 검색36건 표시. New배지가 붙은 NCT07876531 원문 첫공개2026-10-15·마지막갱신11/6이므로12/21신규 제외. 전체36건·국가별 전수변경판정 아님."
+        },
+        {
+          "source": "KIPRIS D&D·OliX 검색",
+          "status": "unverified",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "url": "https://www.kipris.or.kr/",
+          "reason": "브라우저 검색 정상. 디앤디파마텍 국내22건 목록,올릭스147건에는 LED 등 동명이물 포함. 결과 총수는 신규 특허 아님. 특정12/21공개·등록·권리이전 원문을 입증하지 못해 발행 제외. 출원인 법인·문헌별 날짜 확정 미완료."
+        },
+        {
+          "source": "채용·공개LinkedIn·기업명 없는 직무 탐색",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "reason": "생물학·scientist·MASH·모발 연구직 및Lilly/Pfizer/Roche/L’Oréal 검색 수행. 검색 마감일을 게시일로 오인하지 않음. Sanofi R2880665는 공식Workday본문(회사·DNA/RNA설계·PhD/3년 경력) 검증했지만 Posted Yesterday와 제3자12/20표시 불일치·정확시각 미확인. 원래08/16구간 신규라고 확정하지 않고 후보 보존. 모든 기업의 공고 전수 검증은 아님.",
+          "candidate": {
+            "company": "Sanofi",
+            "title": "Nucleic Acid Machine Learning Senior Scientist",
+            "job_id": "R2880665",
+            "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/Nucleic-Acid-Machine-Learning-Senior-Scientist_R2880665",
+            "field": "백신R&D DNA/RNA설계·기계학습",
+            "expertise": "관련 PhD와핵산설계/계산생물학3년이상;원문확인",
+            "first_posted_at": null
+          }
+        },
+        {
+          "source": "국가 등록처·전체기업 채용·특허 법적상태",
+          "status": "unverified",
+          "checked_at": "2026-12-22T01:34:36Z",
+          "reason": "원래시간대 신규로 발행할 수 있는 근거를 이번 재조사에서 확보하지 못한 영역. 소식 없음으로 집계하지 않음. 기존 출처별 실패기록은 보존."
+        },
+        {
+          "source": "KIPRIS 국내 공개·등록일 한정 재검증",
+          "status": "ok",
+          "checked_at": "2026-12-22T01:37:17Z",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+          "query": "AP=[디앤디파마텍+올릭스]*(OPD=[20261220~20261221]+GD=[20261220~20261221])",
+          "count": 0,
+          "reason": "실제 브라우저 상세검색의 출원인·공개일·등록일 조건으로 재검색하여 결과0건 확인. 국내 해당 출원인/날짜 조건의 결과이며 해외 법적상태·모든 자회사/출원인 별칭·비공개출원을 포함한 전체 특허0건은 아님. 이전 광역검색 동명이물은 발행 제외."
+        }
+      ],
+      "summary": "12/21 오후 지연 보완: 올릭스 공식13:10게시물1건. 릴리siRNA발언이 올릭스 파이프라인 직접지칭이 아니라는 해석 구분을 핵심만 정리. 신규임상/BD계약으로 포장하지 않음. 디앤디/KIND/CTgov/KIPRIS 별도 조사·제외사유 기록."
     }
   ],
   "pending_after_cutoff": [
