@@ -11878,7 +11878,7 @@
       "section": "news",
       "kind": "patent_publication",
       "title": "Neurocrine, 장기지속 CRFR2 작용제 유럽 특허 공개 — UCN2 기전 추적",
-      "summary": "[사실] Neurocrine Biosciences를 출원인으로 표시하는 유럽 공개문헌 EP4849614A1은 12/9 공개됐다. 지방산 접합 CRFR2 작용제 펩타이드 및 비만·근감소·심혈관·신장 질환 등에 대한 용도를 다룬다. UCN2의 짧은 작용시간을 개선하려는 설계와 체지방 감소·근육 유지 관련 전임상 기술이 기재돼 있다. [해석] 공개출원 문헌이며 등록 특허·임상 진입·사람에서의 효능 입증을 의미하지 않는다. DD18 또는 GUB-UCN2와 동일 자산이라고 확인된 것도 아니다. [검증 범위] 공개문헌 본문과 공개일은 브라우저에서 확인했다. EPO 공식 등록부는 보안 확인 화면으로 법적 상태·권리이전의 최신 검증은 미완료다. 이 문헌의 유럽 공개를 최초 글로벌 발명 공개로 해석하지 않는다. [시점] 공개일만 확인되어 정확시각 null, 12/9 오후에 날짜 단위로 소급 배정했으며 12/18 지연 발견했다.",
+      "summary": "[사실] Neurocrine Biosciences를 출원인으로 표시하는 유럽 공개문헌 EP4849614A1은 12/9 공개됐다. 지방산 접합 CRFR2 작용제 펩타이드 및 비만·근감소·심혈관·신장 질환 등에 대한 용도를 다룬다. UCN2의 짧은 작용시간을 개선하려는 설계와 체지방 감소·근육 유지 관련 전임상 기술이 기재돼 있다. [해석] 공개출원 문헌이며 등록 특허·임상 진입·사람에서의 효능 입증을 의미하지 않는다. DD18 또는 GUB-UCN2와 동일 자산이라고 확인된 것도 아니다. [검증 범위 보완] 12/22 EPO 공식 Espacenet의 서지와 INPADOC 법적 이벤트를 브라우저에서 확인했다. 2026-11-06 심사청구 기록과 12/9 심사청구 게재(효력일9/1)가 표시된다. 현재 표시목록에 등록·권리이전 이벤트는 없다. 이는 INPADOC에 표시된 사건 범위의 확인이며, EPO Register 자체는 보안확인으로 접근되지 않았다. 이 유럽 공개를 최초 글로벌 발명 공개로 해석하지 않는다. [시점] 공개일만 확인되어 정확시각 null, 12/9 오후에 날짜 단위로 소급 배정했으며 12/18 지연 발견했다.",
       "company": "Neurocrine Biosciences",
       "drug": "UCN / CRFR2 작용제 연구",
       "nct": null,
@@ -11892,24 +11892,51 @@
         {
           "label": "유럽 공개특허 본문 · Google Patents",
           "url": "https://patents.google.com/patent/EP4849614A1/en"
+        },
+        {
+          "label": "EPO 공식 법적 이벤트 · INPADOC",
+          "url": "https://worldwide.espacenet.com/publicationDetails/inpadoc?CC=EP&NR=4849614A1&KC=A1&FT=D&ND=&date=20261209&DB=&locale="
+        },
+        {
+          "label": "EPO 공식 서지",
+          "url": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=EP&NR=EP4849614A1&KC=A1&FT=D"
         }
       ],
       "published_at": null,
       "published_date": "2026-12-09",
       "collected_at": "2026-12-18T01:50:08Z",
       "infographic": null,
-      "highlight": "12/9 유럽 공개문헌 · UCN2/CRFR2 경쟁기술, DD18과 동일 자산 아님",
+      "highlight": "UCN2/CRFR2 경쟁기술 · EPO 심사청구 이력 확인 · 등록·권리이전 미표시",
       "patent": {
         "publication_number": "EP4849614A1",
         "publication_date": "2026-12-09",
         "filing_date": "2025-04-17",
         "event": "publication",
-        "legal_status_verified": false
+        "legal_status_verified": true,
+        "application_number": "EP25724216.4",
+        "legal_status_source": "EPO Espacenet INPADOC",
+        "legal_status_scope": "표시된 법적 이벤트 목록 확인; 공식 Register 전체 파일 검토 아님",
+        "legal_status_checked_at": "2026-12-22T05:12:06Z",
+        "legal_status": "심사청구 기록 확인 · 표시목록상 등록/권리이전 없음",
+        "legal_events": [
+          {
+            "code": "STAA",
+            "date": "2026-11-06",
+            "description": "REQUEST FOR EXAMINATION WAS MADE"
+          },
+          {
+            "code": "17P",
+            "date": "2026-12-09",
+            "effective_date": "2026-09-01",
+            "description": "REQUEST FOR EXAMINATION FILED"
+          }
+        ]
       },
       "editorial_review": {
         "status": "reviewed",
         "method": "browser",
-        "reviewed_at": "2026-12-18T01:50:08Z"
+        "reviewed_at": "2026-12-22T05:12:06Z",
+        "scope": "공개문헌·공식서지·INPADOC 법적 이벤트"
       },
       "research": {
         "topics": [
@@ -11923,7 +11950,8 @@
       "matched_keyword_groups": [
         "ucn2"
       ],
-      "content_hash": "fnv1a:ccec76b4"
+      "content_hash": "fnv1a:f19d50fd",
+      "updated_at": "2026-12-22T05:12:06Z"
     },
     {
       "id": "patent-ep4849615a1",
@@ -11933,7 +11961,7 @@
       "section": "news",
       "kind": "patent_publication",
       "title": "Neurocrine, 화학적 변형 UCN 계열 펩타이드 유럽 특허 공개",
-      "summary": "[사실] Neurocrine Biosciences를 출원인으로 표시하는 유럽 공개문헌 EP4849615A1은 12/9 공개됐다. UCN/CRFR2 배경과 화학적으로 변형한 펩타이드 구조·제형·용도를 다룬다. UCN 계열의 짧은 반감기와 지속 투여의 한계를 개선하려는 경쟁기술 관점에서 추적할 문헌이다. [해석] 공개출원 문헌이며 등록 특허·임상 진입·사람에서의 효능 입증을 의미하지 않는다. DD18 또는 GUB-UCN2와 동일 자산이라고 확인된 것도 아니다. [검증 범위] 공개문헌 본문과 공개일은 브라우저에서 확인했다. EPO 공식 등록부는 보안 확인 화면으로 법적 상태·권리이전의 최신 검증은 미완료다. 이 문헌의 유럽 공개를 최초 글로벌 발명 공개로 해석하지 않는다. [시점] 공개일만 확인되어 정확시각 null, 12/9 오후에 날짜 단위로 소급 배정했으며 12/18 지연 발견했다.",
+      "summary": "[사실] Neurocrine Biosciences를 출원인으로 표시하는 유럽 공개문헌 EP4849615A1은 12/9 공개됐다. UCN/CRFR2 배경과 화학적으로 변형한 펩타이드 구조·제형·용도를 다룬다. UCN 계열의 짧은 반감기와 지속 투여의 한계를 개선하려는 경쟁기술 관점에서 추적할 문헌이다. [해석] 공개출원 문헌이며 등록 특허·임상 진입·사람에서의 효능 입증을 의미하지 않는다. DD18 또는 GUB-UCN2와 동일 자산이라고 확인된 것도 아니다. [검증 범위 보완] 12/22 EPO 공식 Espacenet의 서지와 INPADOC 법적 이벤트를 브라우저에서 확인했다. 2026-11-06 심사청구 기록과 12/9 심사청구 게재(효력일9/1)가 표시된다. 현재 표시목록에 등록·권리이전 이벤트는 없다. 이는 INPADOC에 표시된 사건 범위의 확인이며, EPO Register 자체는 보안확인으로 접근되지 않았다. 이 유럽 공개를 최초 글로벌 발명 공개로 해석하지 않는다. [시점] 공개일만 확인되어 정확시각 null, 12/9 오후에 날짜 단위로 소급 배정했으며 12/18 지연 발견했다.",
       "company": "Neurocrine Biosciences",
       "drug": "UCN / CRFR2 작용제 연구",
       "nct": null,
@@ -11947,24 +11975,51 @@
         {
           "label": "유럽 공개특허 본문 · Google Patents",
           "url": "https://patents.google.com/patent/EP4849615A1/en"
+        },
+        {
+          "label": "EPO 공식 법적 이벤트 · INPADOC",
+          "url": "https://worldwide.espacenet.com/publicationDetails/inpadoc?CC=EP&NR=4849615A1&KC=A1&FT=D&ND=&date=20261209&DB=&locale="
+        },
+        {
+          "label": "EPO 공식 서지",
+          "url": "https://worldwide.espacenet.com/publicationDetails/biblio?CC=EP&NR=EP4849615A1&KC=A1&FT=D"
         }
       ],
       "published_at": null,
       "published_date": "2026-12-09",
       "collected_at": "2026-12-18T01:50:08Z",
       "infographic": null,
-      "highlight": "12/9 유럽 공개문헌 · 화학적 변형 펩타이드 구조·용도 추적",
+      "highlight": "화학적 변형 UCN 펩타이드 · EPO 심사청구 이력 확인 · 등록·권리이전 미표시",
       "patent": {
         "publication_number": "EP4849615A1",
         "publication_date": "2026-12-09",
         "filing_date": "2025-09-18",
         "event": "publication",
-        "legal_status_verified": false
+        "legal_status_verified": true,
+        "application_number": "EP25796325.6",
+        "legal_status_source": "EPO Espacenet INPADOC",
+        "legal_status_scope": "표시된 법적 이벤트 목록 확인; 공식 Register 전체 파일 검토 아님",
+        "legal_status_checked_at": "2026-12-22T05:12:06Z",
+        "legal_status": "심사청구 기록 확인 · 표시목록상 등록/권리이전 없음",
+        "legal_events": [
+          {
+            "code": "STAA",
+            "date": "2026-11-06",
+            "description": "REQUEST FOR EXAMINATION WAS MADE"
+          },
+          {
+            "code": "17P",
+            "date": "2026-12-09",
+            "effective_date": "2026-09-01",
+            "description": "REQUEST FOR EXAMINATION FILED"
+          }
+        ]
       },
       "editorial_review": {
         "status": "reviewed",
         "method": "browser",
-        "reviewed_at": "2026-12-18T01:50:08Z"
+        "reviewed_at": "2026-12-22T05:12:06Z",
+        "scope": "공개문헌·공식서지·INPADOC 법적 이벤트"
       },
       "research": {
         "topics": [
@@ -11978,7 +12033,8 @@
       "matched_keyword_groups": [
         "ucn2"
       ],
-      "content_hash": "fnv1a:d9cf9cfe"
+      "content_hash": "fnv1a:737776c0",
+      "updated_at": "2026-12-22T05:12:06Z"
     }
   ],
   "display_mode": "research",
@@ -11986,7 +12042,7 @@
   "report_date": "2026-12-09",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-18T01:50:08Z",
+  "updated_at": "2026-12-22T05:12:06Z",
   "window": {
     "start": "2026-12-08T23:00:00Z",
     "end": "2026-12-09T07:00:00Z"

@@ -909,7 +909,7 @@
   "report_date": "2026-12-21",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-22T01:37:17Z",
+  "updated_at": "2026-12-22T05:12:06Z",
   "window": {
     "start": "2026-12-20T07:00:00.000Z",
     "end": "2026-12-20T23:00:00.000Z"
@@ -1423,6 +1423,121 @@
       "query": "AP=[디앤디파마텍+올릭스]*(OPD=[20261220~20261221]+GD=[20261220~20261221])",
       "count": 0,
       "reason": "실제 브라우저 상세검색의 출원인·공개일·등록일 조건으로 재검색하여 결과0건 확인. 국내 해당 출원인/날짜 조건의 결과이며 해외 법적상태·모든 자회사/출원인 별칭·비공개출원을 포함한 전체 특허0건은 아님. 이전 광역검색 동명이물은 발행 제외."
+    },
+    {
+      "source": "EPO Espacenet INPADOC · EP4849614A1",
+      "url": "https://worldwide.espacenet.com/publicationDetails/inpadoc?CC=EP&NR=4849614A1&KC=A1&FT=D&ND=&date=20261209&DB=&locale=",
+      "status": "ok",
+      "reason": "브라우저 공식 서지와 INPADOC 법적 이벤트 확인. Neurocrine;EP25724216.4;공개2026-12-09. STAA2026-11-06 REQUEST FOR EXAMINATION WAS MADE,17P2026-12-09 REQUEST FOR EXAMINATION FILED(효력2026-09-01). 표시목록에 등록·권리이전 이벤트 없음. Register 보안차단은 그대로이며 INPADOC표시범위로 확인. 등록·허가 확정 아님.",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "id": "remaining-source-review-20261222-0"
+    },
+    {
+      "source": "EPO Espacenet INPADOC · EP4849615A1",
+      "url": "https://worldwide.espacenet.com/publicationDetails/inpadoc?CC=EP&NR=4849615A1&KC=A1&FT=D&ND=&date=20261209&DB=&locale=",
+      "status": "ok",
+      "reason": "브라우저 공식 서지와 INPADOC 법적 이벤트 확인. Neurocrine;EP25796325.6;공개2026-12-09. STAA2026-11-06 REQUEST FOR EXAMINATION WAS MADE,17P2026-12-09 REQUEST FOR EXAMINATION FILED(효력2026-09-01). 표시목록에 등록·권리이전 이벤트 없음. Register 보안차단과 USPTOGlobalDossier 로그인 요구를 합법 EPO대체로 보완.",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "id": "remaining-source-review-20261222-1"
+    },
+    {
+      "source": "WHO ICTRP 관심자산 교차등록",
+      "url": "https://trialsearch.who.int/",
+      "status": "ok",
+      "query": "UCN2 OR DD18 OR zabopegdutide OR OLX75016 OR OLX301A OR berobenatide",
+      "reason": "실제검색26기록24시험 전체50행표시 확인. jRCT berobenatide5개·CTIS·CTgov·ANZCTR 교차등록식별. 최신등록일11/18. 데이터공급수입12/14(일본12/7)이므로12/21신규없음의 근거로 단독사용하지 않음.",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "id": "remaining-source-review-20261222-2"
+    },
+    {
+      "source": "EU CTIS GUB-UCN2",
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2025-524921-42-00",
+      "status": "ok",
+      "reason": "실제단일코드검색1건·상세확인. GubraA/S·독일·모집중·Phase1. Decision11/05/2026은 일/월 형식 2026-05-11,Lastupdate2026-07-02,시작2026-07-27. 이전기록의11/5모호표기보완.12/21신규변경아님. 여러코드한칸검색0결과는 유효0건으로채택하지 않음.",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "id": "remaining-source-review-20261222-3"
+    },
+    {
+      "source": "일본 jRCT 공식중단·후생성 대체포털",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "status": "ok",
+      "reason": "jRCT12/17갱신안내:12/4보안사고후운영중단 확인. 안내한후생성RCTportal은이번에정상복구·berobenatide실제검색5건확인. jRCT2031260689(11/18),2031260655(11/6),2031260628(10/27),2051260176·2051260177(9/17),모집전표시. 원래등록처중단과 대체검색성공구분. 과거등록을12/21신규재발행안함.",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "id": "remaining-source-review-20261222-4"
+    },
+    {
+      "source": "ChiCTR DD18 실제검색",
+      "url": "https://www.chictr.org.cn/searchproj.html",
+      "status": "failed",
+      "reason": "12/22목록접근성공(최신12/22·12/21등록확인),DD18연구코드검색실행후서버보안차단.10:43:46KST ID76b20f8917979038262303607e0489. 우회없이대체등록처추가검증중.",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "id": "remaining-source-review-20261222-5"
+    },
+    {
+      "source": "ANZCTR OLX75016 환자등록",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "status": "ok",
+      "reason": "브라우저본문확인:첫등록2024-09-16,최종갱신2026-09-22,완료·실제31명.12/21신규아님.12/18~1/4휴무중제출·업데이트처리안함공지.",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "id": "remaining-source-review-20261222-6"
+    },
+    {
+      "source": "한국 CRIS 최근등록·등록일 열 대조",
+      "url": "https://cris.nih.go.kr/cris/search/listNew.do",
+      "status": "ok",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "reason": "최근189건 중 최신20행의 제목·등록일·분류를 실제 확인.12/21등록은 간호교육·방광경검사 UTI예방·생활습관/운동·피부관찰·재난시선추적·통증시술 등으로 이번 대사/심혈관/신장/안과 약물 임상 선정기준 밖. 암관련VTE 에독사반/아픽사반 RCT KCT0013194는12/22등록이므로12/21신규에서 제외. 전체189건 본문검토나 모든 변경0건을 뜻하지 않음.",
+      "id": "remaining-source-review-20261222-7"
+    },
+    {
+      "source": "중국 CDE 의약품 임상등록 대체검색",
+      "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml",
+      "status": "ok",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "query": "DD01; DD18 (각각 단일 검색)",
+      "count": 0,
+      "reason": "국가약품감독관리국 약품심평센터 공식 검색 UI에서 각 코드 별 조회결과0건 확인. ChiCTR와 별도 등록처이며 중국 전체 임상0건·별칭 전체0건으로 일반화하지 않음. ChiCTR 코드 검색 보안차단은 해소된 것이 아님.",
+      "id": "remaining-source-review-20261222-8"
+    },
+    {
+      "source": "Sanofi 공식 Workday R2880665 보류해소",
+      "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/Nucleic-Acid-Machine-Learning-Senior-Scientist_R2880665",
+      "status": "ok",
+      "section": "social",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "reason": "회사·직무·자격·Waltham·현재Apply본문 확인. Posted Yesterday만으로 최초일 확정하지 않고 first_posted_at:null·현재공고/신규아님으로12/22AM 최초1회 발행. 이전12/21후보보류 해소, 과거회차 신규로 소급하지 않음.",
+      "id": "remaining-source-review-20261222-9"
+    },
+    {
+      "source": "CSIRO 공식 채용104784",
+      "url": "https://jobs.csiro.au/job/Canberra%2C-ACT-Molecular-Laboratory-Developer-National-Biodiversity-DNA-Library/1371906566/",
+      "status": "ok",
+      "section": "social",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "reason": "공식 본문 날짜21 Dec2026·회사·공고번호·직무·자격 직접 확인. 정확시각없음;12/21PM 날짜단위 지연보완. 2.5년분자유전체·Illumina DNA library·로봇자동화·LIMS연구직. 비자후원없음.",
+      "id": "remaining-source-review-20261222-10"
+    },
+    {
+      "source": "Pfizer 4969714 현재 공식목록 대조",
+      "url": "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-22T05:12:06Z",
+      "method": "browser",
+      "reason": "공식 개별URL은현재검색목록으로리디렉트. 공고번호4969714 및 Obesity ICO 각각 실제검색0건. 검색엔진에 남은 원문색인에는Brand Marketing Lead,Obesity ICO가 있으나 현재유효성·종료여부 확정불가. 과거본문색인을 현재공고로 발행하지 않음. 검색일을 최초게시일로 쓰지 않음.",
+      "resolution": "현재 공식경로에서 공고가 조회되지 않음; 신규발행 제외",
+      "id": "remaining-source-review-20261222-11"
     }
   ],
   "section_status": {
@@ -1430,7 +1545,7 @@
       "message": "12/21 오전(12/20 16:00~12/21 08:00 KST) 지연 재조사 결과: 확인한 후보 중 이 구간에 신규로 발행할 사건은 0건입니다. 주말 기사에는12/17~19 발표의 재게시가 섞여 있어 신규로 만들지 않았습니다. 디앤디·올릭스 공식/KIND와 관심 자산 CTgov를 대조했고 기존 Arrowhead 공고는 반복 제외했습니다. 특허 문헌별 날짜·국가별 등록처·모든 기업 채용은 미확인 범위를 coverage에 남겼습니다. 따라서 이 0건은 전 세계 소식 없음이 아니라 이번 검증에서 채택한 신규가 없다는 의미입니다. 조사·편집 공백 상태와 구분해12/22 지연 검토 기록을 저장했습니다."
     },
     "clinical": {
-      "message": "기존 스냅샷·검색 후보에서 이 구간의 검증된 신규 등록/중요 변경 발행0건. 국가별 등록처 전수 신규0건을 뜻하지 않음."
+      "message": "CTgov·WHO·CTIS·일본 후생성·ANZCTR·한국CRIS·중국CDE 관심자산/최근등록을 대조했습니다. 확인한 범위에서12/21오전 신규로 채택할 근거가 없어 기존등록은 발행하지 않았습니다. ChiCTR코드검색은 보안차단으로 대체조회 범위만 확보했습니다."
     },
     "social": {
       "message": "기존 Arrowhead 공고 재발견은 반복 발행하지 않습니다. Sanofi공식 연구직 후보는 본문 검증했으나 최초게시일/회차가 불명확해 과거 신규로 발행하지 않았습니다. 검증된 해당회차 신규채용0건이며 전체채용 없음은 아닙니다."
@@ -1446,5 +1561,29 @@
     "scope": "회차 구간·공식 원문·후보 제외 사유 검토",
     "new_reviewed_items": 0,
     "summary": "12/21 오전(12/20 16:00~12/21 08:00 KST) 지연 재조사 결과: 확인한 후보 중 이 구간에 신규로 발행할 사건은 0건입니다. 주말 기사에는12/17~19 발표의 재게시가 섞여 있어 신규로 만들지 않았습니다. 디앤디·올릭스 공식/KIND와 관심 자산 CTgov를 대조했고 기존 Arrowhead 공고는 반복 제외했습니다. 특허 문헌별 날짜·국가별 등록처·모든 기업 채용은 미확인 범위를 coverage에 남겼습니다. 따라서 이 0건은 전 세계 소식 없음이 아니라 이번 검증에서 채택한 신규가 없다는 의미입니다. 조사·편집 공백 상태와 구분해12/22 지연 검토 기록을 저장했습니다."
+  },
+  "source_review_resolution": {
+    "checked_at": "2026-12-22T05:12:06Z",
+    "verified_current_jobs": [
+      "Sanofi:R2880665",
+      "CSIRO:104784"
+    ],
+    "verified_epo_documents": [
+      "EP4849614A1",
+      "EP4849615A1"
+    ],
+    "registry_sources_verified": [
+      "WHO ICTRP",
+      "EU CTIS",
+      "MHLW RCT portal",
+      "ANZCTR",
+      "CRIS",
+      "CDE"
+    ],
+    "remaining_limitations": [
+      "ChiCTR 코드검색 보안차단;CDE코드검색 대체확인 범위만 확보",
+      "Pfizer4969714는현재 공식목록에서조회불가;종료여부확정불가"
+    ],
+    "history_preserved": true
   }
 }

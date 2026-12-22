@@ -187,8 +187,10 @@
     {
       "name": "일본 jRCT",
       "section": "clinical",
-      "url": "https://jrct.niph.go.jp/",
-      "mode": "web_review"
+      "url": "https://jrct.mhlw.go.jp/",
+      "mode": "web_review",
+      "recovery_url": "https://rctportal.mhlw.go.jp/",
+      "recovery_note": "jRCT運用停止は公式告知確認。MHLW RCT portalで検索可能;2026-12-22ブラウザ検証。"
     },
     {
       "name": "Madrigal 공식 채용",
@@ -393,6 +395,31 @@
       "enabled": false,
       "reason": "공식 웹 원문 검토 대상. iPSC·췌장섬·당뇨·재생의학 연구직. 서버 어댑터 미연결·최초게시일 미확인 공고 반복 발행 금지.",
       "mode": "web_review"
+    },
+    {
+      "name": "中国 CDE 의약품 임상등록",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 브라우저 검토 대상;서버 자동수집 어댑터 미연결. 등록은매회전체검증완료를뜻하지 않음."
+    },
+    {
+      "name": "EPO 공식 Espacenet 법적 이벤트",
+      "section": "news",
+      "url": "https://worldwide.espacenet.com/",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 브라우저 검토 대상;서버 자동수집 어댑터 미연결. 등록은매회전체검증완료를뜻하지 않음."
+    },
+    {
+      "name": "CSIRO 공식 바이오 연구 채용",
+      "section": "social",
+      "company": "CSIRO",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 브라우저 검토 대상;서버 자동수집 어댑터 미연결. 등록은매회전체검증완료를뜻하지 않음."
     }
   ]
 }
