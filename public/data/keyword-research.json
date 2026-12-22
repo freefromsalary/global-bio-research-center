@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T18:12:50Z",
+  "updated_at": "2026-12-22T18:22:15Z",
   "status": "partial",
   "items": [
     {
@@ -6169,6 +6169,176 @@
       "report_date": "2026-12-20",
       "slot": "PM",
       "status": "ok"
+    },
+    {
+      "source": "GSK 공식 발표",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+    },
+    {
+      "source": "길리어드 공식 발표",
+      "url": "https://www.gilead.com/news",
+      "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+    },
+    {
+      "source": "애브비 공식 발표",
+      "url": "https://news.abbvie.com/news-archive",
+      "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+    },
+    {
+      "source": "마드리갈 공식 발표",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+    },
+    {
+      "source": "애브비·젠맙 공식 발표",
+      "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+      "reason": "12월 4일자 에프코리타맙 미국 신청 지연 예상 발표. 신규 계약·권리 변경으로 집계하지 않음. 정확한 시각 미확인.",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+    },
+    {
+      "source": "GSK 공식 발표",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+      "report_date": "2026-12-18",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+    },
+    {
+      "source": "길리어드 공식 발표",
+      "url": "https://www.gilead.com/news",
+      "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+      "report_date": "2026-12-18",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+    },
+    {
+      "source": "애브비 공식 발표",
+      "url": "https://news.abbvie.com/news-archive",
+      "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+      "report_date": "2026-12-18",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+    },
+    {
+      "source": "마드리갈 공식 발표",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+      "report_date": "2026-12-18",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+    },
+    {
+      "source": "GSK 공식 발표",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+      "report_date": "2026-12-20",
+      "slot": "AM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+    },
+    {
+      "source": "길리어드 공식 발표",
+      "url": "https://www.gilead.com/news",
+      "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+      "report_date": "2026-12-20",
+      "slot": "AM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+    },
+    {
+      "source": "애브비 공식 발표",
+      "url": "https://news.abbvie.com/news-archive",
+      "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+      "report_date": "2026-12-20",
+      "slot": "AM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+    },
+    {
+      "source": "마드리갈 공식 발표",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+      "report_date": "2026-12-20",
+      "slot": "AM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+    },
+    {
+      "source": "GSK 공식 발표",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+      "report_date": "2026-12-20",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+    },
+    {
+      "source": "길리어드 공식 발표",
+      "url": "https://www.gilead.com/news",
+      "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+      "report_date": "2026-12-20",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+    },
+    {
+      "source": "애브비 공식 발표",
+      "url": "https://news.abbvie.com/news-archive",
+      "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+      "report_date": "2026-12-20",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+    },
+    {
+      "source": "마드리갈 공식 발표",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+      "report_date": "2026-12-20",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-22T18:22:15Z",
+      "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
     }
   ],
   "sessions": [
@@ -6547,7 +6717,7 @@
       "report_date": "2026-12-04",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:12:50Z",
+      "updated_at": "2026-12-22T18:22:15Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -6588,9 +6758,59 @@
           "report_date": "2026-12-04",
           "slot": "PM",
           "status": "ok"
+        },
+        {
+          "source": "GSK 공식 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+          "report_date": "2026-12-04",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+        },
+        {
+          "source": "길리어드 공식 발표",
+          "url": "https://www.gilead.com/news",
+          "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+          "report_date": "2026-12-04",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+        },
+        {
+          "source": "애브비 공식 발표",
+          "url": "https://news.abbvie.com/news-archive",
+          "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+          "report_date": "2026-12-04",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+        },
+        {
+          "source": "마드리갈 공식 발표",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+          "report_date": "2026-12-04",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+        },
+        {
+          "source": "애브비·젠맙 공식 발표",
+          "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+          "reason": "12월 4일자 에프코리타맙 미국 신청 지연 예상 발표. 신규 계약·권리 변경으로 집계하지 않음. 정확한 시각 미확인.",
+          "report_date": "2026-12-04",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
         }
       ],
-      "summary": "올릭스의 OLX501A 개발 계획 1건을 지연 반영했다.두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. 화이자 보도자료 목록도 확인했으며 다른 기업과 등록처·특허 조사는 진행 중이다.",
+      "summary": "올릭스 OLX501A 개발 계획 1건을 지연 반영했습니다. 애브비·젠맙은 미국 허가 신청 지연 전망을 발표해 신규 계약에서 제외했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
       "linked_event_keys": [
         "olix:olx501a:official-plan:159"
       ],
@@ -14396,7 +14616,7 @@
       "report_date": "2026-12-18",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:12:50Z",
+      "updated_at": "2026-12-22T18:22:15Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -14437,9 +14657,49 @@
           "report_date": "2026-12-18",
           "slot": "PM",
           "status": "ok"
+        },
+        {
+          "source": "GSK 공식 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+          "report_date": "2026-12-18",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+        },
+        {
+          "source": "길리어드 공식 발표",
+          "url": "https://www.gilead.com/news",
+          "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+          "report_date": "2026-12-18",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+        },
+        {
+          "source": "애브비 공식 발표",
+          "url": "https://news.abbvie.com/news-archive",
+          "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+          "report_date": "2026-12-18",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+        },
+        {
+          "source": "마드리갈 공식 발표",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+          "report_date": "2026-12-18",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
         }
       ],
-      "summary": "디앤디·올릭스 공식 채널과 KIND 목록을 대조했다. 디앤디 주식매수선택권 행사 추가상장은 16시 01분으로 회차 종료 후다. 화이자 보도자료 목록도 확인했으며 다른 기업과 등록처·특허 조사는 진행 중이다.",
+      "summary": "디앤디파마텍 추가상장 공시는 16시 1분으로 마감 이후입니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
       "linked_event_keys": []
     },
     {
@@ -14636,7 +14896,7 @@
       "report_date": "2026-12-20",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:12:50Z",
+      "updated_at": "2026-12-22T18:22:15Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -14677,16 +14937,56 @@
           "report_date": "2026-12-20",
           "slot": "AM",
           "status": "ok"
+        },
+        {
+          "source": "GSK 공식 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+          "report_date": "2026-12-20",
+          "slot": "AM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+        },
+        {
+          "source": "길리어드 공식 발표",
+          "url": "https://www.gilead.com/news",
+          "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+          "report_date": "2026-12-20",
+          "slot": "AM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+        },
+        {
+          "source": "애브비 공식 발표",
+          "url": "https://news.abbvie.com/news-archive",
+          "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+          "report_date": "2026-12-20",
+          "slot": "AM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+        },
+        {
+          "source": "마드리갈 공식 발표",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+          "report_date": "2026-12-20",
+          "slot": "AM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
         }
       ],
-      "summary": "디앤디·올릭스 공식 채널과 KIND 목록을 대조했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. 화이자 보도자료 목록도 확인했으며 다른 기업과 등록처·특허 조사는 진행 중이다.",
+      "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
       "linked_event_keys": []
     },
     {
       "report_date": "2026-12-20",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:12:50Z",
+      "updated_at": "2026-12-22T18:22:15Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -14727,9 +15027,49 @@
           "report_date": "2026-12-20",
           "slot": "PM",
           "status": "ok"
+        },
+        {
+          "source": "GSK 공식 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "reason": "12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표.",
+          "report_date": "2026-12-20",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+        },
+        {
+          "source": "길리어드 공식 발표",
+          "url": "https://www.gilead.com/news",
+          "reason": "공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨.",
+          "report_date": "2026-12-20",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+        },
+        {
+          "source": "애브비 공식 발표",
+          "url": "https://news.abbvie.com/news-archive",
+          "reason": "12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖.",
+          "report_date": "2026-12-20",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+        },
+        {
+          "source": "마드리갈 공식 발표",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "reason": "12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분.",
+          "report_date": "2026-12-20",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-22T18:22:15Z",
+          "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
         }
       ],
-      "summary": "디앤디·올릭스 공식 채널과 KIND 목록을 대조했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. 화이자 보도자료 목록도 확인했으며 다른 기업과 등록처·특허 조사는 진행 중이다.",
+      "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
       "linked_event_keys": []
     },
     {
