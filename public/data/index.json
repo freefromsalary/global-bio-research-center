@@ -1,15 +1,24 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T05:12:06Z",
+  "updated_at": "2026-12-22T08:22:24Z",
   "reports": [
+    {
+      "date": "2026-12-22",
+      "slot": "PM",
+      "file": "2026-12-22-PM.json",
+      "count": 1,
+      "briefing_count": 1,
+      "status": "partial",
+      "updated_at": "2026-12-22T08:22:24Z"
+    },
     {
       "date": "2026-12-22",
       "slot": "AM",
       "file": "2026-12-22-AM.json",
-      "count": 174,
+      "count": 175,
       "status": "partial",
-      "briefing_count": 5,
-      "updated_at": "2026-12-22T05:12:06Z"
+      "briefing_count": 7,
+      "updated_at": "2026-12-22T08:22:24Z"
     },
     {
       "date": "2026-12-21",

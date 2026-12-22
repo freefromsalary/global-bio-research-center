@@ -8,7 +8,7 @@
     "end": "2026-12-21T23:00:00.000Z"
   },
   "status": "partial",
-  "updated_at": "2026-12-22T05:12:06Z",
+  "updated_at": "2026-12-22T08:22:24Z",
   "items": [
     {
       "id": "4ca9153287257a6f14bd5e5c22f5c5e8ddaf9a6ff3ce5052421a4c0c74e69efa",
@@ -294,14 +294,23 @@
     },
     {
       "section": "news",
-      "kind": "news",
-      "title": "Amgen’s Soufflé pact for siRNA work could rise over $7 billion",
-      "summary": "출처 피드 발췌 (원문 언어 · 분석 전): Amgen is making an equity payment in Soufflé Therapeutics as part of a massive, complex deal to work on new siRNA medicines.",
-      "company": "",
-      "drug": "",
+      "kind": "licensing",
+      "title": "암젠–수플레, 간 외 조직 siRNA 협력 — 선급5억 달러·최대71억 달러는 조건부",
+      "summary": "[사실] 암젠은 수플레의 REMEDY 세포선택적 전달 플랫폼을 이용하는 다년 연구·라이선스 계약을 발표했다. 선급5억 달러, 조건부 별도지분투자1.5억~2억 달러, 조건부 마일스톤 최대63.5억 달러를 구분해야 하며 총잠재가치71억 달러는 확정지급액이 아니다. 연구범위는 심장·골격근 세포를 제외하며 각사가 표적을 선택해 독립적으로 개발할 수 있다. 통상적인 거래종결 조건과 HSR심사가 남는다. [해석] 간 외 전달 경쟁을 보여주는 플랫폼 연구협력으로, 임상 효능이나 올릭스 계약을 의미하지 않는다. [시점]12/21 공식 공시·당일 매체게시를 대조해12/22오전 피드후보를 한국어 검토본으로 보강했다.",
+      "company": "Amgen / Soufflé Therapeutics",
+      "drug": "REMEDY siRNA 플랫폼",
       "nct": "",
-      "tags": "피드 원문 · 분석 전",
+      "tags": [
+        "siRNA",
+        "간 외 전달",
+        "연구협력",
+        "조건부 마일스톤"
+      ],
       "sources": [
+        {
+          "label": "Amgen 공식 SEC 공시 첨부",
+          "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm"
+        },
         {
           "label": "BioSpace 바이오 산업 뉴스",
           "url": "https://www.biospace.com/deals/amgens-souffle-pact-for-sirna-work-could-rise-over-7-billion"
@@ -310,16 +319,23 @@
       "published_at": "2026-12-21T16:07:10.000Z",
       "infographic": null,
       "event_key": "9aa984998ae489b36427bc07f9215665902afa9a2518e363143638cb6aeaa5f1",
-      "content_hash": "8d4c914c51b396833e56105247d9787c8b7ccae9139f02aa0d11d375b8771c10",
+      "content_hash": "fnv1a:2aa6339b",
       "collected_at": "2026-12-22T03:46:42.314Z",
       "research": {
         "topics": [],
-        "category": "산업 뉴스",
-        "priority": 0
+        "category": "계약·사업개발",
+        "priority": 75
       },
       "report_date": "2026-12-22",
       "slot": "AM",
-      "id": "ede070ed6e0f550353eb06a125d9688f41a159ed888d124455bf71fd7f165c9c"
+      "id": "ede070ed6e0f550353eb06a125d9688f41a159ed888d124455bf71fd7f165c9c",
+      "highlight": "선급5억 달러 · 지분투자·마일스톤은 조건부 · 심장·골격근 세포 제외",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T08:22:24Z"
+      },
+      "updated_at": "2026-12-22T08:20:18Z"
     },
     {
       "section": "news",
@@ -485,7 +501,7 @@
       ],
       "published_at": "2026-12-21T18:05:00.000Z",
       "infographic": null,
-      "event_key": "cdc8a734f1c2fb6ecf6a672d65cef1b05e7a0007a17aebc534ec7939d3b7b483",
+      "event_key": "9aa984998ae489b36427bc07f9215665902afa9a2518e363143638cb6aeaa5f1",
       "content_hash": "bcc17cf7af461a27580b446da78a73e267554316372d71b1be8dda3217f0d50a",
       "collected_at": "2026-12-22T03:46:42.404Z",
       "research": {
@@ -495,7 +511,9 @@
       },
       "report_date": "2026-12-22",
       "slot": "AM",
-      "id": "f20493ba0659bbb625c81f1999efa1568602e8c0b32e4985aaf3e33675a9db7a"
+      "id": "f20493ba0659bbb625c81f1999efa1568602e8c0b32e4985aaf3e33675a9db7a",
+      "original_event_key": "cdc8a734f1c2fb6ecf6a672d65cef1b05e7a0007a17aebc534ec7939d3b7b483",
+      "related_editorial_id": "ede070ed6e0f550353eb06a125d9688f41a159ed888d124455bf71fd7f165c9c"
     },
     {
       "section": "news",
@@ -11765,6 +11783,53 @@
         "priority": 15
       },
       "content_hash": "c6841e33eb9867b244098f1f51c2619f53665b1ea5f251a22360cf04adc0d0e2"
+    },
+    {
+      "report_date": "2026-12-22",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory",
+      "company": "Mineralys Therapeutics",
+      "drug": "lorundrostat / Lohypto",
+      "nct": null,
+      "tags": [
+        "심혈관",
+        "고혈압",
+        "신장",
+        "FDA 승인",
+        "지연 발견"
+      ],
+      "published_at": "2026-12-21T12:00:00Z",
+      "collected_at": "2026-12-22T08:20:18Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser-Chrome",
+        "reviewed_at": "2026-12-22T08:22:24Z"
+      },
+      "id": "mineralys-lohypto-approval-20261221",
+      "event_key": "mineralys:lorundrostat:fda-approval:20261221",
+      "title": "미네랄리스 Lohypto, 조절되지 않는 성인 고혈압 병용치료 FDA 승인",
+      "summary": "[사실] 미네랄리스는12/21 07:00 EST(한국21:00) 알도스테론 합성효소 억제제 lorundrostat(Lohypto)의 FDA 승인을 발표했다. 다른 혈압약으로 충분히 조절되지 않는 성인의 병용치료 적응증이다. Launch-HTN의6주 위약보정 수축기혈압 차이는8.9mmHg이며,12주11.6mmHg는 탐색적 지표다. [해석] 승인과2027년1월초 미국 공급 목표는 구분해야 한다. 고칼륨·저나트륨혈증·신기능 저하·저혈압 위험과 모니터링이 중요하며, 이 발표만으로 심장·신장 장기사건 감소를 확정하지 않는다. [시점]12/22오후 지연 발견했으나 원문시각에 맞춰12/22오전 누락분으로 보완했다.08:30EST 컨콜 개최 안내를 확인했지만 컨콜 발언까지 검증한 것은 아니다.",
+      "highlight": "고혈압 병용치료 승인 · 미국 공급은1월초 목표 · 컨콜 개최와 발언검토 구분",
+      "sources": [
+        {
+          "label": "Mineralys 공식 승인 발표",
+          "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto"
+        },
+        {
+          "label": "Reuters 보도",
+          "url": "https://finance.yahoo.com/healthcare/articles/mineralys-blood-pressure-drug-wins-124153268.html"
+        }
+      ],
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "규제",
+        "priority": 65
+      },
+      "content_hash": "fnv1a:38967831"
     }
   ],
   "coverage": [
@@ -12346,11 +12411,33 @@
       "reason": "공식 개별URL은현재검색목록으로리디렉트. 공고번호4969714 및 Obesity ICO 각각 실제검색0건. 검색엔진에 남은 원문색인에는Brand Marketing Lead,Obesity ICO가 있으나 현재유효성·종료여부 확정불가. 과거본문색인을 현재공고로 발행하지 않음. 검색일을 최초게시일로 쓰지 않음.",
       "resolution": "현재 공식경로에서 공고가 조회되지 않음; 신규발행 제외",
       "id": "remaining-source-review-20261222-11"
+    },
+    {
+      "source": "올릭스 공식 IR채널 · 게시물168",
+      "status": "ok",
+      "checked_at": "2026-12-22T08:22:24Z",
+      "url": "https://t.me/s/olix_official/168",
+      "count": 1,
+      "reason": "브라우저 본문·datetime2026-12-22T01:04:21Z확인. 암젠계약을올릭스신규계약으로쓰지않고오늘공식해설만채택."
+    },
+    {
+      "source": "Amgen SEC공시 첨부EX99.1",
+      "status": "ok",
+      "checked_at": "2026-12-22T08:22:24Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
+      "reason": "공식본문조건부거래규모·지분투자·심장/골격근제외범위대조. 12/21발표는12/22AM피드기존항목에한국어검토본병합;PM중복발행하지않음."
+    },
+    {
+      "source": "Mineralys 공식 FDA승인·컨콜안내",
+      "status": "ok",
+      "checked_at": "2026-12-22T08:22:24Z",
+      "url": "https://ir.mineralystx.com/news-events/press-releases/detail/132/fda-approves-mineralys-therapeutics-lohypto",
+      "reason": "내장브라우저ERR_NETWORK_CHANGED후일반Chrome에서공식본문확인.12/21 07:00EST=21:00KST발표는오늘AM지연보완.08:30EST컨콜개최안내만확인,통화발언청취·문답검증미완료."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "기존뉴스3건에Amgen–Soufflé협력과Lohypto승인 누락2건을공식원문으로지연보완했습니다. 동일계약피드중복은병합했습니다."
     },
     "clinical": {
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
