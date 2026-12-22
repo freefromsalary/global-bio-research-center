@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:43:34Z",
+  "updated_at": "2026-12-22T16:46:10Z",
   "status": "partial",
   "items": [
     {
@@ -1292,6 +1292,124 @@
       "origin": "keyword_research",
       "matched_keyword_groups": [
         "olix"
+      ]
+    },
+    {
+      "id": "job-madrigal-JR_000867",
+      "event_key": "job:madrigal:JR_000867",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "section": "social",
+      "kind": "official_job",
+      "title": "마드리갈, 1~4상 임상 운영 책임자 채용 — 현재 공고",
+      "summary": "[사실] 마드리갈의 Director, Clinical Operations(공고 JR_000867)는 1~4상 임상시험의 계획·개시·운영·종료와 실사 준비를 이끄는 직무입니다. CRO 선정·계약·성과 및 예산 관리, 시험기관 선정·활성화·등록/유지 전략, 임상시험약 관리와 IND·CTA·프로토콜 변경의 운영 지원을 담당합니다. 학사 학위와 임상시험 경력 최소 12~15년을 요구하며, 고급 학위·최초 인체투여 시험·대사 및 심혈관 임상 경험은 우대합니다. Conshohocken 근무, 주 3일 사무실 근무 조건입니다.\n[날짜] 공식 화면은 Posted Today라는 상대 표시만 제공합니다. 최초 게시일·정확한 시각은 확인되지 않아 현재 공고로만 기록합니다. URL의 과거 Senior Director 표기와 달리 현재 본문 직함은 Director입니다.\n[해석] MASH 기업의 임상 운영 인력 수요로 참고할 수 있지만 공고 자체가 특정 자산의 신규 1상 진입이나 신규 계약을 증명하지 않습니다.",
+      "company": "Madrigal Pharmaceuticals",
+      "drug": "resmetirom",
+      "nct": null,
+      "tags": [
+        "MASH",
+        "대사",
+        "현재 공고 · 신규 아님",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "Madrigal Pharmaceuticals 공식 채용 · JR_000867",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Senior-Director--Clinical-Operations_JR_000867"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-22T16:46:10Z",
+      "updated_at": "2026-12-22T16:46:10Z",
+      "infographic": null,
+      "highlight": "회사: 마드리갈 | 분야: 1~4상 임상 운영·CRO | 전문가: 임상 경력 12~15년 이상 | 최초 게시일 미확인",
+      "job": {
+        "id": "JR_000867",
+        "field": "대사·심혈관 임상 운영 / CRO·시험기관·예산 관리",
+        "expertise": "학사 필수·석사/MPH/PharmD/PhD 우대, 임상시험 경험 12~15년 이상, 1~4상 운영·CRO 감독; 최초 인체투여·대사/심혈관 경험 우대",
+        "displayed_date": null,
+        "relative_posting_label": "Posted Today",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "temporal_status": "current_listing_first_seen",
+      "origin": "keyword_research",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T16:46:10Z",
+        "scope": "공식 본문·공고ID·직무·자격·상대날짜/마감 안내 검증;97회차 ID/URL 중복 대조"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:12a699f2",
+      "matched_keyword_groups": [
+        "madrigal"
+      ]
+    },
+    {
+      "id": "job-madrigal-JR_000976",
+      "event_key": "job:madrigal:JR_000976",
+      "report_date": "2026-12-22",
+      "slot": "PM",
+      "section": "social",
+      "kind": "official_job",
+      "title": "마드리갈, MASH 시판 후·전향적 연구 총괄 VP 채용 — 현재 공고",
+      "summary": "[사실] 마드리갈의 VP, Medical Research Lead(공고 JR_000976)는 Global Medical Affairs의 과학 리더로서 resmetirom 및 향후 자산의 전향적 연구를 기획·실행합니다. 4상 중재시험, 레지스트리, 실행과학 연구를 담당하며 R&D의 파이프라인·허가용 임상과 명확히 구분하도록 본문에 명시돼 있습니다. 연구기관·CRO·등록 네트워크 협력, 프로토콜·평가변수 실행, 데이터 품질·일정·예산·GCP 관리가 핵심입니다. 관련 박사 학위와 바이오·제약 산업에서 최소 12~15년 경험을 요구하며 간질환·대사·MASH/간섬유화 경험을 우대합니다. 근무지는 Conshohocken 또는 Waltham입니다.\n[날짜] 공식 화면의 Posted Yesterday는 상대 표기입니다. 최초 게시일·정확한 시각이 확인되지 않아 신규 채용으로 단정하지 않습니다.\n[해석] MASH 시판 후 근거 생성과 연구 실행 역량을 추적하는 단서입니다. 미래 자산이라는 표현만으로 비공개 도입 자산·파트너·BD 계약을 추정하지 않습니다.",
+      "company": "Madrigal Pharmaceuticals",
+      "drug": "resmetirom",
+      "nct": null,
+      "tags": [
+        "MASH",
+        "대사",
+        "현재 공고 · 신규 아님",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "label": "Madrigal Pharmaceuticals 공식 채용 · JR_000976",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/VP--Medical-Research-Lead_JR_000976"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-22T16:46:10Z",
+      "updated_at": "2026-12-22T16:46:10Z",
+      "infographic": null,
+      "highlight": "회사: 마드리갈 | 분야: MASH 4상·레지스트리·시판 후 연구 | 전문가: 관련 박사·산업 경력 12~15년 이상",
+      "job": {
+        "id": "JR_000976",
+        "field": "MASH Medical Affairs / 4상·레지스트리·실행과학 연구",
+        "expertise": "관련 생의학·임상·역학 박사 필수, MD·MD/PhD·PharmD 등 고급 전문학위 우대; 산업 경력 12~15년 이상과 전향적 연구·CRO·기관 협력 경험",
+        "displayed_date": null,
+        "relative_posting_label": "Posted Yesterday",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "temporal_status": "current_listing_first_seen",
+      "origin": "keyword_research",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-22T16:46:10Z",
+        "scope": "공식 본문·공고ID·직무·자격·상대날짜/마감 안내 검증;97회차 ID/URL 중복 대조"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:e6f09bd9",
+      "matched_keyword_groups": [
+        "madrigal"
       ]
     }
   ],
@@ -5834,6 +5952,16 @@
       "url": "https://rctportal.mhlw.go.jp/",
       "query": "berobenatide",
       "reason": "공식홈은 정상 표시되나 검색 제출 후 CloudFront504 Gateway Timeout 실제 확인. 오전 개별 jRCT번호 검증은 보존하며 이번 검색 실패를 신규0건으로 해석하지 않음."
+    },
+    {
+      "source": "Madrigal Workday 개별 채용 재검증",
+      "status": "ok",
+      "section": "social",
+      "checked_at": "2026-12-22T16:46:10Z",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Senior-Director--Clinical-Operations_JR_000867",
+      "query": "JR_000867;JR_000976",
+      "count": 2,
+      "reason": "빈본문으로기록했던공식사이트가브라우저추가로딩후71공고표시. 최신20목록과2개관련본문·요구경력·담당연구확인. Today/Yesterday는최초게시일로변환하지않고현재공고로채택;전체97회차ID/URL대조.71건전수본문검증아님."
     }
   ],
   "sessions": [
@@ -14718,7 +14846,7 @@
       "report_date": "2026-12-22",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T16:43:34Z",
+      "updated_at": "2026-12-22T16:46:10Z",
       "coverage": [
         {
           "source": "글로벌·기업별 일반검색 및 실적/컨콜 탐색",
@@ -15087,9 +15215,38 @@
           "url": "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
           "query": "4969714 공식 채용검색",
           "reason": "원문URL은 공식검색목록으로 이동하고 번호 검색은 No jobs found. 현재 유효성을 확인하지 못해 발행 제외. 이것만으로 채용종료 확정하지 않음."
+        },
+        {
+          "source": "Madrigal Workday 개별 채용 재검증",
+          "status": "ok",
+          "section": "social",
+          "checked_at": "2026-12-22T16:46:10Z",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Senior-Director--Clinical-Operations_JR_000867",
+          "query": "JR_000867;JR_000976",
+          "count": 2,
+          "reason": "빈본문으로기록했던공식사이트가브라우저추가로딩후71공고표시. 최신20목록과2개관련본문·요구경력·담당연구확인. Today/Yesterday는최초게시일로변환하지않고현재공고로채택;전체97회차ID/URL대조.71건전수본문검증아님."
+        },
+        {
+          "source": "Merck/MSD metabolic 공식 검색·R413383 본문",
+          "status": "ok",
+          "section": "social",
+          "checked_at": "2026-12-22T16:46:10Z",
+          "url": "https://jobs.merck.com/us/en/job/R413383/Senior-Director-Clinical-Development-Metabolism-MASH",
+          "query": "metabolic →6결과;R413383",
+          "count": 1,
+          "reason": "공식검색metabolic6건·MASH임상개발본문·MD/경력·마감안내검증. 종료일12/23의전날23:59:59마감안내를기록하되시간대추정안함. 최초게시일미확인현재공고.다른5결과는본문검토완료로표시하지않음."
+        },
+        {
+          "source": "Boehringer 공식 채용 대체 원문 경로",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-22T16:46:10Z",
+          "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield%2C-CT-Executive-Director%2C-Computational-Biology-Cardiovascular-Renal-Metabolic-Unit/1450004333/",
+          "query": "metabolic 공식검색 → Google공식도메인대체탐색",
+          "reason": "공식홈은정상이나검색결과모듈미표시. 공식jobs하위도메인의CRM계산생물학공고를찾았으나동의창제거후본문표시가비어재로딩해도확정하지못함. 후보발견과유효본문검증을구분하여발행제외."
         }
       ],
-      "summary": "오후공식신규해설1건:올릭스10:04 siRNA간외전달설명·Amgen SEC조건대조.디앤디12/10서한과올릭스과거CSR·과거자금조달재게시제외.KIPRIS국내출원인·당일공개/등록검색0건.국가별등록처·해외특허·개별채용추가검증미완료로전체신규0건판정안함. KIND회사명·코드검색추가완료:디앤디·올릭스의12/22표시공시없음. EPO2건·CTIS GUB-UCN2·ANZCTR OLX75016·CDE DD01/DD18후속 직접 대조 완료. 과거자료 재발행 제외;일본포털검색504는별도기록. 로레알연구직2건 본문검증·지연보완."
+      "summary": "오후공식신규해설1건:올릭스10:04 siRNA간외전달설명·Amgen SEC조건대조.디앤디12/10서한과올릭스과거CSR·과거자금조달재게시제외.KIPRIS국내출원인·당일공개/등록검색0건.국가별등록처·해외특허·개별채용추가검증미완료로전체신규0건판정안함. KIND회사명·코드검색추가완료:디앤디·올릭스의12/22표시공시없음. EPO2건·CTIS GUB-UCN2·ANZCTR OLX75016·CDE DD01/DD18후속 직접 대조 완료. 과거자료 재발행 제외;일본포털검색504는별도기록. 로레알연구직2건 본문검증·지연보완. 마드리갈MASH관련공식채용2건개별검토를키워드항목에추가(상대게시일·현재공고;신규확정아님)."
     }
   ],
   "pending_after_cutoff": [
