@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:54:03Z",
+  "updated_at": "2026-12-22T18:02:14Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -85,14 +85,15 @@
       "report_date": "2026-12-22",
       "slot": "PM",
       "verification_goal": "공식 후보검색과 관련 개별 본문·표시일·공고ID 아카이브 대조",
-      "status": "pending",
-      "last_attempt_at": "2026-12-22T17:54:03Z",
+      "status": "completed",
+      "last_attempt_at": "2026-12-22T18:02:14Z",
       "attempted_routes": [
         "이전 공식 진입 화면 확인",
-        "site:careers.gene.com/us/en/job Genentech cardiovascular metabolism neural 202611-129355 202608-121328 → https://careers.gene.com/us/en/job/202611-129355/Computational-Applied-AI-Scientist (브라우저)"
+        "site:careers.gene.com/us/en/job Genentech cardiovascular metabolism neural 202611-129355 202608-121328 → https://careers.gene.com/us/en/job/202611-129355/Computational-Applied-AI-Scientist (브라우저)",
+        "site:careers.gene.com \"202608-121328\" → https://careers.gene.com/us/en/job/202608-121328/Senior-Scientist-Drug-Metabolism-Pharmacokinetics (브라우저)"
       ],
-      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음. 202611-129355 제넨텍 심혈관·신장·대사 계산생물학 및 응용 AI 연구직. 본문·학위 요건·표시일 2026-11-25 확인. 97회차 공고 ID 일치 없음. 과거 공고로 12/22 신규 제외.",
-      "next_action": "다음 후보 202608-121328 공식 본문·표시일 및 중복 대조.",
+      "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음. 202611-129355 제넨텍 심혈관·신장·대사 계산생물학 및 응용 AI 연구직. 본문·학위 요건·표시일 2026-11-25 확인. 97회차 공고 ID 일치 없음. 과거 공고로 12/22 신규 제외. 202608-121328 저분자 약물대사·약동학 선임연구원, 관련 박사 및 제약업계 DMPK 프로젝트 리더 2년 이상. 공식 표시일 12/8, 97회차 공고번호 중복 없음. 과거 공고 제외.",
+      "next_action": "선별한 세 공고 대조 종료. 이후 신규 후보만 확인.",
       "next_retry_at": null
     },
     {
@@ -365,6 +366,74 @@
       ],
       "evidence": "공식채용진입화면직접방문·본문표시확인. 개별공고별최초게시일·자격·전체아카이브대조는미완료.전체신규0건으로집계하지않음.",
       "next_action": "공식사이트 검색에서 관련 후보를 선별하고 실제 본문 검증. 모든 공고 전수검토 또는 신규0건으로 확대하지 않음.",
+      "next_retry_at": null
+    },
+    {
+      "id": "keyword-recovery-2026-12-04-PM",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "source": "키워드 찾기 지연 조사",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
+      "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T18:02:14Z",
+      "attempted_routes": [
+        "화이자 공식 보도자료 날짜·제목 브라우저 대조"
+      ],
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다.",
+      "next_action": "디앤디·올릭스 공식 발표와 KIND 공시부터 해당 시간대 대조 후 나머지 관심군 및 등록처·특허 확인",
+      "next_retry_at": null
+    },
+    {
+      "id": "keyword-recovery-2026-12-18-PM",
+      "report_date": "2026-12-18",
+      "slot": "PM",
+      "source": "키워드 찾기 지연 조사",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
+      "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T18:02:14Z",
+      "attempted_routes": [
+        "화이자 공식 보도자료 날짜·제목 브라우저 대조"
+      ],
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다.",
+      "next_action": "디앤디·올릭스 공식 발표와 KIND 공시부터 해당 시간대 대조 후 나머지 관심군 및 등록처·특허 확인",
+      "next_retry_at": null
+    },
+    {
+      "id": "keyword-recovery-2026-12-20-AM",
+      "report_date": "2026-12-20",
+      "slot": "AM",
+      "source": "키워드 찾기 지연 조사",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
+      "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T18:02:14Z",
+      "attempted_routes": [
+        "화이자 공식 보도자료 날짜·제목 브라우저 대조"
+      ],
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다.",
+      "next_action": "디앤디·올릭스 공식 발표와 KIND 공시부터 해당 시간대 대조 후 나머지 관심군 및 등록처·특허 확인",
+      "next_retry_at": null
+    },
+    {
+      "id": "keyword-recovery-2026-12-20-PM",
+      "report_date": "2026-12-20",
+      "slot": "PM",
+      "source": "키워드 찾기 지연 조사",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
+      "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-22T18:02:14Z",
+      "attempted_routes": [
+        "화이자 공식 보도자료 날짜·제목 브라우저 대조"
+      ],
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다.",
+      "next_action": "디앤디·올릭스 공식 발표와 KIND 공시부터 해당 시간대 대조 후 나머지 관심군 및 등록처·특허 확인",
       "next_retry_at": null
     }
   ],
