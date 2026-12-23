@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:09:34Z",
+  "updated_at": "2026-12-23T00:19:43Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -593,30 +593,34 @@
       "id": "20261223-AM-30",
       "source": "Arrowhead 공식 채용",
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "cardiometabolic publications 5330730007",
       "report_date": "2026-12-23",
       "slot": "AM",
       "verification_goal": "이번 회차 개별 공식 공고 미점검",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "last_attempt_at": "2026-12-23T00:19:43Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5330730007?gh_jid=5330730007"
+      ],
+      "evidence": "기존 공고 5266183007·5133490007·5271926007은 중복 제외. 5330730007은 심혈관·대사 의학 출판 직무 및 자격을 확인했으나 지원 접수 상태와 날짜가 불명확해 보류했습니다.",
+      "next_action": "지역 제한을 준수하고 공식 채용 플랫폼의 공개 목록에서 지원 가능 상태 확인",
       "next_retry_at": null
     },
     {
       "id": "20261223-AM-31",
       "source": "Madrigal 공식 채용",
       "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "MASH clinical development JR_000867 JR_000976",
       "report_date": "2026-12-23",
       "slot": "AM",
       "verification_goal": "이번 회차 개별 공식 공고 미점검",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "last_attempt_at": "2026-12-23T00:19:43Z",
+      "attempted_routes": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+      ],
+      "evidence": "공식 목록 71건 중 첫 20건에서 상단 임상 운영 및 의학연구직은 12월 22일 수록한 동일 공고로 재발행하지 않았습니다.",
+      "next_action": "JR_000744·JR_000749·JR_000735 현재 모집 여부와 본문 확인",
       "next_retry_at": null
     },
     {
@@ -948,6 +952,23 @@
       "evidence": "이번 회차 개별 공식 공고 미점검",
       "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
       "next_retry_at": null
+    },
+    {
+      "id": "20261223-AM-vertex",
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "verification_goal": "신장질환 채용 공고 대조",
+      "attempted_routes": [
+        "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Channel-Strategy-Director---Kidney_REQ-30905"
+      ],
+      "next_retry_at": null,
+      "query": "Kidney REQ-30905",
+      "last_attempt_at": "2026-12-23T00:19:43Z",
+      "evidence": "공식 홈페이지에서 Workday로 이동해 공고 본문과 자격 확인. 98회차 중복 대조 후 현재 공고 1건 반영.",
+      "status": "completed",
+      "next_action": "신규 공고만 확인"
     }
   ],
   "completed_evidence": [

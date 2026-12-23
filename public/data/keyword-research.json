@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:09:34Z",
+  "updated_at": "2026-12-23T00:19:43Z",
   "status": "partial",
   "items": [
     {
@@ -6690,6 +6690,30 @@
       "status": "ok",
       "checked_at": "2026-12-23T00:09:34Z",
       "section": "news"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "MASH clinical development JR_000867 JR_000976",
+      "reason": "공식 목록 71건 중 첫 20건에서 상단 임상 운영 및 의학연구직은 12월 22일 수록한 동일 공고로 재발행하지 않았습니다.",
+      "status": "truncated",
+      "checked_at": "2026-12-23T00:19:43Z",
+      "section": "social",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Madrigal 공식 채용",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     }
   ],
   "sessions": [
@@ -16537,7 +16561,7 @@
       "report_date": "2026-12-23",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-23T00:09:34Z",
+      "updated_at": "2026-12-23T00:19:43Z",
       "coverage": [
         {
           "source": "Gilead Sciences / Kite",
@@ -16705,9 +16729,33 @@
           "status": "ok",
           "checked_at": "2026-12-23T00:09:34Z",
           "section": "news"
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "query": "MASH clinical development JR_000867 JR_000976",
+          "reason": "공식 목록 71건 중 첫 20건에서 상단 임상 운영 및 의학연구직은 12월 22일 수록한 동일 공고로 재발행하지 않았습니다.",
+          "status": "truncated",
+          "checked_at": "2026-12-23T00:19:43Z",
+          "section": "social",
+          "report_date": "2026-12-23",
+          "slot": "AM",
+          "previous_checks": [
+            {
+              "source": "Madrigal 공식 채용",
+              "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+              "query": "대사·심혈관·안과·연구직",
+              "reason": "이번 회차 개별 공식 공고 미점검",
+              "status": "unverified",
+              "section": "social",
+              "checked_at": "2026-12-23T00:04:06Z",
+              "report_date": "2026-12-23",
+              "slot": "AM"
+            }
+          ]
         }
       ],
-      "summary": "디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. 화이자 베로베나타이드 2건은 기존 기록과 동일합니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 두 출원인명으로 조회한 국내 특허 공개·등록은 해당 기간 각각 0건입니다. 권리이전과 해외 등록처는 추가 확인 중입니다.",
+      "summary": "디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. 화이자 베로베나타이드 2건은 기존 기록과 동일합니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 두 출원인명으로 조회한 국내 특허 공개·등록은 해당 기간 각각 0건입니다. 권리이전과 해외 등록처는 추가 확인 중입니다. 마드리갈 임상 운영·의학연구 채용 2건은 전일과 동일합니다.",
       "linked_event_keys": []
     }
   ],
