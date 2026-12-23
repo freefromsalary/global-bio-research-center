@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:48:46Z",
+  "updated_at": "2026-12-23T12:52:44Z",
   "status": "partial",
   "items": [
     {
@@ -7132,6 +7132,35 @@
       "section": "news",
       "status": "truncated",
       "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261222~20261223] / AP=[디앤디파마텍+올릭스]*OPD=[20260101~20261223] / AP=[디앤디파마텍+올릭스]*GD=[20261222~20261223] / AP=[디앤디파마텍+올릭스]*GD=[20260101~20261223]",
+      "reason": "디앤디파마텍·올릭스 출원인명으로 국내 공개일과 등록일을 분리 조회했다. 12월 22~23일은 각각 0건, 연초부터는 공개 9건·등록 5건이었다. 연간 등록 5건 중 LED와 배전반 2건을 제외했다. 출원번호 1020210167782·1020210167781의 최종권리자는 디앤디파마텍, 1020217023892는 올릭스 주식회사로 표시됐다. 현재 표시만으로 과거 권리이전은 판단하지 않았다.",
+      "section": "news",
+      "status": "truncated",
+      "checked_at": "2026-12-23T12:52:44Z",
+      "checked_urls": [
+        "https://www.kipris.or.kr/khome/search/searchResult.do"
+      ]
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "추가 등록처·해외 특허",
+      "url": "https://clinicaltrials.gov/",
+      "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" OR \"OLX702A\" OR \"OLX75016\" / \"UCN2\" OR \"berobenatide\" OR \"MET-097i\"",
+      "reason": "ClinicalTrials.gov 두 검색의 8건과 28건을 NCT별로 대조했다. 36건의 가장 최근 최초 공개일은 11월 12일, 최초 결과 공개일은 8월 28일, 갱신일은 12월 17일이었다. 마지막 갱신 두 건은 화이자 NCT06973720·NCT06897202다. 이 검색에서 오후 신규로 추가할 자료는 없었다.",
+      "section": "clinical",
+      "status": "truncated",
+      "checked_at": "2026-12-23T12:52:44Z",
+      "checked_urls": [
+        "https://clinicaltrials.gov/search?term=%22DD01%22%20OR%20%22zabopegdutide%22%20OR%20%22DD18%22%20OR%20%22OLX702A%22%20OR%20%22OLX75016%22&viewType=Table",
+        "https://clinicaltrials.gov/search?term=%22UCN2%22%20OR%20%22berobenatide%22%20OR%20%22MET-097i%22&viewType=Table"
+      ]
     }
   ],
   "sessions": [
@@ -17426,11 +17455,40 @@
           "section": "news",
           "status": "truncated",
           "checked_at": "2026-12-23T12:48:46Z"
+        },
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261222~20261223] / AP=[디앤디파마텍+올릭스]*OPD=[20260101~20261223] / AP=[디앤디파마텍+올릭스]*GD=[20261222~20261223] / AP=[디앤디파마텍+올릭스]*GD=[20260101~20261223]",
+          "reason": "디앤디파마텍·올릭스 출원인명으로 국내 공개일과 등록일을 분리 조회했다. 12월 22~23일은 각각 0건, 연초부터는 공개 9건·등록 5건이었다. 연간 등록 5건 중 LED와 배전반 2건을 제외했다. 출원번호 1020210167782·1020210167781의 최종권리자는 디앤디파마텍, 1020217023892는 올릭스 주식회사로 표시됐다. 현재 표시만으로 과거 권리이전은 판단하지 않았다.",
+          "section": "news",
+          "status": "truncated",
+          "checked_at": "2026-12-23T12:52:44Z",
+          "checked_urls": [
+            "https://www.kipris.or.kr/khome/search/searchResult.do"
+          ]
+        },
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "추가 등록처·해외 특허",
+          "url": "https://clinicaltrials.gov/",
+          "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" OR \"OLX702A\" OR \"OLX75016\" / \"UCN2\" OR \"berobenatide\" OR \"MET-097i\"",
+          "reason": "ClinicalTrials.gov 두 검색의 8건과 28건을 NCT별로 대조했다. 36건의 가장 최근 최초 공개일은 11월 12일, 최초 결과 공개일은 8월 28일, 갱신일은 12월 17일이었다. 마지막 갱신 두 건은 화이자 NCT06973720·NCT06897202다. 이 검색에서 오후 신규로 추가할 자료는 없었다.",
+          "section": "clinical",
+          "status": "truncated",
+          "checked_at": "2026-12-23T12:52:44Z",
+          "checked_urls": [
+            "https://clinicaltrials.gov/search?term=%22DD01%22%20OR%20%22zabopegdutide%22%20OR%20%22DD18%22%20OR%20%22OLX702A%22%20OR%20%22OLX75016%22&viewType=Table",
+            "https://clinicaltrials.gov/search?term=%22UCN2%22%20OR%20%22berobenatide%22%20OR%20%22MET-097i%22&viewType=Table"
+          ]
         }
       ],
       "status": "partial",
-      "summary": "올릭스는 로레알 BOLD의 약 43억 원 납입을 확인했습니다. 화이자에 중국 본토 상업화 권리가 있는 에크노글루타이드 주사제는 국내에서 HK이노엔이 신속심사 지정을 발표했습니다. 국내 소식으로 화이자의 권리 변동은 확인되지 않았습니다.",
-      "updated_at": "2026-12-23T12:48:46Z"
+      "summary": "올릭스는 로레알 BOLD의 약 43억 원 납입을 확인했습니다. 화이자에 중국 본토 상업화 권리가 있는 에크노글루타이드 주사제는 국내에서 HK이노엔이 신속심사 지정을 발표했습니다. 국내 소식으로 화이자의 권리 변동은 확인되지 않았습니다. 추적 키워드로 조회한 미국 등록처 36건의 최신 갱신일은 12월 17일이었습니다. 두 회사 출원인명으로 조회한 국내 특허는 12월 22~23일 공개·등록이 각각 0건이었습니다.",
+      "updated_at": "2026-12-23T12:52:44Z"
     }
   ],
   "pending_after_cutoff": [

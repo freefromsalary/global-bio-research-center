@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:48:46Z",
+  "updated_at": "2026-12-23T12:52:44Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -1047,16 +1047,20 @@
       "id": "20261223-PM-13",
       "source": "KIPRIS",
       "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
-      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261223]",
-      "verification_goal": "상세검색에서 공개일과 등록일을 범위로 분리 확인",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261222~20261223] / AP=[디앤디파마텍+올릭스]*OPD=[20260101~20261223] / AP=[디앤디파마텍+올릭스]*GD=[20261222~20261223] / AP=[디앤디파마텍+올릭스]*GD=[20260101~20261223]",
+      "verification_goal": "국내 3건의 권리변동 이력과 다른 출원인 명의 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-23T12:48:46Z",
+      "last_attempt_at": "2026-12-23T12:52:44Z",
       "attempted_routes": [
-        "https://www.kipris.or.kr/khome/search/searchResult.do"
+        "https://www.kipris.or.kr/khome/search/searchResult.do",
+        "AP=[디앤디파마텍+올릭스]*OPD=[20261222~20261223]",
+        "AP=[디앤디파마텍+올릭스]*OPD=[20260101~20261223]",
+        "AP=[디앤디파마텍+올릭스]*GD=[20261222~20261223]",
+        "AP=[디앤디파마텍+올릭스]*GD=[20260101~20261223]"
       ],
-      "evidence": "국내 131건으로 출원인 단독 검색과 같아 날짜 필터 적용 여부 미확인.",
-      "next_action": "상세검색에서 공개일과 등록일을 범위로 분리 확인",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "evidence": "디앤디파마텍·올릭스 출원인명으로 국내 공개일과 등록일을 분리 조회했다. 12월 22~23일은 각각 0건, 연초부터는 공개 9건·등록 5건이었다. 연간 등록 5건 중 LED와 배전반 2건을 제외했다. 출원번호 1020210167782·1020210167781의 최종권리자는 디앤디파마텍, 1020217023892는 올릭스 주식회사로 표시됐다. 현재 표시만으로 과거 권리이전은 판단하지 않았다.",
+      "next_action": "국내 3건의 권리변동 이력과 다른 출원인 명의 확인",
+      "next_retry_at": "2026-12-23T13:02:44.000Z"
     },
     {
       "report_date": "2026-12-23",
@@ -1115,14 +1119,18 @@
       "id": "20261223-PM-20",
       "source": "추가 등록처·해외 특허",
       "url": "https://clinicaltrials.gov/",
-      "query": "DD01 DD18 OLX702A UCN2",
-      "verification_goal": "관련 원문과 발표일 확인",
+      "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" OR \"OLX702A\" OR \"OLX75016\" / \"UCN2\" OR \"berobenatide\" OR \"MET-097i\"",
+      "verification_goal": "다른 자산명 및 국가별 등록처와 해외 특허청의 권리 이력 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 등록처별 변경·권리 변동 추가 대조 필요",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "last_attempt_at": "2026-12-23T12:52:44Z",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/",
+        "https://clinicaltrials.gov/search?term=%22DD01%22%20OR%20%22zabopegdutide%22%20OR%20%22DD18%22%20OR%20%22OLX702A%22%20OR%20%22OLX75016%22&viewType=Table",
+        "https://clinicaltrials.gov/search?term=%22UCN2%22%20OR%20%22berobenatide%22%20OR%20%22MET-097i%22&viewType=Table"
+      ],
+      "evidence": "ClinicalTrials.gov 두 검색의 8건과 28건을 NCT별로 대조했다. 36건의 가장 최근 최초 공개일은 11월 12일, 최초 결과 공개일은 8월 28일, 갱신일은 12월 17일이었다. 마지막 갱신 두 건은 화이자 NCT06973720·NCT06897202다. 이 검색에서 오후 신규로 추가할 자료는 없었다.",
+      "next_action": "다른 자산명 및 국가별 등록처와 해외 특허청의 권리 이력 대조",
+      "next_retry_at": "2026-12-23T13:02:44.000Z"
     },
     {
       "report_date": "2026-12-23",
@@ -1237,14 +1245,17 @@
       "id": "20261223-PM-28",
       "source": "Ionis Pharmaceuticals 공식 채용",
       "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?q=&o=postedDateDesc",
-      "query": "Ionis Job Board · 전체 게시일 내림차순",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "Ionis Job Board · postedDateDesc",
+      "verification_goal": "공식 채용 목록의 오후 구간 게시 여부 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T12:52:44Z",
+      "attempted_routes": [
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?q=&o=postedDateDesc",
+        "https://ionis.com/careers"
+      ],
+      "evidence": "공식 채용 45개 중 45개 표시를 확인했다. 최신 게시일은 12월 19일로 오후 구간 이전이다.",
+      "next_action": "다음 정규 회차에서 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1267,14 +1278,17 @@
       "id": "20261223-PM-30",
       "source": "Altimmune 공식 채용",
       "url": "https://altimmune.applicantpro.com/jobs/",
-      "query": "View Job Listings · 전체 공고 게시일",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "Current Job Listings · 전체 게시일",
+      "verification_goal": "공식 채용 목록의 오후 구간 게시 여부 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T12:52:44Z",
+      "attempted_routes": [
+        "https://altimmune.applicantpro.com/jobs/",
+        "https://altimmune.com/careers/"
+      ],
+      "evidence": "공식 공고 4건의 표시일을 대조했다. 최근 법무 직무는 12월 18일, 임상 데이터 관리 직무는 12월 8일 게시됐다.",
+      "next_action": "다음 정규 회차에서 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
