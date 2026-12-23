@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:04:06Z",
+  "updated_at": "2026-12-23T00:09:34Z",
   "status": "partial",
   "items": [
     {
@@ -6570,6 +6570,126 @@
       "checked_at": "2026-12-23T00:04:06Z",
       "report_date": "2026-12-20",
       "slot": "PM"
+    },
+    {
+      "source": "KIPRIS 국내 공개일 독립 조회",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 등록일 독립 조회",
+      "report_date": "2026-12-04",
+      "slot": "PM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 공개일 독립 조회",
+      "report_date": "2026-12-18",
+      "slot": "PM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 등록일 독립 조회",
+      "report_date": "2026-12-18",
+      "slot": "PM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 공개일 독립 조회",
+      "report_date": "2026-12-20",
+      "slot": "AM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 등록일 독립 조회",
+      "report_date": "2026-12-20",
+      "slot": "AM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 공개일 독립 조회",
+      "report_date": "2026-12-20",
+      "slot": "PM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 등록일 독립 조회",
+      "report_date": "2026-12-20",
+      "slot": "PM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 공개일 독립 조회",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
+    },
+    {
+      "source": "KIPRIS 국내 등록일 독립 조회",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+      "count": 0,
+      "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+      "status": "ok",
+      "checked_at": "2026-12-23T00:09:34Z",
+      "section": "news"
     }
   ],
   "sessions": [
@@ -6948,7 +7068,7 @@
       "report_date": "2026-12-04",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-23T00:04:06Z",
+      "updated_at": "2026-12-23T00:09:34Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -7061,9 +7181,33 @@
           "checked_at": "2026-12-23T00:04:06Z",
           "report_date": "2026-12-04",
           "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 국내 공개일 독립 조회",
+          "report_date": "2026-12-04",
+          "slot": "PM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
+        },
+        {
+          "source": "KIPRIS 국내 등록일 독립 조회",
+          "report_date": "2026-12-04",
+          "slot": "PM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
         }
       ],
-      "summary": "올릭스 OLX501A 개발 계획 1건을 지연 반영했습니다. 애브비·젠맙은 미국 허가 신청 지연 전망을 발표해 신규 계약에서 제외했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
+      "summary": "올릭스 OLX501A 개발 계획 1건을 지연 반영했습니다. 애브비·젠맙은 미국 허가 신청 지연 전망을 발표해 신규 계약에서 제외했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 국내 두 출원인명 기준 공개·등록일 검색은 각각 0건이며 해외 등록처와 권리이전은 확인 중입니다.",
       "linked_event_keys": [
         "olix:olx501a:official-plan:159"
       ],
@@ -14869,7 +15013,7 @@
       "report_date": "2026-12-18",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-23T00:04:06Z",
+      "updated_at": "2026-12-23T00:09:34Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -14972,9 +15116,33 @@
           "checked_at": "2026-12-23T00:04:06Z",
           "report_date": "2026-12-18",
           "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 국내 공개일 독립 조회",
+          "report_date": "2026-12-18",
+          "slot": "PM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
+        },
+        {
+          "source": "KIPRIS 국내 등록일 독립 조회",
+          "report_date": "2026-12-18",
+          "slot": "PM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
         }
       ],
-      "summary": "디앤디파마텍 추가상장 공시는 16시 1분으로 마감 이후입니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
+      "summary": "디앤디파마텍 추가상장 공시는 16시 1분으로 마감 이후입니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 국내 두 출원인명 기준 공개·등록일 검색은 각각 0건이며 해외 등록처와 권리이전은 확인 중입니다.",
       "linked_event_keys": []
     },
     {
@@ -15171,7 +15339,7 @@
       "report_date": "2026-12-20",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-23T00:04:06Z",
+      "updated_at": "2026-12-23T00:09:34Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -15274,16 +15442,40 @@
           "checked_at": "2026-12-23T00:04:06Z",
           "report_date": "2026-12-20",
           "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 국내 공개일 독립 조회",
+          "report_date": "2026-12-20",
+          "slot": "AM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
+        },
+        {
+          "source": "KIPRIS 국내 등록일 독립 조회",
+          "report_date": "2026-12-20",
+          "slot": "AM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
         }
       ],
-      "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
+      "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 국내 두 출원인명 기준 공개·등록일 검색은 각각 0건이며 해외 등록처와 권리이전은 확인 중입니다.",
       "linked_event_keys": []
     },
     {
       "report_date": "2026-12-20",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-23T00:04:06Z",
+      "updated_at": "2026-12-23T00:09:34Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -15386,9 +15578,33 @@
           "checked_at": "2026-12-23T00:04:06Z",
           "report_date": "2026-12-20",
           "slot": "PM"
+        },
+        {
+          "source": "KIPRIS 국내 공개일 독립 조회",
+          "report_date": "2026-12-20",
+          "slot": "PM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
+        },
+        {
+          "source": "KIPRIS 국내 등록일 독립 조회",
+          "report_date": "2026-12-20",
+          "slot": "PM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
         }
       ],
-      "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
+      "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 국내 두 출원인명 기준 공개·등록일 검색은 각각 0건이며 해외 등록처와 권리이전은 확인 중입니다.",
       "linked_event_keys": []
     },
     {
@@ -16321,7 +16537,7 @@
       "report_date": "2026-12-23",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-23T00:04:06Z",
+      "updated_at": "2026-12-23T00:09:34Z",
       "coverage": [
         {
           "source": "Gilead Sciences / Kite",
@@ -16465,9 +16681,33 @@
           "checked_at": "2026-12-23T00:04:06Z",
           "report_date": "2026-12-23",
           "slot": "AM"
+        },
+        {
+          "source": "KIPRIS 국내 공개일 독립 조회",
+          "report_date": "2026-12-23",
+          "slot": "AM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
+        },
+        {
+          "source": "KIPRIS 국내 등록일 독립 조회",
+          "report_date": "2026-12-23",
+          "slot": "AM",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+          "query": "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+          "count": 0,
+          "reason": "KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다.",
+          "status": "ok",
+          "checked_at": "2026-12-23T00:09:34Z",
+          "section": "news"
         }
       ],
-      "summary": "디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. 화이자 베로베나타이드 2건은 기존 기록과 동일합니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 특허 131건과 해외 등록처 등은 추가 확인 중입니다.",
+      "summary": "디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. 화이자 베로베나타이드 2건은 기존 기록과 동일합니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 두 출원인명으로 조회한 국내 특허 공개·등록은 해당 기간 각각 0건입니다. 권리이전과 해외 등록처는 추가 확인 중입니다.",
       "linked_event_keys": []
     }
   ],

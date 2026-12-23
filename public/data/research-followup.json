@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:04:06Z",
+  "updated_at": "2026-12-23T00:09:34Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -377,7 +377,7 @@
       "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
       "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-23T00:04:06Z",
+      "last_attempt_at": "2026-12-23T00:09:34Z",
       "attempted_routes": [
         "화이자 공식 보도자료 날짜·제목 브라우저 대조",
         "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain 디앤디파마텍 347850, 올릭스 226950",
@@ -389,9 +389,12 @@
         "https://ir.madrigalpharma.com/news-releases December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST",
         "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST",
         "https://clinicaltrials.gov/study/NCT06897202",
-        "https://clinicaltrials.gov/study/NCT07595549"
+        "https://clinicaltrials.gov/study/NCT07595549",
+        "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+        "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+        "연간 교차검증 OPD, GD 각각 20260101~20261223"
       ],
-      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 올릭스 159번에서 OLX501A 개발 목표를 확인했다. 12월 7일 OLX702A 발표 및 오전 경쟁약 임상과 구분했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 애브비·젠맙 12월 4일자 에프코리타맙 미국 신청 지연 예상 발표. 신규 계약·권리 변경으로 집계하지 않음. 정확한 시각 미확인. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외.",
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 올릭스 159번에서 OLX501A 개발 목표를 확인했다. 12월 7일 OLX702A 발표 및 오전 경쟁약 임상과 구분했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 애브비·젠맙 12월 4일자 에프코리타맙 미국 신청 지연 예상 발표. 신규 계약·권리 변경으로 집계하지 않음. 정확한 시각 미확인. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외. KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다. 기간을 여러 개 합친 검색은 1,085건에 비관련 자료가 섞여 제외함.",
       "next_action": "국가 등록처·해외 특허·공개 소셜 점검",
       "next_retry_at": null
     },
@@ -404,7 +407,7 @@
       "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
       "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-23T00:04:06Z",
+      "last_attempt_at": "2026-12-23T00:09:34Z",
       "attempted_routes": [
         "화이자 공식 보도자료 날짜·제목 브라우저 대조",
         "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain 디앤디파마텍 347850, 올릭스 226950",
@@ -415,9 +418,12 @@
         "https://news.abbvie.com/news-archive December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST",
         "https://ir.madrigalpharma.com/news-releases December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST",
         "https://clinicaltrials.gov/study/NCT06897202",
-        "https://clinicaltrials.gov/study/NCT07595549"
+        "https://clinicaltrials.gov/study/NCT07595549",
+        "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+        "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+        "연간 교차검증 OPD, GD 각각 20260101~20261223"
       ],
-      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 해당 시간대에 두 회사의 공개 채널 표시 목록에서 대상 게시물을 확인하지 못했다. 디앤디 주식매수선택권 행사 추가상장은 16시 01분으로 회차 종료 후다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외.",
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 해당 시간대에 두 회사의 공개 채널 표시 목록에서 대상 게시물을 확인하지 못했다. 디앤디 주식매수선택권 행사 추가상장은 16시 01분으로 회차 종료 후다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외. KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다. 기간을 여러 개 합친 검색은 1,085건에 비관련 자료가 섞여 제외함.",
       "next_action": "국가 등록처·해외 특허·공개 소셜 점검",
       "next_retry_at": null
     },
@@ -430,7 +436,7 @@
       "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
       "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-23T00:04:06Z",
+      "last_attempt_at": "2026-12-23T00:09:34Z",
       "attempted_routes": [
         "화이자 공식 보도자료 날짜·제목 브라우저 대조",
         "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain 디앤디파마텍 347850, 올릭스 226950",
@@ -441,9 +447,12 @@
         "https://news.abbvie.com/news-archive December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST",
         "https://ir.madrigalpharma.com/news-releases December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST",
         "https://clinicaltrials.gov/study/NCT06897202",
-        "https://clinicaltrials.gov/study/NCT07595549"
+        "https://clinicaltrials.gov/study/NCT07595549",
+        "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+        "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+        "연간 교차검증 OPD, GD 각각 20260101~20261223"
       ],
-      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 해당 시간대에 두 회사의 공개 채널 표시 목록에서 대상 게시물을 확인하지 못했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외.",
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 해당 시간대에 두 회사의 공개 채널 표시 목록에서 대상 게시물을 확인하지 못했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외. KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다. 기간을 여러 개 합친 검색은 1,085건에 비관련 자료가 섞여 제외함.",
       "next_action": "국가 등록처·해외 특허·공개 소셜 점검",
       "next_retry_at": null
     },
@@ -456,7 +465,7 @@
       "query": "Pfizer December 2026 / obesity, GLP-1, Metsera, oral, licensing",
       "verification_goal": "회차별 관심 기업 및 등록·공시·특허·채용 원문 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-23T00:04:06Z",
+      "last_attempt_at": "2026-12-23T00:09:34Z",
       "attempted_routes": [
         "화이자 공식 보도자료 날짜·제목 브라우저 대조",
         "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain 디앤디파마텍 347850, 올릭스 226950",
@@ -467,9 +476,12 @@
         "https://news.abbvie.com/news-archive December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST",
         "https://ir.madrigalpharma.com/news-releases December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST",
         "https://clinicaltrials.gov/study/NCT06897202",
-        "https://clinicaltrials.gov/study/NCT07595549"
+        "https://clinicaltrials.gov/study/NCT07595549",
+        "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+        "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+        "연간 교차검증 OPD, GD 각각 20260101~20261223"
       ],
-      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 해당 시간대에 두 회사의 공개 채널 표시 목록에서 대상 게시물을 확인하지 못했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외.",
+      "evidence": "화이자 공식 12월 보도자료 목록 8개 제목과 표시일을 브라우저에서 대조했습니다. 해당 회차에 배정할 비만 관련 발표를 확인하지 못했습니다. 게시 시각과 다른 출처는 별도 확인이 필요합니다. 해당 시간대에 두 회사의 공개 채널 표시 목록에서 대상 게시물을 확인하지 못했다. 두 회사의 최근 1년 최종보고서 목록에서 회차 내 표시된 공시를 확인하지 못했다. GSK 12월 표시일 3·8·9·22일. 옥스퍼드 전략 제휴는 8일 발표. 길리어드 공식 뉴스 목록 1~8번 중 12월 표시일 1·12·14·22일. 기존 press-room 주소는 /news로 연결됨. 애브비 12월 10일 Latent Labs 협력 및 21일 Raynovent 계약은 대상 기간 밖. 마드리갈 12월 17일은 주식 보상과 학회 발표 예정 안내, 21일은 레즈디프라 논문 발표로 구분. 화이자 기존 2건의 등록 상태와 인원 대조, 과거 변경 소급 판정 제외. KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다. 기간을 여러 개 합친 검색은 1,085건에 비관련 자료가 섞여 제외함.",
       "next_action": "국가 등록처·해외 특허·공개 소셜 점검",
       "next_retry_at": null
     },
@@ -481,14 +493,15 @@
       "report_date": "2026-12-23",
       "slot": "AM",
       "verification_goal": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T00:04:06Z",
+      "status": "retry_wait",
+      "last_attempt_at": "2026-12-23T00:09:34Z",
       "attempted_routes": [
-        "https://dart.fss.or.kr/"
+        "https://dart.fss.or.kr/",
+        "DART 홈 회사별검색 메뉴 클릭 후 홈 화면 유지"
       ],
       "evidence": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "next_action": "회사별 검색 페이지 공식 링크를 별도로 확인해 이동",
+      "next_retry_at": "2026-12-23T00:39:34.000Z"
     },
     {
       "id": "20261223-AM-25",
@@ -499,12 +512,15 @@
       "slot": "AM",
       "verification_goal": "국내 출원인 검색 결과 131건. 회차 내 공개·등록·권리이전 여부는 추가 대조가 필요하다.",
       "status": "pending",
-      "last_attempt_at": "2026-12-23T00:04:06Z",
+      "last_attempt_at": "2026-12-23T00:09:34Z",
       "attempted_routes": [
-        "https://www.kipris.or.kr/"
+        "https://www.kipris.or.kr/",
+        "AP=[디앤디파마텍+올릭스]*OPD=[20261204~20261223]",
+        "AP=[디앤디파마텍+올릭스]*GD=[20261204~20261223]",
+        "연간 교차검증 OPD, GD 각각 20260101~20261223"
       ],
-      "evidence": "국내 출원인 검색 결과 131건. 회차 내 공개·등록·권리이전 여부는 추가 대조가 필요하다.",
-      "next_action": "공개일·등록일 별도 필터와 권리 변동 대조",
+      "evidence": "국내 출원인 검색 결과 131건. 회차 내 공개·등록·권리이전 여부는 추가 대조가 필요하다. KIPRIS 국내 출원인명 디앤디파마텍·올릭스 검색에서 12월 4~23일 공개일·등록일을 따로 적용한 결과 각각 0건입니다. 연초부터 조회한 대조군은 공개 9건·등록 5건으로 유사 상호를 포함합니다. 권리이전·해외 특허·다른 명의는 별도입니다. 기간을 여러 개 합친 검색은 1,085건에 비관련 자료가 섞여 제외함.",
+      "next_action": "최종권리자(TRH)와 개별 권리변동 이력 대조. 해외 특허 별도 검증.",
       "next_retry_at": null
     },
     {
