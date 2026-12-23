@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T05:05:03Z",
+  "updated_at": "2026-12-23T05:15:38Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -1537,6 +1537,114 @@
         "priority": 15
       },
       "content_hash": "fnv1a:b48146d7"
+    },
+    {
+      "id": "job-novo-346549",
+      "event_key": "job:novo:346549",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "노보 노디스크, 서울에서 비만·MASH 의학전략 담당자 정규직 모집",
+      "highlight": "국내 비만·MASH 의학전략을 맡아 출시 준비부터 실제 진료 데이터 기반의 근거 마련까지 담당한다.",
+      "summary": "[사실] 서울 근무 정규직으로 비만과 대사이상 관련 지방간염(MASH) 분야의 의학전략을 수립한다. 논문 발표 계획을 세우고 실제 진료 데이터를 분석하는 팀과 협력하며 지역 의학 담당자를 지원한다. [해석] 두 질환을 한 직무에서 담당한다. 국내 특정 제품의 허가나 출시 일정을 확정할 근거는 없다. [시점] 오전 회차 마감 후 확인했고 원문에 최초 게시일이 없다.",
+      "company": "Novo Nordisk",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "노보 노디스크",
+        "서울",
+        "비만",
+        "MASH",
+        "의학부"
+      ],
+      "job": {
+        "id": "346549",
+        "field": "한국 비만·MASH 의학부 전략 및 근거 창출",
+        "expertise": "의사·박사·약학 학위 또는 의학 전문성을 갖춘 연구 배경, 제약사 의학부 경력 5년 초과, 영어 구사 능력. 관련 질환 경험 우대",
+        "status": "current_opening",
+        "displayed_date": null,
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "Novo Nordisk 공식 공고",
+          "url": "https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.346549.en_GB.html"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T05:15:38Z",
+      "first_discovered_at": "2026-12-23T05:15:38Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T05:15:38Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 75
+      },
+      "content_hash": "fnv1a:3337702f"
+    },
+    {
+      "id": "job-pfizer-4969548",
+      "event_key": "job:pfizer:4969548",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "화이자, 중국 비만·당뇨 동반 비만 마케팅 매니저 모집",
+      "highlight": "상하이 또는 베이징에서 비만 포트폴리오와 병원 대상 마케팅 전략을 맡는다.",
+      "summary": "[사실] 중국 대사사업부의 풀타임 직무로 비만과 당뇨를 동반한 비만 분야의 브랜드 전략, 중장기 매출 전망과 제품 수명주기를 관리한다. [해석] 중국 병원 시장에서의 사업 계획을 보여주는 공고다. 특정 경구제나 주사제의 출시, 허가 또는 신규 제휴를 확인할 수는 없다. [시점] 오전 회차 마감 후 발견했다. 공식 화면에는 오늘 게시로만 표시돼 최초 게시 시각과 회차 내 게시 여부는 미확인이다.",
+      "company": "Pfizer",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "화이자",
+        "중국",
+        "비만",
+        "당뇨",
+        "마케팅"
+      ],
+      "job": {
+        "id": "4969548",
+        "field": "중국 비만 포트폴리오·병원 채널 마케팅",
+        "expertise": "의학 관련 학사, 마케팅 경력 2년 이상과 영어 소통 능력. 포트폴리오 관리 경험과 석사·MBA 우대",
+        "status": "current_opening",
+        "displayed_date": "Posted Today",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "Pfizer 공식 공고",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Shanghai---Shanghai/-Marketing-Manager_4969548?q=obesity"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T05:15:38Z",
+      "first_discovered_at": "2026-12-23T05:15:38Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T05:15:38Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:7e53a98b"
     }
   ],
   "display_mode": "research",
@@ -1782,36 +1890,75 @@
     },
     {
       "source": "Novo 공식 채용",
-      "url": "https://www.novonordisk.com/careers.html",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://www.novonordisk.com/careers/find-a-job.html",
+      "query": "obesity",
+      "reason": "비만 검색 123건 중 첫 화면 10건에서 서울 정규직 346549 본문을 검토했다. 나머지 목록은 추가 점검 대상이다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:15:38Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Novo 공식 채용",
+          "url": "https://www.novonordisk.com/careers.html",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Eli Lilly 공식 채용",
-      "url": "https://careers.lilly.com/us/en/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://careers.lilly.com/us/en/search-results?keywords=obesity",
+      "query": "obesity",
+      "reason": "비만 검색 18건 중 최신순 첫 10건을 살폈다. 보스턴 신경과학 연구직 R-117415는 12월 22일 수록 공고와 동일하다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:15:38Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Eli Lilly 공식 채용",
+          "url": "https://careers.lilly.com/us/en/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Pfizer 공식 채용",
-      "url": "https://www.pfizer.com/about/careers/join-us",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers?q=obesity",
+      "query": "obesity",
+      "reason": "비만 검색 10건의 공고 번호와 표시일을 확인했다. 4969548만 오늘 게시로 표시됐고 나머지는 4일 이상 경과했다. 4969397은 12월 18일 수록했다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:15:38Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Pfizer 공식 채용",
+          "url": "https://www.pfizer.com/about/careers/join-us",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Roche 공식 채용",
@@ -2623,7 +2770,7 @@
       "message": "바이오에이지의 QUELL-CV 결과는 회사 발표입니다. 임상 등록처의 단순 갱신은 신규로 집계하지 않았습니다."
     },
     "social": {
-      "message": "공식 채용 4건은 최초 게시 시각이 불명확해 현재 공고로 표시했습니다. 일부 회사와 공개 소셜 채널은 확인 중입니다."
+      "message": "노보 노디스크 서울 비만·MASH 의학전략과 화이자 중국 비만 마케팅 직무를 포함해 현재 공고 6건을 확인했습니다. 최초 게시 시각이 불명확한 공고는 신규로 집계하지 않았습니다."
     }
   },
   "editorial_audit": {

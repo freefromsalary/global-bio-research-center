@@ -1,8 +1,66 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:15:47Z",
+  "updated_at": "2026-12-23T05:15:38Z",
   "status": "partial",
   "items": [
+    {
+      "id": "job-pfizer-4969548",
+      "event_key": "job:pfizer:4969548",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "화이자, 중국 비만·당뇨 동반 비만 마케팅 매니저 모집",
+      "highlight": "상하이 또는 베이징에서 비만 포트폴리오와 병원 대상 마케팅 전략을 맡는다.",
+      "summary": "[사실] 중국 대사사업부의 풀타임 직무로 비만과 당뇨를 동반한 비만 분야의 브랜드 전략, 중장기 매출 전망과 제품 수명주기를 관리한다. [해석] 중국 병원 시장에서의 사업 계획을 보여주는 공고다. 특정 경구제나 주사제의 출시, 허가 또는 신규 제휴를 확인할 수는 없다. [시점] 오전 회차 마감 후 발견했다. 공식 화면에는 오늘 게시로만 표시돼 최초 게시 시각과 회차 내 게시 여부는 미확인이다.",
+      "company": "Pfizer",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "화이자",
+        "중국",
+        "비만",
+        "당뇨",
+        "마케팅"
+      ],
+      "job": {
+        "id": "4969548",
+        "field": "중국 비만 포트폴리오·병원 채널 마케팅",
+        "expertise": "의학 관련 학사, 마케팅 경력 2년 이상과 영어 소통 능력. 포트폴리오 관리 경험과 석사·MBA 우대",
+        "status": "current_opening",
+        "displayed_date": "Posted Today",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "Pfizer 공식 공고",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Shanghai---Shanghai/-Marketing-Manager_4969548?q=obesity"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T05:15:38Z",
+      "first_discovered_at": "2026-12-23T05:15:38Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T05:15:38Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:7e53a98b",
+      "origin": "keyword_research",
+      "matched_keyword_groups": [
+        "pfizer"
+      ]
+    },
     {
       "report_date": "2026-12-03",
       "slot": "PM",
@@ -6761,6 +6819,17 @@
       "status": "ok",
       "section": "news",
       "checked_at": "2026-12-23T01:15:47Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers?q=obesity",
+      "query": "obesity",
+      "reason": "비만 검색 10건의 공고 번호와 표시일을 확인했다. 4969548만 오늘 게시로 표시됐고 나머지는 4일 이상 경과했다. 4969397은 12월 18일 수록했다.",
+      "status": "truncated",
+      "section": "social",
+      "checked_at": "2026-12-23T05:15:38Z",
       "report_date": "2026-12-23",
       "slot": "AM"
     }
@@ -16610,7 +16679,7 @@
       "report_date": "2026-12-23",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-23T01:15:47Z",
+      "updated_at": "2026-12-23T05:15:38Z",
       "coverage": [
         {
           "source": "Gilead Sciences / Kite",
@@ -16851,9 +16920,20 @@
           "checked_at": "2026-12-23T01:15:47Z",
           "report_date": "2026-12-23",
           "slot": "AM"
+        },
+        {
+          "source": "Pfizer 공식 채용",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers?q=obesity",
+          "query": "obesity",
+          "reason": "비만 검색 10건의 공고 번호와 표시일을 확인했다. 4969548만 오늘 게시로 표시됐고 나머지는 4일 이상 경과했다. 4969397은 12월 18일 수록했다.",
+          "status": "truncated",
+          "section": "social",
+          "checked_at": "2026-12-23T05:15:38Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
         }
       ],
-      "summary": "디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. DART에서도 두 회사의 12월 22~23일 접수 공시는 조회 시점까지 없었습니다. ClinicalTrials.gov 검색 결과 51건 중 가장 최근 갱신일은 12월 17일입니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 두 출원인명으로 조회한 국내 특허 공개·등록은 해당 기간 각각 0건입니다. 권리이전과 해외 등록처는 추가 확인 중입니다. 마드리갈 임상 관련 공고 48건 중 최근 두 건은 전일 수록했고, 나머지는 게시 후 5일 이상 지났습니다.",
+      "summary": "화이자 중국 비만 마케팅 직무 1건을 처음 확인했습니다. 게시 시각이 불분명해 현재 공고로만 표시했습니다. 디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. DART에서도 두 회사의 12월 22~23일 접수 공시는 조회 시점까지 없었습니다. ClinicalTrials.gov 검색 결과 51건 중 가장 최근 갱신일은 12월 17일입니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 두 출원인명으로 조회한 국내 특허 공개·등록은 해당 기간 각각 0건입니다. 권리이전과 해외 등록처는 추가 확인 중입니다. 마드리갈 임상 관련 공고 48건 중 최근 두 건은 전일 수록했고, 나머지는 게시 후 5일 이상 지났습니다.",
       "linked_event_keys": []
     }
   ],

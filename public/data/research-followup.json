@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T05:05:03Z",
+  "updated_at": "2026-12-23T05:15:38Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -641,13 +641,17 @@
       "query": "대사·심혈관·안과·연구직",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "대사·심혈관·안과 연구 및 주요 상업화 직무 검토",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:15:38Z",
+      "attempted_routes": [
+        "https://www.novonordisk.com/careers.html",
+        "https://www.novonordisk.com/careers/find-a-job.html",
+        "https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.346549.en_GB.html"
+      ],
+      "evidence": "비만 검색 123건 중 첫 화면 10건에서 서울 정규직 346549 본문을 검토했다. 나머지 목록은 추가 점검 대상이다.",
+      "next_action": "남은 목록과 심혈관·안과 연구직 검토",
+      "next_retry_at": "2026-12-23T05:25:38.000Z"
     },
     {
       "id": "20261223-AM-33",
@@ -656,13 +660,17 @@
       "query": "대사·심혈관·안과·연구직",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "대사·심혈관·안과 연구 및 주요 상업화 직무 검토",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:15:38Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/",
+        "https://careers.lilly.com/us/en/search-results?keywords=obesity",
+        "https://careers.lilly.com/us/en/job/R-117415/Advisor-Obesity-Research-Neuroscience-and-Metabolism"
+      ],
+      "evidence": "비만 검색 18건 중 최신순 첫 10건을 살폈다. 보스턴 신경과학 연구직 R-117415는 12월 22일 수록 공고와 동일하다.",
+      "next_action": "남은 목록과 심혈관·안과 연구직 검토",
+      "next_retry_at": "2026-12-23T05:25:38.000Z"
     },
     {
       "id": "20261223-AM-34",
@@ -671,13 +679,17 @@
       "query": "대사·심혈관·안과·연구직",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "대사·심혈관·안과 연구 및 주요 상업화 직무 검토",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:15:38Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/join-us",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers?q=obesity",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Shanghai---Shanghai/-Marketing-Manager_4969548?q=obesity"
+      ],
+      "evidence": "비만 검색 10건의 공고 번호와 표시일을 확인했다. 4969548만 오늘 게시로 표시됐고 나머지는 4일 이상 경과했다. 4969397은 12월 18일 수록했다.",
+      "next_action": "심혈관·안과 연구 직무 별도 확인",
+      "next_retry_at": "2026-12-23T05:25:38.000Z"
     },
     {
       "id": "20261223-AM-35",
