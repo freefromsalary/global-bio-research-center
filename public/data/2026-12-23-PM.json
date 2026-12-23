@@ -450,6 +450,145 @@
         "priority": 88
       },
       "content_hash": "fnv1a:c27b5f36"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "id": "jcr-jr171-italfarmaco-20261223",
+      "event_key": "jcr-jr171-italfarmaco:20261223",
+      "section": "news",
+      "kind": "license",
+      "title": "JCR, 일본 외 JR-171 개발·판매 독점권을 이탈파마코에 이전",
+      "highlight": "이탈파마코가 일본 외 지역의 1형 뮤코다당증 치료제 개발과 허가 절차를 맡는다. JCR은 계약금과 향후 성과에 따른 대금을 받는다.",
+      "summary": "[사실] JR-171(레푸나푸스프 알파)은 혈액뇌장벽을 통과하도록 설계한 효소 대체 치료제 후보다. 이탈파마코는 일본 외 지역에서 허가 후 독점 판매한다. JCR은 계약금 외에 개발·매출 단계별 대금과 로열티, 제품 공급 대금을 받을 수 있다. [해석] 계약금은 이미 2027년 3월 결산 실적 전망에 포함됐다. 별도 지분 투자액을 기술이전 대금으로 합산하면 안 된다. [시점] 12월 23일 한국시간 16시 공시. 오후 회차 마감 후 확인했다.",
+      "company": "JCR Pharmaceuticals · Italfarmaco",
+      "drug": "JR-171 (lepunafusp alfa)",
+      "tags": [
+        "희귀질환",
+        "MPS I",
+        "JR-171",
+        "J-Brain Cargo",
+        "기술이전"
+      ],
+      "nct": null,
+      "sources": [
+        {
+          "label": "JCR·이탈파마코 공동 발표",
+          "url": "https://www.jcrpharm.co.jp/en/news/002596.html"
+        },
+        {
+          "label": "일본 공시 시각",
+          "url": "https://moneybox.jp/disclosure/article.php?id=1302714"
+        }
+      ],
+      "published_at": "2026-12-23T07:00:00Z",
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-23T14:04:43Z",
+      "first_discovered_at": "2026-12-23T14:04:43Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T14:04:43Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      },
+      "content_hash": "fnv1a:341f0f53"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "id": "jcr-italfarmaco-allotment-20261223",
+      "event_key": "jcr-italfarmaco-allotment:20261223",
+      "section": "news",
+      "kind": "partnership",
+      "title": "이탈파마코, JCR과 자본 제휴 계약 체결…신주 인수 후 지분 5% 예정",
+      "highlight": "이탈파마코 자회사가 주당 522엔에 JCR 신주 644만 4,200주를 인수할 계획이다. 총 조달 예정액은 약 33.64억 엔이다.",
+      "summary": "[사실] JCR은 제3자배정 신주 발행을 결의했다. 납입 예정 기간은 2027년 1월 15일부터 2월 26일까지이며 외국인 투자 관련 절차 등이 남아 있다. [해석] 공시의 5.26%는 9월 말 자기주식을 제외한 기존 주식 수 대비 신주 비율이다. 배정 후 지분율은 5.00%이며 아직 납입을 완료한 단계는 아니다. [시점] 12월 23일 한국시간 16시 공시. 오후 회차 마감 후 확인했다.",
+      "company": "JCR Pharmaceuticals · Italfarmaco",
+      "drug": null,
+      "tags": [
+        "희귀질환",
+        "제3자배정",
+        "자본 제휴",
+        "지분 투자"
+      ],
+      "nct": null,
+      "sources": [
+        {
+          "label": "JCR 신주 발행 공시",
+          "url": "https://www.jcrpharm.co.jp/en/news/002581.html"
+        },
+        {
+          "label": "양사 공동 발표",
+          "url": "https://www.jcrpharm.co.jp/en/news/002590.html"
+        },
+        {
+          "label": "일본 공시 시각",
+          "url": "https://moneybox.jp/disclosure/article.php?id=1302713&src=tdnet"
+        }
+      ],
+      "published_at": "2026-12-23T07:00:00Z",
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-23T14:04:43Z",
+      "first_discovered_at": "2026-12-23T14:04:43Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T14:04:43Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:e99e42f4"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "id": "mesoblast-rexlemestrocel-production-20261223",
+      "event_key": "mesoblast-rexlemestrocel-production:20261223",
+      "section": "news",
+      "kind": "manufacturing",
+      "title": "메조블라스트, 세포치료제 렉슬레메스트로셀-L 생산 공정 개선 계획 발표",
+      "highlight": "만성 요통·심폐질환 치료 후보의 생산량을 늘리고 원가를 낮추기 위한 계획이다. 실제 절감 폭은 공개하지 않았다.",
+      "summary": "[사실] 메조블라스트는 뉴클리어스 바이올로직스가 공급하는 원료를 활용해 동종 세포치료제의 생산 공정을 개선할 계획이라고 밝혔다. [해석] 향후 수요를 고려한 생산 준비 단계다. 생산성 개선 실적이나 치료 효과에 관한 새 데이터는 제시하지 않았다. [시점] 미국 동부 12월 22일 18시 58분, 한국 23일 08시 58분 발표. 오후 마감 후 확인했다.",
+      "company": "Mesoblast · Nucleus Biologics",
+      "drug": "rexlemestrocel-L",
+      "tags": [
+        "세포치료제",
+        "만성 요통",
+        "심폐질환",
+        "생산 원가"
+      ],
+      "nct": null,
+      "sources": [
+        {
+          "label": "메조블라스트 배포 원문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3426537/0/en/mesoblast-to-integrate-new-manufacturing-processes-to-enhance-rexlemestrocel-l-production.html"
+        }
+      ],
+      "published_at": "2026-12-22T23:58:00Z",
+      "published_date": "2026-12-22",
+      "collected_at": "2026-12-23T14:04:43Z",
+      "first_discovered_at": "2026-12-23T14:04:43Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T14:04:43Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 15
+      },
+      "content_hash": "fnv1a:83eff9f3"
     }
   ],
   "coverage": [
@@ -745,11 +884,32 @@
       "slot": "PM",
       "source": "글로벌 실적·제휴 후속",
       "url": "https://www.sec.gov/",
-      "query": "pharma earnings licensing MASH Pfizer GSK Gilead AbbVie Madrigal",
-      "reason": "일반 검색 및 독립 보도 대조. 개별 IR·컨콜·사업개발 원문 추가 점검 필요",
+      "query": "pharma biotech December 23 2026 licensing deal financial results earnings · JCR JR-171 · Mesoblast",
+      "reason": "기업 미지정 검색 후 JCR의 16시 공시 두 건과 메조블라스트 08시 58분 발표를 원문 대조했다. JCR 기술이전과 지분투자는 별도 계약이다. 실적·컨콜 후속은 계속 대조한다.",
       "section": "news",
       "status": "truncated",
-      "checked_at": "2026-12-23T12:48:46Z"
+      "checked_at": "2026-12-23T14:04:43Z",
+      "checked_urls": [
+        "https://www.jcrpharm.co.jp/en/news/002596.html",
+        "https://moneybox.jp/disclosure/article.php?id=1302714",
+        "https://www.jcrpharm.co.jp/en/news/002581.html",
+        "https://www.jcrpharm.co.jp/en/news/002590.html",
+        "https://moneybox.jp/disclosure/article.php?id=1302713&src=tdnet",
+        "https://www.globenewswire.com/news-release/2026/12/22/3426537/0/en/mesoblast-to-integrate-new-manufacturing-processes-to-enhance-rexlemestrocel-l-production.html"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "글로벌 실적·제휴 후속",
+          "url": "https://www.sec.gov/",
+          "query": "pharma earnings licensing MASH Pfizer GSK Gilead AbbVie Madrigal",
+          "reason": "일반 검색 및 독립 보도 대조. 개별 IR·컨콜·사업개발 원문 추가 점검 필요",
+          "section": "news",
+          "status": "truncated",
+          "checked_at": "2026-12-23T12:48:46Z"
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -1287,7 +1447,7 @@
   ],
   "section_status": {
     "news": {
-      "message": "올릭스 투자금 납입과 HK이노엔 신속심사 지정 발표를 확인했습니다. 실제 사건일을 구분했습니다."
+      "message": "올릭스 투자금 납입과 HK이노엔 신속심사 지정 발표를 확인했습니다. 실제 사건일을 구분했습니다. JCR의 JR-171 기술이전과 지분 투자 계약을 분리하고 메조블라스트 생산 계획을 추가했습니다."
     },
     "clinical": {
       "message": "PT403 첫 투여는 회사가 발표한 임상 진행 소식입니다. 신규 등록 건수에 포함하지 않았습니다. 추적 키워드로 조회한 ClinicalTrials.gov 36건은 모두 12월 17일 이전 또는 당일에 마지막으로 갱신됐습니다."
@@ -1297,11 +1457,11 @@
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-23T13:55:03Z",
+  "updated_at": "2026-12-23T14:04:43Z",
   "editorial_audit": {
     "generated_at": "2026-12-23T12:48:46Z",
     "late_run": true,
     "all_sources_completed": false,
-    "verified_new_items": 3
+    "verified_new_items": 6
   }
 }

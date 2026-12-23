@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T13:55:03Z",
+  "updated_at": "2026-12-23T14:04:43Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -2018,25 +2018,42 @@
     {
       "source": "기업 미지정 검색·전문매체",
       "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
-      "query": "volrustomig development programme · Vertex VX-670 DM1 interim results",
-      "reason": "아스트라제네카 공식 발표와 BioSpace를 대조해 개발 중단 보도 2건을 한 사건으로 정리했다. 버텍스 VX-670은 BioPharma Dive 보도만 확인해 정식 발표 확인 전까지 제외했다.",
-      "status": "truncated",
+      "query": "VX-670 GALILEO · Entrada 8-K Item 8.01",
+      "reason": "엔트라다 SEC 공시에서 버텍스의 최초 발표일은 미국 12월 21일로 확인했다. 22일 전문지 후속 보도를 23일 오전 신규 결과로 중복 집계하지 않았다.",
+      "status": "ok",
       "section": "news",
-      "checked_at": "2026-12-23T05:05:03Z",
+      "checked_at": "2026-12-23T14:04:43Z",
       "report_date": "2026-12-23",
       "slot": "AM",
       "previous_checks": [
         {
           "source": "기업 미지정 검색·전문매체",
-          "url": "https://www.fiercepharma.com/",
-          "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
-          "reason": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+          "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+          "query": "volrustomig development programme · Vertex VX-670 DM1 interim results",
+          "reason": "아스트라제네카 공식 발표와 BioSpace를 대조해 개발 중단 보도 2건을 한 사건으로 정리했다. 버텍스 VX-670은 BioPharma Dive 보도만 확인해 정식 발표 확인 전까지 제외했다.",
           "status": "truncated",
           "section": "news",
-          "checked_at": "2026-12-23T00:04:06Z",
+          "checked_at": "2026-12-23T05:05:03Z",
           "report_date": "2026-12-23",
-          "slot": "AM"
+          "slot": "AM",
+          "previous_checks": [
+            {
+              "source": "기업 미지정 검색·전문매체",
+              "url": "https://www.fiercepharma.com/",
+              "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
+              "reason": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+              "status": "truncated",
+              "section": "news",
+              "checked_at": "2026-12-23T00:04:06Z",
+              "report_date": "2026-12-23",
+              "slot": "AM"
+            }
+          ]
         }
+      ],
+      "checked_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1689375/000110465926139617/tm2632498d1_8k.htm",
+        "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/"
       ]
     },
     {
