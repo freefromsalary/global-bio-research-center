@@ -1,7 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T05:35:22Z",
+  "updated_at": "2026-12-23T12:48:46Z",
   "reports": [
+    {
+      "date": "2026-12-23",
+      "slot": "PM",
+      "file": "2026-12-23-PM.json",
+      "count": 4,
+      "briefing_count": 4,
+      "status": "partial",
+      "updated_at": "2026-12-23T12:48:46Z"
+    },
     {
       "date": "2026-12-23",
       "slot": "AM",

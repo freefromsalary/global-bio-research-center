@@ -1,0 +1,697 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-23",
+  "slot": "PM",
+  "window": {
+    "start": "2026-12-22T23:00:00.000Z",
+    "end": "2026-12-23T07:00:00.000Z"
+  },
+  "display_mode": "research",
+  "items": [
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "id": "olix-bold-paid-20261223",
+      "event_key": "olix:bold:paid:20261223",
+      "section": "news",
+      "kind": "disclosure",
+      "title": "올릭스, 로레알 BOLD의 43억 원 주금 납입 완료",
+      "highlight": "보통주 45,651주에 대한 납입을 마쳤다. 15일 발표한 투자 계획 중 BOLD 몫의 이행을 확인했다.",
+      "summary": "[사실] 올릭스는 23일 로레알 그룹 벤처펀드 BOLD의 납입 완료를 알렸다. 발행 결과 공시상 실제 납입액은 43억 922만 6,145원이며 신주는 1년간 보호예수 예정이다. [해석] 15일 발표한 제3자배정 중 보통주 발행분의 후속 공시다. 다른 투자자의 납입이나 신규 기술이전까지 확인된 것은 아니다. [시점] 한국시간 13시 31분 공시, 13시 35분 회사 안내.",
+      "company": "OliX Pharmaceuticals",
+      "drug": null,
+      "tags": [
+        "올릭스",
+        "로레알",
+        "BOLD",
+        "유상증자",
+        "납입 완료"
+      ],
+      "nct": null,
+      "sources": [
+        {
+          "label": "금감원 발행 결과",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264"
+        },
+        {
+          "label": "올릭스 공식 안내",
+          "url": "https://t.me/olix_official/169"
+        }
+      ],
+      "published_at": "2026-12-23T04:31:00Z",
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-23T12:48:46Z",
+      "first_discovered_at": "2026-12-23T12:48:46Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T12:48:46Z"
+      },
+      "previous_event_key": "olix:bold-weiss:additional-investment:20261215",
+      "event_date": "2026-12-23",
+      "content_hash": "fnv1a:d2e380e2",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "id": "hkinn-ecnoglutide-gift-20261210",
+      "event_key": "hkinn:ecnoglutide:gift:20261210",
+      "section": "news",
+      "kind": "regulatory",
+      "title": "HK이노엔, 비만치료제 에크노글루타이드 국내 신속심사 지정 발표",
+      "highlight": "식약처가 12월 10일 신속심사 대상으로 지정했다. HK이노엔은 2027년 국내 허가 신청을 목표로 한다.",
+      "summary": "[사실] HK이노엔은 23일 GLP-1 작용제 에크노글루타이드가 식약처 신속심사 제도(GIFT)의 지원을 받게 됐다고 밝혔다. 국내 3상은 313명 모집을 마쳤다. [해석] 심사 일정 조율과 규제 상담을 지원하는 단계로 품목허가는 아직이다. 같은 성분 주사제의 중국 본토 독점 상업화 권리는 화이자가 확보했다. 이번 국내 지정으로 화이자의 권리가 변했다는 근거는 없다. [시점] 지정일은 10일, 국내 보도는 23일 10시 31분이다.",
+      "company": "HK inno.N / Sciwind Biosciences",
+      "drug": "ecnoglutide",
+      "tags": [
+        "비만",
+        "에크노글루타이드",
+        "IN-B00009",
+        "GLP-1",
+        "GIFT",
+        "화이자 중국"
+      ],
+      "nct": null,
+      "sources": [
+        {
+          "label": "HK이노엔 공지",
+          "url": "https://www.inno-n.com/pr/news/view/1/1156?sch_text="
+        },
+        {
+          "label": "사이윈드 중국 권리 공지",
+          "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html"
+        },
+        {
+          "label": "바이오스펙테이터",
+          "url": "https://www.biospectator.com/news/view/30808"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-23T12:48:46Z",
+      "first_discovered_at": "2026-12-23T12:48:46Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T12:48:46Z"
+      },
+      "event_date": "2026-12-10",
+      "reported_at": "2026-12-23T01:31:00Z",
+      "content_hash": "fnv1a:7df89824",
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "규제",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "id": "peptron-pt403-first-dose-20261222",
+      "event_key": "peptron:pt403:first-dose:20261222",
+      "section": "clinical",
+      "kind": "clinical_progress",
+      "title": "펩트론, 월 1회 세마글루타이드 후보 PT403 국내 1상 첫 투여",
+      "highlight": "건강한 성인에게 용량별로 한 번씩 투여해 안전성과 체내 약물 농도 변화를 평가한다.",
+      "summary": "[사실] 펩트론은 12월 22일 충남대병원에서 첫 시험대상자에게 PT403을 투여했다고 23일 밝혔다. 세마글루타이드에 스마트데포 기술을 적용해 투여 간격을 주 1회에서 월 1회로 늘리는 것이 목표다. 뉴스1은 계획 인원을 22명으로 보도했다. [해석] 이번 단계에서는 안전성·내약성과 약동학을 평가한다. 한 달간의 체중 감량 효과가 입증된 단계는 아니다. [시점] 11월 18일 임상시험계획 승인 이후의 진행 소식으로 23일 08시 50분 보도됐다.",
+      "company": "펩트론",
+      "drug": "PT403 (semaglutide)",
+      "tags": [
+        "비만",
+        "세마글루타이드",
+        "스마트데포",
+        "첫 투여",
+        "1상"
+      ],
+      "nct": null,
+      "sources": [
+        {
+          "label": "펩트론 공식 발표",
+          "url": "https://www.peptron.co.kr/ds4_1_1.html?db=newsp&no=127&c=view&page=1&SK=&SN=&kind3=&idx="
+        },
+        {
+          "label": "뉴스1",
+          "url": "https://www.news1.kr/bio/general/6395932"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-23T12:48:46Z",
+      "first_discovered_at": "2026-12-23T12:48:46Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T12:48:46Z"
+      },
+      "clinical": {
+        "sponsor": "펩트론",
+        "conditions": [
+          "비만 치료제 개발 · 건강한 성인 대상"
+        ],
+        "phase": "Phase 1",
+        "design": "충남대학교병원, 용량별 순차 단회 투여",
+        "primary_endpoint": "안전성·내약성·약동학 평가"
+      },
+      "clinical_event": {
+        "type": "company_update",
+        "evidence": "펩트론 12월 23일 발표. 첫 투여 12월 22일. 등록처 신규 등록으로 집계하지 않음."
+      },
+      "reported_at": "2026-12-22T23:50:00Z",
+      "event_date": "2026-12-22",
+      "content_hash": "fnv1a:a6090dfc",
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "규제",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "id": "job-lilly-R-117670",
+      "event_key": "job:lilly:R-117670",
+      "section": "social",
+      "kind": "job",
+      "title": "릴리, 호주 비만·심혈관대사 신약 출시 전략을 맡을 시니어 브랜드 매니저 모집",
+      "highlight": "시드니에서 미허가 후보물질의 시장 분석과 출시 준비를 총괄할 제약 마케팅 경력자를 찾는다.",
+      "summary": "[사실] 릴리 호주 법인은 출시 전 시장 분석, 보험 급여 환경 검토, 예산과 매출 전망 수립을 담당할 인력을 모집한다. [해석] 공고는 해당 후보가 호주에서 아직 공급 허가를 받지 않았다고 명시한다. 약물명과 허가 일정은 공개되지 않았다. [시점] 23일 오후 회차 마감 후 확인했다. 최초 게시일이 표시되지 않아 현재 공고로만 분류했다.",
+      "company": "Eli Lilly",
+      "drug": null,
+      "tags": [
+        "릴리",
+        "호주",
+        "비만",
+        "심혈관",
+        "브랜드 전략"
+      ],
+      "nct": null,
+      "sources": [
+        {
+          "label": "릴리 공식 채용",
+          "url": "https://careers.lilly.com/us/en/job/R-117670/Senior-Brand-Manager-Obesity-Cardiometabolic-Health"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-23",
+      "collected_at": "2026-12-23T12:48:46Z",
+      "first_discovered_at": "2026-12-23T12:48:46Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T12:48:46Z"
+      },
+      "job": {
+        "id": "R-117670",
+        "field": "비만·심혈관대사 치료제 호주 출시 전략",
+        "expertise": "일차진료 또는 전문진료 처방약 마케팅 경력 5년 이상, 브랜드 운영과 제품 출시 경험. 비만·심혈관대사 시장 경험 우대",
+        "status": "current_opening",
+        "posting_date_verified": false,
+        "posted_at": null,
+        "modified_at": null
+      },
+      "content_hash": "fnv1a:109445f9",
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "금감원 발행 결과",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264",
+      "query": "올릭스 · 로레알 · BOLD · 유상증자 · 납입 완료",
+      "reason": "보통주 45,651주에 대한 납입을 마쳤다. 15일 발표한 투자 계획 중 BOLD 몫의 이행을 확인했다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "올릭스 공식 안내",
+      "url": "https://t.me/olix_official/169",
+      "query": "올릭스 · 로레알 · BOLD · 유상증자 · 납입 완료",
+      "reason": "보통주 45,651주에 대한 납입을 마쳤다. 15일 발표한 투자 계획 중 BOLD 몫의 이행을 확인했다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "HK이노엔 공지",
+      "url": "https://www.inno-n.com/pr/news/view/1/1156?sch_text=",
+      "query": "비만 · 에크노글루타이드 · IN-B00009 · GLP-1 · GIFT · 화이자 중국",
+      "reason": "식약처가 12월 10일 신속심사 대상으로 지정했다. HK이노엔은 2027년 국내 허가 신청을 목표로 한다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "사이윈드 중국 권리 공지",
+      "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html",
+      "query": "비만 · 에크노글루타이드 · IN-B00009 · GLP-1 · GIFT · 화이자 중국",
+      "reason": "식약처가 12월 10일 신속심사 대상으로 지정했다. HK이노엔은 2027년 국내 허가 신청을 목표로 한다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "바이오스펙테이터",
+      "url": "https://www.biospectator.com/news/view/30808",
+      "query": "비만 · 에크노글루타이드 · IN-B00009 · GLP-1 · GIFT · 화이자 중국",
+      "reason": "식약처가 12월 10일 신속심사 대상으로 지정했다. HK이노엔은 2027년 국내 허가 신청을 목표로 한다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "펩트론 공식 발표",
+      "url": "https://www.peptron.co.kr/ds4_1_1.html?db=newsp&no=127&c=view&page=1&SK=&SN=&kind3=&idx=",
+      "query": "비만 · 세마글루타이드 · 스마트데포 · 첫 투여 · 1상",
+      "reason": "건강한 성인에게 용량별로 한 번씩 투여해 안전성과 체내 약물 농도 변화를 평가한다.",
+      "section": "clinical",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "뉴스1",
+      "url": "https://www.news1.kr/bio/general/6395932",
+      "query": "비만 · 세마글루타이드 · 스마트데포 · 첫 투여 · 1상",
+      "reason": "건강한 성인에게 용량별로 한 번씩 투여해 안전성과 체내 약물 농도 변화를 평가한다.",
+      "section": "clinical",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "릴리 공식 채용",
+      "url": "https://careers.lilly.com/us/en/job/R-117670/Senior-Brand-Manager-Obesity-Cardiometabolic-Health",
+      "query": "릴리 · 호주 · 비만 · 심혈관 · 브랜드 전략",
+      "reason": "시드니에서 미허가 후보물질의 시장 분석과 출시 준비를 총괄할 제약 마케팅 경력자를 찾는다.",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+      "query": "226950",
+      "reason": "13시 31분 발행결과와 15일 보통주·전환우선주 결정을 구분했다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "DART 회사별",
+      "url": "https://dart.fss.or.kr/dsab007/main.do",
+      "query": "347850",
+      "reason": "디앤디파마텍 최종보고서 최신 행은 12월 16일 기업설명회 개최 공시였다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "디앤디파마텍 IR",
+      "url": "https://t.me/s/dndpharmatech",
+      "query": "DD01 DD18 UCN2",
+      "reason": "공개 미리보기의 마지막 게시일은 한국시간 12월 10일이었다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=PT403",
+      "query": "PT403",
+      "reason": "코드 검색 결과 없음. 다른 명칭의 등록 가능성이 있어 NCT는 미기재했다.",
+      "section": "clinical",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "query": "AP=[디앤디파마텍+올릭스]*OPD=[20261223]",
+      "reason": "국내 131건으로 출원인 단독 검색과 같아 날짜 필터 적용 여부 미확인.",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Google",
+      "url": "https://www.google.com/search?q=%22OLX702A%22+%22DD01%22+December+23+2026",
+      "query": "OLX702A DD01",
+      "reason": "검색 결과 중 비공식 요약은 채택하지 않았다.",
+      "section": "news",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "공개 LinkedIn·X",
+      "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+      "query": "OliX D&D Pharmatech UCN2 zabopegdutide",
+      "reason": "LinkedIn 회사 주소 이용 불가. 공개 검색에서 회차 내 직접 근거 미확인. 올릭스 공식 IR에서 대조했다.",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "화이자 비만 채용",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers?q=obesity",
+      "query": "obesity",
+      "reason": "4969548은 오전에 수록해 제외했다.",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "GSK 간질환 채용",
+      "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+      "query": "Hepatology",
+      "reason": "25건 검색, 개별 변경은 추가 대조 필요.",
+      "section": "social",
+      "status": "truncated",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "아스트라제네카 비만 검색",
+      "url": "https://careers.astrazeneca.com/search-jobs/obesity",
+      "query": "obesity",
+      "reason": "R-266615, R-262791, R-261553 세 건 모두 23일 이전 게시.",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "노보 노디스크",
+      "url": "https://www.novonordisk.com/careers/find-a-job.html",
+      "query": "obesity",
+      "reason": "서울 비만·MASH 정규직은 오전과 중복. 1년 직무 별도 대조 필요.",
+      "section": "social",
+      "status": "truncated",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "추가 등록처·해외 특허",
+      "url": "https://clinicaltrials.gov/",
+      "query": "DD01 DD18 OLX702A UCN2",
+      "reason": "오후 등록처별 변경·권리 변동 추가 대조 필요",
+      "section": "clinical",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "글로벌 실적·제휴 후속",
+      "url": "https://www.sec.gov/",
+      "query": "pharma earnings licensing MASH Pfizer GSK Gilead AbbVie Madrigal",
+      "reason": "일반 검색 및 독립 보도 대조. 개별 IR·컨콜·사업개발 원문 추가 점검 필요",
+      "section": "news",
+      "status": "truncated",
+      "checked_at": "2026-12-23T12:48:46Z"
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "cardiometabolic publications 5330730007",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Clinical / JR_000744, JR_000749, JR_000735",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "ophthalmology · Most recent",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "query": "cardiovascular · 연관성순",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "ophthalmology · Most recent",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "10페이지 직무명 대조 · hypertension, cardiovascular, metabolic, renal, ophthalmology",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?q=&o=postedDateDesc",
+      "query": "Ionis Job Board · 전체 게시일 내림차순",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "cardiometabolic · Most recent",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "View Job Listings · 전체 공고 게시일",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "query": "MASH · business development",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "영문 전체 4건 · 현지어 직무명 organo, tumor",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "영문 목록 25건 · pluripotent, pancreatic islets, organoid",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "Science 16건 · Senior Quality Control Analyst",
+      "reason": "오후 개별 검증 대기",
+      "section": "social",
+      "status": "not_checked",
+      "checked_at": null
+    }
+  ],
+  "section_status": {
+    "news": {
+      "message": "올릭스 투자금 납입과 HK이노엔 신속심사 지정 발표를 확인했습니다. 실제 사건일을 구분했습니다."
+    },
+    "clinical": {
+      "message": "PT403 첫 투여는 회사가 발표한 임상 진행 소식입니다. 신규 등록 건수에 포함하지 않았습니다."
+    },
+    "social": {
+      "message": "릴리 호주 채용은 게시일 미표시로 현재 공고입니다. 오전에 확인한 공고는 제외했습니다."
+    }
+  },
+  "status": "partial",
+  "updated_at": "2026-12-23T12:48:46Z",
+  "editorial_audit": {
+    "generated_at": "2026-12-23T12:48:46Z",
+    "late_run": true,
+    "all_sources_completed": false,
+    "verified_new_items": 3
+  }
+}
