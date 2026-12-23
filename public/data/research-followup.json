@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:35:08Z",
+  "updated_at": "2026-12-23T05:05:03Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -563,32 +563,37 @@
       "id": "20261223-AM-28",
       "source": "기업 미지정 검색·전문매체",
       "url": "https://www.fiercepharma.com/",
-      "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
+      "query": "volrustomig development programme · Vertex VX-670 DM1 interim results",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+      "verification_goal": "버텍스 VX-670 회사 자료와 실적·컨콜 후속 검증",
       "status": "pending",
-      "last_attempt_at": "2026-12-23T00:04:06Z",
+      "last_attempt_at": "2026-12-23T05:05:03Z",
       "attempted_routes": [
-        "https://www.fiercepharma.com/"
+        "https://www.fiercepharma.com/",
+        "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+        "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+        "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/"
       ],
-      "evidence": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "evidence": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다. 아스트라제네카 공식 발표와 BioSpace를 대조해 개발 중단 보도 2건을 한 사건으로 정리했다. 버텍스 VX-670은 BioPharma Dive 보도만 확인해 정식 발표 확인 전까지 제외했다.",
+      "next_action": "버텍스 IR 행사 발표 자료 및 SEC 제출 원문 대조",
+      "next_retry_at": "2026-12-23T05:35:03.000Z"
     },
     {
       "id": "20261223-AM-29",
       "source": "BioSpace 채용·조직 동향",
       "url": "https://www.biospace.com/job-trends.rss",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "Job Trends · Layoffs · Job creations · Now hiring",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "verification_goal": "BioSpace 채용 동향 게시일 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T05:05:03Z",
+      "attempted_routes": [
+        "https://www.biospace.com/job-trends"
+      ],
+      "evidence": "이번 회차 개별 공식 공고 미점검 Job Trends 목록에서 최근 확인한 기사 시각은 미국 동부 12월 21일 15시 45분으로 이번 구간 이전이다. 개별 회사 채용 여부는 별도로 점검한다.",
+      "next_action": "다음 정규 회차에서 변경분 확인",
       "next_retry_at": null
     },
     {

@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T03:15:23.391Z",
+  "updated_at": "2026-12-23T05:05:03Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -438,7 +438,8 @@
       },
       "report_date": "2026-12-23",
       "slot": "AM",
-      "id": "24ac7411be9588615e8d9d8b7d9a11699bb8c3d0fb20fdba77b9ff79439ab344"
+      "id": "24ac7411be9588615e8d9d8b7d9a11699bb8c3d0fb20fdba77b9ff79439ab344",
+      "duplicate_of": "az-volrustomig-stop-20261222"
     },
     {
       "section": "news",
@@ -467,7 +468,8 @@
       },
       "report_date": "2026-12-23",
       "slot": "AM",
-      "id": "7790d013751cfc926361240328901b816e37388af204bd062a5fd58f315e8d74"
+      "id": "7790d013751cfc926361240328901b816e37388af204bd062a5fd58f315e8d74",
+      "duplicate_of": "az-volrustomig-stop-20261222"
     },
     {
       "section": "news",
@@ -1487,6 +1489,54 @@
         "type": "result",
         "evidence": "회사 발표. 등록처 최종 갱신 9월 10일, 결과 미게시."
       }
+    },
+    {
+      "id": "az-volrustomig-stop-20261222",
+      "event_key": "astrazeneca:volrustomig:programme-discontinuation:20261222",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "news",
+      "kind": "clinical_program",
+      "company": "AstraZeneca",
+      "title": "아스트라제네카, 두경부암 3상 중간 분석 거쳐 볼루스토미그 개발 중단",
+      "highlight": "두경부암 외에 자궁경부암·흉막중피종까지 포함하는 이중항체 개발 프로그램 전체가 중단된다.",
+      "summary": "[사실] 아스트라제네카는 PD-1과 CTLA-4를 동시에 표적하는 볼루스토미그(volrustomig)의 임상 개발을 중단한다고 밝혔다. 두경부 편평세포암 3상 eVOLVE-HNSCC에서 미리 정한 기준에 따라 치료 효과를 입증할 가능성을 평가한 결과와 다른 시험 자료를 종합한 결정이다. 회사는 참여 환자 진료와 추적 관찰을 이어갈 계획이다. [해석] 다른 암종도 개발 중단 범위에 들지만, 각 시험이 모두 실패했다고 볼 근거는 아직 없다. [시점] 회사 발표는 12월 22일로 시각은 미표시다. 한국시간 22일 23시 8분에 나온 전문매체 보도를 기준으로 오전 회차에 지연 반영했다.",
+      "drug": "volrustomig",
+      "nct": null,
+      "tags": [
+        "아스트라제네카",
+        "두경부암",
+        "eVOLVE-HNSCC",
+        "3상",
+        "PD-1",
+        "CTLA-4",
+        "개발 중단"
+      ],
+      "sources": [
+        {
+          "label": "아스트라제네카 공식 발표",
+          "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html"
+        },
+        {
+          "label": "BioSpace 보도",
+          "url": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks"
+        }
+      ],
+      "published_at": null,
+      "reported_at": "2026-12-22T14:08:14.000Z",
+      "collected_at": "2026-12-23T05:05:03Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T05:05:03Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 15
+      },
+      "content_hash": "fnv1a:b48146d7"
     }
   ],
   "display_mode": "research",
@@ -1684,25 +1734,51 @@
     },
     {
       "source": "기업 미지정 검색·전문매체",
-      "url": "https://www.fiercepharma.com/",
-      "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
-      "reason": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+      "query": "volrustomig development programme · Vertex VX-670 DM1 interim results",
+      "reason": "아스트라제네카 공식 발표와 BioSpace를 대조해 개발 중단 보도 2건을 한 사건으로 정리했다. 버텍스 VX-670은 BioPharma Dive 보도만 확인해 정식 발표 확인 전까지 제외했다.",
       "status": "truncated",
       "section": "news",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:05:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "기업 미지정 검색·전문매체",
+          "url": "https://www.fiercepharma.com/",
+          "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
+          "reason": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+          "status": "truncated",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "BioSpace 채용·조직 동향",
-      "url": "https://www.biospace.com/job-trends.rss",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://www.biospace.com/job-trends",
+      "query": "Job Trends · Layoffs · Job creations · Now hiring",
+      "reason": "Job Trends 목록에서 최근 확인한 기사 시각은 미국 동부 12월 21일 15시 45분으로 이번 구간 이전이다. 개별 회사 채용 여부는 별도로 점검한다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:05:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "BioSpace 채용·조직 동향",
+          "url": "https://www.biospace.com/job-trends.rss",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Novo 공식 채용",
@@ -2541,13 +2617,13 @@
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "공식 발표를 검토한 4건입니다. 아스트라제네카의 이중항체 개발 중단을 추가했고 같은 사건을 다룬 기사는 하나로 묶었습니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "message": "바이오에이지의 QUELL-CV 결과는 회사 발표입니다. 임상 등록처의 단순 갱신은 신규로 집계하지 않았습니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "message": "공식 채용 4건은 최초 게시 시각이 불명확해 현재 공고로 표시했습니다. 일부 회사와 공개 소셜 채널은 확인 중입니다."
     }
   },
   "editorial_audit": {
