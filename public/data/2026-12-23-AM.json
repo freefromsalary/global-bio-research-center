@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T05:15:38Z",
+  "updated_at": "2026-12-23T05:25:33Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -1645,6 +1645,119 @@
         "priority": 45
       },
       "content_hash": "fnv1a:7e53a98b"
+    },
+    {
+      "id": "job-genentech-202612-132620",
+      "event_key": "job:genentech:202612-132620",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "제넨텍, 망막색소상피 세포치료제 분석개발 인턴 모집",
+      "highlight": "2027년 가을 인턴은 줄기세포에서 유래한 망막색소상피 세포의 품질을 평가할 단백질 지표를 연구한다.",
+      "summary": "[사실] 미국 사우스샌프란시스코에서 전일제로 근무한다. 망막색소상피(RPE) 세포가 분화하는 동안 유전자 발현 차이가 단백질 수준에서도 나타나는지 평가한다. [해석] 세포치료제의 품질을 확인하는 분석법 개발에 초점을 둔 자리다. 공고에서 특정 후보물질의 임상 진입 여부는 확인되지 않는다. [시점] 공식 게시일은 12월 22일이다. 시각은 표시되지 않아 오전 회차 마감 후 확인한 현재 공고로 분류했다.",
+      "company": "Genentech",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "제넨텍",
+        "안과",
+        "망막",
+        "RPE",
+        "세포치료제",
+        "인턴"
+      ],
+      "job": {
+        "id": "202612-132620",
+        "field": "안과 세포치료제 · 망막색소상피 품질 평가",
+        "expertise": "세포생물학·분자생물학·생명공학 등 관련 학사 3~4학년 또는 석사 재학생, 학·석사 취득 후 1년 이내 졸업자. 포유류 세포배양 및 무균 작업 경험 필요",
+        "status": "current_opening",
+        "displayed_date": "2026-12-22",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "Genentech 공식 채용 원문",
+          "url": "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-22",
+      "collected_at": "2026-12-23T05:25:33Z",
+      "first_discovered_at": "2026-12-23T05:25:33Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T05:25:33Z"
+      },
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:cddfab6e"
+    },
+    {
+      "id": "job-roche-202612-132082",
+      "event_key": "job:roche:202612-132082",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "로슈, 인도에서 당뇨 환자의 망막 진료 연계를 맡을 공공의료 담당자 모집",
+      "highlight": "델리·하이데라바드에서 공공병원의 망막질환 진료 접근성과 의약품 조달을 담당한다.",
+      "summary": "[사실] 인도 근로자보험제도(ESI) 병원에서 광간섭단층촬영(OCT)과 인공지능 안저검사 등을 활용해 당뇨 환자가 망막 진료로 이어지도록 돕고 공공 입찰과 공급을 관리한다. [해석] 공공의료 현장에서 진단과 조달을 연결하는 직무다. 특정 치료제의 급여 적용이나 공급 계약 체결 여부는 확인되지 않는다. [시점] 공식 게시일은 12월 22일이다. 시각은 표시되지 않아 오전 회차 마감 후 확인한 현재 공고로 분류했다.",
+      "company": "Roche",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "로슈",
+        "안과",
+        "망막",
+        "당뇨",
+        "인도",
+        "공공조달"
+      ],
+      "job": {
+        "id": "202612-132082",
+        "field": "안과 · 공공의료 시장 접근 및 병원 조달",
+        "expertise": "정부 의료제도·기관 거래처 담당 경력 8~12년, 안과·종양·중환자 치료 분야 등에서 고가 치료제 입찰과 단가계약 수행 경험",
+        "status": "current_opening",
+        "displayed_date": "2026-12-22",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "Roche 공식 채용 원문",
+          "url": "https://careers.roche.com/global/en/job/202612-132082/Healthcare-Systems-Partner"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-22",
+      "collected_at": "2026-12-23T05:25:33Z",
+      "first_discovered_at": "2026-12-23T05:25:33Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T05:25:33Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "안과"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:5b8fbb7d"
     }
   ],
   "display_mode": "research",
@@ -1962,14 +2075,27 @@
     },
     {
       "source": "Roche 공식 채용",
-      "url": "https://careers.roche.com/global/en/search-results",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://careers.roche.com/global/en/job/202612-132082/Healthcare-Systems-Partner",
+      "query": "ophthalmology · Most recent",
+      "reason": "최신순 첫 두 공고의 게시일을 대조했다. 인도 망막 진료 연계 담당자는 12월 22일, 영국 임상개발 펠로십은 18일 게시됐다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:25:33Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Roche 공식 채용",
+          "url": "https://careers.roche.com/global/en/search-results",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Bristol Myers Squibb 공식 채용",
@@ -1995,14 +2121,27 @@
     },
     {
       "source": "Genentech 공식 채용",
-      "url": "https://careers.gene.com/us/en/search-results",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization",
+      "query": "ophthalmology · Most recent",
+      "reason": "최신순 첫 두 공고 중 RPE 분석 인턴은 12월 22일 게시됐다. 안과 임상통계 인턴은 18일 게시로 제외했다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:25:33Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Genentech 공식 채용",
+          "url": "https://careers.gene.com/us/en/search-results",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Alnylam Pharmaceuticals 공식 채용",
@@ -2054,14 +2193,27 @@
     },
     {
       "source": "Merck & Co. (MSD) 공식 채용",
-      "url": "https://jobs.merck.com/us/en",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://jobs.merck.com/us/en/search-results?keywords=cardiometabolic",
+      "query": "cardiometabolic · Most recent",
+      "reason": "7건 중 비만 연구책임자 R408755는 Workday에서 게시 후 27일 경과를 확인했다. 12월 31일은 마감일이다. 폐고혈압 R432863의 최초 게시일은 미확인이다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:25:33Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Merck & Co. (MSD) 공식 채용",
+          "url": "https://jobs.merck.com/us/en",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Altimmune 공식 채용",
@@ -2770,7 +2922,7 @@
       "message": "바이오에이지의 QUELL-CV 결과는 회사 발표입니다. 임상 등록처의 단순 갱신은 신규로 집계하지 않았습니다."
     },
     "social": {
-      "message": "노보 노디스크 서울 비만·MASH 의학전략과 화이자 중국 비만 마케팅 직무를 포함해 현재 공고 6건을 확인했습니다. 최초 게시 시각이 불명확한 공고는 신규로 집계하지 않았습니다."
+      "message": "제넨텍 망막색소상피 분석 인턴과 로슈 인도 망막 진료 연계 담당자를 포함한 현재 공고 8건입니다. 게시 시각이 불명확해 이번 회차 신규로 집계하지 않았습니다."
     }
   },
   "editorial_audit": {

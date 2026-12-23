@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T05:15:38Z",
+  "updated_at": "2026-12-23T05:25:33Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -695,16 +695,20 @@
       "id": "20261223-AM-35",
       "source": "Roche 공식 채용",
       "url": "https://careers.roche.com/global/en/search-results",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "ophthalmology · Most recent",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "공식 채용 게시 시점 및 연구 분야 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:25:33Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/search-results",
+        "https://careers.roche.com/global/en/job/202612-132082/Healthcare-Systems-Partner",
+        "https://careers.roche.com/global/en/job/202612-132227/Ophthalmology-MD-Clinical-Development-Fellowship-1-year-FTC"
+      ],
+      "evidence": "최신순 첫 두 공고의 게시일을 대조했다. 인도 망막 진료 연계 담당자는 12월 22일, 영국 임상개발 펠로십은 18일 게시됐다.",
+      "next_action": "심혈관·대사 연구직 별도 확인",
+      "next_retry_at": "2026-12-23T05:35:33.000Z"
     },
     {
       "id": "20261223-AM-36",
@@ -740,16 +744,20 @@
       "id": "20261223-AM-38",
       "source": "Genentech 공식 채용",
       "url": "https://careers.gene.com/us/en/search-results",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "ophthalmology · Most recent",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "공식 채용 게시 시점 및 연구 분야 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:25:33Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/search-results",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization",
+        "https://careers.gene.com/us/en/job/202612-132330/2027-Summer-Intern-Early-Clinical-Development-Ophthalmology-Biostatistics"
+      ],
+      "evidence": "최신순 첫 두 공고 중 RPE 분석 인턴은 12월 22일 게시됐다. 안과 임상통계 인턴은 18일 게시로 제외했다.",
+      "next_action": "심혈관·대사 연구직 별도 확인",
+      "next_retry_at": "2026-12-23T05:35:33.000Z"
     },
     {
       "id": "20261223-AM-39",
@@ -792,16 +800,22 @@
       "id": "20261223-AM-41",
       "source": "Merck & Co. (MSD) 공식 채용",
       "url": "https://jobs.merck.com/us/en",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "cardiometabolic · Most recent",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "공식 채용 게시 시점 및 연구 분야 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:25:33Z",
+      "attempted_routes": [
+        "https://jobs.merck.com/us/en",
+        "https://jobs.merck.com/us/en/search-results?keywords=cardiometabolic",
+        "https://jobs.merck.com/us/en/job/R408755/Director-Obesity-and-Metabolic-Diseases",
+        "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/Director--Obesity-and-Metabolic-Diseases_R408755-1",
+        "https://jobs.merck.com/us/en/job/R432863/Regional-Medical-Scientific-Director-Cardiopulmonary-Pulmonary-Hypertension-Mid-Atlantic-Territory"
+      ],
+      "evidence": "7건 중 비만 연구책임자 R408755는 Workday에서 게시 후 27일 경과를 확인했다. 12월 31일은 마감일이다. 폐고혈압 R432863의 최초 게시일은 미확인이다.",
+      "next_action": "R432863 공식 Workday 게시일 및 다른 직무 확인",
+      "next_retry_at": "2026-12-23T05:35:33.000Z"
     },
     {
       "id": "20261223-AM-42",
