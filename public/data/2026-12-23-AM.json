@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T05:35:22Z",
+  "updated_at": "2026-12-23T13:55:03Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -2330,13 +2330,31 @@
     {
       "source": "Boehringer Ingelheim 공식 채용",
       "url": "https://www.boehringer-ingelheim.com/careers",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "obesity · 서울 MSL / 미국 Senior Clinical Program Leader",
+      "reason": "비만 검색 19건 중 서울 비만·MASH 의학 담당자와 미국 임상 개발 책임자 공고에서 지원 링크와 자격을 확인했다. 게시일 미표시로 오후에만 현재 공고로 소개했다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T13:55:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "checked_urls": [
+        "https://jobs.boehringer-ingelheim.com/search/?q=obesity",
+        "https://jobs.boehringer-ingelheim.com/job/Seoul-Medical-Science-Liaison%2C-Obesity-&-MASH-Kore/1462798933/",
+        "https://jobs.boehringer-ingelheim.com/job/Ridgefield%2C-CT-Director%2C-Senior-Clinical-Program-Leader-Obesity-&-Liver-Unit/1432040133/"
+      ],
+      "previous_checks": [
+        {
+          "source": "Boehringer Ingelheim 공식 채용",
+          "url": "https://www.boehringer-ingelheim.com/careers",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "AstraZeneca 공식 채용",
@@ -2352,35 +2370,85 @@
     {
       "source": "Novartis 공식 채용",
       "url": "https://www.novartis.com/careers",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "Cardio · Date Posted descending",
+      "reason": "45건 중 최신 공고는 이탈리아 심혈관 MSL로 12월 22일자다. 정확한 시각이 없어 오전 포함 여부는 미확인이다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T13:55:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "checked_urls": [
+        "https://www.novartis.com/careers/career-search?search_api_fulltext=Cardio&sort=desc&order=Date%20Posted"
+      ],
+      "previous_checks": [
+        {
+          "source": "Novartis 공식 채용",
+          "url": "https://www.novartis.com/careers",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Sanofi 공식 채용",
       "url": "https://jobs.sanofi.com/en",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "metabolic · Date Posted",
+      "reason": "3건의 게시일순 첫 공고는 타이베이 플로자시란 제품 담당자로 11월 23일자다. 프랑크푸르트 질량분석 연구의 metabolic은 약물 대사 특성을 뜻하며 2027년 3월은 근무 시작 목표다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T13:55:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "checked_urls": [
+        "https://jobs.sanofi.com/en/search-jobs/metabolic",
+        "https://jobs.sanofi.com/en/job/taipei/senior-product-manager-plozasiran/2649/47160912448",
+        "https://jobs.sanofi.com/en/job/frankfurt-am-main/bench-scientist-mass-spectrometry-vie-contract/2649/47196435264"
+      ],
+      "previous_checks": [
+        {
+          "source": "Sanofi 공식 채용",
+          "url": "https://jobs.sanofi.com/en",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Amgen 공식 채용",
       "url": "https://careers.amgen.com/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "obesity · 상단 6건",
+      "reason": "635건 중 처음 표시된 6건은 8월 31일~12월 14일 게시됐다. 전체 최신순은 확인되지 않았다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T13:55:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "checked_urls": [
+        "https://careers.amgen.com/en/search-jobs/obesity"
+      ],
+      "previous_checks": [
+        {
+          "source": "Amgen 공식 채용",
+          "url": "https://careers.amgen.com/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Gilead Sciences 공식 채용",
@@ -2409,24 +2477,58 @@
     {
       "source": "Regeneron 공식 채용",
       "url": "https://careers.regeneron.com/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "ophthalmology · 2페이지 전체",
+      "reason": "16건의 게시 경과일을 확인했다. 1페이지 12건은 최소 6일, 2페이지 4건은 최소 2개월 전 게시됐다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T13:55:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "checked_urls": [
+        "https://careers.regeneron.com/en/jobs/?search=ophthalmology"
+      ],
+      "previous_checks": [
+        {
+          "source": "Regeneron 공식 채용",
+          "url": "https://careers.regeneron.com/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Johnson & Johnson 공식 채용",
       "url": "https://www.careers.jnj.com/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "ophthalmology · CDTL R-115041",
+      "reason": "안과 개발팀 총괄 R-115041은 12월 11일 게시됐다. 2027년 1월 8일은 예상 마감일이다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T13:55:03Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "checked_urls": [
+        "https://www.careers.jnj.com/en/teams/vision-ophthalmology/",
+        "https://www.careers.jnj.com/en/jobs/?search=ophthalmology",
+        "https://www.careers.jnj.com/en/jobs/r-115041/sr-director-compound-development-team-leader-cdtl-ophthalmology/"
+      ],
+      "previous_checks": [
+        {
+          "source": "Johnson & Johnson 공식 채용",
+          "url": "https://www.careers.jnj.com/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
