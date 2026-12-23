@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T01:15:47Z",
+  "updated_at": "2026-12-23T01:25:27Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -308,6 +308,60 @@
         "priority": 15
       },
       "content_hash": "fnv1a:c9679981"
+    },
+    {
+      "id": "job-alnylam-4530388009",
+      "event_key": "job:alnylam:4530388009",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "company": "Alnylam Pharmaceuticals",
+      "title": "앨나일람, 고혈압·심혈관 분야 글로벌 의학전략 총괄 부사장 모집",
+      "highlight": "질레베시란을 중심으로 고혈압 치료제의 글로벌 의학전략을 이끌 전문가를 찾는다.",
+      "summary": "[사실] 미국 근무 직책으로 고혈압·심혈관 후보물질의 의학전략을 수립하고 의학 담당 임원과 연구진을 이끈다. 공고는 질레베시란(zilebesiran)을 우선 과제로 명시했다. [해석] 이 약물이 회사의 심혈관 의학전략에서 차지하는 비중을 보여준다. 허가나 출시 시점은 공고로 판단할 수 없다. [시점] 12월 23일 오전 회차 마감 후 발견했다. 게시일과 수정일이 표시되지 않아 현재 모집 중인 공고로만 분류했다.",
+      "drug": "zilebesiran",
+      "nct": null,
+      "tags": [
+        "앨나일람",
+        "고혈압",
+        "심혈관",
+        "질레베시란",
+        "미국",
+        "의학전략"
+      ],
+      "job": {
+        "id": "4530388009",
+        "field": "고혈압·심혈관 치료제 글로벌 메디컬 어페어즈",
+        "expertise": "MD·PhD·PharmD 중 하나와 제약·바이오 의학부 경력 15년 이상, 초기 임상개발 경험, 리더십 경력 5년 이상",
+        "status": "current_opening",
+        "displayed_date": null,
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "앨나일람 공식 공고",
+          "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4530388009"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T01:25:27Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T01:25:27Z"
+      },
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:25fe03d1"
     }
   ],
   "display_mode": "research",
@@ -604,25 +658,51 @@
     },
     {
       "source": "Alnylam Pharmaceuticals 공식 채용",
-      "url": "https://www.alnylam.com/careers-open-positions",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "10페이지 직무명 대조 · hypertension, cardiovascular, metabolic, renal, ophthalmology",
+      "reason": "공식 목록 100개 직무명을 검토했다. 고혈압·심혈관 총괄 4530388009는 게시일 미표시로 현재 공고에만 수록했다. 대사체 분석 4458089009는 11월 20일 수록분과 중복이다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T01:25:27Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Alnylam Pharmaceuticals 공식 채용",
+          "url": "https://www.alnylam.com/careers-open-positions",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Ionis Pharmaceuticals 공식 채용",
-      "url": "https://ionis.com/careers",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?q=&o=postedDateDesc",
+      "query": "Ionis Job Board · 전체 게시일 내림차순",
+      "reason": "공식 채용 게시판 45개 공고의 표시일을 대조했다. 가장 최근은 12월 19일 역학 부책임자 직무(TEMPO004211)로 오전 구간 이전이다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T01:25:27Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Ionis Pharmaceuticals 공식 채용",
+          "url": "https://ionis.com/careers",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Merck & Co. (MSD) 공식 채용",
@@ -637,14 +717,27 @@
     },
     {
       "source": "Altimmune 공식 채용",
-      "url": "https://altimmune.com/careers/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "View Job Listings · 전체 공고 게시일",
+      "reason": "공고 4건 중 가장 최근은 12월 18일 법무 직무다. 임상 데이터 관리 부책임자는 12월 8일, 원료의약품 개발 책임자는 10월 14일 게시됐다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T01:25:27Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Altimmune 공식 채용",
+          "url": "https://altimmune.com/careers/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Boehringer Ingelheim 공식 채용",
@@ -877,7 +970,7 @@
       "message": "바이오에이지 2상 회사 발표 1건을 등록처와 대조했습니다. 화이자 기존 시험 2건은 재게시하지 않았습니다."
     },
     "social": {
-      "message": "버텍스 미국 신장질환 유통전략 책임자와 로레알 프랑스 제품평가 인턴을 확인했습니다. 두 공고 모두 게시 시각이 불명확해 현재 공고로 구분했습니다."
+      "message": "앨나일람 심혈관 의학전략 총괄, 버텍스 신장질환 유통전략 책임자, 로레알 제품평가 인턴을 확인했습니다. 세 공고 모두 최초 게시 시각을 확정할 수 없어 현재 공고로 표시합니다."
     }
   },
   "editorial_audit": {

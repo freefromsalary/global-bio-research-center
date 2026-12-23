@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:15:47Z",
+  "updated_at": "2026-12-23T01:25:27Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -737,31 +737,38 @@
     {
       "id": "20261223-AM-39",
       "source": "Alnylam Pharmaceuticals 공식 채용",
-      "url": "https://www.alnylam.com/careers-open-positions",
-      "query": "대사·심혈관·안과·연구직",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "10페이지 직무명 대조 · hypertension, cardiovascular, metabolic, renal, ophthalmology",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "verification_goal": "공식 목록의 대상 직무 및 게시일 확인과 중복 제외",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T01:25:27Z",
+      "attempted_routes": [
+        "https://www.alnylam.com/careers-open-positions",
+        "https://www.alnylam.com/careers#jsblk-search",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4530388009"
+      ],
+      "evidence": "공식 목록 100개 직무명을 검토했다. 고혈압·심혈관 총괄 4530388009는 게시일 미표시로 현재 공고에만 수록했다. 대사체 분석 4458089009는 11월 20일 수록분과 중복이다.",
+      "next_action": "다음 회차 변경분만 대조",
       "next_retry_at": null
     },
     {
       "id": "20261223-AM-40",
       "source": "Ionis Pharmaceuticals 공식 채용",
-      "url": "https://ionis.com/careers",
-      "query": "대사·심혈관·안과·연구직",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?q=&o=postedDateDesc",
+      "query": "Ionis Job Board · 전체 게시일 내림차순",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "verification_goal": "공식 목록의 대상 직무 및 게시일 확인과 중복 제외",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T01:25:27Z",
+      "attempted_routes": [
+        "https://ionis.com/careers",
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?q=&o=postedDateDesc"
+      ],
+      "evidence": "공식 채용 게시판 45개 공고의 표시일을 대조했다. 가장 최근은 12월 19일 역학 부책임자 직무(TEMPO004211)로 오전 구간 이전이다.",
+      "next_action": "다음 회차 변경분만 대조",
       "next_retry_at": null
     },
     {
@@ -782,16 +789,19 @@
     {
       "id": "20261223-AM-42",
       "source": "Altimmune 공식 채용",
-      "url": "https://altimmune.com/careers/",
-      "query": "대사·심혈관·안과·연구직",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "View Job Listings · 전체 공고 게시일",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "verification_goal": "공식 목록의 대상 직무 및 게시일 확인과 중복 제외",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T01:25:27Z",
+      "attempted_routes": [
+        "https://altimmune.com/careers/",
+        "https://altimmune.applicantpro.com/jobs/"
+      ],
+      "evidence": "공고 4건 중 가장 최근은 12월 18일 법무 직무다. 임상 데이터 관리 부책임자는 12월 8일, 원료의약품 개발 책임자는 10월 14일 게시됐다.",
+      "next_action": "다음 회차 변경분만 대조",
       "next_retry_at": null
     },
     {
