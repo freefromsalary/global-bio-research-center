@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T13:24:27Z",
+  "updated_at": "2026-12-23T13:33:54Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -600,17 +600,18 @@
       "id": "20261223-AM-30",
       "source": "Arrowhead 공식 채용",
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
-      "query": "cardiometabolic publications 5330730007",
+      "query": "Senior Director, Publications · 5330730007",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T00:19:43Z",
+      "verification_goal": "검색 상단 직무의 관련성 및 중복·모집 상태 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:33:54Z",
       "attempted_routes": [
-        "https://arrowheadpharma.com/en-us/careers/job-openings/5330730007?gh_jid=5330730007"
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5330730007?gh_jid=5330730007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings"
       ],
-      "evidence": "기존 공고 5266183007·5133490007·5271926007은 중복 제외. 5330730007은 심혈관·대사 의학 출판 직무 및 자격을 확인했으나 지원 접수 상태와 날짜가 불명확해 보류했습니다.",
-      "next_action": "지역 제한을 준수하고 공식 채용 플랫폼의 공개 목록에서 지원 가능 상태 확인",
+      "evidence": "기존 공고 5266183007·5133490007·5271926007은 중복 제외. 5330730007은 심혈관·대사 의학 출판 직무 및 자격을 확인했으나 지원 접수 상태와 날짜가 불명확해 보류했습니다. 공식 목록, 본문, 이력서 입력란과 제출 버튼 표시를 확인했다. 기존 매니저 5265643007과 다른 총괄직이다. 최초 게시일은 미표시다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
       "next_retry_at": null
     },
     {
@@ -1085,16 +1086,17 @@
       "id": "20261223-PM-17",
       "source": "GSK 간질환 채용",
       "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
-      "query": "Hepatology",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T12:48:46Z",
+      "query": "Hepatology · Most Recent · MASH",
+      "verification_goal": "검색 상단 직무의 관련성 및 중복·모집 상태 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:33:54Z",
       "attempted_routes": [
-        "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology"
+        "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+        "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
       ],
-      "evidence": "25건 검색, 개별 변경은 추가 대조 필요.",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "evidence": "25건 검색, 개별 변경은 추가 대조 필요. GSK 간질환 검색 25건에서 최신 일본 공고 454008·454002는 12월 22일 게시됐다. 서일본 공고 본문은 만성 B형간염을 명시해 MASH로 분류하지 않았다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1156,14 +1158,17 @@
       "id": "20261223-PM-22",
       "source": "Arrowhead 공식 채용",
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
-      "query": "cardiometabolic publications 5330730007",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "Senior Director, Publications · 5330730007",
+      "verification_goal": "검색 상단 직무의 관련성 및 중복·모집 상태 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:33:54Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5330730007?gh_jid=5330730007"
+      ],
+      "evidence": "오후 개별 검증 대기 공식 목록, 본문, 이력서 입력란과 제출 버튼 표시를 확인했다. 기존 매니저 5265643007과 다른 총괄직이다. 최초 게시일은 미표시다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1171,14 +1176,17 @@
       "id": "20261223-PM-23",
       "source": "Madrigal 공식 채용",
       "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
-      "query": "Clinical / JR_000744, JR_000749, JR_000735",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "Clinical · JR_000867, JR_000976",
+      "verification_goal": "검색 상단 직무의 관련성 및 중복·모집 상태 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:33:54Z",
+      "attempted_routes": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal?q=Clinical"
+      ],
+      "evidence": "오후 개별 검증 대기 마드리갈 전체 71건, Clinical 48건의 상단 두 직무는 12월 22일 소개한 동일 공고다. 다음 직무는 게시 후 6일이 지났다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1187,13 +1195,17 @@
       "source": "Roche 공식 채용",
       "url": "https://careers.roche.com/global/en/search-results",
       "query": "ophthalmology · Most recent",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "verification_goal": "검색 상단 직무의 관련성 및 중복·모집 상태 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:33:54Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/search-results",
+        "https://careers.roche.com/global/en/search-results?keywords=ophthalmology",
+        "https://careers.roche.com/global/en/job/202610-126132/Women-s-Health-Infectious-Diseases-Lead"
+      ],
+      "evidence": "오후 개별 검증 대기 28건 중 12월 23일자 202610-126132는 호주 여성건강·감염병 진단 사업 직무로 안과 연구직에서 제외했다. 다음 132082는 전일자다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1217,13 +1229,17 @@
       "source": "Genentech 공식 채용",
       "url": "https://careers.gene.com/us/en/search-results",
       "query": "ophthalmology · Most recent",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "verification_goal": "검색 상단 직무의 관련성 및 중복·모집 상태 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:33:54Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/search-results",
+        "https://careers.gene.com/us/en/search-results?keywords=ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+      ],
+      "evidence": "오후 개별 검증 대기 9건 중 가장 최근 공고는 12월 22일 게시된 망막색소상피 분석 인턴 202612-132620으로 이미 오전에 소개했다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",

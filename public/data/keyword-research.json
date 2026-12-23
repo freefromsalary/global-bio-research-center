@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:52:44Z",
+  "updated_at": "2026-12-23T13:33:54Z",
   "status": "partial",
   "items": [
     {
@@ -7160,6 +7160,36 @@
       "checked_urls": [
         "https://clinicaltrials.gov/search?term=%22DD01%22%20OR%20%22zabopegdutide%22%20OR%20%22DD18%22%20OR%20%22OLX702A%22%20OR%20%22OLX75016%22&viewType=Table",
         "https://clinicaltrials.gov/search?term=%22UCN2%22%20OR%20%22berobenatide%22%20OR%20%22MET-097i%22&viewType=Table"
+      ]
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Clinical · JR_000867, JR_000976",
+      "reason": "마드리갈 전체 71건, Clinical 48건의 상단 두 직무는 12월 22일 소개한 동일 공고다. 다음 직무는 게시 후 6일이 지났다.",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2026-12-23T13:33:54Z",
+      "checked_urls": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal?q=Clinical"
+      ]
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "GSK 간질환 채용",
+      "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+      "query": "Hepatology · Most Recent · MASH",
+      "reason": "GSK 간질환 검색 25건에서 최신 일본 공고 454008·454002는 12월 22일 게시됐다. 서일본 공고 본문은 만성 B형간염을 명시해 MASH로 분류하지 않았다.",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2026-12-23T13:33:54Z",
+      "checked_urls": [
+        "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+        "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
       ]
     }
   ],
@@ -17484,11 +17514,41 @@
             "https://clinicaltrials.gov/search?term=%22DD01%22%20OR%20%22zabopegdutide%22%20OR%20%22DD18%22%20OR%20%22OLX702A%22%20OR%20%22OLX75016%22&viewType=Table",
             "https://clinicaltrials.gov/search?term=%22UCN2%22%20OR%20%22berobenatide%22%20OR%20%22MET-097i%22&viewType=Table"
           ]
+        },
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Madrigal 공식 채용",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "query": "Clinical · JR_000867, JR_000976",
+          "reason": "마드리갈 전체 71건, Clinical 48건의 상단 두 직무는 12월 22일 소개한 동일 공고다. 다음 직무는 게시 후 6일이 지났다.",
+          "section": "social",
+          "status": "ok",
+          "checked_at": "2026-12-23T13:33:54Z",
+          "checked_urls": [
+            "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal?q=Clinical"
+          ]
+        },
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "GSK 간질환 채용",
+          "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+          "query": "Hepatology · Most Recent · MASH",
+          "reason": "GSK 간질환 검색 25건에서 최신 일본 공고 454008·454002는 12월 22일 게시됐다. 서일본 공고 본문은 만성 B형간염을 명시해 MASH로 분류하지 않았다.",
+          "section": "social",
+          "status": "ok",
+          "checked_at": "2026-12-23T13:33:54Z",
+          "checked_urls": [
+            "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+            "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
+          ]
         }
       ],
       "status": "partial",
-      "summary": "올릭스는 로레알 BOLD의 약 43억 원 납입을 확인했습니다. 화이자에 중국 본토 상업화 권리가 있는 에크노글루타이드 주사제는 국내에서 HK이노엔이 신속심사 지정을 발표했습니다. 국내 소식으로 화이자의 권리 변동은 확인되지 않았습니다. 추적 키워드로 조회한 미국 등록처 36건의 최신 갱신일은 12월 17일이었습니다. 두 회사 출원인명으로 조회한 국내 특허는 12월 22~23일 공개·등록이 각각 0건이었습니다.",
-      "updated_at": "2026-12-23T12:52:44Z"
+      "summary": "올릭스는 로레알 BOLD의 약 43억 원 납입을 확인했습니다. 화이자에 중국 본토 상업화 권리가 있는 에크노글루타이드 주사제는 국내에서 HK이노엔이 신속심사 지정을 발표했습니다. 국내 소식으로 화이자의 권리 변동은 확인되지 않았습니다. 추적 키워드로 조회한 미국 등록처 36건의 최신 갱신일은 12월 17일이었습니다. 두 회사 출원인명으로 조회한 국내 특허는 12월 22~23일 공개·등록이 각각 0건이었습니다. 마드리갈 임상 운영·의학연구 공고 2건은 전일과 중복이며 GSK 일본 간질환 공고는 MASH 근거가 없어 제외했습니다.",
+      "updated_at": "2026-12-23T13:33:54Z"
     }
   ],
   "pending_after_cutoff": [

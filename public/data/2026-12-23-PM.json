@@ -286,6 +286,62 @@
         "priority": 75
       },
       "content_hash": "fnv1a:c8bf0280"
+    },
+    {
+      "id": "job-arrowhead-5330730007",
+      "event_key": "job:arrowhead:5330730007",
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "section": "social",
+      "kind": "job",
+      "title": "애로우헤드, 심혈관·대사 분야 논문·학회 발표 전략 총괄 모집",
+      "highlight": "미국 패서디나에서 심혈관·대사 연구 결과의 논문 출판과 학회 발표를 총괄할 시니어 디렉터를 찾는다.",
+      "summary": "[사실] 의학부 소속으로 다년간의 학술 발표 계획을 세우고 논문·초록·포스터를 검토하며 의학 출판팀을 이끈다. [해석] 개별 원고 작성보다 여러 개발 과제의 발표 순서와 학술 메시지를 조율하는 직무다. 특정 임상 결과나 발표 시기는 공개되지 않았다. [시점] 오전에 발견하고 오후 회차 마감 후 공식 목록과 지원 양식을 대조했다. 최초 게시일과 수정일은 확인되지 않아 현재 공고로만 소개한다.",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "애로우헤드",
+        "심혈관",
+        "대사",
+        "의학부",
+        "학술 출판",
+        "패서디나"
+      ],
+      "job": {
+        "id": "5330730007",
+        "field": "심혈관·대사 의학 출판 및 학회 발표 전략 총괄",
+        "expertise": "PhD·PharmD·MD 등 고급 학위와 의학 출판·과학 커뮤니케이션·의학부 관련 경력 15년 이상. 심혈관·대사 질환, 지질질환, RNA 간섭 등 관련 분야 경험 우대",
+        "status": "current_opening",
+        "displayed_date": null,
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "애로우헤드 공식 공고 5330730007",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5330730007?gh_jid=5330730007"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T13:33:54Z",
+      "first_discovered_at": "2026-12-23T00:19:43Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T13:33:54Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 78
+      },
+      "content_hash": "fnv1a:1263be00"
     }
   ],
   "coverage": [
@@ -486,11 +542,28 @@
       "slot": "PM",
       "source": "GSK 간질환 채용",
       "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
-      "query": "Hepatology",
-      "reason": "25건 검색, 개별 변경은 추가 대조 필요.",
+      "query": "Hepatology · Most Recent · MASH",
+      "reason": "GSK 간질환 검색 25건에서 최신 일본 공고 454008·454002는 12월 22일 게시됐다. 서일본 공고 본문은 만성 B형간염을 명시해 MASH로 분류하지 않았다.",
       "section": "social",
-      "status": "truncated",
-      "checked_at": "2026-12-23T12:48:46Z"
+      "status": "ok",
+      "checked_at": "2026-12-23T13:33:54Z",
+      "checked_urls": [
+        "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+        "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "GSK 간질환 채용",
+          "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
+          "query": "Hepatology",
+          "reason": "25건 검색, 개별 변경은 추가 대조 필요.",
+          "section": "social",
+          "status": "truncated",
+          "checked_at": "2026-12-23T12:48:46Z"
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -575,22 +648,56 @@
       "slot": "PM",
       "source": "Arrowhead 공식 채용",
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
-      "query": "cardiometabolic publications 5330730007",
-      "reason": "오후 개별 검증 대기",
+      "query": "Senior Director, Publications · 5330730007",
+      "reason": "공식 목록, 본문, 이력서 입력란과 제출 버튼 표시를 확인했다. 기존 매니저 5265643007과 다른 총괄직이다. 최초 게시일은 미표시다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:33:54Z",
+      "checked_urls": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5330730007?gh_jid=5330730007"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+          "query": "cardiometabolic publications 5330730007",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
       "slot": "PM",
       "source": "Madrigal 공식 채용",
       "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
-      "query": "Clinical / JR_000744, JR_000749, JR_000735",
-      "reason": "오후 개별 검증 대기",
+      "query": "Clinical · JR_000867, JR_000976",
+      "reason": "마드리갈 전체 71건, Clinical 48건의 상단 두 직무는 12월 22일 소개한 동일 공고다. 다음 직무는 게시 후 6일이 지났다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:33:54Z",
+      "checked_urls": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal?q=Clinical"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Madrigal 공식 채용",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "query": "Clinical / JR_000744, JR_000749, JR_000735",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -598,10 +705,28 @@
       "source": "Roche 공식 채용",
       "url": "https://careers.roche.com/global/en/search-results",
       "query": "ophthalmology · Most recent",
-      "reason": "오후 개별 검증 대기",
+      "reason": "28건 중 12월 23일자 202610-126132는 호주 여성건강·감염병 진단 사업 직무로 안과 연구직에서 제외했다. 다음 132082는 전일자다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:33:54Z",
+      "checked_urls": [
+        "https://careers.roche.com/global/en/search-results",
+        "https://careers.roche.com/global/en/search-results?keywords=ophthalmology",
+        "https://careers.roche.com/global/en/job/202610-126132/Women-s-Health-Infectious-Diseases-Lead"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Roche 공식 채용",
+          "url": "https://careers.roche.com/global/en/search-results",
+          "query": "ophthalmology · Most recent",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -620,10 +745,28 @@
       "source": "Genentech 공식 채용",
       "url": "https://careers.gene.com/us/en/search-results",
       "query": "ophthalmology · Most recent",
-      "reason": "오후 개별 검증 대기",
+      "reason": "9건 중 가장 최근 공고는 12월 22일 게시된 망막색소상피 분석 인턴 202612-132620으로 이미 오전에 소개했다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:33:54Z",
+      "checked_urls": [
+        "https://careers.gene.com/us/en/search-results",
+        "https://careers.gene.com/us/en/search-results?keywords=ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Genentech 공식 채용",
+          "url": "https://careers.gene.com/us/en/search-results",
+          "query": "ophthalmology · Most recent",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -871,11 +1014,11 @@
       "message": "PT403 첫 투여는 회사가 발표한 임상 진행 소식입니다. 신규 등록 건수에 포함하지 않았습니다. 추적 키워드로 조회한 ClinicalTrials.gov 36건은 모두 12월 17일 이전 또는 당일에 마지막으로 갱신됐습니다."
     },
     "social": {
-      "message": "릴리 호주와 노보 노디스크 서울 1년 계약직은 최초 게시일이 확인되지 않은 현재 공고입니다. 서울 정규직은 오전에 소개했습니다."
+      "message": "애로우헤드 학술 출판 총괄, 노보 노디스크 서울 1년 계약직, 릴리 호주 직무는 모두 게시일 미확인 현재 공고입니다."
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-23T13:24:27Z",
+  "updated_at": "2026-12-23T13:33:54Z",
   "editorial_audit": {
     "generated_at": "2026-12-23T12:48:46Z",
     "late_run": true,
