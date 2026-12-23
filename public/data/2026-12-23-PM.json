@@ -733,11 +733,27 @@
       "slot": "PM",
       "source": "Bristol Myers Squibb 공식 채용",
       "url": "https://careers.bms.com/",
-      "query": "cardiovascular · 연관성순",
-      "reason": "오후 개별 검증 대기",
+      "query": "cardiovascular · 최신순",
+      "reason": "BMS 86건을 최신순으로 정렬했다. 첫 공고 R1608031은 14시간 전 표시로 베이징 의약품 인허가 직무다. 본문에 특정 심혈관 자산이나 적응증이 없어 제외했다. 다음 공고는 3일 전 게시됐다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:44:57Z",
+      "checked_urls": [
+        "https://jobs.bms.com/careers?query=cardiovascular&start=0&pid=137484278648&sort_by=timestamp"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Bristol Myers Squibb 공식 채용",
+          "url": "https://careers.bms.com/",
+          "query": "cardiovascular · 연관성순",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -773,11 +789,27 @@
       "slot": "PM",
       "source": "Alnylam Pharmaceuticals 공식 채용",
       "url": "https://www.alnylam.com/careers#jsblk-search",
-      "query": "10페이지 직무명 대조 · hypertension, cardiovascular, metabolic, renal, ophthalmology",
-      "reason": "오후 개별 검증 대기",
+      "query": "hypertension, cardiovascular, metabolite, renal, ophthalmology, retina, obesity, MASH",
+      "reason": "앨나일람 10페이지의 고유 직무 99개를 대조했다. 4530388009는 오늘 오전, 4458089009는 11월 20일에 소개했다. 목록 수 차이만으로 마감을 판단하지 않았다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:44:57Z",
+      "checked_urls": [
+        "https://www.alnylam.com/careers#jsblk-search"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Alnylam Pharmaceuticals 공식 채용",
+          "url": "https://www.alnylam.com/careers#jsblk-search",
+          "query": "10페이지 직무명 대조 · hypertension, cardiovascular, metabolic, renal, ophthalmology",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -811,11 +843,28 @@
       "slot": "PM",
       "source": "Merck & Co. (MSD) 공식 채용",
       "url": "https://jobs.merck.com/us/en",
-      "query": "cardiometabolic · Most recent",
-      "reason": "오후 개별 검증 대기",
+      "query": "cardiometabolic · Most recent · Workday 7건",
+      "reason": "머크 공식 검색 7건 모두 Workday에서 게시 경과일을 확인했다. R432863은 2일 전 게시로 1월 9일은 마감일이다. R432351·R432467은 6일, R422133은 13일, R431026은 14일, R408755는 28일, R418733은 29일 전이다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:44:57Z",
+      "checked_urls": [
+        "https://jobs.merck.com/us/en/search-results?keywords=cardiometabolic",
+        "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---REMOTE---REMOTE/Regional-Medical-Scientific-Director--Cardiopulmonary---Pulmonary-Hypertension---Mid-Atlantic-Territory_R432863-1"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Merck & Co. (MSD) 공식 채용",
+          "url": "https://jobs.merck.com/us/en",
+          "query": "cardiometabolic · Most recent",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -893,11 +942,31 @@
       "slot": "PM",
       "source": "Gilead Sciences 공식 채용",
       "url": "https://www.gilead.com/careers",
-      "query": "MASH · business development",
-      "reason": "오후 개별 검증 대기",
+      "query": "MASH / business development · Corporate Development Group / licensing / external innovation",
+      "reason": "길리어드 MASH 8건은 최소 5일 전 게시됐다. 사업개발 검색 429건을 기업개발 부문으로 좁힌 3건(R0052212·R0056362·R0054659)은 모두 30일 이상 지났다. licensing 126건과 external innovation 273건은 각각 첫 20건만 대조했다. 전날 표시된 라이선스 검색 결과 3건은 HIV 예방 현장직이다.",
       "section": "social",
-      "status": "not_checked",
-      "checked_at": null
+      "status": "ok",
+      "checked_at": "2026-12-23T13:44:57Z",
+      "checked_urls": [
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business%20development",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business+development&jobFamilyGroup=dda565f4c0a3100e2690133d496e9a32",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=licensing",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=external%20innovation"
+      ],
+      "previous_checks": [
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Gilead Sciences 공식 채용",
+          "url": "https://www.gilead.com/careers",
+          "query": "MASH · business development",
+          "reason": "오후 개별 검증 대기",
+          "section": "social",
+          "status": "not_checked",
+          "checked_at": null
+        }
+      ]
     },
     {
       "report_date": "2026-12-23",
@@ -1014,11 +1083,11 @@
       "message": "PT403 첫 투여는 회사가 발표한 임상 진행 소식입니다. 신규 등록 건수에 포함하지 않았습니다. 추적 키워드로 조회한 ClinicalTrials.gov 36건은 모두 12월 17일 이전 또는 당일에 마지막으로 갱신됐습니다."
     },
     "social": {
-      "message": "애로우헤드 학술 출판 총괄, 노보 노디스크 서울 1년 계약직, 릴리 호주 직무는 모두 게시일 미확인 현재 공고입니다."
+      "message": "애로우헤드 학술 출판 총괄, 노보 노디스크 서울 1년 계약직, 릴리 호주 직무는 모두 게시일 미확인 현재 공고입니다. 머크 심혈관대사 검색 7건은 모두 최소 이틀 전 게시됐습니다."
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-23T13:33:54Z",
+  "updated_at": "2026-12-23T13:44:57Z",
   "editorial_audit": {
     "generated_at": "2026-12-23T12:48:46Z",
     "late_run": true,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T13:33:54Z",
+  "updated_at": "2026-12-23T13:44:57Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -715,19 +715,20 @@
       "id": "20261223-AM-36",
       "source": "Bristol Myers Squibb 공식 채용",
       "url": "https://careers.bms.com/",
-      "query": "cardiovascular · 연관성순",
+      "query": "cardiovascular · 최신순",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "공식 채용 대상 분야와 게시 시점 대조",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T05:35:22Z",
+      "verification_goal": "지정 검색 범위 내 게시일 또는 기존 공고와의 중복 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:44:57Z",
       "attempted_routes": [
         "https://careers.bms.com/",
-        "https://jobs.bms.com/careers?query=cardiovascular&start=0&pid=137484947449&sort_by=relevance"
+        "https://jobs.bms.com/careers?query=cardiovascular&start=0&pid=137484947449&sort_by=relevance",
+        "https://jobs.bms.com/careers?query=cardiovascular&start=0&pid=137484278648&sort_by=timestamp"
       ],
-      "evidence": "심혈관 검색 86건 중 첫 10건은 모두 7일 이상 경과했다. 최신순 전환을 확인하지 못해 전체 결과로 일반화하지 않았다.",
-      "next_action": "게시일 필터와 영문 검색 경로 확인",
-      "next_retry_at": "2026-12-23T05:45:22.000Z"
+      "evidence": "심혈관 검색 86건 중 첫 10건은 모두 7일 이상 경과했다. 최신순 전환을 확인하지 못해 전체 결과로 일반화하지 않았다. BMS 86건을 최신순으로 정렬했다. 첫 공고 R1608031은 14시간 전 표시로 베이징 의약품 인허가 직무다. 본문에 특정 심혈관 자산이나 적응증이 없어 제외했다. 다음 공고는 3일 전 게시됐다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "id": "20261223-AM-37",
@@ -810,22 +811,23 @@
       "id": "20261223-AM-41",
       "source": "Merck & Co. (MSD) 공식 채용",
       "url": "https://jobs.merck.com/us/en",
-      "query": "cardiometabolic · Most recent",
+      "query": "cardiometabolic · Most recent · Workday 7건",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "공식 채용 게시 시점 및 연구 분야 대조",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T05:25:33Z",
+      "verification_goal": "지정 검색 범위 내 게시일 또는 기존 공고와의 중복 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:44:57Z",
       "attempted_routes": [
         "https://jobs.merck.com/us/en",
         "https://jobs.merck.com/us/en/search-results?keywords=cardiometabolic",
         "https://jobs.merck.com/us/en/job/R408755/Director-Obesity-and-Metabolic-Diseases",
         "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/Director--Obesity-and-Metabolic-Diseases_R408755-1",
-        "https://jobs.merck.com/us/en/job/R432863/Regional-Medical-Scientific-Director-Cardiopulmonary-Pulmonary-Hypertension-Mid-Atlantic-Territory"
+        "https://jobs.merck.com/us/en/job/R432863/Regional-Medical-Scientific-Director-Cardiopulmonary-Pulmonary-Hypertension-Mid-Atlantic-Territory",
+        "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---REMOTE---REMOTE/Regional-Medical-Scientific-Director--Cardiopulmonary---Pulmonary-Hypertension---Mid-Atlantic-Territory_R432863-1"
       ],
-      "evidence": "7건 중 비만 연구책임자 R408755는 Workday에서 게시 후 27일 경과를 확인했다. 12월 31일은 마감일이다. 폐고혈압 R432863의 최초 게시일은 미확인이다.",
-      "next_action": "R432863 공식 Workday 게시일 및 다른 직무 확인",
-      "next_retry_at": "2026-12-23T05:35:33.000Z"
+      "evidence": "7건 중 비만 연구책임자 R408755는 Workday에서 게시 후 27일 경과를 확인했다. 12월 31일은 마감일이다. 폐고혈압 R432863의 최초 게시일은 미확인이다. 머크 공식 검색 7건 모두 Workday에서 게시 경과일을 확인했다. R432863은 2일 전 게시로 1월 9일은 마감일이다. R432351·R432467은 6일, R422133은 13일, R431026은 14일, R408755는 28일, R418733은 29일 전이다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "id": "20261223-AM-42",
@@ -924,20 +926,23 @@
       "id": "20261223-AM-48",
       "source": "Gilead Sciences 공식 채용",
       "url": "https://www.gilead.com/careers",
-      "query": "MASH · business development",
+      "query": "MASH / business development · Corporate Development Group / licensing / external innovation",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "공식 채용 대상 분야와 게시 시점 대조",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T05:35:22Z",
+      "verification_goal": "MASH 및 기업개발 직군 전체와 라이선스·외부혁신 검색 상단 20건씩 검토",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:44:57Z",
       "attempted_routes": [
         "https://www.gilead.com/careers",
         "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
-        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business%20development"
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business%20development",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business+development&jobFamilyGroup=dda565f4c0a3100e2690133d496e9a32",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=licensing",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=external%20innovation"
       ],
-      "evidence": "MASH 검색 8건 모두 게시 후 4일 이상 경과했다. 사업개발 검색 428건 중 첫 20건의 당일 표시 공고 R0057228은 일본 인사 직무로 제외했다.",
-      "next_action": "라이선스·외부 혁신 등 구체적 직무 검색",
-      "next_retry_at": "2026-12-23T05:45:22.000Z"
+      "evidence": "MASH 검색 8건 모두 게시 후 4일 이상 경과했다. 사업개발 검색 428건 중 첫 20건의 당일 표시 공고 R0057228은 일본 인사 직무로 제외했다. 길리어드 MASH 8건은 최소 5일 전 게시됐다. 사업개발 검색 429건을 기업개발 부문으로 좁힌 3건(R0052212·R0056362·R0054659)은 모두 30일 이상 지났다. licensing 126건과 external innovation 273건은 각각 첫 20건만 대조했다. 전날 표시된 라이선스 검색 결과 3건은 HIV 예방 현장직이다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "id": "20261223-AM-49",
@@ -1213,14 +1218,16 @@
       "id": "20261223-PM-25",
       "source": "Bristol Myers Squibb 공식 채용",
       "url": "https://careers.bms.com/",
-      "query": "cardiovascular · 연관성순",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "cardiovascular · 최신순",
+      "verification_goal": "지정 검색 범위 내 게시일 또는 기존 공고와의 중복 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:44:57Z",
+      "attempted_routes": [
+        "https://jobs.bms.com/careers?query=cardiovascular&start=0&pid=137484278648&sort_by=timestamp"
+      ],
+      "evidence": "오후 개별 검증 대기 BMS 86건을 최신순으로 정렬했다. 첫 공고 R1608031은 14시간 전 표시로 베이징 의약품 인허가 직무다. 본문에 특정 심혈관 자산이나 적응증이 없어 제외했다. 다음 공고는 3일 전 게시됐다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1247,14 +1254,16 @@
       "id": "20261223-PM-27",
       "source": "Alnylam Pharmaceuticals 공식 채용",
       "url": "https://www.alnylam.com/careers#jsblk-search",
-      "query": "10페이지 직무명 대조 · hypertension, cardiovascular, metabolic, renal, ophthalmology",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "hypertension, cardiovascular, metabolite, renal, ophthalmology, retina, obesity, MASH",
+      "verification_goal": "지정 검색 범위 내 게시일 또는 기존 공고와의 중복 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:44:57Z",
+      "attempted_routes": [
+        "https://www.alnylam.com/careers#jsblk-search"
+      ],
+      "evidence": "오후 개별 검증 대기 앨나일람 10페이지의 고유 직무 99개를 대조했다. 4530388009는 오늘 오전, 4458089009는 11월 20일에 소개했다. 목록 수 차이만으로 마감을 판단하지 않았다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1280,14 +1289,17 @@
       "id": "20261223-PM-29",
       "source": "Merck & Co. (MSD) 공식 채용",
       "url": "https://jobs.merck.com/us/en",
-      "query": "cardiometabolic · Most recent",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "cardiometabolic · Most recent · Workday 7건",
+      "verification_goal": "지정 검색 범위 내 게시일 또는 기존 공고와의 중복 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:44:57Z",
+      "attempted_routes": [
+        "https://jobs.merck.com/us/en/search-results?keywords=cardiometabolic",
+        "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---REMOTE---REMOTE/Regional-Medical-Scientific-Director--Cardiopulmonary---Pulmonary-Hypertension---Mid-Atlantic-Territory_R432863-1"
+      ],
+      "evidence": "오후 개별 검증 대기 머크 공식 검색 7건 모두 Workday에서 게시 경과일을 확인했다. R432863은 2일 전 게시로 1월 9일은 마감일이다. R432351·R432467은 6일, R422133은 13일, R431026은 14일, R408755는 28일, R418733은 29일 전이다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1373,14 +1385,20 @@
       "id": "20261223-PM-35",
       "source": "Gilead Sciences 공식 채용",
       "url": "https://www.gilead.com/careers",
-      "query": "MASH · business development",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "MASH / business development · Corporate Development Group / licensing / external innovation",
+      "verification_goal": "MASH 및 기업개발 직군 전체와 라이선스·외부혁신 검색 상단 20건씩 검토",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:44:57Z",
+      "attempted_routes": [
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business%20development",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business+development&jobFamilyGroup=dda565f4c0a3100e2690133d496e9a32",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=licensing",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=external%20innovation"
+      ],
+      "evidence": "오후 개별 검증 대기 길리어드 MASH 8건은 최소 5일 전 게시됐다. 사업개발 검색 429건을 기업개발 부문으로 좁힌 3건(R0052212·R0056362·R0054659)은 모두 30일 이상 지났다. licensing 126건과 external innovation 273건은 각각 첫 20건만 대조했다. 전날 표시된 라이선스 검색 결과 3건은 HIV 예방 현장직이다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",

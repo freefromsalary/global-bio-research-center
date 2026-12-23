@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T13:33:54Z",
+  "updated_at": "2026-12-23T13:44:57Z",
   "status": "partial",
   "items": [
     {
@@ -7190,6 +7190,24 @@
       "checked_urls": [
         "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
         "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
+      ]
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "PM",
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "query": "MASH / business development · Corporate Development Group / licensing / external innovation",
+      "reason": "길리어드 MASH 8건은 최소 5일 전 게시됐다. 사업개발 검색 429건을 기업개발 부문으로 좁힌 3건(R0052212·R0056362·R0054659)은 모두 30일 이상 지났다. licensing 126건과 external innovation 273건은 각각 첫 20건만 대조했다. 전날 표시된 라이선스 검색 결과 3건은 HIV 예방 현장직이다.",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2026-12-23T13:44:57Z",
+      "checked_urls": [
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business%20development",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business+development&jobFamilyGroup=dda565f4c0a3100e2690133d496e9a32",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=licensing",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=external%20innovation"
       ]
     }
   ],
@@ -17544,11 +17562,29 @@
             "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=Hepatology",
             "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
           ]
+        },
+        {
+          "report_date": "2026-12-23",
+          "slot": "PM",
+          "source": "Gilead Sciences 공식 채용",
+          "url": "https://www.gilead.com/careers",
+          "query": "MASH / business development · Corporate Development Group / licensing / external innovation",
+          "reason": "길리어드 MASH 8건은 최소 5일 전 게시됐다. 사업개발 검색 429건을 기업개발 부문으로 좁힌 3건(R0052212·R0056362·R0054659)은 모두 30일 이상 지났다. licensing 126건과 external innovation 273건은 각각 첫 20건만 대조했다. 전날 표시된 라이선스 검색 결과 3건은 HIV 예방 현장직이다.",
+          "section": "social",
+          "status": "ok",
+          "checked_at": "2026-12-23T13:44:57Z",
+          "checked_urls": [
+            "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+            "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business%20development",
+            "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business+development&jobFamilyGroup=dda565f4c0a3100e2690133d496e9a32",
+            "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=licensing",
+            "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=external%20innovation"
+          ]
         }
       ],
       "status": "partial",
-      "summary": "올릭스는 로레알 BOLD의 약 43억 원 납입을 확인했습니다. 화이자에 중국 본토 상업화 권리가 있는 에크노글루타이드 주사제는 국내에서 HK이노엔이 신속심사 지정을 발표했습니다. 국내 소식으로 화이자의 권리 변동은 확인되지 않았습니다. 추적 키워드로 조회한 미국 등록처 36건의 최신 갱신일은 12월 17일이었습니다. 두 회사 출원인명으로 조회한 국내 특허는 12월 22~23일 공개·등록이 각각 0건이었습니다. 마드리갈 임상 운영·의학연구 공고 2건은 전일과 중복이며 GSK 일본 간질환 공고는 MASH 근거가 없어 제외했습니다.",
-      "updated_at": "2026-12-23T13:33:54Z"
+      "summary": "올릭스는 로레알 BOLD의 약 43억 원 납입을 확인했습니다. 화이자에 중국 본토 상업화 권리가 있는 에크노글루타이드 주사제는 국내에서 HK이노엔이 신속심사 지정을 발표했습니다. 국내 소식으로 화이자의 권리 변동은 확인되지 않았습니다. 추적 키워드로 조회한 미국 등록처 36건의 최신 갱신일은 12월 17일이었습니다. 두 회사 출원인명으로 조회한 국내 특허는 12월 22~23일 공개·등록이 각각 0건이었습니다. 마드리갈 임상 운영·의학연구 공고 2건은 전일과 중복이며 GSK 일본 간질환 공고는 MASH 근거가 없어 제외했습니다. 길리어드 MASH 검색 8건은 최소 5일 전, 기업개발 부문 3건은 모두 30일 이상 전에 게시됐습니다.",
+      "updated_at": "2026-12-23T13:44:57Z"
     }
   ],
   "pending_after_cutoff": [
