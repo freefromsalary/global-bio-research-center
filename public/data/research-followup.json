@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T12:52:44Z",
+  "updated_at": "2026-12-23T13:24:27Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -1102,16 +1102,17 @@
       "id": "20261223-PM-19",
       "source": "노보 노디스크",
       "url": "https://www.novonordisk.com/careers/find-a-job.html",
-      "query": "obesity",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T12:48:46Z",
+      "query": "obesity · Seoul · Medical Advisor",
+      "verification_goal": "해당 검색 범위의 공고 중복 및 게시일 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:24:27Z",
       "attempted_routes": [
-        "https://www.novonordisk.com/careers/find-a-job.html"
+        "https://www.novonordisk.com/careers/find-a-job.html",
+        "https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.346613.en_GB.html"
       ],
-      "evidence": "서울 비만·MASH 정규직은 오전과 중복. 1년 직무 별도 대조 필요.",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "evidence": "서울 정규직 346549는 오전에 소개했다. 별도 1년 계약직 346613은 최초 게시일 미표시로 현재 공고로만 반영했다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1401,14 +1402,17 @@
       "id": "20261223-PM-38",
       "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
       "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
-      "query": "영문 전체 4건 · 현지어 직무명 organo, tumor",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "English vacancies · astrocytes, organoid, tumor",
+      "verification_goal": "해당 검색 범위의 공고 중복 및 게시일 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:24:27Z",
+      "attempted_routes": [
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-"
+      ],
+      "evidence": "영문 목록 4건 중 성상세포 연구는 오전과 중복이다. 나머지는 펠로십과 보건체계·성과관리 연구다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1416,14 +1420,17 @@
       "id": "20261223-PM-39",
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
       "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
-      "query": "영문 목록 25건 · pluripotent, pancreatic islets, organoid",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "English jobs · pluripotent, pancreatic islets, organoid",
+      "verification_goal": "해당 검색 범위의 공고 중복 및 게시일 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:24:27Z",
+      "attempted_routes": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
+      ],
+      "evidence": "영문 목록 25건에서 확인한 다능성 줄기세포·췌장섬 연구직은 12월 14일에 소개한 공고와 같다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     },
     {
       "report_date": "2026-12-23",
@@ -1431,14 +1438,17 @@
       "id": "20261223-PM-40",
       "source": "CSIRO 공식 바이오 연구 채용",
       "url": "https://jobs.csiro.au/go/Science/7829200/",
-      "query": "Science 16건 · Senior Quality Control Analyst",
-      "verification_goal": "관련 원문과 발표일 확인",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "오후 개별 검증 대기",
-      "next_action": "공식 원문과 이전 자료 대조",
-      "next_retry_at": "2026-12-23T12:58:46.000Z"
+      "query": "Science · Senior Quality Control Analyst",
+      "verification_goal": "해당 검색 범위의 공고 중복 및 게시일 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T13:24:27Z",
+      "attempted_routes": [
+        "https://jobs.csiro.au/go/Science/7829200/",
+        "https://jobs.csiro.au/job/Melbourne%2C-VIC-Senior-Quality-Control-Analyst/1371755566/"
+      ],
+      "evidence": "과학 부문 16건 중 바이오의약품 품질관리 공고 1371755566은 12월 16일자다. 2027년 1월 10일은 지원 마감일이다.",
+      "next_action": "다음 정규 회차에 변경분 확인",
+      "next_retry_at": null
     }
   ],
   "completed_evidence": [
