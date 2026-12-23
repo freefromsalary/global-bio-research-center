@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:19:43Z",
+  "updated_at": "2026-12-23T00:28:49Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -610,17 +610,21 @@
       "id": "20261223-AM-31",
       "source": "Madrigal 공식 채용",
       "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
-      "query": "MASH clinical development JR_000867 JR_000976",
+      "query": "Clinical / JR_000744, JR_000749, JR_000735",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": "2026-12-23T00:19:43Z",
+      "verification_goal": "임상 검색 결과 3페이지의 공고번호·상대 게시일과 후보 3개의 상세 화면 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T00:28:49Z",
       "attempted_routes": [
-        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal?q=Clinical",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Associate-Director--Clinical-Scientist_JR_000744-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735"
       ],
-      "evidence": "공식 목록 71건 중 첫 20건에서 상단 임상 운영 및 의학연구직은 12월 22일 수록한 동일 공고로 재발행하지 않았습니다.",
-      "next_action": "JR_000744·JR_000749·JR_000735 현재 모집 여부와 본문 확인",
+      "evidence": "공식 목록 71건 중 첫 20건에서 상단 임상 운영 및 의학연구직은 12월 22일 수록한 동일 공고로 재발행하지 않았습니다. 마드리갈 임상 관련 공고 48건 중 최근 두 건은 전일 수록했고, 나머지는 게시 후 5일 이상 지났습니다. JR_000749는 30일 이상 지난 MASH 임상과학 총괄 공고로 제약·바이오 임상개발 또는 임상연구 경력 12년 이상을 요구합니다. JR_000744와 JR_000735는 현재 목록에 없고 상세 주소도 유효하지 않아 제외했습니다. 마감 여부는 단정하지 않습니다. 세 후보의 ID를 98개 회차 및 키워드 항목과 대조함.",
+      "next_action": "다음 회차 신규 공고를 확인하고 기존 공고는 제외",
       "next_retry_at": null
     },
     {
