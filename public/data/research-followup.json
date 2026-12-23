@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:25:27Z",
+  "updated_at": "2026-12-23T01:35:08Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -927,46 +927,57 @@
     {
       "id": "20261223-AM-51",
       "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
-      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
-      "query": "대사·심혈관·안과·연구직",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "영문 전체 4건 · 현지어 직무명 organo, tumor",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "verification_goal": "공식 목록 대상 직무 확인과 기존 공고 중복 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T01:35:08Z",
+      "attempted_routes": [
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+        "https://werkenbij.amsterdamumc.org/nl/vacatures/alle-vacatures"
+      ],
+      "evidence": "기존 종양면역 직무 페이지에 공고 본문이 없어 공식 전체 목록으로 연결을 변경했다. 영문 목록에서 성상세포 연구직을 확인했고 현지어 직무명 검색은 두 검색어 각각 0건이었다.",
+      "next_action": "다음 정규 회차에서 변경분 확인",
       "next_retry_at": null
     },
     {
       "id": "20261223-AM-52",
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
       "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "영문 목록 25건 · pluripotent, pancreatic islets, organoid",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "verification_goal": "공식 목록 대상 직무 확인과 기존 공고 중복 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T01:35:08Z",
+      "attempted_routes": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
+      ],
+      "evidence": "췌장섬·오가노이드 연구직은 12월 14일 수록 공고와 동일하다. 2027년 1월 7일은 지원 마감일이다.",
+      "next_action": "다음 정규 회차에서 변경분 확인",
       "next_retry_at": null
     },
     {
       "id": "20261223-AM-53",
       "source": "CSIRO 공식 바이오 연구 채용",
       "url": "https://jobs.csiro.au/go/Science/7829200/",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "Science 16건 · Senior Quality Control Analyst",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
-      "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
+      "verification_goal": "공식 목록 대상 직무 확인과 기존 공고 중복 대조",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T01:35:08Z",
+      "attempted_routes": [
+        "https://jobs.csiro.au/go/Science/7829200/",
+        "https://jobs.csiro.au/job/Melbourne%2C-VIC-Senior-Quality-Control-Analyst/1371755566/"
+      ],
+      "evidence": "과학직 16건의 제목을 대조했다. 멜버른 바이오의약품 GMP 품질분석직은 12월 16일 게시로 이번 회차에서 제외했다.",
+      "next_action": "다음 정규 회차에서 변경분 확인",
       "next_retry_at": null
     },
     {

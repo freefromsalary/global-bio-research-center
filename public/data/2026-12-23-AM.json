@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T01:25:27Z",
+  "updated_at": "2026-12-23T01:35:08Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -362,6 +362,62 @@
         "priority": 45
       },
       "content_hash": "fnv1a:25fe03d1"
+    },
+    {
+      "id": "job-amsterdamumc-unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+      "event_key": "job:amsterdamumc:unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "company": "Amsterdam UMC",
+      "title": "암스테르담 UMC, 알츠하이머병 성상세포의 지질 이동을 연구할 박사과정 모집",
+      "highlight": "사람 유도만능줄기세포에서 만든 성상세포로 APOE·CLU 변이가 지질 이동에 미치는 영향을 연구한다. 지원 마감은 2027년 1월 8일이다.",
+      "summary": "[사실] 주 36시간 근무하며 성상세포 안에서 지질이 이동하고 저장되는 과정을 연구한다. 세포소기관의 지질과 단백질 조성을 오믹스 분석으로 비교한다. [해석] 알츠하이머병 위험 유전자와 뇌세포 지질 대사의 연결을 규명하는 기초연구다. [시점] 12월 23일 오전 회차 마감 후 확인했다. 최초 게시일과 수정일은 표시되지 않았다.",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "알츠하이머병",
+        "iPSC",
+        "성상세포",
+        "오믹스",
+        "APOE",
+        "CLU",
+        "네덜란드"
+      ],
+      "job": {
+        "id": "unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+        "field": "신경과학·줄기세포 모델·지질 및 단백질 분석",
+        "expertise": "생명의과학·분자생물학·세포생물학·생화학·신경과학 등 관련 석사, 포유류 세포배양과 형광현미경·영상 분석 경험, 영어 소통 능력. 줄기세포 모델 경험 우대",
+        "status": "current_opening",
+        "displayed_date": null,
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false,
+        "deadline": "2027-01-08"
+      },
+      "sources": [
+        {
+          "label": "암스테르담 UMC 공식 공고",
+          "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T01:35:08Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T01:35:08Z"
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:697a4a9e"
     }
   ],
   "display_mode": "research",
@@ -829,36 +885,75 @@
     },
     {
       "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
-      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "영문 전체 4건 · 현지어 직무명 organo, tumor",
+      "reason": "기존 종양면역 직무 페이지에 공고 본문이 없어 공식 전체 목록으로 연결을 변경했다. 영문 목록에서 성상세포 연구직을 확인했고 현지어 직무명 검색은 두 검색어 각각 0건이었다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T01:35:08Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+          "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
       "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "영문 목록 25건 · pluripotent, pancreatic islets, organoid",
+      "reason": "췌장섬·오가노이드 연구직은 12월 14일 수록 공고와 동일하다. 2027년 1월 7일은 지원 마감일이다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T01:35:08Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+          "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "CSIRO 공식 바이오 연구 채용",
       "url": "https://jobs.csiro.au/go/Science/7829200/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "query": "Science 16건 · Senior Quality Control Analyst",
+      "reason": "과학직 16건의 제목을 대조했다. 멜버른 바이오의약품 GMP 품질분석직은 12월 16일 게시로 이번 회차에서 제외했다.",
+      "status": "ok",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T01:35:08Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "CSIRO 공식 바이오 연구 채용",
+          "url": "https://jobs.csiro.au/go/Science/7829200/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "KIPRIS 국내 공개일 독립 조회",
@@ -970,7 +1065,7 @@
       "message": "바이오에이지 2상 회사 발표 1건을 등록처와 대조했습니다. 화이자 기존 시험 2건은 재게시하지 않았습니다."
     },
     "social": {
-      "message": "앨나일람 심혈관 의학전략 총괄, 버텍스 신장질환 유통전략 책임자, 로레알 제품평가 인턴을 확인했습니다. 세 공고 모두 최초 게시 시각을 확정할 수 없어 현재 공고로 표시합니다."
+      "message": "앨나일람 심혈관 의학전략 총괄, 암스테르담 UMC 성상세포 연구직, 버텍스 신장질환 유통전략 책임자, 로레알 제품평가 인턴을 확인했습니다. 네 공고 모두 최초 게시 시각이 불명확해 현재 공고로 표시합니다."
     }
   },
   "editorial_audit": {
