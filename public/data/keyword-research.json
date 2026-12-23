@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T18:22:15Z",
+  "updated_at": "2026-12-23T00:04:06Z",
   "status": "partial",
   "items": [
     {
@@ -6339,6 +6339,237 @@
       "status": "ok",
       "checked_at": "2026-12-22T18:22:15Z",
       "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+    },
+    {
+      "source": "Gilead Sciences / Kite",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya",
+      "query": "ZENDDMYA (anito-cel)",
+      "reason": "BCMA 표적 CAR-T의 추가 선택지다. 확증시험에서 임상적 유익성을 입증하는 과제가 남았다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/2026-12-22-AbbVie-Announces-Resubmission-of-TrenibotulinumtoxinE-trenibotE-Biologics-License-Application-to-U-S-Food-and-Drug-Administration",
+      "query": "trenibotulinumtoxinE",
+      "reason": "FDA가 요청한 제조공정 자료를 보완했다. 미국 허가 여부는 아직 결정되지 않았다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/bexsero-4cmenb-receives-european-commission-approval-for-single-dose-meningitis-b-booster/",
+      "query": "Bexsero",
+      "reason": "기초 접종을 마친 지 2년 이상인 만 10세 이상이 대상이다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "디앤디파마텍 공식 IR",
+      "url": "https://t.me/s/dndpharmatech",
+      "query": "DD01, DD18, 자보페그두타이드",
+      "reason": "표시된 최근 게시물은 12월 10일이다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "올릭스 공식 IPR",
+      "url": "https://t.me/s/olix_official",
+      "query": "OLX702A, OLX501A, OASIS",
+      "reason": "최근 168번은 22일 오전 10시 4분 게시, 전 회차 수록.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+      "query": "올릭스·디앤디파마텍",
+      "reason": "최종보고서 목록 최신 표시일은 각각 15일과 18일이다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "디앤디파마텍",
+      "reason": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
+      "status": "unverified",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "AP=[디앤디파마텍+올릭스]",
+      "reason": "국내 출원인 검색 결과 131건. 회차 내 공개·등록·권리이전 여부는 추가 대조가 필요하다.",
+      "status": "truncated",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=DD01%20OR%20DD18%20OR%20UCN2%20OR%20OLX702A%20OR%20OLX501A%20OR%20berobenatide",
+      "query": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide",
+      "reason": "36건 중 첫 10개를 확인했다. 별도로 기존 화이자 2건을 대조했다.",
+      "status": "truncated",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT06897202",
+      "query": "NCT06897202",
+      "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT07595549",
+      "query": "NCT07595549",
+      "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "공개 LinkedIn·X",
+      "url": "https://www.linkedin.com/",
+      "query": "obesity MASH biotech / OLX702A zabopegdutide",
+      "reason": "검색에서 해당 구간에 귀속할 공식 발언을 검증하지 못했다.",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "기업 미지정 검색·전문매체",
+      "url": "https://www.fiercepharma.com/",
+      "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
+      "reason": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+      "status": "truncated",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT06897202",
+      "query": "NCT06897202",
+      "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-04",
+      "slot": "PM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT07595549",
+      "query": "NCT07595549",
+      "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-04",
+      "slot": "PM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT06897202",
+      "query": "NCT06897202",
+      "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-18",
+      "slot": "PM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT07595549",
+      "query": "NCT07595549",
+      "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-18",
+      "slot": "PM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT06897202",
+      "query": "NCT06897202",
+      "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-20",
+      "slot": "AM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT07595549",
+      "query": "NCT07595549",
+      "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-20",
+      "slot": "AM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT06897202",
+      "query": "NCT06897202",
+      "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-20",
+      "slot": "PM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT07595549",
+      "query": "NCT07595549",
+      "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-20",
+      "slot": "PM"
     }
   ],
   "sessions": [
@@ -6717,7 +6948,7 @@
       "report_date": "2026-12-04",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:22:15Z",
+      "updated_at": "2026-12-23T00:04:06Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -6808,6 +7039,28 @@
           "status": "ok",
           "checked_at": "2026-12-22T18:22:15Z",
           "query": "December 2026 agreement OR partnership OR MASH / 2026-12-04 PM KST"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT06897202",
+          "query": "NCT06897202",
+          "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-04",
+          "slot": "PM"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT07595549",
+          "query": "NCT07595549",
+          "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-04",
+          "slot": "PM"
         }
       ],
       "summary": "올릭스 OLX501A 개발 계획 1건을 지연 반영했습니다. 애브비·젠맙은 미국 허가 신청 지연 전망을 발표해 신규 계약에서 제외했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
@@ -14616,7 +14869,7 @@
       "report_date": "2026-12-18",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:22:15Z",
+      "updated_at": "2026-12-23T00:04:06Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -14697,6 +14950,28 @@
           "status": "ok",
           "checked_at": "2026-12-22T18:22:15Z",
           "query": "December 2026 agreement OR partnership OR MASH / 2026-12-18 PM KST"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT06897202",
+          "query": "NCT06897202",
+          "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-18",
+          "slot": "PM"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT07595549",
+          "query": "NCT07595549",
+          "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-18",
+          "slot": "PM"
         }
       ],
       "summary": "디앤디파마텍 추가상장 공시는 16시 1분으로 마감 이후입니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
@@ -14896,7 +15171,7 @@
       "report_date": "2026-12-20",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:22:15Z",
+      "updated_at": "2026-12-23T00:04:06Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -14977,6 +15252,28 @@
           "status": "ok",
           "checked_at": "2026-12-22T18:22:15Z",
           "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 AM KST"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT06897202",
+          "query": "NCT06897202",
+          "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-20",
+          "slot": "AM"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT07595549",
+          "query": "NCT07595549",
+          "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-20",
+          "slot": "AM"
         }
       ],
       "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
@@ -14986,7 +15283,7 @@
       "report_date": "2026-12-20",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-22T18:22:15Z",
+      "updated_at": "2026-12-23T00:04:06Z",
       "coverage": [
         {
           "source": "화이자 공식 보도자료 목록 지연 점검",
@@ -15067,6 +15364,28 @@
           "status": "ok",
           "checked_at": "2026-12-22T18:22:15Z",
           "query": "December 2026 agreement OR partnership OR MASH / 2026-12-20 PM KST"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT06897202",
+          "query": "NCT06897202",
+          "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-20",
+          "slot": "PM"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT07595549",
+          "query": "NCT07595549",
+          "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시. 현재 기록만으로 과거 회차의 변경을 소급 확정하지 않음.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-20",
+          "slot": "PM"
         }
       ],
       "summary": "디앤디파마텍·올릭스 공식 채널 및 KIND 목록을 대조했습니다. 화이자·GSK·길리어드·애브비·마드리갈 공식 발표 목록에서 이 회차에 추가할 관심 사건을 확인하지 못했습니다. 등록처와 특허 등은 확인 중입니다.",
@@ -15997,6 +16316,159 @@
         }
       ],
       "summary": "오후공식신규해설1건:올릭스10:04 siRNA간외전달설명·Amgen SEC조건대조.디앤디12/10서한과올릭스과거CSR·과거자금조달재게시제외.KIPRIS국내출원인·당일공개/등록검색0건.국가별등록처·해외특허·개별채용추가검증미완료로전체신규0건판정안함. KIND회사명·코드검색추가완료:디앤디·올릭스의12/22표시공시없음. EPO2건·CTIS GUB-UCN2·ANZCTR OLX75016·CDE DD01/DD18후속 직접 대조 완료. 과거자료 재발행 제외;일본포털검색504는별도기록. 로레알연구직2건 본문검증·지연보완. 마드리갈MASH관련공식채용2건개별검토를키워드항목에추가(상대게시일·현재공고;신규확정아님)."
+    },
+    {
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-23T00:04:06Z",
+      "coverage": [
+        {
+          "source": "Gilead Sciences / Kite",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya",
+          "query": "ZENDDMYA (anito-cel)",
+          "reason": "BCMA 표적 CAR-T의 추가 선택지다. 확증시험에서 임상적 유익성을 입증하는 과제가 남았다.",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "AbbVie",
+          "url": "https://news.abbvie.com/2026-12-22-AbbVie-Announces-Resubmission-of-TrenibotulinumtoxinE-trenibotE-Biologics-License-Application-to-U-S-Food-and-Drug-Administration",
+          "query": "trenibotulinumtoxinE",
+          "reason": "FDA가 요청한 제조공정 자료를 보완했다. 미국 허가 여부는 아직 결정되지 않았다.",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "GSK",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/bexsero-4cmenb-receives-european-commission-approval-for-single-dose-meningitis-b-booster/",
+          "query": "Bexsero",
+          "reason": "기초 접종을 마친 지 2년 이상인 만 10세 이상이 대상이다.",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "디앤디파마텍 공식 IR",
+          "url": "https://t.me/s/dndpharmatech",
+          "query": "DD01, DD18, 자보페그두타이드",
+          "reason": "표시된 최근 게시물은 12월 10일이다.",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "올릭스 공식 IPR",
+          "url": "https://t.me/s/olix_official",
+          "query": "OLX702A, OLX501A, OASIS",
+          "reason": "최근 168번은 22일 오전 10시 4분 게시, 전 회차 수록.",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+          "query": "올릭스·디앤디파마텍",
+          "reason": "최종보고서 목록 최신 표시일은 각각 15일과 18일이다.",
+          "status": "ok",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "디앤디파마텍",
+          "reason": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
+          "status": "unverified",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "query": "AP=[디앤디파마텍+올릭스]",
+          "reason": "국내 출원인 검색 결과 131건. 회차 내 공개·등록·권리이전 여부는 추가 대조가 필요하다.",
+          "status": "truncated",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=DD01%20OR%20DD18%20OR%20UCN2%20OR%20OLX702A%20OR%20OLX501A%20OR%20berobenatide",
+          "query": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide",
+          "reason": "36건 중 첫 10개를 확인했다. 별도로 기존 화이자 2건을 대조했다.",
+          "status": "truncated",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT06897202",
+          "query": "NCT06897202",
+          "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "화이자 베로베나타이드",
+          "url": "https://clinicaltrials.gov/study/NCT07595549",
+          "query": "NCT07595549",
+          "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시.",
+          "status": "ok",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "공개 LinkedIn·X",
+          "url": "https://www.linkedin.com/",
+          "query": "obesity MASH biotech / OLX702A zabopegdutide",
+          "reason": "검색에서 해당 구간에 귀속할 공식 발언을 검증하지 못했다.",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "기업 미지정 검색·전문매체",
+          "url": "https://www.fiercepharma.com/",
+          "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
+          "reason": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+          "status": "truncated",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ],
+      "summary": "디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. 화이자 베로베나타이드 2건은 기존 기록과 동일합니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 특허 131건과 해외 등록처 등은 추가 확인 중입니다.",
+      "linked_event_keys": []
     }
   ],
   "pending_after_cutoff": [

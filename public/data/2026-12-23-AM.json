@@ -1,0 +1,722 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-23",
+  "slot": "AM",
+  "status": "partial",
+  "updated_at": "2026-12-23T00:04:06Z",
+  "window": {
+    "start": "2026-12-22T07:00:00.000Z",
+    "end": "2026-12-22T23:00:00.000Z"
+  },
+  "items": [
+    {
+      "id": "kite-zenddmya-fda-20261221",
+      "event_key": "kite-zenddmya-fda-20261221",
+      "content_hash": "fnv1a:c3b5baec",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory",
+      "title": "FDA, 다발골수종 4차 이상 치료에 길리어드·카이트의 젠드미야 가속승인",
+      "highlight": "BCMA 표적 CAR-T의 추가 선택지다. 확증시험에서 임상적 유익성을 입증하는 과제가 남았다.",
+      "summary": "[사실] FDA 승인서는 12월 21일자이며 길리어드는 22일 발표했다. 프로테아좀 억제제, 면역조절제, 항CD38 항체를 포함해 3개 이상 치료를 거친 재발·불응성 다발골수종 성인이 대상이다. 2상 iMMagine-1의 전체반응률과 완전반응률이 근거다. [해석] 가속승인의 유지에는 확증시험이 필요할 수 있다. 기존 CAR-T 대비 우월성을 판단할 직접 비교 근거는 이번 발표에 없다. [시점] 회사 발표 시각은 미확인으로 22일 후속 보도와 함께 수록했다.",
+      "company": "Gilead Sciences / Kite",
+      "drug": "ZENDDMYA (anito-cel)",
+      "nct": null,
+      "tags": [
+        "BCMA",
+        "CAR-T",
+        "다발골수종",
+        "가속승인"
+      ],
+      "sources": [
+        {
+          "label": "FDA 허가정보",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya"
+        },
+        {
+          "label": "길리어드 IR",
+          "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
+        },
+        {
+          "label": "Fierce Pharma",
+          "url": "https://www.fiercepharma.com/pharma/gilead-myeloma-car-t-zenddmya-anito-cel-wins-fda-nod-rival-jj-legends-carvykti"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T00:02:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T00:02:32Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 35
+      }
+    },
+    {
+      "id": "abbvie-trenibote-bla-20261222",
+      "event_key": "abbvie-trenibote-bla-20261222",
+      "content_hash": "fnv1a:ac724b07",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory",
+      "title": "애브비, 미간주름 치료제 트레니보트E 미국 허가 신청서 재제출",
+      "highlight": "FDA가 요청한 제조공정 자료를 보완했다. 미국 허가 여부는 아직 결정되지 않았다.",
+      "summary": "[사실] 애브비가 중등도~중증 미간주름용 E형 보툴리눔 독소의 생물의약품 허가 신청서를 다시 제출했다. 회사에 따르면 4월 FDA 보완요구는 제조공정에 관한 것으로 추가 임상시험 요구는 없었다. [해석] 회사가 제시한 2~3주의 짧은 지속기간은 제품 차별화 요소다. 심사 결과와 실제 시장 수요는 별개다.",
+      "company": "AbbVie",
+      "drug": "trenibotulinumtoxinE",
+      "nct": null,
+      "tags": [
+        "미용",
+        "BLA",
+        "제조공정",
+        "재제출"
+      ],
+      "sources": [
+        {
+          "label": "애브비 발표",
+          "url": "https://news.abbvie.com/2026-12-22-AbbVie-Announces-Resubmission-of-TrenibotulinumtoxinE-trenibotE-Biologics-License-Application-to-U-S-Food-and-Drug-Administration"
+        },
+        {
+          "label": "배포 시각",
+          "url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html"
+        }
+      ],
+      "published_at": "2026-12-22T13:00:00Z",
+      "collected_at": "2026-12-23T00:02:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T00:02:32Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      }
+    },
+    {
+      "id": "gsk-bexsero-booster-20261222",
+      "event_key": "gsk-bexsero-booster-20261222",
+      "content_hash": "fnv1a:65f2093b",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory",
+      "title": "EU, GSK B형 수막구균 백신 벡세로 1회 추가 접종 허가",
+      "highlight": "기초 접종을 마친 지 2년 이상인 만 10세 이상이 대상이다.",
+      "summary": "[사실] GSK는 12월 22일 유럽위원회가 벡세로 기초 접종 완료 후 최소 2년이 지난 만 10세 이상에게 1회 추가 접종을 허가했다고 발표했다. [해석] 청소년기 예방접종 프로그램에 선택지가 늘었다. 각국의 접종 권고와 조달 결정은 따로 확인해야 한다. [시점] 발표 시각을 확인하지 못해 오전 구간 확정 건수에서 제외했다.",
+      "company": "GSK",
+      "drug": "Bexsero",
+      "nct": null,
+      "tags": [
+        "수막구균",
+        "백신",
+        "유럽위원회"
+      ],
+      "sources": [
+        {
+          "label": "GSK 발표",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/bexsero-4cmenb-receives-european-commission-approval-for-single-dose-meningitis-b-booster/"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T00:02:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T00:02:32Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      }
+    },
+    {
+      "id": "bioage-quell-cv-20261222",
+      "event_key": "bioage-quell-cv-20261222",
+      "content_hash": "fnv1a:0a6e8fe8",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "title": "바이오에이지, 비만·심혈관 위험군 2상에서 염증 지표 hsCRP 71~78% 감소",
+      "highlight": "12주 위약군 감소율은 10%였다. 심근경색이나 뇌졸중 예방 효과는 이번 지표로 판단할 수 없다.",
+      "summary": "[사실] QUELL-CV는 비만과 전신 염증이 있고 심혈관 위험인자가 있는 성인을 대상으로 경구 NLRP3 억제제를 평가했다. 유효성 분석 156명에서 12주 hsCRP 감소율 중앙값은 세 용량군 71~78%, 위약군 10%였다. 회사는 중대한 이상사례나 이상사례로 인한 중단이 없었다고 밝혔다. [해석] 염증 억제 신호는 뚜렷하지만 장기 안전성과 심혈관 사건 감소는 추가 검증이 필요하다. [시점] 한국시간 22일 21시 회사 발표이며 22시 컨콜은 개최 안내만 확인했다. 등록처에는 결과표가 올라오지 않았다.",
+      "company": "BioAge Labs",
+      "drug": "BGE-102",
+      "nct": "NCT07656727",
+      "tags": [
+        "비만",
+        "심혈관",
+        "NLRP3",
+        "QUELL-CV",
+        "hsCRP",
+        "컨콜"
+      ],
+      "sources": [
+        {
+          "label": "SEC 공시 부속자료",
+          "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm"
+        },
+        {
+          "label": "회사 발표 시각",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425842/0/en/bioage-reports-positive-topline-phase-2-quell-cv-results-for-bge-102-demonstrating-deep-and-sustained-reductions-in-inflammation-and-supporting-best-in-class-potential.html"
+        },
+        {
+          "label": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07656727"
+        }
+      ],
+      "published_at": "2026-12-22T12:00:00Z",
+      "collected_at": "2026-12-23T00:02:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T00:02:32Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "clinical": {
+        "sponsor": "BioAge Labs",
+        "conditions": [
+          "비만",
+          "전신 염증",
+          "심혈관 위험인자"
+        ],
+        "phase": "Phase 2",
+        "design": "무작위 이중눈가림 위약 대조, 30·60·90 mg 1일 1회 경구 투여",
+        "primary_endpoint": "12주 hsCRP 변화율"
+      },
+      "clinical_event": {
+        "type": "result",
+        "evidence": "회사 발표. 등록처 최종 갱신 9월 10일, 결과 미게시."
+      }
+    },
+    {
+      "id": "job-loreal-259782",
+      "event_key": "job:loreal:259782",
+      "content_hash": "fnv1a:8499ff6d",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "로레알 파리 연구혁신팀, 화장품 임상·감각 평가 석사 인턴 모집",
+      "highlight": "피부·헤어·메이크업 제품의 성능을 임상·물리·감각 평가로 검증하는 6개월 과정이다.",
+      "summary": "[사실] 2027년 1월부터 파리에서 근무하며 보수는 월 1,700유로다. 석사 1·2년차 또는 동등한 과정의 학생이 제품 평가 설계와 시험 진행을 지원한다. [해석] 화장품 효능을 실험과 사용자 평가로 연결하는 직무다. [시점] 12월 22일자 표시를 확인했으나 최초 게시 시각은 불명확해 현재 공고로 분류했다.",
+      "company": "L’Oréal",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "로레알",
+        "피부",
+        "모발",
+        "임상 평가",
+        "인턴"
+      ],
+      "sources": [
+        {
+          "label": "로레알 공식 공고",
+          "url": "https://careers.loreal.com/en/job/paris/stage-6-mois-a-partir-de-janvier-2027-recherche-and-innovation-evaluation-intelligence-master-1700-/3456/46428951104"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-23T00:02:32Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T00:02:32Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "job": {
+        "id": "259782",
+        "field": "화장품 연구개발 · 피부·모발 제품 성능 평가",
+        "expertise": "석사 또는 동등 과정 재학생으로 임상·물리·감각 평가 절차를 정밀하게 수행할 역량",
+        "displayed_date": "2026-12-22",
+        "posted_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      }
+    }
+  ],
+  "display_mode": "research",
+  "coverage": [
+    {
+      "source": "Gilead Sciences / Kite",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/zenddmya",
+      "query": "ZENDDMYA (anito-cel)",
+      "reason": "BCMA 표적 CAR-T의 추가 선택지다. 확증시험에서 임상적 유익성을 입증하는 과제가 남았다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "AbbVie",
+      "url": "https://news.abbvie.com/2026-12-22-AbbVie-Announces-Resubmission-of-TrenibotulinumtoxinE-trenibotE-Biologics-License-Application-to-U-S-Food-and-Drug-Administration",
+      "query": "trenibotulinumtoxinE",
+      "reason": "FDA가 요청한 제조공정 자료를 보완했다. 미국 허가 여부는 아직 결정되지 않았다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/bexsero-4cmenb-receives-european-commission-approval-for-single-dose-meningitis-b-booster/",
+      "query": "Bexsero",
+      "reason": "기초 접종을 마친 지 2년 이상인 만 10세 이상이 대상이다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "BioAge Labs",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709941/000119312526506168/bioa-ex99_1.htm",
+      "query": "BGE-102",
+      "reason": "12주 위약군 감소율은 10%였다. 심근경색이나 뇌졸중 예방 효과는 이번 지표로 판단할 수 없다.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "L’Oréal",
+      "url": "https://careers.loreal.com/en/job/paris/stage-6-mois-a-partir-de-janvier-2027-recherche-and-innovation-evaluation-intelligence-master-1700-/3456/46428951104",
+      "query": "259782",
+      "reason": "피부·헤어·메이크업 제품의 성능을 임상·물리·감각 평가로 검증하는 6개월 과정이다.",
+      "status": "ok",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "디앤디파마텍 공식 IR",
+      "url": "https://t.me/s/dndpharmatech",
+      "query": "DD01, DD18, 자보페그두타이드",
+      "reason": "표시된 최근 게시물은 12월 10일이다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "올릭스 공식 IPR",
+      "url": "https://t.me/s/olix_official",
+      "query": "OLX702A, OLX501A, OASIS",
+      "reason": "최근 168번은 22일 오전 10시 4분 게시, 전 회차 수록.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain",
+      "query": "올릭스·디앤디파마텍",
+      "reason": "최종보고서 목록 최신 표시일은 각각 15일과 18일이다.",
+      "status": "ok",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "디앤디파마텍",
+      "reason": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
+      "status": "unverified",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "AP=[디앤디파마텍+올릭스]",
+      "reason": "국내 출원인 검색 결과 131건. 회차 내 공개·등록·권리이전 여부는 추가 대조가 필요하다.",
+      "status": "truncated",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?term=DD01%20OR%20DD18%20OR%20UCN2%20OR%20OLX702A%20OR%20OLX501A%20OR%20berobenatide",
+      "query": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide",
+      "reason": "36건 중 첫 10개를 확인했다. 별도로 기존 화이자 2건을 대조했다.",
+      "status": "truncated",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT06897202",
+      "query": "NCT06897202",
+      "reason": "2025-03-26 최초 공개, 12/17 갱신, 완료 133명. 12월 17일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "화이자 베로베나타이드",
+      "url": "https://clinicaltrials.gov/study/NCT07595549",
+      "query": "NCT07595549",
+      "reason": "2026-05-19 최초 공개, 12/11 갱신, 모집 종료 991명. 12월 12일 저장본과 상태·인원·갱신일이 같다. 결과표 미게시.",
+      "status": "ok",
+      "section": "clinical",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "공개 LinkedIn·X",
+      "url": "https://www.linkedin.com/",
+      "query": "obesity MASH biotech / OLX702A zabopegdutide",
+      "reason": "검색에서 해당 구간에 귀속할 공식 발언을 검증하지 못했다.",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "기업 미지정 검색·전문매체",
+      "url": "https://www.fiercepharma.com/",
+      "query": "December 22 2026 FDA, earnings call, licensing, phase 2, obesity, retina, kidney",
+      "reason": "Fierce Pharma 길리어드 보도, 미국 SEC 바이오에이지 공시 및 컨콜 안내를 확인했다. 컨콜 질의응답·실적 전수 검증은 미완료다.",
+      "status": "truncated",
+      "section": "news",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "url": "https://www.biospace.com/job-trends.rss",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers-open-positions",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/research-technician--tumor-immunology",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "대사·심혈관·안과·연구직",
+      "reason": "이번 회차 개별 공식 공고 미점검",
+      "status": "unverified",
+      "section": "social",
+      "checked_at": "2026-12-23T00:04:06Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    }
+  ],
+  "section_status": {
+    "news": {
+      "message": "규제 소식 3건 중 애브비는 발표 시각까지 확인했습니다. 길리어드·GSK는 원문 날짜를 기준으로 수록했습니다."
+    },
+    "clinical": {
+      "message": "바이오에이지 2상 회사 발표 1건을 등록처와 대조했습니다. 화이자 기존 시험 2건은 재게시하지 않았습니다."
+    },
+    "social": {
+      "message": "로레알 현재 공고 1건을 확인했습니다. 다른 기업 공고는 추가 검토 중입니다."
+    }
+  },
+  "editorial_audit": {
+    "generated_at": "2026-12-23T00:04:06Z",
+    "late_run": true,
+    "all_sources_completed": false,
+    "verified_new_items": 2
+  }
+}
