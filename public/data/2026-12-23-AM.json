@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T00:28:49Z",
+  "updated_at": "2026-12-23T01:10:49Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -423,15 +423,39 @@
       "slot": "AM"
     },
     {
-      "source": "ClinicalTrials.gov",
+      "source": "ClinicalTrials.gov 관심 자산 두 검색식 대조",
+      "section": "clinical",
+      "status": "ok",
       "url": "https://clinicaltrials.gov/search?term=DD01%20OR%20DD18%20OR%20UCN2%20OR%20OLX702A%20OR%20OLX501A%20OR%20berobenatide",
       "query": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide",
-      "reason": "36건 중 첫 10개를 확인했다. 별도로 기존 화이자 2건을 대조했다.",
-      "status": "truncated",
-      "section": "clinical",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "additional_query": "zabopegdutide OR OLX75016 OR OLX104C OR OLX301A OR MET-097i OR PF-08653944 OR PF-08653945 OR PF-08654696 OR PF-08654698 OR PF-08656795 OR PF-07976016 OR PF-07999415",
+      "additional_url": "https://clinicaltrials.gov/search?term=zabopegdutide%20OR%20OLX75016%20OR%20OLX104C%20OR%20OLX301A%20OR%20MET-097i%20OR%20PF-08653944%20OR%20PF-08653945%20OR%20PF-08654696%20OR%20PF-08654698%20OR%20PF-08656795%20OR%20PF-07976016%20OR%20PF-07999415&viewType=Table",
+      "checked_at": "2026-12-23T01:10:49Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "reason": "두 검색 결과 36건과 29건에서 겹치는 NCT 14개를 제외한 51건의 날짜를 확인했습니다. 가장 최근 최초 공개는 11월 12일, 결과 최초 게시는 12월 7일, 마지막 갱신은 12월 17일입니다. 해당 검색 범위에서 22~23일자 등록·결과 게시·갱신은 없었습니다. 동명이물이 포함될 수 있으며 전체 국가 등록처를 포함하지 않습니다.",
+      "latest_records": {
+        "first_posted": "NCT07932925",
+        "results_first_posted": "NCT06717425",
+        "last_update_posted": [
+          "NCT06973720",
+          "NCT06897202"
+        ]
+      },
+      "records_screened": 51,
+      "previous_checks": [
+        {
+          "source": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/search?term=DD01%20OR%20DD18%20OR%20UCN2%20OR%20OLX702A%20OR%20OLX501A%20OR%20berobenatide",
+          "query": "DD01 OR DD18 OR UCN2 OR OLX702A OR OLX501A OR berobenatide",
+          "reason": "36건 중 첫 10개를 확인했다. 별도로 기존 화이자 2건을 대조했다.",
+          "status": "truncated",
+          "section": "clinical",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "화이자 베로베나타이드",
