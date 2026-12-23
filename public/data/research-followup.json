@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T05:25:33Z",
+  "updated_at": "2026-12-23T05:35:22Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -714,31 +714,40 @@
       "id": "20261223-AM-36",
       "source": "Bristol Myers Squibb 공식 채용",
       "url": "https://careers.bms.com/",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "cardiovascular · 연관성순",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "공식 채용 대상 분야와 게시 시점 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:35:22Z",
+      "attempted_routes": [
+        "https://careers.bms.com/",
+        "https://jobs.bms.com/careers?query=cardiovascular&start=0&pid=137484947449&sort_by=relevance"
+      ],
+      "evidence": "심혈관 검색 86건 중 첫 10건은 모두 7일 이상 경과했다. 최신순 전환을 확인하지 못해 전체 결과로 일반화하지 않았다.",
+      "next_action": "게시일 필터와 영문 검색 경로 확인",
+      "next_retry_at": "2026-12-23T05:45:22.000Z"
     },
     {
       "id": "20261223-AM-37",
       "source": "GSK 공식 채용",
       "url": "https://www.gsk.com/en-gb/careers/",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "MASH · Hepatology 최신순",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "공식 채용 대상 분야와 게시 시점 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:35:22Z",
+      "attempted_routes": [
+        "https://www.gsk.com/en-gb/careers/",
+        "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=MASH",
+        "https://jobs.gsk.com/be/nl/job/451853/Senior-Medical-Manager-Hepatology",
+        "https://jobs.gsk.com/gb/en/job/454002/Hepatology-Evidence-Generation-MSL%EF%BC%88%E6%9D%B1%E6%97%A5%E6%9C%AC%EF%BC%89",
+        "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
+      ],
+      "evidence": "공식 직무 검색 MASH 0건. 검색엔진에 남은 인도 451853은 충원 완료로 표시됐다. 간질환 검색 25건 중 12월 22일 일본 공고 2건은 만성 B형간염과 장기 추적 연구를 명시해 MASH로 분류하지 않았다.",
+      "next_action": "사업개발 및 나머지 간질환 직무 확인",
+      "next_retry_at": "2026-12-23T05:45:22.000Z"
     },
     {
       "id": "20261223-AM-38",
@@ -914,16 +923,20 @@
       "id": "20261223-AM-48",
       "source": "Gilead Sciences 공식 채용",
       "url": "https://www.gilead.com/careers",
-      "query": "대사·심혈관·안과·연구직",
+      "query": "MASH · business development",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "이번 회차 개별 공식 공고 미점검",
+      "verification_goal": "공식 채용 대상 분야와 게시 시점 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "이번 회차 개별 공식 공고 미점검",
-      "next_action": "공식 원문과 대체 경로에서 날짜·내용 검증 및 중복 대조",
-      "next_retry_at": null
+      "last_attempt_at": "2026-12-23T05:35:22Z",
+      "attempted_routes": [
+        "https://www.gilead.com/careers",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+        "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=business%20development"
+      ],
+      "evidence": "MASH 검색 8건 모두 게시 후 4일 이상 경과했다. 사업개발 검색 428건 중 첫 20건의 당일 표시 공고 R0057228은 일본 인사 직무로 제외했다.",
+      "next_action": "라이선스·외부 혁신 등 구체적 직무 검색",
+      "next_retry_at": "2026-12-23T05:45:22.000Z"
     },
     {
       "id": "20261223-AM-49",

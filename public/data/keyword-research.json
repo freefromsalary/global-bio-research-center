@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T05:15:38Z",
+  "updated_at": "2026-12-23T05:35:22Z",
   "status": "partial",
   "items": [
     {
@@ -6830,6 +6830,28 @@
       "status": "truncated",
       "section": "social",
       "checked_at": "2026-12-23T05:15:38Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=MASH",
+      "query": "MASH · Hepatology 최신순",
+      "reason": "공식 직무 검색 MASH 0건. 검색엔진에 남은 인도 451853은 충원 완료로 표시됐다. 간질환 검색 25건 중 12월 22일 일본 공고 2건은 만성 B형간염과 장기 추적 연구를 명시해 MASH로 분류하지 않았다.",
+      "status": "truncated",
+      "section": "social",
+      "checked_at": "2026-12-23T05:35:22Z",
+      "report_date": "2026-12-23",
+      "slot": "AM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+      "query": "MASH · business development",
+      "reason": "MASH 검색 8건 모두 게시 후 4일 이상 경과했다. 사업개발 검색 428건 중 첫 20건의 당일 표시 공고 R0057228은 일본 인사 직무로 제외했다.",
+      "status": "truncated",
+      "section": "social",
+      "checked_at": "2026-12-23T05:35:22Z",
       "report_date": "2026-12-23",
       "slot": "AM"
     }
@@ -16679,7 +16701,7 @@
       "report_date": "2026-12-23",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-23T05:15:38Z",
+      "updated_at": "2026-12-23T05:35:22Z",
       "coverage": [
         {
           "source": "Gilead Sciences / Kite",
@@ -16931,9 +16953,31 @@
           "checked_at": "2026-12-23T05:15:38Z",
           "report_date": "2026-12-23",
           "slot": "AM"
+        },
+        {
+          "source": "GSK 공식 채용",
+          "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=MASH",
+          "query": "MASH · Hepatology 최신순",
+          "reason": "공식 직무 검색 MASH 0건. 검색엔진에 남은 인도 451853은 충원 완료로 표시됐다. 간질환 검색 25건 중 12월 22일 일본 공고 2건은 만성 B형간염과 장기 추적 연구를 명시해 MASH로 분류하지 않았다.",
+          "status": "truncated",
+          "section": "social",
+          "checked_at": "2026-12-23T05:35:22Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        },
+        {
+          "source": "Gilead Sciences 공식 채용",
+          "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+          "query": "MASH · business development",
+          "reason": "MASH 검색 8건 모두 게시 후 4일 이상 경과했다. 사업개발 검색 428건 중 첫 20건의 당일 표시 공고 R0057228은 일본 인사 직무로 제외했다.",
+          "status": "truncated",
+          "section": "social",
+          "checked_at": "2026-12-23T05:35:22Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
         }
       ],
-      "summary": "화이자 중국 비만 마케팅 직무 1건을 처음 확인했습니다. 게시 시각이 불분명해 현재 공고로만 표시했습니다. 디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. DART에서도 두 회사의 12월 22~23일 접수 공시는 조회 시점까지 없었습니다. ClinicalTrials.gov 검색 결과 51건 중 가장 최근 갱신일은 12월 17일입니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 두 출원인명으로 조회한 국내 특허 공개·등록은 해당 기간 각각 0건입니다. 권리이전과 해외 등록처는 추가 확인 중입니다. 마드리갈 임상 관련 공고 48건 중 최근 두 건은 전일 수록했고, 나머지는 게시 후 5일 이상 지났습니다.",
+      "summary": "화이자 중국 비만 마케팅 직무 1건을 처음 확인했습니다. 게시 시각이 불분명해 현재 공고로만 표시했습니다. 디앤디파마텍·올릭스 공개 채널과 KIND를 대조했습니다. DART에서도 두 회사의 12월 22~23일 접수 공시는 조회 시점까지 없었습니다. ClinicalTrials.gov 검색 결과 51건 중 가장 최근 갱신일은 12월 17일입니다. 길리어드·애브비·GSK의 규제 소식은 MASH·사업개발 범위에서 제외했습니다. 두 출원인명으로 조회한 국내 특허 공개·등록은 해당 기간 각각 0건입니다. 권리이전과 해외 등록처는 추가 확인 중입니다. 마드리갈 임상 관련 공고 48건 중 최근 두 건은 전일 수록했고, 나머지는 게시 후 5일 이상 지났습니다. GSK 일본 간질환 공고는 MASH 관련 근거가 없었고 길리어드 MASH 검색 8건은 모두 4일 이상 지난 공고였습니다.",
       "linked_event_keys": []
     }
   ],

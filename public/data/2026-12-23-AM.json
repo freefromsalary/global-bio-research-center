@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T05:25:33Z",
+  "updated_at": "2026-12-23T05:35:22Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -1758,6 +1758,68 @@
         "priority": 45
       },
       "content_hash": "fnv1a:5b8fbb7d"
+    },
+    {
+      "id": "job-gsk-454008-454002",
+      "event_key": "job:gsk:454008:454002",
+      "report_date": "2026-12-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "GSK, 일본 동부·서부에서 간질환 장기 추적 연구를 지원할 의학전문가 모집",
+      "highlight": "두 지역 모두 B-Journey 장기 추적 연구에 참여할 의료진과 연구기관을 지원한다.",
+      "summary": "[사실] GSK는 일본 동부(454002)와 서부(454008)에서 간질환 분야 의학전문가(MSL)를 모집한다. 우선 과제는 실제 진료 데이터를 활용하는 B-Journey 장기 추적 연구에서 연구자와 의료기관의 참여를 돕는 일이다. [해석] 두 공고 모두 만성 B형간염 전문성을 언급한다. 두 공고가 같은 연구를 지원하므로 별개의 임상 두 건으로 해석할 수 없다. [시점] 두 공고 모두 12월 22일 게시됐다. 시각은 표시되지 않아 오전 마감 후 확인한 현재 공고로 묶었다.",
+      "company": "GSK",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "GSK",
+        "일본",
+        "간질환",
+        "만성 B형간염",
+        "B-Journey",
+        "MSL"
+      ],
+      "job": {
+        "id": "454008",
+        "ids": [
+          "454008",
+          "454002"
+        ],
+        "field": "간질환 의학부 · 실제 진료 데이터 연구와 의료진 학술 교류",
+        "expertise": "생명과학·의학·약학·간호학 등 관련 학위, 간질환·임상연구·의학부 등 관련 경력과 연구자 교류 경험. 유창한 일본어와 영어 논문 독해 능력 필요",
+        "status": "current_opening",
+        "displayed_date": "2026-12-22",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "sources": [
+        {
+          "label": "GSK 일본 동부 454002",
+          "url": "https://jobs.gsk.com/gb/en/job/454002/Hepatology-Evidence-Generation-MSL%EF%BC%88%E6%9D%B1%E6%97%A5%E6%9C%AC%EF%BC%89"
+        },
+        {
+          "label": "GSK 일본 서부 454008",
+          "url": "https://jobs.gsk.com/gb/en/job/454008/Hepatology-Evidence-Generation-MSL%EF%BC%88%E8%A5%BF%E6%97%A5%E6%9C%AC%EF%BC%89"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-22",
+      "collected_at": "2026-12-23T05:35:22Z",
+      "first_discovered_at": "2026-12-23T05:35:22Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-23T05:35:22Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "content_hash": "fnv1a:0060ec1b"
     }
   ],
   "display_mode": "research",
@@ -2099,25 +2161,51 @@
     },
     {
       "source": "Bristol Myers Squibb 공식 채용",
-      "url": "https://careers.bms.com/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://jobs.bms.com/careers?query=cardiovascular&start=0&pid=137484947449&sort_by=relevance",
+      "query": "cardiovascular · 연관성순",
+      "reason": "심혈관 검색 86건 중 첫 10건은 모두 7일 이상 경과했다. 최신순 전환을 확인하지 못해 전체 결과로 일반화하지 않았다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:35:22Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Bristol Myers Squibb 공식 채용",
+          "url": "https://careers.bms.com/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "GSK 공식 채용",
-      "url": "https://www.gsk.com/en-gb/careers/",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://jobs.gsk.com/gb/en/search-results?m=3&keywords=MASH",
+      "query": "MASH · Hepatology 최신순",
+      "reason": "공식 직무 검색 MASH 0건. 검색엔진에 남은 인도 451853은 충원 완료로 표시됐다. 간질환 검색 25건 중 12월 22일 일본 공고 2건은 만성 B형간염과 장기 추적 연구를 명시해 MASH로 분류하지 않았다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:35:22Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "GSK 공식 채용",
+          "url": "https://www.gsk.com/en-gb/careers/",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Genentech 공식 채용",
@@ -2296,14 +2384,27 @@
     },
     {
       "source": "Gilead Sciences 공식 채용",
-      "url": "https://www.gilead.com/careers",
-      "query": "대사·심혈관·안과·연구직",
-      "reason": "이번 회차 개별 공식 공고 미점검",
-      "status": "unverified",
+      "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=MASH",
+      "query": "MASH · business development",
+      "reason": "MASH 검색 8건 모두 게시 후 4일 이상 경과했다. 사업개발 검색 428건 중 첫 20건의 당일 표시 공고 R0057228은 일본 인사 직무로 제외했다.",
+      "status": "truncated",
       "section": "social",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T05:35:22Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "Gilead Sciences 공식 채용",
+          "url": "https://www.gilead.com/careers",
+          "query": "대사·심혈관·안과·연구직",
+          "reason": "이번 회차 개별 공식 공고 미점검",
+          "status": "unverified",
+          "section": "social",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "Regeneron 공식 채용",
@@ -2922,7 +3023,7 @@
       "message": "바이오에이지의 QUELL-CV 결과는 회사 발표입니다. 임상 등록처의 단순 갱신은 신규로 집계하지 않았습니다."
     },
     "social": {
-      "message": "제넨텍 망막색소상피 분석 인턴과 로슈 인도 망막 진료 연계 담당자를 포함한 현재 공고 8건입니다. 게시 시각이 불명확해 이번 회차 신규로 집계하지 않았습니다."
+      "message": "GSK 일본 동부와 서부 공고를 같은 직무로 묶어 현재 채용 9건을 정리했습니다. 정확한 최초 게시 시각이 없어 이번 회차 신규로 집계하지 않았습니다."
     }
   },
   "editorial_audit": {
