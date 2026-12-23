@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T01:10:49Z",
+  "updated_at": "2026-12-23T01:15:47Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -488,20 +488,21 @@
     {
       "id": "20261223-AM-24",
       "source": "DART",
-      "url": "https://dart.fss.or.kr/",
-      "query": "디앤디파마텍",
+      "url": "https://dart.fss.or.kr/dsab007/main.do",
+      "query": "347850, 226950 각각 공시통합검색 · 20261214~20261223 · 최종보고서 제한 해제",
       "report_date": "2026-12-23",
       "slot": "AM",
-      "verification_goal": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
-      "status": "retry_wait",
-      "last_attempt_at": "2026-12-23T00:09:34Z",
+      "verification_goal": "디앤디파마텍·올릭스 오전 구간 신규·정정공시 확인",
+      "status": "completed",
+      "last_attempt_at": "2026-12-23T01:15:47Z",
       "attempted_routes": [
         "https://dart.fss.or.kr/",
-        "DART 홈 회사별검색 메뉴 클릭 후 홈 화면 유지"
+        "DART 홈 회사별검색 메뉴 클릭 후 홈 화면 유지",
+        "dsab002/main.do 주소 오류 → 홈 공시통합검색 종목코드 입력 → https://dart.fss.or.kr/dsab007/main.do"
       ],
-      "evidence": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
-      "next_action": "회사별 검색 페이지 공식 링크를 별도로 확인해 이동",
-      "next_retry_at": "2026-12-23T00:39:34.000Z"
+      "evidence": "검색 결과 화면 응답 지연으로 KIND에서 대조했다. 금감원 DART에서 디앤디파마텍 2건(최근 12월 16일 기업설명회 개최 공시), 올릭스 3건(최근 12월 15일 유상증자 결정 2건)을 확인했다. 두 회사 모두 12월 22~23일 접수분은 조회 시점까지 없었다. KIND와 공시 범위가 달라 최신일을 별도로 기록했다.",
+      "next_action": "다음 정규 회차에 홈 공시통합검색에서 종목코드 입력 후 결과 로딩 확인",
+      "next_retry_at": null
     },
     {
       "id": "20261223-AM-25",

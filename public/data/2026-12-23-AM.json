@@ -3,7 +3,7 @@
   "report_date": "2026-12-23",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-23T01:10:49Z",
+  "updated_at": "2026-12-23T01:15:47Z",
   "window": {
     "start": "2026-12-22T07:00:00.000Z",
     "end": "2026-12-22T23:00:00.000Z"
@@ -402,14 +402,27 @@
     },
     {
       "source": "DART",
-      "url": "https://dart.fss.or.kr/",
-      "query": "디앤디파마텍",
-      "reason": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
-      "status": "unverified",
+      "url": "https://dart.fss.or.kr/dsab007/main.do",
+      "query": "347850, 226950 각각 공시통합검색 · 20261214~20261223 · 최종보고서 제한 해제",
+      "reason": "금감원 DART에서 디앤디파마텍 2건(최근 12월 16일 기업설명회 개최 공시), 올릭스 3건(최근 12월 15일 유상증자 결정 2건)을 확인했다. 두 회사 모두 12월 22~23일 접수분은 조회 시점까지 없었다. KIND와 공시 범위가 달라 최신일을 별도로 기록했다.",
+      "status": "ok",
       "section": "news",
-      "checked_at": "2026-12-23T00:04:06Z",
+      "checked_at": "2026-12-23T01:15:47Z",
       "report_date": "2026-12-23",
-      "slot": "AM"
+      "slot": "AM",
+      "previous_checks": [
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "디앤디파마텍",
+          "reason": "검색 결과 화면 응답 지연으로 KIND에서 대조했다.",
+          "status": "unverified",
+          "section": "news",
+          "checked_at": "2026-12-23T00:04:06Z",
+          "report_date": "2026-12-23",
+          "slot": "AM"
+        }
+      ]
     },
     {
       "source": "KIPRIS",
