@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:46:01Z",
+  "updated_at": "2026-12-25T23:54:06Z",
   "status": "partial",
   "items": [
     {
@@ -7484,6 +7484,21 @@
       "checked_at": null,
       "report_date": "2026-12-26",
       "slot": "AM"
+    },
+    {
+      "source": "AbbVie·중국 공시 대조",
+      "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR",
+      "checked_urls": [
+        "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR",
+        "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737627.PDF"
+      ],
+      "section": "news",
+      "query": "RAY1225 AbbVie Raynovent 许可 002317",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "status": "unverified",
+      "checked_at": "2026-12-25T23:54:06Z",
+      "reason": "웹 원문 대조 결과 25일 보도는 애브비 21일 발표와 중국 공시의 기존 계약이다. 22일 오전 수록분과 중복돼 재발행하지 않았다. 브라우저 검증은 대기 중이다."
     }
   ],
   "sessions": [
@@ -18121,7 +18136,7 @@
       "report_date": "2026-12-26",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-25T23:46:01Z",
+      "updated_at": "2026-12-25T23:54:06Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -18177,9 +18192,24 @@
           "checked_at": null,
           "report_date": "2026-12-26",
           "slot": "AM"
+        },
+        {
+          "source": "AbbVie·중국 공시 대조",
+          "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR",
+          "checked_urls": [
+            "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR",
+            "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737627.PDF"
+          ],
+          "section": "news",
+          "query": "RAY1225 AbbVie Raynovent 许可 002317",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "status": "unverified",
+          "checked_at": "2026-12-25T23:54:06Z",
+          "reason": "웹 원문 대조 결과 25일 보도는 애브비 21일 발표와 중국 공시의 기존 계약이다. 22일 오전 수록분과 중복돼 재발행하지 않았다. 브라우저 검증은 대기 중이다."
         }
       ],
-      "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
+      "summary": "애브비의 RAY1225 도입 보도는 12월 22일 오전에 소개한 계약과 중복됩니다. 나머지 원문은 브라우저 확인 대기 중입니다."
     }
   ],
   "pending_after_cutoff": [

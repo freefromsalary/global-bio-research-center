@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:46:01Z",
+  "updated_at": "2026-12-25T23:54:06Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -3409,19 +3409,20 @@
       "id": "20261226-AM-check-0",
       "source": "화런건강",
       "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81013435&gather=1&id=12783098",
-      "query": "301408 达格列净片 江苏神华药业",
+      "query": "华人健康 301408 2026S04629 H20267014",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-25T23:54:06Z",
       "attempted_routes": [
         "웹 검색",
-        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81013435&gather=1&id=12783098"
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81013435&gather=1&id=12783098",
+        "https://egs.stcn.com/news/detail/2377583.html"
       ],
-      "evidence": "25일 중국 17시대 보도. 다파글리플로진 10mg 관련 자회사 등록증 수령 공시의 실제 발행 시각과 중요도 확인.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "25일 중국 17시대 보도. 다파글리플로진 10mg 관련 자회사 등록증 수령 공시의 실제 발행 시각과 중요도 확인. 검색에 표시된 증서 번호는 2026S04629, 허가번호는 H20267014다. 공시 원문과 대조 전이다.",
+      "next_action": "브라우저 복구 후 원문과 이전 회차 대조",
+      "next_retry_at": "2026-12-26T00:24:06.000Z"
     },
     {
       "id": "20261226-AM-check-1",
@@ -3445,19 +3446,21 @@
       "id": "20261226-AM-check-2",
       "source": "키워드 공개 웹 검색",
       "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
-      "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+      "query": "RAY1225 AbbVie Raynovent 许可 002317",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-25T23:54:06Z",
       "attempted_routes": [
         "웹 검색",
-        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111"
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+        "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR",
+        "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737627.PDF"
       ],
-      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다. 웹 원문 대조 결과 25일 보도는 애브비 21일 발표와 중국 공시의 기존 계약이다. 22일 오전 수록분과 중복돼 재발행하지 않았다. 브라우저 검증은 대기 중이다.",
+      "next_action": "브라우저 복구 후 원문과 이전 회차 대조",
+      "next_retry_at": "2026-12-26T00:24:06.000Z"
     },
     {
       "id": "20261226-AM-check-3",
@@ -3878,6 +3881,24 @@
       "evidence": "브라우저 개별 대조 대기",
       "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
       "next_retry_at": "2026-12-25T23:56:01.000Z"
+    },
+    {
+      "id": "20261226-AM-check-junshi",
+      "source": "Junshi Biosciences · JCO",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
+      "attempted_routes": [
+        "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
+        "https://rss.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html"
+      ],
+      "verification_goal": "논문과 후속 보도 구분",
+      "evidence": "학술지 원문 날짜는 12월 21일로 25일 회사 배포일과 다르다. 원문 대비 실질 후속이 있는지 검토한다.",
+      "status": "pending",
+      "query": "JUPITER-02 NCT03581786 JCO-26-01366",
+      "last_attempt_at": "2026-12-25T23:54:06Z",
+      "next_action": "브라우저 복구 후 원문과 이전 회차 대조",
+      "next_retry_at": "2026-12-26T00:24:06.000Z"
     }
   ],
   "completed_evidence": [
