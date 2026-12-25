@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T14:07:12Z",
+  "updated_at": "2026-12-25T23:46:01Z",
   "status": "partial",
   "items": [
     {
@@ -7209,6 +7209,281 @@
         "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=licensing",
         "https://gilead.wd1.myworkdayjobs.com/gileadcareers?q=external%20innovation"
       ]
+    },
+    {
+      "source": "키워드 공개 웹 검색",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+      "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+      "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-25T23:46:01Z",
+      "report_date": "2026-12-24",
+      "slot": "AM"
+    },
+    {
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "clinical",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "AM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "AM"
+    },
+    {
+      "source": "키워드 공개 웹 검색",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+      "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+      "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-25T23:46:01Z",
+      "report_date": "2026-12-24",
+      "slot": "PM"
+    },
+    {
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "clinical",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "PM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-24",
+      "slot": "PM"
+    },
+    {
+      "source": "키워드 공개 웹 검색",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+      "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+      "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-25T23:46:01Z",
+      "report_date": "2026-12-25",
+      "slot": "AM"
+    },
+    {
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "clinical",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "AM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "AM"
+    },
+    {
+      "source": "키워드 공개 웹 검색",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+      "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+      "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-25T23:46:01Z",
+      "report_date": "2026-12-25",
+      "slot": "PM"
+    },
+    {
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "clinical",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "PM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-25",
+      "slot": "PM"
+    },
+    {
+      "source": "키워드 공개 웹 검색",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+      "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+      "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-25T23:46:01Z",
+      "report_date": "2026-12-26",
+      "slot": "AM"
+    },
+    {
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "clinical",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-26",
+      "slot": "AM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-26",
+      "slot": "AM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-26",
+      "slot": "AM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "reason": "회차별 원문 대조 대기",
+      "section": "news",
+      "status": "not_checked",
+      "checked_at": null,
+      "report_date": "2026-12-26",
+      "slot": "AM"
     }
   ],
   "sessions": [
@@ -17585,6 +17860,326 @@
       "status": "partial",
       "summary": "올릭스는 로레알 BOLD의 약 43억 원 납입을 확인했습니다. 화이자에 중국 본토 상업화 권리가 있는 에크노글루타이드 주사제는 국내에서 HK이노엔이 신속심사 지정을 발표했습니다. 국내 소식으로 화이자의 권리 변동은 확인되지 않았습니다. 추적 키워드로 조회한 미국 등록처 36건의 최신 갱신일은 12월 17일이었습니다. 두 회사 출원인명으로 조회한 국내 특허는 12월 22~23일 공개·등록이 각각 0건이었습니다. 마드리갈 임상 운영·의학연구 공고 2건은 전일과 중복이며 GSK 일본 간질환 공고는 MASH 근거가 없어 제외했습니다. 길리어드 MASH 검색 8건은 최소 5일 전, 기업개발 부문 3건은 모두 30일 이상 전에 게시됐습니다. 중국어 약물명 처리 오류를 수정해 화이자와 무관한 항목을 제외했습니다.",
       "updated_at": "2026-12-23T14:07:12Z"
+    },
+    {
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-25T23:46:01Z",
+      "coverage": [
+        {
+          "source": "키워드 공개 웹 검색",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+          "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+          "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+          "section": "news",
+          "status": "unverified",
+          "checked_at": "2026-12-25T23:46:01Z",
+          "report_date": "2026-12-24",
+          "slot": "AM"
+        },
+        {
+          "source": "임상 등록처",
+          "url": "https://clinicaltrials.gov/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "clinical",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "AM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "AM"
+        }
+      ],
+      "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
+    },
+    {
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-25T23:46:01Z",
+      "coverage": [
+        {
+          "source": "키워드 공개 웹 검색",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+          "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+          "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+          "section": "news",
+          "status": "unverified",
+          "checked_at": "2026-12-25T23:46:01Z",
+          "report_date": "2026-12-24",
+          "slot": "PM"
+        },
+        {
+          "source": "임상 등록처",
+          "url": "https://clinicaltrials.gov/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "clinical",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "PM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "PM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-24",
+          "slot": "PM"
+        }
+      ],
+      "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-25T23:46:01Z",
+      "coverage": [
+        {
+          "source": "키워드 공개 웹 검색",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+          "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+          "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+          "section": "news",
+          "status": "unverified",
+          "checked_at": "2026-12-25T23:46:01Z",
+          "report_date": "2026-12-25",
+          "slot": "AM"
+        },
+        {
+          "source": "임상 등록처",
+          "url": "https://clinicaltrials.gov/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "clinical",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "AM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "AM"
+        }
+      ],
+      "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2026-12-25T23:46:01Z",
+      "coverage": [
+        {
+          "source": "키워드 공개 웹 검색",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+          "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+          "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+          "section": "news",
+          "status": "unverified",
+          "checked_at": "2026-12-25T23:46:01Z",
+          "report_date": "2026-12-25",
+          "slot": "PM"
+        },
+        {
+          "source": "임상 등록처",
+          "url": "https://clinicaltrials.gov/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "clinical",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "PM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "PM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "PM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-25",
+          "slot": "PM"
+        }
+      ],
+      "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2026-12-25T23:46:01Z",
+      "coverage": [
+        {
+          "source": "키워드 공개 웹 검색",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+          "query": "DD01 DD18 UCN2 OLX702A Pfizer obesity Gilead GSK AbbVie Madrigal MASH LinkedIn X 2026-12-23~26",
+          "reason": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
+          "section": "news",
+          "status": "unverified",
+          "checked_at": "2026-12-25T23:46:01Z",
+          "report_date": "2026-12-26",
+          "slot": "AM"
+        },
+        {
+          "source": "임상 등록처",
+          "url": "https://clinicaltrials.gov/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "clinical",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-26",
+          "slot": "AM"
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-26",
+          "slot": "AM"
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-26",
+          "slot": "AM"
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+          "reason": "회차별 원문 대조 대기",
+          "section": "news",
+          "status": "not_checked",
+          "checked_at": null,
+          "report_date": "2026-12-26",
+          "slot": "AM"
+        }
+      ],
+      "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
     }
   ],
   "pending_after_cutoff": [
