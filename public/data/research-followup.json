@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:08:21Z",
+  "updated_at": "2026-12-26T19:18:11Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4585,13 +4585,33 @@
       "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:18:11Z",
       "attempted_routes": [
-        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=104",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=110",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=ir"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 8월 28일 회사 발표는 퀀텀인텔리전스와 α4β7 경구 후보 발굴 과제를 확인하나 DD21 코드를 명시하지 않음. 11월 5일 발표는 파트너링 미팅 예정으로 계약 근거가 아님. 두 자료 모두 회차 이전 발표라 제외. IR 목록에서 최신 자료 본문 미확인.",
+      "next_action": "회사 IR Book에서 DD17·DD19·DD21 개별 표적과 자료 기준일을 대조한 뒤 별칭 반영 여부 판단",
+      "next_retry_at": "2026-12-26T20:18:11.000Z",
+      "attempt_history": [
+        {
+          "checked_at": "2026-12-26T19:18:11Z",
+          "query": [
+            "site:ddpharmatech.com DD21 DD19 DD17 ORALINK α4β7",
+            "\"DD21\" \"DD19\" 디앤디파마텍 filetype:pdf 2026 11월 IR",
+            "site:ddpharmatech.com 2026 12월 IR 자료 디앤디파마텍 12월 기업설명회"
+          ],
+          "urls": [
+            "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=104",
+            "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=110",
+            "https://www.ddpharmatech.com/board/board.php?bo_table=ir"
+          ],
+          "status": "unverified",
+          "reason": "회사 웹 본문 대조, 크롬 창 활성화 실패"
+        }
+      ]
     },
     {
       "id": "20261226-PM-route-1",
