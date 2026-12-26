@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:58:20Z",
+  "updated_at": "2026-12-26T21:08:24Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -5160,13 +5160,14 @@
       "query": "Amgen 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:08:24Z",
       "attempted_routes": [
-        "https://careers.amgen.com/"
+        "https://careers.amgen.com/",
+        "https://careers.amgen.com/en/job/washington-d-c/director-global-regulatory-affairs-cardiometabolic-disorders/87/102616199216"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 암젠 심혈관대사 글로벌 인허가 책임자 R-258855는 12월 14일 게시되어 기간 밖이다.",
+      "next_action": "회사 채용 목록과 현지어 상세에서 기간 밖 공고를 제외하고 접수 상태 재확인",
+      "next_retry_at": "2026-12-26T22:08:24.000Z"
     },
     {
       "id": "20261226-PM-route-31",
@@ -5177,13 +5178,14 @@
       "query": "Gilead Sciences 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:08:24Z",
       "attempted_routes": [
-        "https://www.gilead.com/careers"
+        "https://www.gilead.com/careers",
+        "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/Sr-Scientist--Inflammation-Biomarkers-and-Translational-Research_R0054036-2"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 길리어드 염증 바이오마커 중개연구 R0054036은 Workday 본문이 표시되지 않아 간질환 관련성과 접수 상태를 확인하지 못했다.",
+      "next_action": "회사 채용 목록과 현지어 상세에서 기간 밖 공고를 제외하고 접수 상태 재확인",
+      "next_retry_at": "2026-12-26T22:08:24.000Z"
     },
     {
       "id": "20261226-PM-route-32",
@@ -5194,13 +5196,19 @@
       "query": "Regeneron 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:08:24Z",
       "attempted_routes": [
-        "https://careers.regeneron.com/"
+        "https://careers.regeneron.com/",
+        "https://careers.regeneron.com/en/jobs/r47444/senior-medical-director-clinical-development-ophthalmology/"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 리제네론 안과 임상개발 의학총괄 R47444는 의학 학위, 안과 전문의 자격 또는 응시 자격과 임상개발 경력 4년 이상을 원칙으로 한다. 105회차에 같은 번호가 없으나 최초 게시일 미확인.",
+      "next_action": "크롬에서 지원 상태와 게시일 확인 후 날짜 불명 시 첫 발견 회차 현재 공고로만 검토",
+      "next_retry_at": "2026-12-26T22:08:24.000Z",
+      "candidate": {
+        "url": "https://careers.regeneron.com/en/jobs/r47444/senior-medical-director-clinical-development-ophthalmology/",
+        "first_seen_at": "2026-12-26T21:08:24Z",
+        "published_at": null
+      }
     },
     {
       "id": "20261226-PM-route-33",
@@ -5211,13 +5219,15 @@
       "query": "Vertex Pharmaceuticals 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:08:24Z",
       "attempted_routes": [
-        "https://www.vrtx.com/careers/"
+        "https://www.vrtx.com/careers/",
+        "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Stem-Cell-Research-Scientist_REQ-29934",
+        "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/T1D--Research-Fellow_REQ-30460"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 버텍스 줄기세포 연구 REQ-29934와 제1형 당뇨병 연구 REQ-30460은 회사 채용 플랫폼 상세 조회 실패.",
+      "next_action": "회사 채용 목록과 현지어 상세에서 기간 밖 공고를 제외하고 접수 상태 재확인",
+      "next_retry_at": "2026-12-26T22:08:24.000Z"
     },
     {
       "id": "20261226-PM-route-34",
@@ -5228,13 +5238,15 @@
       "query": "Johnson & Johnson 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:08:24Z",
       "attempted_routes": [
-        "https://www.careers.jnj.com/"
+        "https://www.careers.jnj.com/",
+        "https://www.careers.jnj.com/de-de/jobs/r-112456/scientist-ophthalmology-discovery/",
+        "https://www.careers.jnj.com/ja-jp/jobs/r-112456/scientist-ophthalmology-discovery/"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 존슨앤드존슨 안과 연구 R-112456 독일어·일본어 페이지 모두 본문 조회 실패.",
+      "next_action": "회사 채용 목록과 현지어 상세에서 기간 밖 공고를 제외하고 접수 상태 재확인",
+      "next_retry_at": "2026-12-26T22:08:24.000Z"
     },
     {
       "id": "20261226-PM-route-35",
@@ -5245,13 +5257,16 @@
       "query": "\"26 décembre 2026\" recherche biologie peau follicule offres emploi technicien",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:08:24Z",
       "attempted_routes": [
-        "https://careers.loreal.com/"
+        "https://careers.loreal.com/",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/charge-e-d-etude-en-lipidomique/3456/47660665408",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/es/trabajo/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 로레알 지질체학 47660665408은 12월 10일, 피부 모델·세포외기질 연구 47651911680은 22일 게시로 회차 밖이다. 피부생물학 47800057280은 스페인어판 본문 미확인.",
+      "next_action": "회사 채용 목록과 현지어 상세에서 기간 밖 공고를 제외하고 접수 상태 재확인",
+      "next_retry_at": "2026-12-26T22:08:24.000Z"
     },
     {
       "id": "20261226-PM-route-36",

@@ -5,7 +5,7 @@
   "report_date": "2026-12-26",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T20:58:20Z",
+  "updated_at": "2026-12-26T21:08:24Z",
   "window": {
     "start": "2026-12-25T23:00:00.000Z",
     "end": "2026-12-26T07:00:00.000Z"
@@ -1202,6 +1202,82 @@
       "query": "site:careers.astrazeneca.com job obesity CVRM December 2026 January 2027 clinical",
       "checked_at": "2026-12-26T20:58:20Z",
       "reason": "아스트라제네카 R-266615는 상단 12월 14일·하단 15일로 모두 기간 밖이다. R-262791은 마감일이 12월 25일이므로 제외했다. 크롬 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "section": "social",
+      "url": "https://careers.amgen.com/en/job/washington-d-c/director-global-regulatory-affairs-cardiometabolic-disorders/87/102616199216",
+      "checked_urls": [
+        "https://careers.amgen.com/en/job/washington-d-c/director-global-regulatory-affairs-cardiometabolic-disorders/87/102616199216"
+      ],
+      "query": "site:careers.amgen.com obesity metabolic research scientist \"Dec\" 2026 clinical development",
+      "checked_at": "2026-12-26T21:08:24Z",
+      "reason": "암젠 심혈관대사 글로벌 인허가 책임자 R-258855는 12월 14일 게시되어 기간 밖이다. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "section": "social",
+      "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/Sr-Scientist--Inflammation-Biomarkers-and-Translational-Research_R0054036-2",
+      "checked_urls": [
+        "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/Sr-Scientist--Inflammation-Biomarkers-and-Translational-Research_R0054036-2"
+      ],
+      "query": "site:gilead.wd1.myworkdayjobs.com liver MASH clinical research scientist 2026",
+      "checked_at": "2026-12-26T21:08:24Z",
+      "reason": "길리어드 염증 바이오마커 중개연구 R0054036은 Workday 본문이 표시되지 않아 간질환 관련성과 접수 상태를 확인하지 못했다. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "section": "social",
+      "url": "https://careers.regeneron.com/en/jobs/r47444/senior-medical-director-clinical-development-ophthalmology/",
+      "checked_urls": [
+        "https://careers.regeneron.com/en/jobs/r47444/senior-medical-director-clinical-development-ophthalmology/"
+      ],
+      "query": "site:careers.regeneron.com \"ophthalmology\" retina scientist 2026 clinical development",
+      "checked_at": "2026-12-26T21:08:24Z",
+      "reason": "리제네론 안과 임상개발 의학총괄 R47444는 의학 학위, 안과 전문의 자격 또는 응시 자격과 임상개발 경력 4년 이상을 원칙으로 한다. 105회차에 같은 번호가 없으나 최초 게시일 미확인. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Stem-Cell-Research-Scientist_REQ-29934",
+      "checked_urls": [
+        "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Stem-Cell-Research-Scientist_REQ-29934",
+        "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/T1D--Research-Fellow_REQ-30460"
+      ],
+      "query": "site:vertexpharma.wd1.myworkdayjobs.com diabetes stem cell scientist 2026 job / site:myworkdayjobs.com \"Vertex\" cell therapy diabetes stem cell Boston diabetes research scientist",
+      "checked_at": "2026-12-26T21:08:24Z",
+      "reason": "버텍스 줄기세포 연구 REQ-29934와 제1형 당뇨병 연구 REQ-30460은 회사 채용 플랫폼 상세 조회 실패. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "section": "social",
+      "url": "https://www.careers.jnj.com/de-de/jobs/r-112456/scientist-ophthalmology-discovery/",
+      "checked_urls": [
+        "https://www.careers.jnj.com/de-de/jobs/r-112456/scientist-ophthalmology-discovery/",
+        "https://www.careers.jnj.com/ja-jp/jobs/r-112456/scientist-ophthalmology-discovery/"
+      ],
+      "query": "site:careers.jnj.com retinal ophthalmology scientist December 2026 job / site:careers.jnj.com \"R-112456\" ophthalmology discovery Spring House",
+      "checked_at": "2026-12-26T21:08:24Z",
+      "reason": "존슨앤드존슨 안과 연구 R-112456 독일어·일본어 페이지 모두 본문 조회 실패. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "section": "social",
+      "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/charge-e-d-etude-en-lipidomique/3456/47660665408",
+      "checked_urls": [
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/charge-e-d-etude-en-lipidomique/3456/47660665408",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/es/trabajo/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
+      ],
+      "query": "site:careers.loreal.com/fr/emploi \"peau\" biologie cutanée technicien recherche épiderme 2026 / site:careers.loreal.com \"47800057280\" \"Biologie Peau\"",
+      "checked_at": "2026-12-26T21:08:24Z",
+      "reason": "로레알 지질체학 47660665408은 12월 10일, 피부 모델·세포외기질 연구 47651911680은 22일 게시로 회차 밖이다. 피부생물학 47800057280은 스페인어판 본문 미확인. 크롬 직접 검증 대기.",
       "status": "unverified"
     }
   ],
