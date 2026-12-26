@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:23:14Z",
+  "updated_at": "2026-12-26T01:33:24Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -2197,6 +2197,107 @@
       "checked_at": "2026-12-26T01:23:14Z",
       "status": "unverified",
       "reason": "노보 노디스크 350541은 인도 벵갈루루 대사질환 사업전략 부책임자 공고다. 제약·생명과학 10~12년 중 리더 경력 5~7년을 요구한다. 104개 회차에서 같은 번호는 찾지 못했으나 최초 게시일은 미확인이다. 지원 플랫폼 조회 실패, 349728 본문 미표시, 349578 접근 실패. 브라우저 창 활성화 오류로 직접 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Eli Lilly 공식 IR 행사·컨콜 보조 경로",
+      "section": "news",
+      "url": "https://investor.lilly.com/",
+      "checked_urls": [
+        "https://investor.lilly.com/"
+      ],
+      "query": "site:investor.lilly.com \"December 25, 2026\" earnings conference webcast press releases Eli Lilly",
+      "checked_at": "2026-12-26T01:33:24Z",
+      "status": "unverified",
+      "reason": "릴리 IR 홈페이지의 향후 행사란에 일정이 표시되지 않았다. 과거 행사와 분기 컨콜 일정은 별도 확인이 필요하다. 일반 웹 대조 후 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Harmony 공식 실적·뉴스 보조 경로",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/news-events/investor-calendar/",
+      "checked_urls": [
+        "https://ir.harmonybiosciences.com/news-events/investor-calendar/"
+      ],
+      "query": "site:ir.harmonybiosciences.com December 25 2026 8-K investor event",
+      "checked_at": "2026-12-26T01:33:24Z",
+      "status": "unverified",
+      "reason": "하모니 투자자 달력에서 12월 16일과 3일 행사를 확인했다. 회차 내 발표 유무는 미확인이다. 일반 웹 대조 후 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Adaptive 공식 실적·뉴스 보조 경로",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/news-events/events",
+      "checked_urls": [
+        "https://investors.adaptivebiotech.com/news-events/events"
+      ],
+      "query": "site:investors.adaptivebiotech.com December 25 2026 releases events investors presentations",
+      "checked_at": "2026-12-26T01:33:24Z",
+      "status": "unverified",
+      "reason": "어댑티브 행사 목록은 지난 행사 첫 항목이 7월이라 12월 자료의 완전성을 확인하기 어렵다. 일반 웹 대조 후 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "호주 TGA 공식 발표 보조 경로",
+      "section": "news",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+      "checked_urls": [
+        "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+        "https://www.tga.gov.au/safety/alerts"
+      ],
+      "query": "site:tga.gov.au safety alerts medicines recalls December 2026",
+      "checked_at": "2026-12-26T01:33:24Z",
+      "status": "unverified",
+      "reason": "TGA 안전성 경보 공식 목록에서 12월 18일 게시물을 확인했다. 휴무와 신규 경보 유무는 구분한다. 일반 웹 대조 후 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Eli Lilly 공식 뉴스·실적 보조 경로",
+      "section": "news",
+      "url": "https://investor.lilly.com/",
+      "checked_urls": [
+        "https://investor.lilly.com/",
+        "https://investor.lilly.com/news-releases"
+      ],
+      "query": "site:lilly.com \"December 25, 2026\" drug approval announcement japan obesity",
+      "checked_at": "2026-12-26T01:33:24Z",
+      "status": "unverified",
+      "reason": "릴리 IR 홈페이지에 16일 유럽과 11일 미국 허가 발표가 표시된다. 24일 일본 허가와 별개다. 일반 웹 대조 후 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "GlobeNewswire 바이오 전체 기업 보조 경로",
+      "section": "news",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+      "checked_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+        "https://ascopubs.org/doi/full/10.1200/JCO-26-01366"
+      ],
+      "query": "site:globenewswire.com \"December 25, 2026\" Pharmaceuticals biotech publication deal biotech results",
+      "checked_at": "2026-12-26T01:33:24Z",
+      "status": "unverified",
+      "reason": "준시의 25일 10시 51분 미국 동부 발표는 한국 26일 0시 51분이다. 전체생존기간 중앙값 64.8개월과 33.7개월, 바이러스 DNA 소실과 생존의 연관성, 삶의 질 유지 내용은 21일 JCO 발표와 겹친다. 독립된 후속 결과로 집계하지 않았다. 일반 웹 대조 후 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "GlobeNewswire 제약 전체 기업 보조 경로",
+      "section": "news",
+      "url": "https://www.globenewswire.com/news/healthcare/pharmaceuticals",
+      "checked_urls": [
+        "https://www.globenewswire.com/news/healthcare/pharmaceuticals"
+      ],
+      "query": "site:globenewswire.com \"December 25, 2026\" Pharmaceuticals biotech publication deal biotech results",
+      "checked_at": "2026-12-26T01:33:24Z",
+      "status": "unverified",
+      "reason": "제약 배포 목록에서 25일 준시의 논문 소개를 확인했다. 같은 배포 건은 바이오 부문과 중복 제거했다. 일반 웹 대조 후 브라우저 검증 대기."
     }
   ],
   "section_status": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:23:14Z",
+  "updated_at": "2026-12-26T01:33:24Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4334,12 +4334,12 @@
         "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html"
       ],
       "verification_goal": "논문과 후속 보도 구분",
-      "evidence": "학술지 원문 날짜는 12월 21일로 25일 회사 배포일과 다르다. 원문 대비 실질 후속이 있는지 검토한다. JCO 12월 21일 논문 초록은 2025년 6월 24일 기준 전체생존기간 중앙값을 토리팔리맙 병용군 64.8개월, 대조군 33.7개월로 제시한다. 회사 보도문 일반 및 RSS 경로 본문 조회 실패.",
+      "evidence": "학술지 원문 날짜는 12월 21일로 25일 회사 배포일과 다르다. 원문 대비 실질 후속이 있는지 검토한다. JCO 12월 21일 논문 초록은 2025년 6월 24일 기준 전체생존기간 중앙값을 토리팔리맙 병용군 64.8개월, 대조군 33.7개월로 제시한다. 회사 보도문 일반 및 RSS 경로 본문 조회 실패. 준시의 25일 10시 51분 미국 동부 발표는 한국 26일 0시 51분이다. 전체생존기간 중앙값 64.8개월과 33.7개월, 바이러스 DNA 소실과 생존의 연관성, 삶의 질 유지 내용은 21일 JCO 발표와 겹친다. 독립된 후속 결과로 집계하지 않았다.",
       "status": "pending",
       "query": "JUPITER-02 NCT03581786 JCO-26-01366",
-      "last_attempt_at": "2026-12-26T00:33:22Z",
-      "next_action": "25일 회사 발표에 논문 외 후속 내용이 있는지 대조하고 반복이면 제외",
-      "next_retry_at": "2026-12-26T01:18:22.000Z"
+      "last_attempt_at": "2026-12-26T01:33:24Z",
+      "next_action": "브라우저로 회사 발표와 학술지 본문 대조 후 기존 연구 재소개 제외",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-alt-0",
@@ -4350,14 +4350,15 @@
       "query": "Eli Lilly 공식 IR 행사·컨콜 2026-12-25 07:00 ~ 23:00 UTC",
       "verification_goal": "공식 발표 본문과 원문 발행시각 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:04:53Z",
+      "last_attempt_at": "2026-12-26T01:33:24Z",
       "attempted_routes": [
         "https://investor.lilly.com/rss/events.xml",
-        "https://investor.lilly.com/webcasts-and-presentations"
+        "https://investor.lilly.com/webcasts-and-presentations",
+        "https://investor.lilly.com/"
       ],
-      "evidence": "행사 목록에서 12월 7일 Innovation Day 확인. 대상 시간대 컨콜 별도 확인 필요 · 웹 조회 후 브라우저 확인 대기",
-      "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
-      "next_retry_at": "2026-12-26T00:34:53.000Z"
+      "evidence": "행사 목록에서 12월 7일 Innovation Day 확인. 대상 시간대 컨콜 별도 확인 필요 · 웹 조회 후 브라우저 확인 대기 릴리 IR 홈페이지의 향후 행사란에 일정이 표시되지 않았다. 과거 행사와 분기 컨콜 일정은 별도 확인이 필요하다.",
+      "next_action": "브라우저에서 날짜별 공시 및 발표 본문 대조",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-alt-1",
@@ -4368,14 +4369,15 @@
       "query": "Harmony 공식 실적·뉴스 2026-12-25 07:00 ~ 23:00 UTC",
       "verification_goal": "공식 발표 본문과 원문 발행시각 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:04:53Z",
+      "last_attempt_at": "2026-12-26T01:33:24Z",
       "attempted_routes": [
         "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50",
-        "https://ir.harmonybiosciences.com/news-events/news-releases"
+        "https://ir.harmonybiosciences.com/news-events/news-releases",
+        "https://ir.harmonybiosciences.com/news-events/investor-calendar/"
       ],
-      "evidence": "공식 보도자료 목록 경로 확인. 개별 발표 시각 대조 필요 · 웹 조회 후 브라우저 확인 대기",
-      "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
-      "next_retry_at": "2026-12-26T00:34:53.000Z"
+      "evidence": "공식 보도자료 목록 경로 확인. 개별 발표 시각 대조 필요 · 웹 조회 후 브라우저 확인 대기 하모니 투자자 달력에서 12월 16일과 3일 행사를 확인했다. 회차 내 발표 유무는 미확인이다.",
+      "next_action": "브라우저에서 날짜별 공시 및 발표 본문 대조",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-alt-2",
@@ -4386,14 +4388,15 @@
       "query": "Adaptive 공식 실적·뉴스 2026-12-25 07:00 ~ 23:00 UTC",
       "verification_goal": "공식 발표 본문과 원문 발행시각 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:04:53Z",
+      "last_attempt_at": "2026-12-26T01:33:24Z",
       "attempted_routes": [
         "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50",
-        "https://investors.adaptivebiotech.com/"
+        "https://investors.adaptivebiotech.com/",
+        "https://investors.adaptivebiotech.com/news-events/events"
       ],
-      "evidence": "IR 홈페이지에 12월 2일 행사 표시. 뉴스 목록 추가 확인 필요 · 웹 조회 후 브라우저 확인 대기",
-      "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
-      "next_retry_at": "2026-12-26T00:34:53.000Z"
+      "evidence": "IR 홈페이지에 12월 2일 행사 표시. 뉴스 목록 추가 확인 필요 · 웹 조회 후 브라우저 확인 대기 어댑티브 행사 목록은 지난 행사 첫 항목이 7월이라 12월 자료의 완전성을 확인하기 어렵다.",
+      "next_action": "브라우저에서 날짜별 공시 및 발표 본문 대조",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-alt-3",
@@ -4404,14 +4407,16 @@
       "query": "호주 TGA 공식 발표 2026-12-25 07:00 ~ 23:00 UTC",
       "verification_goal": "공식 발표 본문과 원문 발행시각 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:04:53Z",
+      "last_attempt_at": "2026-12-26T01:33:24Z",
       "attempted_routes": [
         "https://www.tga.gov.au/feeds/article/media-releases.xml",
-        "https://www.tga.gov.au/news/media-releases"
+        "https://www.tga.gov.au/news/media-releases",
+        "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+        "https://www.tga.gov.au/safety/alerts"
       ],
-      "evidence": "공식 발표 목록에서 12월 24일 자료 확인. 휴무 안내와 발표 유무는 별개 · 웹 조회 후 브라우저 확인 대기",
-      "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
-      "next_retry_at": "2026-12-26T00:34:53.000Z"
+      "evidence": "공식 발표 목록에서 12월 24일 자료 확인. 휴무 안내와 발표 유무는 별개 · 웹 조회 후 브라우저 확인 대기 TGA 안전성 경보 공식 목록에서 12월 18일 게시물을 확인했다. 휴무와 신규 경보 유무는 구분한다.",
+      "next_action": "브라우저에서 날짜별 공시 및 발표 본문 대조",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-alt-4",
@@ -4422,14 +4427,16 @@
       "query": "Eli Lilly 공식 뉴스·실적 2026-12-25 07:00 ~ 23:00 UTC",
       "verification_goal": "공식 발표 본문과 원문 발행시각 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:04:53Z",
+      "last_attempt_at": "2026-12-26T01:33:24Z",
       "attempted_routes": [
         "https://investor.lilly.com/rss/news-releases.xml?items=50",
-        "https://www.lilly.com/news/press-releases"
+        "https://www.lilly.com/news/press-releases",
+        "https://investor.lilly.com/",
+        "https://investor.lilly.com/news-releases"
       ],
-      "evidence": "뉴스룸 제목만 로드되어 목록 확인 필요 · 웹 조회 후 브라우저 확인 대기",
-      "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
-      "next_retry_at": "2026-12-26T00:34:53.000Z"
+      "evidence": "뉴스룸 제목만 로드되어 목록 확인 필요 · 웹 조회 후 브라우저 확인 대기 릴리 IR 홈페이지에 16일 유럽과 11일 미국 허가 발표가 표시된다. 24일 일본 허가와 별개다.",
+      "next_action": "브라우저에서 날짜별 공시 및 발표 본문 대조",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-alt-5",
@@ -4440,14 +4447,16 @@
       "query": "GlobeNewswire 바이오 전체 기업 2026-12-25 07:00 ~ 23:00 UTC",
       "verification_goal": "공식 발표 본문과 원문 발행시각 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:04:53Z",
+      "last_attempt_at": "2026-12-26T01:33:24Z",
       "attempted_routes": [
         "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology",
-        "https://rss.globenewswire.com/en/news/healthcare/biotechnology"
+        "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
+        "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+        "https://ascopubs.org/doi/full/10.1200/JCO-26-01366"
       ],
-      "evidence": "목록에 24일 Tiziana 노출. 25일 Junshi 발표와 논문 날짜 별도 대조 필요 · 웹 조회 후 브라우저 확인 대기",
-      "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
-      "next_retry_at": "2026-12-26T00:34:53.000Z"
+      "evidence": "목록에 24일 Tiziana 노출. 25일 Junshi 발표와 논문 날짜 별도 대조 필요 · 웹 조회 후 브라우저 확인 대기 준시의 25일 10시 51분 미국 동부 발표는 한국 26일 0시 51분이다. 전체생존기간 중앙값 64.8개월과 33.7개월, 바이러스 DNA 소실과 생존의 연관성, 삶의 질 유지 내용은 21일 JCO 발표와 겹친다. 독립된 후속 결과로 집계하지 않았다.",
+      "next_action": "브라우저로 회사 발표와 학술지 본문 대조 후 기존 연구 재소개 제외",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-alt-6",
@@ -4458,14 +4467,15 @@
       "query": "GlobeNewswire 제약 전체 기업 2026-12-25 07:00 ~ 23:00 UTC",
       "verification_goal": "공식 발표 본문과 원문 발행시각 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:04:53Z",
+      "last_attempt_at": "2026-12-26T01:33:24Z",
       "attempted_routes": [
         "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals",
-        "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals"
+        "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
+        "https://www.globenewswire.com/news/healthcare/pharmaceuticals"
       ],
-      "evidence": "목록에 24일 Recordati 노출. 25일 오전 후보와 중복 대조 필요 · 웹 조회 후 브라우저 확인 대기",
-      "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
-      "next_retry_at": "2026-12-26T00:34:53.000Z"
+      "evidence": "목록에 24일 Recordati 노출. 25일 오전 후보와 중복 대조 필요 · 웹 조회 후 브라우저 확인 대기 제약 배포 목록에서 25일 준시의 논문 소개를 확인했다. 같은 배포 건은 바이오 부문과 중복 제거했다.",
+      "next_action": "브라우저에서 날짜별 공시 및 발표 본문 대조",
+      "next_retry_at": "2026-12-26T02:33:24.000Z"
     },
     {
       "id": "20261226-AM-check-32",
