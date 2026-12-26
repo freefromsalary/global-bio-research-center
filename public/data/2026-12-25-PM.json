@@ -870,7 +870,7 @@
   "report_date": "2026-12-25",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:13:51Z",
+  "updated_at": "2026-12-26T01:43:22Z",
   "window": {
     "start": "2026-12-24T23:00:00.000Z",
     "end": "2026-12-25T07:00:00.000Z"
@@ -2004,6 +2004,35 @@
       "checked_at": "2026-12-26T01:13:51Z",
       "status": "unverified",
       "reason": "DNA 자료 연구직은 12월 21일 게시로 표시돼 기간 외 제외. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "주가이제약 공시·발표 대조",
+      "url": "https://www.chugai-pharm.co.jp/news/detail/20261225153000_1655.html?category=&year=2026",
+      "checked_urls": [
+        "https://www.chugai-pharm.co.jp/news/detail/20261225153000_1655.html?category=&year=2026"
+      ],
+      "section": "news",
+      "query": "\"製薬ISAC\" 設立予定 2027年2月 2026年12月25日 日本製薬工業協会 田辺ファーマ ニュースリリース",
+      "checked_at": "2026-12-26T01:43:22Z",
+      "reason": "일본어 공식 연도별 뉴스 본문 조회에 성공했다. 8개사가 발기인으로 참여하며 12월 25일은 계획 발표일, 2027년 2월이 협회 설립 예정 시점이다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "D Western Therapeutics 공시·발표 대조",
+      "url": "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503702.pdf",
+      "checked_urls": [
+        "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503702.pdf",
+        "https://tdnet-pdf.kabutan.jp/20261225/140120261225503751.pdf"
+      ],
+      "section": "news",
+      "query": "\"Bondlido\" 2027年 第1四半期 メドレックス site:tdnet-pdf.kabutan.jp OR site:jpx.co.jp OR site:finance-frontend-pc-dist.west.edge.storage-yahoo.jp",
+      "checked_at": "2026-12-26T01:43:22Z",
+      "reason": "메드렉스의 출시 안내와 실적 전망 정정 공시를 대조했다. 미국 출시가 2027년 1분기로 늦어지고 당기 납품이 줄어 2026년 연결 매출 전망을 3억 8500만 엔에서 2억 4300만~3억 1500만 엔으로 낮췄다. 수령한 계약금 50만 달러의 매출 인식 시점은 협의 중이다. 공동개발사 4576의 전망 유지와 구분한다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

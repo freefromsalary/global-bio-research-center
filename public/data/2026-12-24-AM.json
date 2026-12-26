@@ -1133,7 +1133,7 @@
   "report_date": "2026-12-24",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:13:51Z",
+  "updated_at": "2026-12-26T01:43:22Z",
   "window": {
     "start": "2026-12-23T07:00:00.000Z",
     "end": "2026-12-23T23:00:00.000Z"
@@ -2238,6 +2238,20 @@
       "checked_at": "2026-12-26T01:13:51Z",
       "status": "unverified",
       "reason": "DNA 자료 연구직은 12월 21일 게시로 표시돼 기간 외 제외. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "source": "Oak Hill Bio 공시·발표 대조",
+      "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705dex994.htm",
+      "checked_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705dex994.htm"
+      ],
+      "section": "news",
+      "query": "\"Oak Hill Bio\" \"176 million\" ASO RACC site:sec.gov 2026 December 23 Angelman syndrome OHB",
+      "checked_at": "2026-12-26T01:43:22Z",
+      "reason": "SEC 8-K 부속서 99.4에 따르면 약 1억 7600만 달러는 계약 당시 납입한 SAFE 4500만 달러와 종결 시 PIPE 5500만 달러 등을 합친 총액이다. 루고네르센 BEACON 3상 결과 발표는 2029년 초 목표다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:33:24Z",
+  "updated_at": "2026-12-26T01:43:22Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -2298,6 +2298,21 @@
       "checked_at": "2026-12-26T01:33:24Z",
       "status": "unverified",
       "reason": "제약 배포 목록에서 25일 준시의 논문 소개를 확인했다. 같은 배포 건은 바이오 부문과 중복 제거했다. 일반 웹 대조 후 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "화런건강 공시·발표 대조",
+      "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81013435&gather=1&id=12783098",
+      "checked_urls": [
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81013435&gather=1&id=12783098",
+        "https://ifnews.com/article/2026/12/25/897581.html"
+      ],
+      "section": "news",
+      "query": "\"H20267014\" 江苏 达格列净 2026 公告 证券时报",
+      "checked_at": "2026-12-26T01:43:22Z",
+      "reason": "공시 재게시본에 장쑤선화 다파글리플로진 10mg의 증서 2026S04629, 허가번호 H20267014가 기재됐다. 25일은 공시일이며 허가일은 특정하지 않는다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

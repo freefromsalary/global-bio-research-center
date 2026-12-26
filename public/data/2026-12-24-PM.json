@@ -870,7 +870,7 @@
   "report_date": "2026-12-24",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:13:51Z",
+  "updated_at": "2026-12-26T01:43:22Z",
   "window": {
     "start": "2026-12-23T23:00:00.000Z",
     "end": "2026-12-24T07:00:00.000Z"
@@ -2000,6 +2000,20 @@
       "checked_at": "2026-12-26T01:13:51Z",
       "status": "unverified",
       "reason": "DNA 자료 연구직은 12월 21일 게시로 표시돼 기간 외 제외. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "source": "로토제약 공시·발표 대조",
+      "url": "https://www.rohto.co.jp/news/release/2026/1224_01",
+      "checked_urls": [
+        "https://www.rohto.co.jp/news/release/2026/1224_01"
+      ],
+      "section": "news",
+      "query": "\"ロート製薬\" ヴィルガン 2026年12月24日 site:rohto.co.jp OR site:jpx.co.jp OR site:pmda.go.jp",
+      "checked_at": "2026-12-26T01:43:22Z",
+      "reason": "로토제약 발표에서 24일 승인 품목은 간시클로버 0.15% 점안 겔 ROH-101이며 적응증은 거대세포바이러스 각막내피염이다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:33:24Z",
+  "updated_at": "2026-12-26T01:43:22Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -1536,15 +1536,16 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:23:35Z",
+      "last_attempt_at": "2026-12-26T01:43:22Z",
       "attempted_routes": [
         "웹 검색",
         "https://www.globenewswire.com/news-release/2026/12/23/3427123/0/en/oak-hill-bio-debuts-as-publicly-traded-company-focused-on-clinical-development-of-aso-therapy-for-angelman-syndrome.html",
-        "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705d8k.htm"
+        "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705d8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705dex994.htm"
       ],
-      "evidence": "회사 배포문 12월 23일 16:05 미국 동부 시각은 한국 24일 06:05. 기업결합 완료 및 총조달액 약 1억7600만 달러 확인 필요. 미국 SEC 8-K에 기업결합 종결일은 12월 23일로 기재됐다. 사모 투자와 총조달액을 구분한다.",
-      "next_action": "브라우저에서 공시·공식 원문 본문과 시각 확인 후 중복 대조",
-      "next_retry_at": "2026-12-26T00:53:35.000Z"
+      "evidence": "회사 배포문 12월 23일 16:05 미국 동부 시각은 한국 24일 06:05. 기업결합 완료 및 총조달액 약 1억7600만 달러 확인 필요. 미국 SEC 8-K에 기업결합 종결일은 12월 23일로 기재됐다. 사모 투자와 총조달액을 구분한다. SEC 8-K 부속서 99.4에 따르면 약 1억 7600만 달러는 계약 당시 납입한 SAFE 4500만 달러와 종결 시 PIPE 5500만 달러 등을 합친 총액이다. 루고네르센 BEACON 3상 결과 발표는 2029년 초 목표다.",
+      "next_action": "브라우저로 대체 원문 본문·발표시각 확인 후 기존 회차 대조",
+      "next_retry_at": "2026-12-26T02:43:22.000Z"
     },
     {
       "id": "20261224-AM-check-1",
@@ -2073,15 +2074,15 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:23:35Z",
+      "last_attempt_at": "2026-12-26T01:43:22Z",
       "attempted_routes": [
         "웹 검색",
         "https://www.rohto.co.jp/news/release/2026/1224_01",
         "https://s.minkabu.jp/news/4691758"
       ],
-      "evidence": "12월 24일 거대세포바이러스 각막내피염 일본 허가 발표. 정확한 시각과 회차 확인 필요. 일본 공시 재배포처에 12월 24일 14시로 표시돼 한국 오후 회차에 해당한다. 회사 발표 본문과 대조한다.",
-      "next_action": "브라우저에서 공시·공식 원문 본문과 시각 확인 후 중복 대조",
-      "next_retry_at": "2026-12-26T00:53:35.000Z"
+      "evidence": "12월 24일 거대세포바이러스 각막내피염 일본 허가 발표. 정확한 시각과 회차 확인 필요. 일본 공시 재배포처에 12월 24일 14시로 표시돼 한국 오후 회차에 해당한다. 회사 발표 본문과 대조한다. 로토제약 발표에서 24일 승인 품목은 간시클로버 0.15% 점안 겔 ROH-101이며 적응증은 거대세포바이러스 각막내피염이다.",
+      "next_action": "브라우저로 대체 원문 본문·발표시각 확인 후 기존 회차 대조",
+      "next_retry_at": "2026-12-26T02:43:22.000Z"
     },
     {
       "id": "20261224-PM-check-1",
@@ -3189,17 +3190,18 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:23:35Z",
+      "last_attempt_at": "2026-12-26T01:43:22Z",
       "attempted_routes": [
         "웹 검색",
         "https://www.chugai-pharm.co.jp/english/news/detail/20261225153000_1323.html",
         "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261225_jISAC.pdf&rep=2%2C1655&src=%5B%250%5D%2C%5B%251%5D#page=3",
         "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261225_jISAC.pdf&rep=2%2C1655&src=%5B%250%5D%2C%5B%251%5D",
-        "https://www.chugai-pharm.co.jp/news/detail/20261225153000_1655.html"
+        "https://www.chugai-pharm.co.jp/news/detail/20261225153000_1655.html",
+        "https://www.chugai-pharm.co.jp/news/detail/20261225153000_1655.html?category=&year=2026"
       ],
-      "evidence": "일본 제약업계 공동 보안 협의체 발표. HTML 본문 미확인으로 PDF 대조 필요. 일본어 공식 발표와 PDF 조회 오류. 검색 발췌에 2027년 2월 설립 예정으로 표시돼 현시점 설립 완료로 해석하지 않는다.",
-      "next_action": "브라우저에서 공시·공식 원문 본문과 시각 확인 후 중복 대조",
-      "next_retry_at": "2026-12-26T00:53:35.000Z"
+      "evidence": "일본 제약업계 공동 보안 협의체 발표. HTML 본문 미확인으로 PDF 대조 필요. 일본어 공식 발표와 PDF 조회 오류. 검색 발췌에 2027년 2월 설립 예정으로 표시돼 현시점 설립 완료로 해석하지 않는다. 일본어 공식 연도별 뉴스 본문 조회에 성공했다. 8개사가 발기인으로 참여하며 12월 25일은 계획 발표일, 2027년 2월이 협회 설립 예정 시점이다.",
+      "next_action": "브라우저로 대체 원문 본문·발표시각 확인 후 기존 회차 대조",
+      "next_retry_at": "2026-12-26T02:43:22.000Z"
     },
     {
       "id": "20261225-PM-check-1",
@@ -3210,16 +3212,18 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:33:22Z",
+      "last_attempt_at": "2026-12-26T01:43:22Z",
       "attempted_routes": [
         "웹 검색",
         "https://fs2.magicalir.net/tdnet/2026/4576/20261222500833.pdf",
         "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503702.pdf#page=1",
-        "https://ufocatch.com/document/TD2026122500158"
+        "https://ufocatch.com/document/TD2026122500158",
+        "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503702.pdf",
+        "https://tdnet-pdf.kabutan.jp/20261225/140120261225503751.pdf"
       ],
-      "evidence": "25일 15:30 공개로 표시. 미국 출시 계획 연기와 허가일을 구분해 확인. 일본 상장사 4576의 25일 공시 본문에서 대상포진 후 신경통용 리도카인 패치의 미국 출시 목표가 2026년 내에서 2027년 1분기로 변경됐다. 미국 허가는 2025년 9월, 독점판매 계약은 2026년 12월이다. 공동 개발사 4586 공시는 별도 조회 오류.",
-      "next_action": "4576 공시와 메드렉스 공시의 시각 및 변경 사유 대조",
-      "next_retry_at": "2026-12-26T01:18:22.000Z"
+      "evidence": "25일 15:30 공개로 표시. 미국 출시 계획 연기와 허가일을 구분해 확인. 일본 상장사 4576의 25일 공시 본문에서 대상포진 후 신경통용 리도카인 패치의 미국 출시 목표가 2026년 내에서 2027년 1분기로 변경됐다. 미국 허가는 2025년 9월, 독점판매 계약은 2026년 12월이다. 공동 개발사 4586 공시는 별도 조회 오류. 메드렉스의 출시 안내와 실적 전망 정정 공시를 대조했다. 미국 출시가 2027년 1분기로 늦어지고 당기 납품이 줄어 2026년 연결 매출 전망을 3억 8500만 엔에서 2억 4300만~3억 1500만 엔으로 낮췄다. 수령한 계약금 50만 달러의 매출 인식 시점은 협의 중이다. 공동개발사 4576의 전망 유지와 구분한다.",
+      "next_action": "브라우저로 대체 원문 본문·발표시각 확인 후 기존 회차 대조",
+      "next_retry_at": "2026-12-26T02:43:22.000Z"
     },
     {
       "id": "20261225-PM-check-2",
@@ -3748,15 +3752,16 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:54:06Z",
+      "last_attempt_at": "2026-12-26T01:43:22Z",
       "attempted_routes": [
         "웹 검색",
         "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81013435&gather=1&id=12783098",
-        "https://egs.stcn.com/news/detail/2377583.html"
+        "https://egs.stcn.com/news/detail/2377583.html",
+        "https://ifnews.com/article/2026/12/25/897581.html"
       ],
-      "evidence": "25일 중국 17시대 보도. 다파글리플로진 10mg 관련 자회사 등록증 수령 공시의 실제 발행 시각과 중요도 확인. 검색에 표시된 증서 번호는 2026S04629, 허가번호는 H20267014다. 공시 원문과 대조 전이다.",
-      "next_action": "브라우저 복구 후 원문과 이전 회차 대조",
-      "next_retry_at": "2026-12-26T00:24:06.000Z"
+      "evidence": "25일 중국 17시대 보도. 다파글리플로진 10mg 관련 자회사 등록증 수령 공시의 실제 발행 시각과 중요도 확인. 검색에 표시된 증서 번호는 2026S04629, 허가번호는 H20267014다. 공시 원문과 대조 전이다. 공시 재게시본에 장쑤선화 다파글리플로진 10mg의 증서 2026S04629, 허가번호 H20267014가 기재됐다. 25일은 공시일이며 허가일은 특정하지 않는다.",
+      "next_action": "거래소 원공시와 의약품 허가번호 대조",
+      "next_retry_at": "2026-12-26T02:43:22.000Z"
     },
     {
       "id": "20261226-AM-check-1",
