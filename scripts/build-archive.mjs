@@ -6,12 +6,36 @@ const dir='public/data';await mkdir(dir,{recursive:true});let index;try{index=JS
 const filename=`${date}-${slot}.json`;let previous={items:[]};try{previous=JSON.parse(await readFile(`${dir}/${filename}`,'utf8'));}catch{}
 let baseline={items:[]};try{baseline=JSON.parse(await readFile(`${dir}/clinical-baseline.json`,'utf8'));}catch{}
 const priorByNCT=new Map(baseline.items.map(i=>[i.nct,i]));const oldKeys=new Set();
-for(const r of index.reports){const other=JSON.parse(await readFile(`${dir}/${r.file}`,'utf8'));for(const i of other.items||[]){if(i.nct&&!priorByNCT.has(i.nct))priorByNCT.set(i.nct,i);if(r.date!==date||r.slot!==slot)oldKeys.add(`${i.event_key}:${i.content_hash}`);}}
+const seenJobs=new Set();
+function jobKeys(item){
+  if(item.kind!=='job')return [];
+  const company=String(item.company||'').trim().toLowerCase(),id=String(item.job?.id||'').trim();
+  const keys=id&&company?['job:'+company+':'+id]:[];
+  try{
+    const url=new URL(item.sources?.[0]?.url);
+    for(const key of [...url.searchParams.keys()])if(/^utm_|^gh_src$/i.test(key))url.searchParams.delete(key);
+    url.searchParams.sort();
+    keys.push(url.href);
+  }catch{}
+  return keys;
+}
+for(const item of [...previous.items||[],...previous.supplementary_items||[]])for(const key of jobKeys(item))seenJobs.add(key);
+for(const r of index.reports){const other=JSON.parse(await readFile(`${dir}/${r.file}`,'utf8'));if(r.date<date||(r.date===date&&r.slot<slot)){
+  for(const item of [...other.items||[],...other.supplementary_items||[]])for(const key of jobKeys(item))seenJobs.add(key);
+}
+for(const i of other.items||[]){if(i.nct&&!priorByNCT.has(i.nct))priorByNCT.set(i.nct,i);if(r.date!==date||r.slot!==slot)oldKeys.add(`${i.event_key}:${i.content_hash}`);}}
 const candidates=mergeClinical(raw.items||[]).map(i=>{
   if(i.section!=='clinical'||!i.nct)return i;
   const annotated={...i,clinical_event:classifyClinical(i,priorByNCT.get(i.nct),date)};priorByNCT.set(i.nct,annotated);return annotated;
 });
-const current=candidates.filter(i=>i.clinical_event?.type!=='administrative_update'&&(i.kind==='job'||!oldKeys.has(`${i.event_key}:${i.content_hash}`))).map(i=>({...i,report_date:date,slot,id:i.id||hash(`${i.event_key}:${i.content_hash}`)}));
+const current=candidates.filter(i=>{
+  if(i.clinical_event?.type==='administrative_update')return false;
+  const keys=jobKeys(i);
+  if(!keys.length)return !oldKeys.has(`${i.event_key}:${i.content_hash}`);
+  if(keys.some(key=>seenJobs.has(key)))return false;
+  for(const key of keys)seenJobs.add(key);
+  return true;
+}).map(i=>({...i,report_date:date,slot,id:i.id||hash(`${i.event_key}:${i.content_hash}`)}));
 const upgradedNCT=new Set(current.filter(i=>i.section==='clinical'&&i.clinical?.version===1).map(i=>i.nct));
 const retained=[...(previous.items||[]),...(previous.supplementary_items||[])].filter(i=>i.origin!=='chatgpt_original').filter(i=>i.section!=='clinical'||i.clinical_event?.type!=='baseline'||!upgradedNCT.has(i.nct)||i.editorial_review?.status==='reviewed');
 const mergedItems=new Map();

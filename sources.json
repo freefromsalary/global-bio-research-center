@@ -54,7 +54,7 @@
       "type": "rss",
       "section": "news",
       "url": "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50",
-      "recovery_url": "https://ir.harmonybiosciences.com/"
+      "recovery_url": "https://ir.harmonybiosciences.com/news-events/news-releases"
     },
     {
       "name": "Cytokinetics 공식 실적·뉴스",
@@ -79,7 +79,8 @@
       "company": "Eli Lilly",
       "type": "rss",
       "section": "news",
-      "url": "https://investor.lilly.com/rss/events.xml"
+      "url": "https://investor.lilly.com/rss/events.xml",
+      "recovery_url": "https://investor.lilly.com/webcasts-and-presentations"
     },
     {
       "name": "ClinicalTrials.gov 대사",

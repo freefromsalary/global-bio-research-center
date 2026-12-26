@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-25T23:55:47.306Z",
+  "updated_at": "2026-12-26T00:04:53Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -1288,11 +1288,88 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 브라우저 검토 대상;서버 자동수집 어댑터 미연결. 등록은매회전체검증완료를뜻하지 않음."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Eli Lilly 공식 IR 행사·컨콜 대체 원문",
+      "section": "news",
+      "url": "https://investor.lilly.com/webcasts-and-presentations",
+      "query": "Eli Lilly 공식 IR 행사·컨콜 2026-12-25 07:00 ~ 23:00 UTC",
+      "reason": "행사 목록에서 12월 7일 Innovation Day 확인. 대상 시간대 컨콜 별도 확인 필요 · 웹 조회 후 브라우저 확인 대기",
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:04:53Z"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Harmony 공식 실적·뉴스 대체 원문",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/news-events/news-releases",
+      "query": "Harmony 공식 실적·뉴스 2026-12-25 07:00 ~ 23:00 UTC",
+      "reason": "공식 보도자료 목록 경로 확인. 개별 발표 시각 대조 필요 · 웹 조회 후 브라우저 확인 대기",
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:04:53Z"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Adaptive 공식 실적·뉴스 대체 원문",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/",
+      "query": "Adaptive 공식 실적·뉴스 2026-12-25 07:00 ~ 23:00 UTC",
+      "reason": "IR 홈페이지에 12월 2일 행사 표시. 뉴스 목록 추가 확인 필요 · 웹 조회 후 브라우저 확인 대기",
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:04:53Z"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "호주 TGA 공식 발표 대체 원문",
+      "section": "news",
+      "url": "https://www.tga.gov.au/news/media-releases",
+      "query": "호주 TGA 공식 발표 2026-12-25 07:00 ~ 23:00 UTC",
+      "reason": "공식 발표 목록에서 12월 24일 자료 확인. 휴무 안내와 발표 유무는 별개 · 웹 조회 후 브라우저 확인 대기",
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:04:53Z"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Eli Lilly 공식 뉴스·실적 대체 원문",
+      "section": "news",
+      "url": "https://www.lilly.com/news/press-releases",
+      "query": "Eli Lilly 공식 뉴스·실적 2026-12-25 07:00 ~ 23:00 UTC",
+      "reason": "뉴스룸 제목만 로드되어 목록 확인 필요 · 웹 조회 후 브라우저 확인 대기",
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:04:53Z"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "GlobeNewswire 바이오 전체 기업 대체 원문",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
+      "query": "GlobeNewswire 바이오 전체 기업 2026-12-25 07:00 ~ 23:00 UTC",
+      "reason": "목록에 24일 Tiziana 노출. 25일 Junshi 발표와 논문 날짜 별도 대조 필요 · 웹 조회 후 브라우저 확인 대기",
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:04:53Z"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "GlobeNewswire 제약 전체 기업 대체 원문",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
+      "query": "GlobeNewswire 제약 전체 기업 2026-12-25 07:00 ~ 23:00 UTC",
+      "reason": "목록에 24일 Recordati 노출. 25일 오전 후보와 중복 대조 필요 · 웹 조회 후 브라우저 확인 대기",
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:04:53Z"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "수집에 실패한 피드 7곳의 대체 경로를 조회했습니다. 개별 발표의 원문과 시각은 브라우저 검증 중입니다."
     },
     "clinical": {
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
