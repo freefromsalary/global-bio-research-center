@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:48:24Z",
+  "updated_at": "2026-12-26T20:58:20Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -5032,13 +5032,14 @@
       "query": "Ionis Pharmaceuticals 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:58:20Z",
       "attempted_routes": [
-        "https://ionis.com/careers"
+        "https://ionis.com/careers",
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q="
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 아이오니스 공식 홈페이지에서 연결한 UKG 채용 목록은 웹 조회 시 개별 직무가 표시되지 않았다.",
+      "next_action": "크롬에서 공식 UKG 목록이 로딩된 뒤 심혈관·대사 분야 검색",
+      "next_retry_at": "2026-12-26T21:58:20.000Z"
     },
     {
       "id": "20261226-PM-route-24",
@@ -5083,13 +5084,19 @@
       "query": "Boehringer Ingelheim 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:58:20Z",
       "attempted_routes": [
-        "https://www.boehringer-ingelheim.com/careers"
+        "https://www.boehringer-ingelheim.com/careers",
+        "https://jobs.boehringer-ingelheim.com/job/Ingelheim-Global-Regulatory-Strategy-Lead-%28Cardiovascular%2C-Renal-%26-Metabolism%29-Germ/1460183033/"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 베링거인겔하임 독일 잉겔하임 심혈관·신장·대사 글로벌 인허가 전략 책임자 공고 1460183033은 약학·생명과학 및 미국·유럽 인허가 경험을 요구한다. 105회차에 같은 번호가 없지만 게시일은 미확인이다.",
+      "next_action": "크롬에서 지원 가능 여부·공고 고유번호 대조 후 날짜 불명 시 첫 발견 회차의 현재 공고로만 검토",
+      "next_retry_at": "2026-12-26T21:58:20.000Z",
+      "candidate": {
+        "url": "https://jobs.boehringer-ingelheim.com/job/Ingelheim-Global-Regulatory-Strategy-Lead-%28Cardiovascular%2C-Renal-%26-Metabolism%29-Germ/1460183033/",
+        "first_seen_at": "2026-12-26T20:58:20Z",
+        "published_at": null
+      }
     },
     {
       "id": "20261226-PM-route-27",
@@ -5100,13 +5107,15 @@
       "query": "AstraZeneca 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:58:20Z",
       "attempted_routes": [
-        "https://careers.astrazeneca.com/"
+        "https://careers.astrazeneca.com/",
+        "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+        "https://careers.astrazeneca.com/job/gaithersburg/global-development-medical-director/7684/102481021648"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 아스트라제네카 R-266615는 상단 12월 14일·하단 15일로 모두 기간 밖이다. R-262791은 마감일이 12월 25일이므로 제외했다.",
+      "next_action": "두 공고 제외 후 다른 CVRM 공고 확인",
+      "next_retry_at": "2026-12-26T21:58:20.000Z"
     },
     {
       "id": "20261226-PM-route-28",

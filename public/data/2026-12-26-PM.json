@@ -5,7 +5,7 @@
   "report_date": "2026-12-26",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T20:48:24Z",
+  "updated_at": "2026-12-26T20:58:20Z",
   "window": {
     "start": "2026-12-25T23:00:00.000Z",
     "end": "2026-12-26T07:00:00.000Z"
@@ -1165,6 +1165,43 @@
       "query": "site:alnylam.com/careers metabolic obesity cardiometabolic scientist RNAi / site:opportunities.alnylam.com \"Scientist, Metabolomics\" Cambridge 1410720800",
       "checked_at": "2026-12-26T20:48:24Z",
       "reason": "대사체학 공고 1410720800은 공식 상세 페이지 조회에 실패했다. 마감 여부는 미확인이다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+      "checked_urls": [
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q="
+      ],
+      "query": "site:ionis.com careers cardiometabolic scientist job December 2026",
+      "checked_at": "2026-12-26T20:58:20Z",
+      "reason": "아이오니스 공식 홈페이지에서 연결한 UKG 채용 목록은 웹 조회 시 개별 직무가 표시되지 않았다. 크롬 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "section": "social",
+      "url": "https://jobs.boehringer-ingelheim.com/job/Ingelheim-Global-Regulatory-Strategy-Lead-%28Cardiovascular%2C-Renal-%26-Metabolism%29-Germ/1460183033/",
+      "checked_urls": [
+        "https://jobs.boehringer-ingelheim.com/job/Ingelheim-Global-Regulatory-Strategy-Lead-%28Cardiovascular%2C-Renal-%26-Metabolism%29-Germ/1460183033/"
+      ],
+      "query": "site:jobs.boehringer-ingelheim.com obesity metabolic disease scientist jobs 2026",
+      "checked_at": "2026-12-26T20:58:20Z",
+      "reason": "베링거인겔하임 독일 잉겔하임 심혈관·신장·대사 글로벌 인허가 전략 책임자 공고 1460183033은 약학·생명과학 및 미국·유럽 인허가 경험을 요구한다. 105회차에 같은 번호가 없지만 게시일은 미확인이다. 크롬 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "section": "social",
+      "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+      "checked_urls": [
+        "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+        "https://careers.astrazeneca.com/job/gaithersburg/global-development-medical-director/7684/102481021648"
+      ],
+      "query": "site:careers.astrazeneca.com job obesity CVRM December 2026 January 2027 clinical",
+      "checked_at": "2026-12-26T20:58:20Z",
+      "reason": "아스트라제네카 R-266615는 상단 12월 14일·하단 15일로 모두 기간 밖이다. R-262791은 마감일이 12월 25일이므로 제외했다. 크롬 직접 확인 대기.",
       "status": "unverified"
     }
   ],
