@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:03:55Z",
+  "updated_at": "2026-12-26T01:13:51Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -1922,6 +1922,246 @@
       "checked_at": "2026-12-26T01:03:55Z",
       "status": "unverified",
       "reason": "피부 생물학 47800057280은 프랑스어·독일어, 에피스킨 36074517056은 영어 경로에서 본문 조회 실패. 모집 여부와 공고일 미확인. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Bristol Myers Squibb 공식 채용 추가 조회",
+      "url": "https://careers.bms.com/drug-development/",
+      "checked_urls": [
+        "https://careers.bms.com/drug-development/"
+      ],
+      "section": "social",
+      "query": "site:careers.bms.com cardiovascular clinical development jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "의약품 개발 부문 소개 확인. 개별 심혈관 공고 날짜 대조 필요. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "GSK 공식 채용 추가 조회",
+      "url": "https://jobs.gsk.com/us/en/job/451853/Senior-Medical-Manager-Hepatology",
+      "checked_urls": [
+        "https://jobs.gsk.com/us/en/job/451853/Senior-Medical-Manager-Hepatology"
+      ],
+      "section": "social",
+      "query": "site:jobs.gsk.com hepatology MASH research jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "간질환 의학 책임자 451853 상세 페이지 접근 실패. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Alnylam Pharmaceuticals 공식 채용 추가 조회",
+      "url": "https://opportunities.alnylam.com/job/Cambridge-Scientist-MA-02142/1410720800/",
+      "checked_urls": [
+        "https://opportunities.alnylam.com/job/Cambridge-Scientist-MA-02142/1410720800/"
+      ],
+      "section": "social",
+      "query": "site:alnylam.com cardiometabolic scientist jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "대사체 연구직 1410720800 본문 접근 실패. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Ionis Pharmaceuticals 공식 채용 추가 조회",
+      "url": "https://ionis.com/careers",
+      "checked_urls": [
+        "https://ionis.com/careers",
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q="
+      ],
+      "section": "social",
+      "query": "site:ionis.com cardiometabolic director jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "공식 홈페이지에서 연결한 채용 플랫폼이 지원 브라우저 안내만 표시. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Merck & Co. (MSD) 공식 채용 추가 조회",
+      "url": "https://jobs.merck.com/us/en/c/clinical-jobs/?from=10&s=1111111111111",
+      "checked_urls": [
+        "https://jobs.merck.com/us/en/c/clinical-jobs/?from=10&s=1111111111111"
+      ],
+      "section": "social",
+      "query": "site:jobs.merck.com MASH clinical development director jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "임상 채용 목록은 지역 제한 안내 표시. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Altimmune 공식 채용 추가 조회",
+      "url": "https://altimmune.com/careers/",
+      "checked_urls": [
+        "https://altimmune.com/careers/",
+        "https://altimmune.applicantpro.com/jobs/"
+      ],
+      "section": "social",
+      "query": "site:altimmune.com clinical development pemvidutide jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "공식 채용 홈페이지에서 연결한 ApplicantPro에서 목록 제목만 표시. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Boehringer Ingelheim 공식 채용 추가 조회",
+      "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield%2C-CT-Director%2C-Senior-Clinical-Program-Leader-Obesity-%26amp%3B-Liver-Unit/1432040133/",
+      "checked_urls": [
+        "https://jobs.boehringer-ingelheim.com/job/Ridgefield%2C-CT-Director%2C-Senior-Clinical-Program-Leader-Obesity-%26amp%3B-Liver-Unit/1432040133/"
+      ],
+      "section": "social",
+      "query": "site:jobs.boehringer-ingelheim.com obesity clinical development jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "비만·간질환 책임자 1432040133의 상세 조회는 실패했으나 공고번호가 23일 오후 수록분과 일치. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "AstraZeneca 공식 채용 추가 조회",
+      "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952",
+      "checked_urls": [
+        "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952"
+      ],
+      "section": "social",
+      "query": "site:careers.astrazeneca.com obesity clinical development jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "예테보리 대사 연구직 R-266615는 12월 14일 게시로 표시돼 기간 외 제외. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Novartis 공식 채용 추가 조회",
+      "url": "https://www.novartis.com/careers/career-search?country%5B1%5D=LOC_HR&country%5B2%5D=LOC_DK&country%5B3%5D=LOC_EE&country%5B4%5D=LOC_IT&country%5B7%5D=LOC_CH&field_job_posted_date=All&page=3&search_api_fulltext=",
+      "checked_urls": [
+        "https://www.novartis.com/careers/career-search?country%5B1%5D=LOC_HR&country%5B2%5D=LOC_DK&country%5B3%5D=LOC_EE&country%5B4%5D=LOC_IT&country%5B7%5D=LOC_CH&field_job_posted_date=All&page=3&search_api_fulltext="
+      ],
+      "section": "social",
+      "query": "site:novartis.com cardiovascular renal metabolic jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "국가별 채용 검색 결과 주소 접근 실패. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Sanofi 공식 채용 추가 조회",
+      "url": "https://jobs.sanofi.com/en/job/ho-chi-minh-city/medical-representative/2649/47615702080",
+      "checked_urls": [
+        "https://jobs.sanofi.com/en/job/ho-chi-minh-city/medical-representative/2649/47615702080"
+      ],
+      "section": "social",
+      "query": "site:jobs.sanofi.com diabetes metabolic disease jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "영업 직무 본문 조회 실패. 연구직 여부 미확인. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Gilead Sciences 공식 채용 추가 조회",
+      "url": "https://www.gilead.com/careers",
+      "checked_urls": [
+        "https://www.gilead.com/careers"
+      ],
+      "section": "social",
+      "query": "site:gilead.com MASH liver clinical development jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "공식 채용 홈에서 MASH 관련 개별 공고 날짜 미확인. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Regeneron 공식 채용 추가 조회",
+      "url": "https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/",
+      "checked_urls": [
+        "https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/"
+      ],
+      "section": "social",
+      "query": "site:careers.regeneron.com retina ophthalmology research jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "태리타운 안구면역 연구원 R51108은 관련 학사와 생명과학 경력 0~2년을 요구하며 세포배양·유세포분석 경험을 우대한다. 104회차에서 동일 번호 미발견. 최초 게시일 미확인. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Vertex Pharmaceuticals 공식 채용 추가 조회",
+      "url": "https://www.vrtx.com/careers/",
+      "checked_urls": [
+        "https://www.vrtx.com/careers/"
+      ],
+      "section": "social",
+      "query": "site:vrtx.com diabetes cell therapy jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "공식 채용 홈에서 당뇨 세포치료 직무 날짜 미확인. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Johnson & Johnson 공식 채용 추가 조회",
+      "url": "https://www.careers.jnj.com/en/jobs/r-110932/senior-director-clinical-leader-ophthalmology/",
+      "checked_urls": [
+        "https://www.careers.jnj.com/en/jobs/r-110932/senior-director-clinical-leader-ophthalmology/"
+      ],
+      "section": "social",
+      "query": "site:careers.jnj.com retina ophthalmology research jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "안과 임상 총괄 R-110932 상세 페이지 접근 실패. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용 추가 조회",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/msca-dn-phd-position-dc10-human-ipsc-models-for-virus-peroxisome-interactions",
+      "checked_urls": [
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/msca-dn-phd-position-dc10-human-ipsc-models-for-virus-peroxisome-interactions"
+      ],
+      "section": "social",
+      "query": "site:werkenbij.amsterdamumc.org organoids jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "유도만능줄기세포 모델 연구 박사과정 본문 조회 실패. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용 추가 조회",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets",
+      "checked_urls": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
+      ],
+      "section": "social",
+      "query": "site:uu.nl organoid stem cells diabetes jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "췌장섬 연구직은 1월 7일 지원 마감이며 12월 14일 오후 기수록. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "CSIRO 공식 바이오 연구 채용 추가 조회",
+      "url": "https://jobs.csiro.au/job/Canberra%2C-ACT-Molecular-Laboratory-Developer-National-Biodiversity-DNA-Library/1371906566/",
+      "checked_urls": [
+        "https://jobs.csiro.au/job/Canberra%2C-ACT-Molecular-Laboratory-Developer-National-Biodiversity-DNA-Library/1371906566/"
+      ],
+      "section": "social",
+      "query": "site:jobs.csiro.au omics biology jobs December 2026",
+      "checked_at": "2026-12-26T01:13:51Z",
+      "status": "unverified",
+      "reason": "DNA 자료 연구직은 12월 21일 게시로 표시돼 기간 외 제외. 24~26일 통합 웹 대조. 브라우저 확인 대기."
     }
   ],
   "section_status": {

@@ -271,7 +271,8 @@
       "company": "Ionis Pharmaceuticals",
       "section": "social",
       "url": "https://ionis.com/careers",
-      "mode": "web_review"
+      "mode": "web_review",
+      "recovery_url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q="
     },
     {
       "name": "Merck & Co. (MSD) 공식 채용",
@@ -285,7 +286,8 @@
       "company": "Altimmune",
       "section": "social",
       "url": "https://altimmune.com/careers/",
-      "mode": "web_review"
+      "mode": "web_review",
+      "recovery_url": "https://altimmune.applicantpro.com/jobs/"
     },
     {
       "name": "Boehringer Ingelheim 공식 채용",
