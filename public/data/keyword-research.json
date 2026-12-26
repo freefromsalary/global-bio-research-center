@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:53:37Z",
+  "updated_at": "2026-12-26T01:03:55Z",
   "status": "partial",
   "items": [
     {
@@ -8635,6 +8635,21 @@
       "status": "unverified",
       "checked_at": "2026-12-26T00:53:37Z",
       "reason": "국제특허 및 공개 특허 색인 대상 보조 검색에서 DD18과 무관한 동명 자료를 제외했다. 국내 출원·권리 변동은 미확인이다. 24~26일 통합 보조 조사. 브라우저 검증 대기."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Pfizer 공식 채용 개별 공고 대조",
+      "url": "https://www.pfizer.com/about/careers/job/4968563",
+      "checked_urls": [
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "https://www.pfizer.com/about/careers/job/4968510"
+      ],
+      "section": "social",
+      "query": "site:pfizer.com/about/careers/job \"obesity\" clinical development director cardiometabolic",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
     }
   ],
   "sessions": [
@@ -20136,7 +20151,7 @@
       "report_date": "2026-12-26",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-26T00:53:37Z",
+      "updated_at": "2026-12-26T01:03:55Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -20479,6 +20494,21 @@
           "status": "unverified",
           "checked_at": "2026-12-26T00:53:37Z",
           "reason": "국제특허 및 공개 특허 색인 대상 보조 검색에서 DD18과 무관한 동명 자료를 제외했다. 국내 출원·권리 변동은 미확인이다. 24~26일 통합 보조 조사. 브라우저 검증 대기."
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "source": "Pfizer 공식 채용 개별 공고 대조",
+          "url": "https://www.pfizer.com/about/careers/job/4968563",
+          "checked_urls": [
+            "https://www.pfizer.com/about/careers/job/4968563",
+            "https://www.pfizer.com/about/careers/job/4968510"
+          ],
+          "section": "social",
+          "query": "site:pfizer.com/about/careers/job \"obesity\" clinical development director cardiometabolic",
+          "checked_at": "2026-12-26T01:03:55Z",
+          "status": "unverified",
+          "reason": "뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
         }
       ],
       "summary": "애브비의 RAY1225 도입 보도는 12월 22일 오전에 소개한 계약과 중복됩니다. 나머지 원문은 브라우저 확인 대기 중입니다."

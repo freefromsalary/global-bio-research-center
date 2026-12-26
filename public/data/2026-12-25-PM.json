@@ -870,7 +870,7 @@
   "report_date": "2026-12-25",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T00:33:22Z",
+  "updated_at": "2026-12-26T01:03:55Z",
   "window": {
     "start": "2026-12-24T23:00:00.000Z",
     "end": "2026-12-25T07:00:00.000Z"
@@ -1661,6 +1661,109 @@
       "checked_at": "2026-12-26T00:33:22Z",
       "reason": "일본 상장사 4576의 25일 공시 본문에서 대상포진 후 신경통용 리도카인 패치의 미국 출시 목표가 2026년 내에서 2027년 1분기로 변경됐다. 미국 허가는 2025년 9월, 독점판매 계약은 2026년 12월이다. 공동 개발사 4586 공시는 별도 조회 오류. 브라우저 창 활성화 실패로 직접 검증 대기.",
       "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "Arrowhead 공식 채용 개별 공고 대조",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+      "checked_urls": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+      ],
+      "section": "social",
+      "query": "Cardiometabolic Medical Science Liaison 5124573007 5321074007",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "104개 회차 보관 자료와 대조했다. 두 공고는 각각 11월 5일 오전, 12월 9일 오전부터 수집돼 중복 제외했다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "Amgen 공식 채용 개별 공고 대조",
+      "url": "https://careers.amgen.com/en/job/thousand-oaks/obesity-and-related-conditions-intelligence-and-analytics-senior-director-global-insights/87/98755538896",
+      "checked_urls": [
+        "https://careers.amgen.com/en/job/thousand-oaks/obesity-and-related-conditions-intelligence-and-analytics-senior-director-global-insights/87/98755538896"
+      ],
+      "section": "social",
+      "query": "site:careers.amgen.com obesity \"Dec\" 2026 \"Date posted\" clinical obesity cardiometabolic",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "비만 시장 분석 책임자 R-251829의 게시일은 12월 14일로 조사 기간 밖이다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "Eli Lilly 공식 채용 개별 공고 대조",
+      "url": "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+      "checked_urls": [
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4"
+      ],
+      "section": "social",
+      "query": "site:careers.lilly.com \"obesity\" research scientist metabolism clinical development jobs Indiana",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "R-116904는 공식 페이지에 지원 접수 중단으로 표시된다. 마감 시점은 확인되지 않았다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "Roche 공식 채용 개별 공고 대조",
+      "url": "https://careers.roche.com/global/en/job/202605-111860/Head-Ophthalmology-Precision-Medicine-Medical-Director-MD/",
+      "checked_urls": [
+        "https://careers.roche.com/global/en/job/202605-111860/Head-Ophthalmology-Precision-Medicine-Medical-Director-MD/"
+      ],
+      "section": "social",
+      "query": "site:careers.roche.com \"retina\" clinical ophthalmology scientist",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "안과 정밀의학 책임자 202605-111860은 공식 페이지에 지원 불가로 표시된다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "Genentech 공식 채용 개별 공고 대조",
+      "url": "https://careers.gene.com/us/en/job/202612-131328/2027-Summer-Intern-%E2%80%94-Translational-Medicine-%E2%80%94-Ophthalmology",
+      "checked_urls": [
+        "https://careers.gene.com/us/en/job/202612-131328/2027-Summer-Intern-%E2%80%94-Translational-Medicine-%E2%80%94-Ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+      ],
+      "section": "social",
+      "query": "site:careers.gene.com job ophthalmology retinal clinical scientist",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "망막색소상피 분석 202612-132620은 23일 오전 수집분이다. 안과 중개연구 202612-131328은 개별 직무 본문과 날짜 확인이 필요하다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "Pfizer 공식 채용 개별 공고 대조",
+      "url": "https://www.pfizer.com/about/careers/job/4968563",
+      "checked_urls": [
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "https://www.pfizer.com/about/careers/job/4968510"
+      ],
+      "section": "social",
+      "query": "site:pfizer.com/about/careers/job \"obesity\" clinical development director cardiometabolic",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "L’Oréal 공식 연구·혁신 채용 개별 공고 대조",
+      "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+      "checked_urls": [
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/en/job/lyon/cdd-technicien-ne-de-laboratoire-episkin/3456/36074517056",
+        "https://careers.loreal.com/de/stellenbeschreibung/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
+      ],
+      "section": "social",
+      "query": "site:careers.loreal.com \"follicule\" OR \"biologie cutanée\" technicien recherche décembre 2026",
+      "checked_at": "2026-12-26T01:03:55Z",
+      "status": "unverified",
+      "reason": "피부 생물학 47800057280은 프랑스어·독일어, 에피스킨 36074517056은 영어 경로에서 본문 조회 실패. 모집 여부와 공고일 미확인. 24~26일 통합 웹 대조. 브라우저 확인 대기."
     }
   ],
   "section_status": {

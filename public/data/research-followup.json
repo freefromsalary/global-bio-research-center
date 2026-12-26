@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:53:37Z",
+  "updated_at": "2026-12-26T01:03:55Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -1658,11 +1658,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+      ],
+      "evidence": "브라우저 개별 대조 대기 104개 회차 보관 자료와 대조했다. 두 공고는 각각 11월 5일 오전, 12월 9일 오전부터 수집돼 중복 제외했다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-AM-check-7",
@@ -1673,11 +1676,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4"
+      ],
+      "evidence": "브라우저 개별 대조 대기 R-116904는 공식 페이지에 지원 접수 중단으로 표시된다. 마감 시점은 확인되지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-AM-check-8",
@@ -1688,11 +1693,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "https://www.pfizer.com/about/careers/job/4968510"
+      ],
+      "evidence": "브라우저 개별 대조 대기 뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-AM-check-9",
@@ -1703,11 +1711,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/job/202605-111860/Head-Ophthalmology-Precision-Medicine-Medical-Director-MD/"
+      ],
+      "evidence": "브라우저 개별 대조 대기 안과 정밀의학 책임자 202605-111860은 공식 페이지에 지원 불가로 표시된다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-AM-check-10",
@@ -1748,11 +1758,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/job/202612-131328/2027-Summer-Intern-%E2%80%94-Translational-Medicine-%E2%80%94-Ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+      ],
+      "evidence": "브라우저 개별 대조 대기 망막색소상피 분석 202612-132620은 23일 오전 수집분이다. 안과 중개연구 202612-131328은 개별 직무 본문과 날짜 확인이 필요하다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-AM-check-13",
@@ -1883,11 +1896,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.amgen.com/en/job/thousand-oaks/obesity-and-related-conditions-intelligence-and-analytics-senior-director-global-insights/87/98755538896"
+      ],
+      "evidence": "브라우저 개별 대조 대기 비만 시장 분석 책임자 R-251829의 게시일은 12월 14일로 조사 기간 밖이다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-AM-check-22",
@@ -1958,11 +1973,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/en/job/lyon/cdd-technicien-ne-de-laboratoire-episkin/3456/36074517056",
+        "https://careers.loreal.com/de/stellenbeschreibung/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
+      ],
+      "evidence": "브라우저 개별 대조 대기 피부 생물학 47800057280은 프랑스어·독일어, 에피스킨 36074517056은 영어 경로에서 본문 조회 실패. 모집 여부와 공고일 미확인.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-AM-check-27",
@@ -2159,11 +2178,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+      ],
+      "evidence": "브라우저 개별 대조 대기 104개 회차 보관 자료와 대조했다. 두 공고는 각각 11월 5일 오전, 12월 9일 오전부터 수집돼 중복 제외했다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-PM-check-8",
@@ -2174,11 +2196,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4"
+      ],
+      "evidence": "브라우저 개별 대조 대기 R-116904는 공식 페이지에 지원 접수 중단으로 표시된다. 마감 시점은 확인되지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-PM-check-9",
@@ -2189,11 +2213,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "https://www.pfizer.com/about/careers/job/4968510"
+      ],
+      "evidence": "브라우저 개별 대조 대기 뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-PM-check-10",
@@ -2204,11 +2231,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/job/202605-111860/Head-Ophthalmology-Precision-Medicine-Medical-Director-MD/"
+      ],
+      "evidence": "브라우저 개별 대조 대기 안과 정밀의학 책임자 202605-111860은 공식 페이지에 지원 불가로 표시된다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-PM-check-11",
@@ -2249,11 +2278,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/job/202612-131328/2027-Summer-Intern-%E2%80%94-Translational-Medicine-%E2%80%94-Ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+      ],
+      "evidence": "브라우저 개별 대조 대기 망막색소상피 분석 202612-132620은 23일 오전 수집분이다. 안과 중개연구 202612-131328은 개별 직무 본문과 날짜 확인이 필요하다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-PM-check-14",
@@ -2384,11 +2416,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.amgen.com/en/job/thousand-oaks/obesity-and-related-conditions-intelligence-and-analytics-senior-director-global-insights/87/98755538896"
+      ],
+      "evidence": "브라우저 개별 대조 대기 비만 시장 분석 책임자 R-251829의 게시일은 12월 14일로 조사 기간 밖이다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-PM-check-23",
@@ -2459,11 +2493,15 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/en/job/lyon/cdd-technicien-ne-de-laboratoire-episkin/3456/36074517056",
+        "https://careers.loreal.com/de/stellenbeschreibung/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
+      ],
+      "evidence": "브라우저 개별 대조 대기 피부 생물학 47800057280은 프랑스어·독일어, 에피스킨 36074517056은 영어 경로에서 본문 조회 실패. 모집 여부와 공고일 미확인.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261224-PM-check-28",
@@ -2664,11 +2702,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+      ],
+      "evidence": "브라우저 개별 대조 대기 104개 회차 보관 자료와 대조했다. 두 공고는 각각 11월 5일 오전, 12월 9일 오전부터 수집돼 중복 제외했다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-AM-check-8",
@@ -2679,11 +2720,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4"
+      ],
+      "evidence": "브라우저 개별 대조 대기 R-116904는 공식 페이지에 지원 접수 중단으로 표시된다. 마감 시점은 확인되지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-AM-check-9",
@@ -2694,11 +2737,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "https://www.pfizer.com/about/careers/job/4968510"
+      ],
+      "evidence": "브라우저 개별 대조 대기 뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-AM-check-10",
@@ -2709,11 +2755,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/job/202605-111860/Head-Ophthalmology-Precision-Medicine-Medical-Director-MD/"
+      ],
+      "evidence": "브라우저 개별 대조 대기 안과 정밀의학 책임자 202605-111860은 공식 페이지에 지원 불가로 표시된다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-AM-check-11",
@@ -2754,11 +2802,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/job/202612-131328/2027-Summer-Intern-%E2%80%94-Translational-Medicine-%E2%80%94-Ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+      ],
+      "evidence": "브라우저 개별 대조 대기 망막색소상피 분석 202612-132620은 23일 오전 수집분이다. 안과 중개연구 202612-131328은 개별 직무 본문과 날짜 확인이 필요하다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-AM-check-14",
@@ -2889,11 +2940,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.amgen.com/en/job/thousand-oaks/obesity-and-related-conditions-intelligence-and-analytics-senior-director-global-insights/87/98755538896"
+      ],
+      "evidence": "브라우저 개별 대조 대기 비만 시장 분석 책임자 R-251829의 게시일은 12월 14일로 조사 기간 밖이다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-AM-check-23",
@@ -2964,11 +3017,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/en/job/lyon/cdd-technicien-ne-de-laboratoire-episkin/3456/36074517056",
+        "https://careers.loreal.com/de/stellenbeschreibung/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
+      ],
+      "evidence": "브라우저 개별 대조 대기 피부 생물학 47800057280은 프랑스어·독일어, 에피스킨 36074517056은 영어 경로에서 본문 조회 실패. 모집 여부와 공고일 미확인.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-AM-check-28",
@@ -3168,11 +3225,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+      ],
+      "evidence": "브라우저 개별 대조 대기 104개 회차 보관 자료와 대조했다. 두 공고는 각각 11월 5일 오전, 12월 9일 오전부터 수집돼 중복 제외했다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-PM-check-8",
@@ -3183,11 +3243,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4"
+      ],
+      "evidence": "브라우저 개별 대조 대기 R-116904는 공식 페이지에 지원 접수 중단으로 표시된다. 마감 시점은 확인되지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-PM-check-9",
@@ -3198,11 +3260,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "https://www.pfizer.com/about/careers/job/4968510"
+      ],
+      "evidence": "브라우저 개별 대조 대기 뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-PM-check-10",
@@ -3213,11 +3278,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/job/202605-111860/Head-Ophthalmology-Precision-Medicine-Medical-Director-MD/"
+      ],
+      "evidence": "브라우저 개별 대조 대기 안과 정밀의학 책임자 202605-111860은 공식 페이지에 지원 불가로 표시된다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-PM-check-11",
@@ -3258,11 +3325,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/job/202612-131328/2027-Summer-Intern-%E2%80%94-Translational-Medicine-%E2%80%94-Ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
+      ],
+      "evidence": "브라우저 개별 대조 대기 망막색소상피 분석 202612-132620은 23일 오전 수집분이다. 안과 중개연구 202612-131328은 개별 직무 본문과 날짜 확인이 필요하다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-PM-check-14",
@@ -3393,11 +3463,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.amgen.com/en/job/thousand-oaks/obesity-and-related-conditions-intelligence-and-analytics-senior-director-global-insights/87/98755538896"
+      ],
+      "evidence": "브라우저 개별 대조 대기 비만 시장 분석 책임자 R-251829의 게시일은 12월 14일로 조사 기간 밖이다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-PM-check-23",
@@ -3468,11 +3540,15 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "attempted_routes": [
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/en/job/lyon/cdd-technicien-ne-de-laboratoire-episkin/3456/36074517056",
+        "https://careers.loreal.com/de/stellenbeschreibung/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
+      ],
+      "evidence": "브라우저 개별 대조 대기 피부 생물학 47800057280은 프랑스어·독일어, 에피스킨 36074517056은 영어 경로에서 본문 조회 실패. 모집 여부와 공고일 미확인.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261225-PM-check-28",
@@ -3675,15 +3751,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
       "attempted_routes": [
         "https://arrowheadpharma.com/en-us/careers/job-openings",
         "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
         "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
       ],
-      "evidence": "심혈관·대사 MSL 공고 5124573007과 5321074007은 기존 수집 후보와 동일해 추가 제외 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "심혈관·대사 MSL 공고 5124573007과 5321074007은 기존 수집 후보와 동일해 추가 제외 · 브라우저 창 활성화 실패로 직접 검증 대기 104개 회차 보관 자료와 대조했다. 두 공고는 각각 11월 5일 오전, 12월 9일 오전부터 수집돼 중복 제외했다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261226-AM-check-8",
@@ -3694,13 +3770,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
       "attempted_routes": [
-        "https://careers.lilly.com/us/en/"
+        "https://careers.lilly.com/us/en/",
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4"
       ],
-      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 R-116904는 공식 페이지에 지원 접수 중단으로 표시된다. 마감 시점은 확인되지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261226-AM-check-9",
@@ -3711,13 +3788,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
       "attempted_routes": [
-        "https://www.pfizer.com/about/careers/join-us"
+        "https://www.pfizer.com/about/careers/join-us",
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "https://www.pfizer.com/about/careers/job/4968510"
       ],
-      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261226-AM-check-10",
@@ -3728,13 +3807,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
       "attempted_routes": [
-        "https://careers.roche.com/global/en/search-results"
+        "https://careers.roche.com/global/en/search-results",
+        "https://careers.roche.com/global/en/job/202605-111860/Head-Ophthalmology-Precision-Medicine-Medical-Director-MD/"
       ],
-      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 안과 정밀의학 책임자 202605-111860은 공식 페이지에 지원 불가로 표시된다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261226-AM-check-11",
@@ -3779,13 +3859,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
       "attempted_routes": [
-        "https://careers.gene.com/us/en/search-results"
+        "https://careers.gene.com/us/en/search-results",
+        "https://careers.gene.com/us/en/job/202612-131328/2027-Summer-Intern-%E2%80%94-Translational-Medicine-%E2%80%94-Ophthalmology",
+        "https://careers.gene.com/us/en/job/202612-132620/2027-Fall-Intern-Pharma-Technical-Development-Program-Cell-Therapy-Analytical-Development-Ophthalmology-RPE-Characterization"
       ],
-      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 망막색소상피 분석 202612-132620은 23일 오전 수집분이다. 안과 중개연구 202612-131328은 개별 직무 본문과 날짜 확인이 필요하다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261226-AM-check-14",
@@ -3932,13 +4014,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
       "attempted_routes": [
-        "https://careers.amgen.com/"
+        "https://careers.amgen.com/",
+        "https://careers.amgen.com/en/job/thousand-oaks/obesity-and-related-conditions-intelligence-and-analytics-senior-director-global-insights/87/98755538896"
       ],
-      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 비만 시장 분석 책임자 R-251829의 게시일은 12월 14일로 조사 기간 밖이다.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261226-AM-check-23",
@@ -4017,13 +4100,16 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
       "attempted_routes": [
-        "https://careers.loreal.com/"
+        "https://careers.loreal.com/",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/en/job/lyon/cdd-technicien-ne-de-laboratoire-episkin/3456/36074517056",
+        "https://careers.loreal.com/de/stellenbeschreibung/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280"
       ],
-      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 피부 생물학 47800057280은 프랑스어·독일어, 에피스킨 36074517056은 영어 경로에서 본문 조회 실패. 모집 여부와 공고일 미확인.",
+      "next_action": "공식 채용 검색에서 공고번호와 현재 모집 여부·최초 게시일 대조. 중복 및 기간 외 제외",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     },
     {
       "id": "20261226-AM-check-28",
@@ -4256,6 +4342,25 @@
       "evidence": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기",
       "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
       "next_retry_at": "2026-12-26T00:43:49.000Z"
+    },
+    {
+      "id": "20261226-AM-pfizer-4968563",
+      "source": "화이자 비만 사업개발",
+      "url": "https://www.pfizer.com/about/careers/job/4968563",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "query": "4968563 Pfizer Obesity Lifecycle Management",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/job/4968563",
+        "Pfizer Workday 지원 링크 본문 조회 실패"
+      ],
+      "verification_goal": "브라우저로 뉴욕 직무·지원 기한·최초 게시일 및 104회차 이후 추가 중복 확인",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "first_seen_at": "2026-12-26T01:03:55Z",
+      "evidence": "뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다.",
+      "next_action": "검증 후 게시일 불명 시 첫 발견 회차의 현재 공고로만 분류. 비만 약물 적응증 확대 확정으로 해석하지 않음",
+      "next_retry_at": "2026-12-26T02:03:55.000Z"
     }
   ],
   "completed_evidence": [
