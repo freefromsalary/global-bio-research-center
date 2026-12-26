@@ -870,7 +870,7 @@
   "report_date": "2026-12-24",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:43:22Z",
+  "updated_at": "2026-12-26T18:38:16Z",
   "window": {
     "start": "2026-12-23T23:00:00.000Z",
     "end": "2026-12-24T07:00:00.000Z"
@@ -2013,6 +2013,22 @@
       "query": "\"ロート製薬\" ヴィルガン 2026年12月24日 site:rohto.co.jp OR site:jpx.co.jp OR site:pmda.go.jp",
       "checked_at": "2026-12-26T01:43:22Z",
       "reason": "로토제약 발표에서 24일 승인 품목은 간시클로버 0.15% 점안 겔 ROH-101이며 적응증은 거대세포바이러스 각막내피염이다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "source": "주가이제약 의뢰자·시험 설계 대조",
+      "url": "https://forpatients.roche.com/en/studies/autoimmune-disorder/mog-antibody-disease/a-study-to-evaluate-the-efficacy--safety--pharmacokinet-94806.html",
+      "checked_urls": [
+        "https://forpatients.roche.com/en/studies/autoimmune-disorder/mog-antibody-disease/a-study-to-evaluate-the-efficacy--safety--pharmacokinet-94806.html",
+        "https://www.chugai-pharm.co.jp/english/news/detail/20261224153000_1322.html",
+        "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-003192-34/DE"
+      ],
+      "section": "news",
+      "query": "site:chugai-pharm.co.jp 2026 December 24 MOGAD satralizumab study METEOROID risk relapse Japan approval / WN43194 NCT05271409",
+      "checked_at": "2026-12-26T18:38:16Z",
+      "reason": "주가이 영문 발표와 로슈 시험 안내, 유럽 임상등록부를 대조했다. 로슈 의뢰 METEOROID 3상은 NCT05271409·WN43194·2021-003192-34로 연결된다. 일차 평가변수는 눈가림 기간 중 판정위원회가 확인한 첫 MOGAD 재발까지의 시간이다. 일본 적응증 확대 건으로만 검토한다. 브라우저 창 활성화 실패로 직접 확인 대기.",
       "status": "unverified"
     }
   ],

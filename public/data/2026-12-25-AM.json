@@ -870,7 +870,7 @@
   "report_date": "2026-12-25",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:13:51Z",
+  "updated_at": "2026-12-26T18:38:16Z",
   "window": {
     "start": "2026-12-24T07:00:00.000Z",
     "end": "2026-12-24T23:00:00.000Z"
@@ -2006,6 +2006,21 @@
       "checked_at": "2026-12-26T01:13:51Z",
       "status": "unverified",
       "reason": "DNA 자료 연구직은 12월 21일 게시로 표시돼 기간 외 제외. 24~26일 통합 웹 대조. 브라우저 확인 대기."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "source": "모더나·레코르다티 의뢰자·시험 설계 대조",
+      "url": "https://trials.modernatx.com/propionic-acidemia/",
+      "checked_urls": [
+        "https://trials.modernatx.com/propionic-acidemia/",
+        "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html"
+      ],
+      "section": "clinical",
+      "query": "site:trials.modernatx.com Paramount propionic acidemia 3927 NCT04159103",
+      "checked_at": "2026-12-26T18:38:16Z",
+      "reason": "모더나 환자 안내에서 프로피온산혈증 대상 Paramount 연구를 대조했다. 레코르다티 발표의 24명은 2부 분석 대상이므로 전체 임상 등록자 수와 구분한다. 두 감소율은 동일 환자의 이전 기간과 비교한 연간 사건 발생률 변화다. 브라우저 창 활성화 실패로 직접 확인 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

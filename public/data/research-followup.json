@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T18:29:33Z",
+  "updated_at": "2026-12-26T18:38:16Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -2093,15 +2093,18 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:23:35Z",
+      "last_attempt_at": "2026-12-26T18:38:16Z",
       "attempted_routes": [
         "웹 검색",
         "https://www.chugai-pharm.co.jp/news/detail/20261224153000_1654.html",
-        "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261224_jENS_MOGAD%E6%89%BF%E8%AA%8D%E6%99%82%E3%83%95%E3%82%9A%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf&rep=2%2C1654&src=%5B%250%5D%2C%5B%251%5D#page=1"
+        "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261224_jENS_MOGAD%E6%89%BF%E8%AA%8D%E6%99%82%E3%83%95%E3%82%9A%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf&rep=2%2C1654&src=%5B%250%5D%2C%5B%251%5D#page=1",
+        "https://forpatients.roche.com/en/studies/autoimmune-disorder/mog-antibody-disease/a-study-to-evaluate-the-efficacy--safety--pharmacokinet-94806.html",
+        "https://www.chugai-pharm.co.jp/english/news/detail/20261224153000_1322.html",
+        "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-003192-34/DE"
       ],
-      "evidence": "12월 24일 MOG 항체 관련 질환 재발 예방 일본 승인. 날짜와 시각을 구분해 검토. 주가이 일본어 발표문은 24일 사트랄리주맙의 MOG 항체 관련 질환 재발 예방 적응증 추가 승인과 180mg 자동주입기 승인을 구분한다.",
-      "next_action": "브라우저에서 공시·공식 원문 본문과 시각 확인 후 중복 대조",
-      "next_retry_at": "2026-12-26T00:53:35.000Z"
+      "evidence": "12월 24일 MOG 항체 관련 질환 재발 예방 일본 승인. 날짜와 시각을 구분해 검토. 주가이 일본어 발표문은 24일 사트랄리주맙의 MOG 항체 관련 질환 재발 예방 적응증 추가 승인과 180mg 자동주입기 승인을 구분한다. 주가이 영문 발표와 로슈 시험 안내, 유럽 임상등록부를 대조했다. 로슈 의뢰 METEOROID 3상은 NCT05271409·WN43194·2021-003192-34로 연결된다. 일차 평가변수는 눈가림 기간 중 판정위원회가 확인한 첫 MOGAD 재발까지의 시간이다. 일본 적응증 확대 건으로만 검토한다.",
+      "next_action": "브라우저에서 공식 발표 시각과 임상 원문을 대조. 단순 등록처 갱신으로 중복 집계하지 않음",
+      "next_retry_at": "2026-12-26T19:38:16.000Z"
     },
     {
       "id": "20261224-PM-check-2",
@@ -2630,7 +2633,7 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:23:35Z",
+      "last_attempt_at": "2026-12-26T18:38:16Z",
       "attempted_routes": [
         "웹 검색",
         "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
@@ -2638,11 +2641,12 @@
         "https://trials.modernatx.com/study/?id=mRNA-3927-P101",
         "https://www.clinicaltrialsregister.eu/ctr-search/trial/2019-003529-36/GB",
         "https://euclinicaltrials.eu/ctis-public/view/2022-502910-10-00?lang=en",
-        "https://euclinicaltrials.eu/ctis-public/view/2022-502911-12-00?lang=en"
+        "https://euclinicaltrials.eu/ctis-public/view/2022-502911-12-00?lang=en",
+        "https://trials.modernatx.com/propionic-acidemia/"
       ],
-      "evidence": "12월 24일 11:12 미국 동부 시각은 한국 25일 01:12. 프로피온산혈증 24명 대상 연구로 회사 발표의 대사 위기 및 입원 연간 발생률 54%·52% 감소는 치료 전 동일 환자 대비다. 등록처와 대조 필요. 유럽 임상등록부 영국 기록에서 2019-003529-36과 mRNA-3927-P101, NCT04159103이 같은 공개 1/2상임을 대조했다. 약 12개월 치료 전후의 사건 발생률 비교는 레코르다티가 배포한 결과다. 등록처 신규 공개로 분류하지 않는다. 미국 등록처 상세 본문 및 CTIS 대조는 남아 있다.",
-      "next_action": "브라우저에서 공시·공식 원문 본문과 시각 확인 후 중복 대조",
-      "next_retry_at": "2026-12-26T00:53:35.000Z"
+      "evidence": "12월 24일 11:12 미국 동부 시각은 한국 25일 01:12. 프로피온산혈증 24명 대상 연구로 회사 발표의 대사 위기 및 입원 연간 발생률 54%·52% 감소는 치료 전 동일 환자 대비다. 등록처와 대조 필요. 유럽 임상등록부 영국 기록에서 2019-003529-36과 mRNA-3927-P101, NCT04159103이 같은 공개 1/2상임을 대조했다. 약 12개월 치료 전후의 사건 발생률 비교는 레코르다티가 배포한 결과다. 등록처 신규 공개로 분류하지 않는다. 미국 등록처 상세 본문 및 CTIS 대조는 남아 있다. 모더나 환자 안내에서 프로피온산혈증 대상 Paramount 연구를 대조했다. 레코르다티 발표의 24명은 2부 분석 대상이므로 전체 임상 등록자 수와 구분한다. 두 감소율은 동일 환자의 이전 기간과 비교한 연간 사건 발생률 변화다.",
+      "next_action": "브라우저에서 공식 발표 시각과 임상 원문을 대조. 단순 등록처 갱신으로 중복 집계하지 않음",
+      "next_retry_at": "2026-12-26T19:38:16.000Z"
     },
     {
       "id": "20261225-AM-check-1",
