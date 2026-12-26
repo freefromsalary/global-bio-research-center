@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:23:35Z",
+  "updated_at": "2026-12-26T00:33:22Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -2492,14 +2492,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-26T00:33:22Z",
       "attempted_routes": [
         "웹 검색",
-        "https://www.chugai-pharm.co.jp/news/detail/20261224173000_1656.html"
+        "https://www.chugai-pharm.co.jp/news/detail/20261224173000_1656.html",
+        "https://www.lilly.com/jp/news/press-releases/26-58"
       ],
-      "evidence": "24일 비만 치료제 일본 허가 안내. 릴리 최초 발표 시각과 주가이 후속 공지 구분 필요.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "24일 비만 치료제 일본 허가 안내. 릴리 최초 발표 시각과 주가이 후속 공지 구분 필요. 일본 릴리와 주가이의 12월 24일 발표는 경구 GLP-1 작용제 오르포글리프론의 일본 비만증 허가 한 건이다. 제2형 당뇨병은 허가 대상 선별에 쓰인 동반질환 중 하나다.",
+      "next_action": "릴리 최초 공개 시각은 미확인이다. 주가이 주소의 숫자를 발행시각으로 쓰지 말고 24일 오후와 25일 오전 중복 대조",
+      "next_retry_at": "2026-12-26T01:18:22.000Z"
     },
     {
       "id": "20261225-AM-check-2",
@@ -2969,14 +2970,16 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-26T00:33:22Z",
       "attempted_routes": [
         "웹 검색",
-        "https://fs2.magicalir.net/tdnet/2026/4576/20261222500833.pdf"
+        "https://fs2.magicalir.net/tdnet/2026/4576/20261222500833.pdf",
+        "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503702.pdf#page=1",
+        "https://ufocatch.com/document/TD2026122500158"
       ],
-      "evidence": "25일 15:30 공개로 표시. 미국 출시 계획 연기와 허가일을 구분해 확인.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "25일 15:30 공개로 표시. 미국 출시 계획 연기와 허가일을 구분해 확인. 일본 상장사 4576의 25일 공시 본문에서 대상포진 후 신경통용 리도카인 패치의 미국 출시 목표가 2026년 내에서 2027년 1분기로 변경됐다. 미국 허가는 2025년 9월, 독점판매 계약은 2026년 12월이다. 공동 개발사 4586 공시는 별도 조회 오류.",
+      "next_action": "4576 공시와 메드렉스 공시의 시각 및 변경 사유 대조",
+      "next_retry_at": "2026-12-26T01:18:22.000Z"
     },
     {
       "id": "20261225-PM-check-2",
@@ -3444,14 +3447,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-26T00:33:22Z",
       "attempted_routes": [
         "웹 검색",
-        "https://egs.stcn.com/news/detail/2377583.html"
+        "https://egs.stcn.com/news/detail/2377583.html",
+        "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=301408"
       ],
-      "evidence": "동일 사건 보조 보도. 거래소 원문과 단일 사건으로 대조.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "동일 사건 보조 보도. 거래소 원문과 단일 사건으로 대조. 거래소 공시 포털의 종목 화면은 열렸으나 해당 날짜의 301408 공시 본문은 표시되지 않았다.",
+      "next_action": "공시 포털에서 종목과 날짜로 검색 후 허가번호 대조",
+      "next_retry_at": "2026-12-26T01:18:22.000Z"
     },
     {
       "id": "20261226-AM-check-2",
@@ -3959,15 +3963,17 @@
       "url": "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
       "attempted_routes": [
         "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
-        "https://rss.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html"
+        "https://rss.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+        "https://doi.org/10.1200/JCO-26-01366.",
+        "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html"
       ],
       "verification_goal": "논문과 후속 보도 구분",
-      "evidence": "학술지 원문 날짜는 12월 21일로 25일 회사 배포일과 다르다. 원문 대비 실질 후속이 있는지 검토한다.",
+      "evidence": "학술지 원문 날짜는 12월 21일로 25일 회사 배포일과 다르다. 원문 대비 실질 후속이 있는지 검토한다. JCO 12월 21일 논문 초록은 2025년 6월 24일 기준 전체생존기간 중앙값을 토리팔리맙 병용군 64.8개월, 대조군 33.7개월로 제시한다. 회사 보도문 일반 및 RSS 경로 본문 조회 실패.",
       "status": "pending",
       "query": "JUPITER-02 NCT03581786 JCO-26-01366",
-      "last_attempt_at": "2026-12-25T23:54:06Z",
-      "next_action": "브라우저 복구 후 원문과 이전 회차 대조",
-      "next_retry_at": "2026-12-26T00:24:06.000Z"
+      "last_attempt_at": "2026-12-26T00:33:22Z",
+      "next_action": "25일 회사 발표에 논문 외 후속 내용이 있는지 대조하고 반복이면 제외",
+      "next_retry_at": "2026-12-26T01:18:22.000Z"
     },
     {
       "id": "20261226-AM-alt-0",

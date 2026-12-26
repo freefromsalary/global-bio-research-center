@@ -870,7 +870,7 @@
   "report_date": "2026-12-25",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T00:23:35Z",
+  "updated_at": "2026-12-26T00:33:22Z",
   "window": {
     "start": "2026-12-24T07:00:00.000Z",
     "end": "2026-12-24T23:00:00.000Z"
@@ -1647,6 +1647,21 @@
       "query": "mRNA-3927-P101 NCT04159103 2019-003529-36",
       "checked_at": "2026-12-26T00:23:35Z",
       "reason": "유럽 임상등록부 영국 기록에서 2019-003529-36과 mRNA-3927-P101, NCT04159103이 같은 공개 1/2상임을 대조했다. 약 12개월 치료 전후의 사건 발생률 비교는 레코르다티가 배포한 결과다. 등록처 신규 공개로 분류하지 않는다. 미국 등록처 상세 본문 및 CTIS 대조는 남아 있다. 브라우저 창 활성화 실패로 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "source": "릴리·주가이제약 원문 대조",
+      "url": "https://www.lilly.com/jp/news/press-releases/26-58",
+      "checked_urls": [
+        "https://www.lilly.com/jp/news/press-releases/26-58",
+        "https://www.chugai-pharm.co.jp/news/detail/20261224173000_1656.html"
+      ],
+      "section": "news",
+      "query": "日本イーライリリー オルフォルグリプロン 2026年12月24日 製造販売承認 何時 ファウンダヨ",
+      "checked_at": "2026-12-26T00:33:22Z",
+      "reason": "일본 릴리와 주가이의 12월 24일 발표는 경구 GLP-1 작용제 오르포글리프론의 일본 비만증 허가 한 건이다. 제2형 당뇨병은 허가 대상 선별에 쓰인 동반질환 중 하나다. 브라우저 창 활성화 실패로 직접 검증 대기.",
       "status": "unverified"
     }
   ],

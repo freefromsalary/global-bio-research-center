@@ -870,7 +870,7 @@
   "report_date": "2026-12-25",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T00:23:35Z",
+  "updated_at": "2026-12-26T00:33:22Z",
   "window": {
     "start": "2026-12-24T23:00:00.000Z",
     "end": "2026-12-25T07:00:00.000Z"
@@ -1644,6 +1644,22 @@
       "query": "site:chugai-pharm.co.jp J-Pharma-ISAC pdf 2026 12月25日",
       "checked_at": "2026-12-26T00:23:35Z",
       "reason": "일본어 공식 발표와 PDF 조회 오류. 검색 발췌에 2027년 2월 설립 예정으로 표시돼 현시점 설립 완료로 해석하지 않는다. 브라우저 창 활성화 실패로 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "D Western Therapeutics 원문 대조",
+      "url": "https://fs2.magicalir.net/tdnet/2026/4576/20261222500833.pdf",
+      "checked_urls": [
+        "https://fs2.magicalir.net/tdnet/2026/4576/20261222500833.pdf",
+        "https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261225/20261225503702.pdf#page=1",
+        "https://ufocatch.com/document/TD2026122500158"
+      ],
+      "section": "news",
+      "query": "\"Bondlido\" \"2026年12月25日\" 15:30 上市時期 メドレックス 発表",
+      "checked_at": "2026-12-26T00:33:22Z",
+      "reason": "일본 상장사 4576의 25일 공시 본문에서 대상포진 후 신경통용 리도카인 패치의 미국 출시 목표가 2026년 내에서 2027년 1분기로 변경됐다. 미국 허가는 2025년 9월, 독점판매 계약은 2026년 12월이다. 공동 개발사 4586 공시는 별도 조회 오류. 브라우저 창 활성화 실패로 직접 검증 대기.",
       "status": "unverified"
     }
   ],

@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T00:13:49Z",
+  "updated_at": "2026-12-26T00:33:22Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -1788,6 +1788,37 @@
       "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "status": "unverified",
       "reason": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "중국 의약품 공시 원문 대조",
+      "url": "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=301408",
+      "checked_urls": [
+        "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=301408"
+      ],
+      "section": "news",
+      "query": "华人健康 达格列净片 301408 2026年12月25日 site:cninfo.com.cn OR site:szse.cn",
+      "checked_at": "2026-12-26T00:33:22Z",
+      "reason": "거래소 공시 포털의 종목 화면은 열렸으나 해당 날짜의 301408 공시 본문은 표시되지 않았다. 브라우저 창 활성화 실패로 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Junshi Biosciences · JCO 원문 대조",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
+      "checked_urls": [
+        "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
+        "https://rss.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+        "https://doi.org/10.1200/JCO-26-01366.",
+        "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html"
+      ],
+      "section": "news",
+      "query": "\"JUPITER-02\" 6年 2026 12月 君实生物 研究 发表 JCO",
+      "checked_at": "2026-12-26T00:33:22Z",
+      "reason": "JCO 12월 21일 논문 초록은 2025년 6월 24일 기준 전체생존기간 중앙값을 토리팔리맙 병용군 64.8개월, 대조군 33.7개월로 제시한다. 회사 보도문 일반 및 RSS 경로 본문 조회 실패. 브라우저 창 활성화 실패로 직접 검증 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {
