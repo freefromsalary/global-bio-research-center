@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T21:18:21Z",
+  "updated_at": "2026-12-26T21:28:14Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -2662,15 +2662,17 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:33:22Z",
+      "last_attempt_at": "2026-12-26T21:28:14Z",
       "attempted_routes": [
         "웹 검색",
         "https://www.chugai-pharm.co.jp/news/detail/20261224173000_1656.html",
-        "https://www.lilly.com/jp/news/press-releases/26-58"
+        "https://www.lilly.com/jp/news/press-releases/26-58",
+        "https://www.info.pmda.go.jp/go/pack/24990A7M1024_1_01/?lang=ja&style=XML&view=frame",
+        "https://nk.jiho.jp/article/307877"
       ],
-      "evidence": "24일 비만 치료제 일본 허가 안내. 릴리 최초 발표 시각과 주가이 후속 공지 구분 필요. 일본 릴리와 주가이의 12월 24일 발표는 경구 GLP-1 작용제 오르포글리프론의 일본 비만증 허가 한 건이다. 제2형 당뇨병은 허가 대상 선별에 쓰인 동반질환 중 하나다.",
-      "next_action": "릴리 최초 공개 시각은 미확인이다. 주가이 주소의 숫자를 발행시각으로 쓰지 말고 24일 오후와 25일 오전 중복 대조",
-      "next_retry_at": "2026-12-26T01:18:22.000Z"
+      "evidence": "24일 비만 치료제 일본 허가 안내. 릴리 최초 발표 시각과 주가이 후속 공지 구분 필요. 일본 릴리와 주가이의 12월 24일 발표는 경구 GLP-1 작용제 오르포글리프론의 일본 비만증 허가 한 건이다. 제2형 당뇨병은 허가 대상 선별에 쓰인 동반질환 중 하나다. 일본 PMDA 첨부문서 목록에서 폰데이오 캡슐 6개 함량을 확인했다. 제품 페이지 본문은 표시되지 않았다. 일간약업의 12월 24일 19시 53분은 보도 시각으로 릴리 발표 시각이나 승인 시각에 사용하지 않는다. 12월 2일 부회 심의와 24일 승인도 구분한다.",
+      "next_action": "크롬에서 릴리·주가이 발표 및 PMDA 본문 대조. 발표 시각이 불명확하면 null 유지",
+      "next_retry_at": "2026-12-26T22:28:14.000Z"
     },
     {
       "id": "20261225-AM-check-2",
