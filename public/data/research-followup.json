@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:43:22Z",
+  "updated_at": "2026-12-26T18:29:33Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4563,6 +4563,774 @@
       "evidence": "태리타운 안구면역 연구원 R51108은 관련 학사와 생명과학 경력 0~2년을 요구하며 세포배양·유세포분석 경험을 우대한다. 104회차에서 동일 번호 미발견. 최초 게시일 미확인",
       "next_action": "브라우저 직접 검토 후 날짜 불명 시 현재 공고로만 분류",
       "next_retry_at": "2026-12-26T02:13:51.000Z"
+    },
+    {
+      "id": "20261226-PM-route-0",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "디앤디파마텍",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-1",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "올릭스",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.olixpharma.com/pr/news.php"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-2",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "화이자",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/newsroom/press-releases"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-3",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.gsk.com/en-gb/media/press-releases/"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-4",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "길리어드",
+      "url": "https://investors.gilead.com/news/",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://investors.gilead.com/news/"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-5",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "애브비",
+      "url": "https://news.abbvie.com/news-archive",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://news.abbvie.com/news-archive"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-6",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "마드리갈",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://ir.madrigalpharma.com/news-releases"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-7",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "query": "site:clinicaltrials.gov \"2026-12-26\" obesity retina cardiovascular kidney clinical trial",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/"
+      ],
+      "evidence": "등록처 상세 필드와 최초 공개일 대조 필요 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-8",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr \"2026.12.26\" 올릭스 디앤디파마텍",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/"
+      ],
+      "evidence": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-9",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr \"2026.12.26\" 올릭스 디앤디파마텍",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/"
+      ],
+      "evidence": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-10",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "site:kipris.or.kr OR site:patentscope.wipo.int \"2026.12.26\" OLX702A DD18 OliX Pharmaceuticals",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.kipris.or.kr/"
+      ],
+      "evidence": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-11",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "Arrowhead 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-12",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Madrigal 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+      ],
+      "evidence": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-13",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "Novo 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.novonordisk.com/careers.html"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-14",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "LinkedIn 공개 원문 검색",
+      "url": "https://www.linkedin.com/",
+      "query": "site:x.com OR site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" after:2026-12-25 before:2026-12-27",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.linkedin.com/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-15",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "X 공개 원문 검색",
+      "url": "https://x.com/",
+      "query": "site:x.com OR site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" after:2026-12-25 before:2026-12-27",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://x.com/"
+      ],
+      "evidence": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-16",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "query": "Eli Lilly 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-17",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "Pfizer 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/join-us"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-18",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "Roche 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/search-results"
+      ],
+      "evidence": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-19",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "query": "Bristol Myers Squibb 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.bms.com/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-20",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "GSK 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.gsk.com/en-gb/careers/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-21",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "Genentech 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/search-results"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-22",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "Alnylam Pharmaceuticals 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.alnylam.com/careers#jsblk-search"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-23",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "query": "Ionis Pharmaceuticals 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://ionis.com/careers"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-24",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "Merck & Co. (MSD) 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://jobs.merck.com/us/en"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-25",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "query": "Altimmune 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://altimmune.com/careers/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-26",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "Boehringer Ingelheim 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.boehringer-ingelheim.com/careers"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-27",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "AstraZeneca 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.astrazeneca.com/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-28",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "query": "Novartis 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.novartis.com/careers"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-29",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "Sanofi 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://jobs.sanofi.com/en"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-30",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "query": "Amgen 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.amgen.com/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-31",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "query": "Gilead Sciences 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.gilead.com/careers"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-32",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "query": "Regeneron 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.regeneron.com/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-33",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "query": "Vertex Pharmaceuticals 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.vrtx.com/careers/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-34",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "query": "Johnson & Johnson 공식 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.careers.jnj.com/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-35",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "query": "\"26 décembre 2026\" recherche biologie peau follicule offres emploi technicien",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://careers.loreal.com/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-36",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-37",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-38",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "CSIRO 공식 바이오 연구 채용 obesity retina metabolism organoid skin research",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://jobs.csiro.au/go/Science/7829200/"
+      ],
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-39",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "일라이 릴리 IR",
+      "url": "https://investor.lilly.com/",
+      "query": "\"December 26, 2026\" biotech pharmaceutical licensing clinical trial results after:2026-12-25 before:2026-12-27",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://investor.lilly.com/"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-40",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "호주 TGA",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+      "query": "\"December 26, 2026\" biotech pharmaceutical licensing clinical trial results after:2026-12-25 before:2026-12-27",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts"
+      ],
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-route-41",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "제약 발표",
+      "url": "https://www.globenewswire.com/news/healthcare/pharmaceuticals",
+      "query": "\"December 26, 2026\" biotech pharmaceutical licensing clinical trial results after:2026-12-25 before:2026-12-27",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://www.globenewswire.com/news/healthcare/pharmaceuticals"
+      ],
+      "evidence": "25일 준시 발표는 26일 오전 구간에 해당해 제외 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-jp",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "일본 제약 전문매체",
+      "url": "https://whattonoh.jp/matome/2026-12-26",
+      "query": "\"2026年12月26日\" 医薬品 製薬 発表 共同開発 臨床 試験",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://whattonoh.jp/matome/2026-12-26",
+        "https://www.renascience.co.jp/rs5614-cutaneous-angiosarcoma-phase2-publication/"
+      ],
+      "evidence": "26일자 기사 중 제약 ISAC과 본들리도는 25일 발표다. RS5614 논문 게재일은 4일이다. 재발행 제외. 브라우저 검증 대기",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261226-PM-jrct",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "일본 임상 등록처",
+      "url": "https://jrct.mhlw.go.jp/",
+      "query": "site:mhlw.go.jp 臨床研究 5システム 停止 2026年12月25日 jRCT",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://jrct.mhlw.go.jp/"
+      ],
+      "evidence": "등록처 본문 접속 실패. 대상 연구 등록 여부 미확인.",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
+    },
+    {
+      "id": "20261225-PM-stemrim",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "스템림",
+      "url": "https://stemrim.com/wp/wp-content/uploads/2026/12/140120261224502910.pdf",
+      "query": "ステムリム オーストラリア 2026年12月25日 SR-GT1 特許登録 開示 pdf",
+      "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "attempted_routes": [
+        "https://stemrim.com/wp/wp-content/uploads/2026/12/140120261224502910.pdf",
+        "https://stemrim.com/ir_library_cat/kaiji/",
+        "https://komori.app/company/4599/disclosure/20261224502910"
+      ],
+      "evidence": "지연 발견. 25일 15시 30분 공시로 표시된 SR-GT1 호주 출원 2020209687은 회사 공시상 등록번호 미정이다. 등록 완료로 집계하지 않고 호주 특허청과 브라우저 확인 대기.",
+      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
+      "next_retry_at": "2026-12-26T18:59:33.000Z"
     }
   ],
   "completed_evidence": [

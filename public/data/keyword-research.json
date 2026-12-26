@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:23:14Z",
+  "updated_at": "2026-12-26T18:29:33Z",
   "status": "partial",
   "items": [
     {
@@ -8669,6 +8669,230 @@
       "checked_at": "2026-12-26T01:23:14Z",
       "status": "unverified",
       "reason": "마드리갈 임상 과학 책임자 JR_000749의 두 주소는 같은 공고다. JR_000735와 함께 Workday 본문이 표시되지 않았고 공개 LinkedIn 3개 링크도 열리지 않았다. 브라우저 창 활성화 오류로 직접 확인 대기."
+    },
+    {
+      "source": "디앤디파마텍",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+      ]
+    },
+    {
+      "source": "올릭스",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://www.olixpharma.com/pr/news.php"
+      ]
+    },
+    {
+      "source": "화이자",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://www.pfizer.com/newsroom/press-releases"
+      ]
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://www.gsk.com/en-gb/media/press-releases/"
+      ]
+    },
+    {
+      "source": "길리어드",
+      "url": "https://investors.gilead.com/news/",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://investors.gilead.com/news/"
+      ]
+    },
+    {
+      "source": "애브비",
+      "url": "https://news.abbvie.com/news-archive",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://news.abbvie.com/news-archive"
+      ]
+    },
+    {
+      "source": "마드리갈",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://ir.madrigalpharma.com/news-releases"
+      ]
+    },
+    {
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "query": "site:clinicaltrials.gov \"2026-12-26\" obesity retina cardiovascular kidney clinical trial",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "unverified",
+      "reason": "등록처 상세 필드와 최초 공개일 대조 필요 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://clinicaltrials.gov/"
+      ]
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr \"2026.12.26\" 올릭스 디앤디파마텍",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://kind.krx.co.kr/"
+      ]
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr \"2026.12.26\" 올릭스 디앤디파마텍",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://dart.fss.or.kr/"
+      ]
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "query": "site:kipris.or.kr OR site:patentscope.wipo.int \"2026.12.26\" OLX702A DD18 OliX Pharmaceuticals",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "news",
+      "status": "unverified",
+      "reason": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://www.kipris.or.kr/"
+      ]
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Madrigal 공식 채용 obesity retina metabolism organoid skin research",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "reason": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+      ]
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "url": "https://www.linkedin.com/",
+      "query": "site:x.com OR site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" after:2026-12-25 before:2026-12-27",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://www.linkedin.com/"
+      ]
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "url": "https://x.com/",
+      "query": "site:x.com OR site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" after:2026-12-25 before:2026-12-27",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "reason": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://x.com/"
+      ]
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "Pfizer 공식 채용 obesity retina metabolism organoid skin research",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "reason": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://www.pfizer.com/about/careers/join-us"
+      ]
+    },
+    {
+      "source": "일본 임상 등록처",
+      "url": "https://jrct.mhlw.go.jp/",
+      "query": "site:mhlw.go.jp 臨床研究 5システム 停止 2026年12月25日 jRCT",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "unverified",
+      "reason": "등록처 본문 접속 실패. 대상 연구 등록 여부 미확인.",
+      "checked_at": "2026-12-26T18:29:33Z",
+      "checked_urls": [
+        "https://jrct.mhlw.go.jp/"
+      ]
     }
   ],
   "sessions": [
@@ -20550,6 +20774,239 @@
         }
       ],
       "summary": "애브비의 RAY1225 도입 보도는 12월 22일 오전에 소개한 계약과 중복됩니다. 나머지 원문은 브라우저 확인 대기 중입니다."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "updated_at": "2026-12-26T18:29:33Z",
+      "status": "partial",
+      "coverage": [
+        {
+          "source": "디앤디파마텍",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+          "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+          ]
+        },
+        {
+          "source": "올릭스",
+          "url": "https://www.olixpharma.com/pr/news.php",
+          "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://www.olixpharma.com/pr/news.php"
+          ]
+        },
+        {
+          "source": "화이자",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://www.pfizer.com/newsroom/press-releases"
+          ]
+        },
+        {
+          "source": "GSK",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://www.gsk.com/en-gb/media/press-releases/"
+          ]
+        },
+        {
+          "source": "길리어드",
+          "url": "https://investors.gilead.com/news/",
+          "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://investors.gilead.com/news/"
+          ]
+        },
+        {
+          "source": "애브비",
+          "url": "https://news.abbvie.com/news-archive",
+          "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://news.abbvie.com/news-archive"
+          ]
+        },
+        {
+          "source": "마드리갈",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://ir.madrigalpharma.com/news-releases"
+          ]
+        },
+        {
+          "source": "임상 등록처",
+          "url": "https://clinicaltrials.gov/",
+          "query": "site:clinicaltrials.gov \"2026-12-26\" obesity retina cardiovascular kidney clinical trial",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "unverified",
+          "reason": "등록처 상세 필드와 최초 공개일 대조 필요 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://clinicaltrials.gov/"
+          ]
+        },
+        {
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr \"2026.12.26\" 올릭스 디앤디파마텍",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://kind.krx.co.kr/"
+          ]
+        },
+        {
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr \"2026.12.26\" 올릭스 디앤디파마텍",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://dart.fss.or.kr/"
+          ]
+        },
+        {
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "query": "site:kipris.or.kr OR site:patentscope.wipo.int \"2026.12.26\" OLX702A DD18 OliX Pharmaceuticals",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "news",
+          "status": "unverified",
+          "reason": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://www.kipris.or.kr/"
+          ]
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "query": "Madrigal 공식 채용 obesity retina metabolism organoid skin research",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "social",
+          "status": "unverified",
+          "reason": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+          ]
+        },
+        {
+          "source": "LinkedIn 공개 원문 검색",
+          "url": "https://www.linkedin.com/",
+          "query": "site:x.com OR site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" after:2026-12-25 before:2026-12-27",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "social",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://www.linkedin.com/"
+          ]
+        },
+        {
+          "source": "X 공개 원문 검색",
+          "url": "https://x.com/",
+          "query": "site:x.com OR site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" after:2026-12-25 before:2026-12-27",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "social",
+          "status": "unverified",
+          "reason": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://x.com/"
+          ]
+        },
+        {
+          "source": "Pfizer 공식 채용",
+          "url": "https://www.pfizer.com/about/careers/join-us",
+          "query": "Pfizer 공식 채용 obesity retina metabolism organoid skin research",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "social",
+          "status": "unverified",
+          "reason": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://www.pfizer.com/about/careers/join-us"
+          ]
+        },
+        {
+          "source": "일본 임상 등록처",
+          "url": "https://jrct.mhlw.go.jp/",
+          "query": "site:mhlw.go.jp 臨床研究 5システム 停止 2026年12月25日 jRCT",
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "unverified",
+          "reason": "등록처 본문 접속 실패. 대상 연구 등록 여부 미확인.",
+          "checked_at": "2026-12-26T18:29:33Z",
+          "checked_urls": [
+            "https://jrct.mhlw.go.jp/"
+          ]
+        }
+      ],
+      "summary": "12월 26일 08~16시 대상. 회사 발표·공시·등록처와 공개 소셜을 웹으로 조회했습니다. 검색된 전년도 공시와 과거 발표는 제외했습니다. 브라우저 원문과 게시 시각은 추가 확인 중입니다."
     }
   ],
   "pending_after_cutoff": [
