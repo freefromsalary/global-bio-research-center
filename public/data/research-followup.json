@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:37:55Z",
+  "updated_at": "2026-12-26T19:48:23Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4660,13 +4660,14 @@
       "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:48:23Z",
       "attempted_routes": [
-        "https://www.gsk.com/en-gb/media/press-releases/"
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-nuvalent-inc/"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 누발런트 인수 종결은 7월 15일 발표다.",
+      "next_action": "해당 과거 발표 제외 후 신규 MASH·계약 공시를 크롬에서 대조",
+      "next_retry_at": "2026-12-26T20:48:23.000Z"
     },
     {
       "id": "20261226-PM-route-4",
@@ -4677,13 +4678,15 @@
       "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:48:23Z",
       "attempted_routes": [
-        "https://investors.gilead.com/news/"
+        "https://investors.gilead.com/news/",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-and-lakefront-complete-acquisition-of-ouro-medicines-to-further-expand-inflammation-pipeline",
+        "https://www.sec.gov/Archives/edgar/data/1421876/000117184326003927/exh_991.htm"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 Ouro 인수 완료는 SEC 첨부 공시상 6월 4일 발표다.",
+      "next_action": "해당 과거 발표 제외 후 신규 MASH·계약 공시를 크롬에서 대조",
+      "next_retry_at": "2026-12-26T20:48:23.000Z"
     },
     {
       "id": "20261226-PM-route-5",
@@ -4694,13 +4697,14 @@
       "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:48:23Z",
       "attempted_routes": [
-        "https://news.abbvie.com/news-archive"
+        "https://news.abbvie.com/news-archive",
+        "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline ; rewritten summary of https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 레이노벤트 비만 자산 계약은 12월 21일 발표로 기존 키워드 항목과 중복이다.",
+      "next_action": "해당 과거 발표 제외 후 신규 MASH·계약 공시를 크롬에서 대조",
+      "next_retry_at": "2026-12-26T20:48:23.000Z"
     },
     {
       "id": "20261226-PM-route-6",
@@ -4711,13 +4715,14 @@
       "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:48:23Z",
       "attempted_routes": [
-        "https://ir.madrigalpharma.com/news-releases"
+        "https://ir.madrigalpharma.com/news-releases",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-present-jp-morgan-2027-healthcare"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 12월 17일 공지는 2027년 1월 학회가 아닌 JP모건 헬스케어 콘퍼런스 참여 일정으로, 신규 계약 근거가 없다.",
+      "next_action": "해당 과거 발표 제외 후 신규 MASH·계약 공시를 크롬에서 대조",
+      "next_retry_at": "2026-12-26T20:48:23.000Z"
     },
     {
       "id": "20261226-PM-route-7",
