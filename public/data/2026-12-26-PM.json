@@ -5,7 +5,7 @@
   "report_date": "2026-12-26",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T18:58:20Z",
+  "updated_at": "2026-12-26T20:28:33Z",
   "window": {
     "start": "2026-12-25T23:00:00.000Z",
     "end": "2026-12-26T07:00:00.000Z"
@@ -1055,6 +1055,47 @@
       "checked_at": "2026-12-26T18:58:20Z",
       "section": "clinical",
       "reason": "일본 후생노동성 12월 16일 통지에서 jRCT 운영 일시 중단과 임시 절차를 확인했다. 현재 재개 여부와 개별 연구 공개일은 미확인이다. 브라우저 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007",
+      "checked_urls": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007"
+      ],
+      "query": "site:arrowheadpharma.com job openings obesity cardiometabolic research scientist",
+      "checked_at": "2026-12-26T20:28:33Z",
+      "reason": "심혈관·대사 의학연락담당자 공고 5321074007과 5124573007은 각각 12월 9일과 11월 5일 자료에 이미 있어 제외했다. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://www.madrigalpharma.com/careers-culture/",
+      "checked_urls": [
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735"
+      ],
+      "query": "site:myworkdayjobs.com Madrigal Pharmaceuticals MASH clinical development December 2026 requisition",
+      "checked_at": "2026-12-26T20:28:33Z",
+      "reason": "회사에서 연결한 Workday의 JR_000749 및 JR_000735 상세 페이지 본문이 표시되지 않아 채용 진행 여부 미확인. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://www.manifold.bio/",
+      "checked_urls": [
+        "https://www.manifold.bio/",
+        "https://job-boards.greenhouse.io/manifoldbio",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007"
+      ],
+      "query": "site:job-boards.greenhouse.io arrowhead pharmaceuticals obesity scientist metabolism",
+      "checked_at": "2026-12-26T20:28:33Z",
+      "reason": "회사에서 연결한 공식 채용 목록과 상세 페이지에서 보스턴 전임상 약리 연구원 공고 5295048007을 확인했다. 비만·심혈관대사 및 신경과학 분야로 약리학·생리학 등 관련 박사 학위를 요구한다. 기존 105회차 공고와 중복되지 않으나 최초 게시일 미확인. 크롬 직접 검증 대기.",
       "status": "unverified"
     }
   ],

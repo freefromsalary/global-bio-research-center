@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:18:07Z",
+  "updated_at": "2026-12-26T20:28:33Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4813,13 +4813,15 @@
       "query": "Arrowhead 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:28:33Z",
       "attempted_routes": [
-        "https://arrowheadpharma.com/en-us/careers/job-openings"
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 심혈관·대사 의학연락담당자 공고 5321074007과 5124573007은 각각 12월 9일과 11월 5일 자료에 이미 있어 제외했다.",
+      "next_action": "기존 ID 제외 후 다른 직무만 확인",
+      "next_retry_at": "2026-12-26T21:28:33.000Z"
     },
     {
       "id": "20261226-PM-route-12",
@@ -4830,13 +4832,16 @@
       "query": "Madrigal 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:28:33Z",
       "attempted_routes": [
-        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735"
       ],
-      "evidence": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "본문 미표시 · 브라우저 창 활성화 오류로 직접 확인 대기 회사에서 연결한 Workday의 JR_000749 및 JR_000735 상세 페이지 본문이 표시되지 않아 채용 진행 여부 미확인.",
+      "next_action": "마드리갈 공식 채용 목록에서 두 공고번호 직접 대조",
+      "next_retry_at": "2026-12-26T21:28:33.000Z"
     },
     {
       "id": "20261226-PM-route-13",
@@ -5390,6 +5395,26 @@
       "evidence": "지연 발견. 25일 15시 30분 공시로 표시된 SR-GT1 호주 출원 2020209687은 회사 공시상 등록번호 미정이다. 등록 완료로 집계하지 않고 호주 특허청과 브라우저 확인 대기. 보조 색인에는 11월 12일 B2 공개가 표시되나 12월 25일 회사 공시는 등록번호 미정이다. 호주 특허청의 일반 절차상 수리 공고 이후 3개월의 이의신청 기간이 있어 색인만으로 최종 등록을 확정하지 않았다.",
       "next_action": "호주 특허청 출원번호 2020209687의 개별 사건 이력에서 수리 공고와 최종 등록일 구분",
       "next_retry_at": "2026-12-26T19:58:20.000Z"
+    },
+    {
+      "id": "20261226-PM-route-manifold",
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "query": "site:job-boards.greenhouse.io arrowhead pharmaceuticals obesity scientist metabolism",
+      "verification_goal": "크롬에서 공고가 유지되는지 확인하고 게시일 불명 시 다음 오전 첫 발견 회차의 현재 공고로만 분류",
+      "status": "pending",
+      "attempted_routes": [
+        "https://www.manifold.bio/",
+        "https://job-boards.greenhouse.io/manifoldbio",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007"
+      ],
+      "first_seen_at": "2026-12-26T20:28:33Z",
+      "evidence": "회사에서 연결한 공식 채용 목록과 상세 페이지에서 보스턴 전임상 약리 연구원 공고 5295048007을 확인했다. 비만·심혈관대사 및 신경과학 분야로 약리학·생리학 등 관련 박사 학위를 요구한다. 기존 105회차 공고와 중복되지 않으나 최초 게시일 미확인.",
+      "last_attempt_at": "2026-12-26T20:28:33Z",
+      "next_retry_at": "2026-12-26T21:28:33.000Z",
+      "next_action": "크롬에서 공고가 유지되는지 확인하고 게시일 불명 시 다음 오전 첫 발견 회차의 현재 공고로만 분류"
     }
   ],
   "completed_evidence": [

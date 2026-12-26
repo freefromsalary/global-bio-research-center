@@ -423,6 +423,15 @@
       "mode": "web_review",
       "enabled": false,
       "reason": "공식 브라우저 검토 대상;서버 자동수집 어댑터 미연결. 등록은매회전체검증완료를뜻하지 않음."
+    },
+    {
+      "name": "Manifold Bio 신경과학·대사 연구 채용",
+      "company": "Manifold Bio",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "회사 홈페이지에서 연결한 공식 공고 목록. 브라우저 검토 대상이며 서버 자동 수집은 미연결."
     }
   ]
 }
