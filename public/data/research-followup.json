@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T21:08:24Z",
+  "updated_at": "2026-12-26T21:18:21Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -5277,13 +5277,14 @@
       "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:18:21Z",
       "attempted_routes": [
-        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 암스테르담 UMC 성상세포 지질 연구 박사과정은 12월 23일 오전 게재됐다. 1월 8일은 지원 기한이다.",
+      "next_action": "기존 공고 및 마감 기한을 신규에서 제외하고 공식 목록에서 다른 공고를 확인",
+      "next_retry_at": "2026-12-26T22:18:21.000Z"
     },
     {
       "id": "20261226-PM-route-37",
@@ -5294,13 +5295,14 @@
       "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:18:21Z",
       "attempted_routes": [
-        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 위트레흐트대 다능성 줄기세포·췌장섬 연구직은 12월 14일 오후 게재됐다. 1월 7일은 지원 기한이다.",
+      "next_action": "기존 공고 및 마감 기한을 신규에서 제외하고 공식 목록에서 다른 공고를 확인",
+      "next_retry_at": "2026-12-26T22:18:21.000Z"
     },
     {
       "id": "20261226-PM-route-38",
@@ -5311,13 +5313,14 @@
       "query": "CSIRO 공식 바이오 연구 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T21:18:21Z",
       "attempted_routes": [
-        "https://jobs.csiro.au/go/Science/7829200/"
+        "https://jobs.csiro.au/go/Science/7829200/",
+        "https://jobs.csiro.au/job/Melbourne%2C-VIC-Senior-Quality-Control-Analyst/1371755566/"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 CSIRO 바이오의약품 품질관리 선임 분석직 104697은 12월 16일 게시됐고 1월 10일 마감으로 이번 회차 밖이다.",
+      "next_action": "기존 공고 및 마감 기한을 신규에서 제외하고 공식 목록에서 다른 공고를 확인",
+      "next_retry_at": "2026-12-26T22:18:21.000Z"
     },
     {
       "id": "20261226-PM-route-39",
