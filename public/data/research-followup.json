@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:28:14Z",
+  "updated_at": "2026-12-26T19:37:55Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4641,13 +4641,15 @@
       "query": "\"December 26, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:37:55Z",
       "attempted_routes": [
-        "https://www.pfizer.com/newsroom/press-releases"
+        "https://www.pfizer.com/newsroom/press-releases",
+        "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html",
+        "https://sciwindbio.com/portal/index/newsdetail/id/129.html"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 사이윈드 2월 24일 공지와 영문 후속 자료에서 화이자의 에크노글루타이드 독점 상업화 권리가 중국 본토 주사제에 한정됨을 대조했다. 과거 계약이므로 신규에서 제외했다. 검색 사전의 잘못된 출처 주소를 회사 공지로 교체했다.",
+      "next_action": "크롬에서 화이자 신규 발표·임상 진입과 사이윈드 중국 본토 공지 직접 확인",
+      "next_retry_at": "2026-12-26T20:37:55.000Z"
     },
     {
       "id": "20261226-PM-route-3",

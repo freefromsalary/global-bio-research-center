@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:28:14Z",
+  "updated_at": "2026-12-26T19:37:55Z",
   "status": "partial",
   "items": [
     {
@@ -8937,6 +8937,20 @@
       "query": "\"OLX75016\" \"OLX702A\" site:kind.krx.co.kr OR site:olixpharma.com OR site:anzctr.org.au / site:anzctr.org.au \"OLX75016\" date registered ACTRN12624001111561",
       "checked_at": "2026-12-26T19:28:14Z",
       "reason": "KIND 계약 공시에서 OLX75016과 OLX702A의 동일성을 대조했다. 호주 등록번호 ACTRN12624001111561은 OliX AU가 의뢰한 연구로 2024년 9월 16일 등록, 2026년 9월 22일 최종 갱신, 최종 31명이다. 기존 임상과 중복되어 신규에서 제외했다. ANZCTR은 12월 18일~1월 4일 제출·갱신 처리를 중단한다고 공지했다. 별도 신규 연구와 브라우저 직접 확인은 보류.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "화이자·사이윈드",
+      "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html",
+      "checked_urls": [
+        "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html",
+        "https://sciwindbio.com/portal/index/newsdetail/id/129.html"
+      ],
+      "query": "site:sciwindbio.com Pfizer ecnoglutide China exclusive commercialization agreement / site:pfizer.com.cn 辉瑞 先为达 埃诺格鲁肽 独家 商业化 / site:pfizer.com obesity December 2026 berobenatide Metsera GLP-1 oral trial",
+      "checked_at": "2026-12-26T19:37:55Z",
+      "reason": "사이윈드 2월 24일 공지와 영문 후속 자료에서 화이자의 에크노글루타이드 독점 상업화 권리가 중국 본토 주사제에 한정됨을 대조했다. 과거 계약이므로 신규에서 제외했다. 검색 사전의 잘못된 출처 주소를 회사 공지로 교체했다. 회차 내 후속 발표 및 브라우저 직접 검증 대기.",
       "status": "unverified"
     }
   ],
@@ -20838,7 +20852,7 @@
     {
       "report_date": "2026-12-26",
       "slot": "PM",
-      "updated_at": "2026-12-26T19:28:14Z",
+      "updated_at": "2026-12-26T19:37:55Z",
       "status": "partial",
       "coverage": [
         {
@@ -21093,6 +21107,20 @@
           "query": "\"OLX75016\" \"OLX702A\" site:kind.krx.co.kr OR site:olixpharma.com OR site:anzctr.org.au / site:anzctr.org.au \"OLX75016\" date registered ACTRN12624001111561",
           "checked_at": "2026-12-26T19:28:14Z",
           "reason": "KIND 계약 공시에서 OLX75016과 OLX702A의 동일성을 대조했다. 호주 등록번호 ACTRN12624001111561은 OliX AU가 의뢰한 연구로 2024년 9월 16일 등록, 2026년 9월 22일 최종 갱신, 최종 31명이다. 기존 임상과 중복되어 신규에서 제외했다. ANZCTR은 12월 18일~1월 4일 제출·갱신 처리를 중단한다고 공지했다. 별도 신규 연구와 브라우저 직접 확인은 보류.",
+          "status": "unverified"
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "source": "화이자·사이윈드",
+          "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html",
+          "checked_urls": [
+            "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html",
+            "https://sciwindbio.com/portal/index/newsdetail/id/129.html"
+          ],
+          "query": "site:sciwindbio.com Pfizer ecnoglutide China exclusive commercialization agreement / site:pfizer.com.cn 辉瑞 先为达 埃诺格鲁肽 独家 商业化 / site:pfizer.com obesity December 2026 berobenatide Metsera GLP-1 oral trial",
+          "checked_at": "2026-12-26T19:37:55Z",
+          "reason": "사이윈드 2월 24일 공지와 영문 후속 자료에서 화이자의 에크노글루타이드 독점 상업화 권리가 중국 본토 주사제에 한정됨을 대조했다. 과거 계약이므로 신규에서 제외했다. 검색 사전의 잘못된 출처 주소를 회사 공지로 교체했다. 회차 내 후속 발표 및 브라우저 직접 검증 대기.",
           "status": "unverified"
         }
       ],
