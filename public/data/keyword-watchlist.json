@@ -62,7 +62,9 @@
         "pegsebrenatide",
         "페그세브레나타이드",
         "Neuraly",
-        "뉴랄리"
+        "뉴랄리",
+        "DD01-DN-02",
+        "NCT06410924"
       ],
       "patterns": [
         "\\bDD[\\s-]?\\d{2}[A-Z]?\\b",
@@ -77,6 +79,10 @@
         {
           "label": "DD01 명칭 공식 확인",
           "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=111"
+        },
+        {
+          "label": "디앤디파마텍 DD01 2상 연구번호 대조",
+          "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16"
         }
       ]
     },

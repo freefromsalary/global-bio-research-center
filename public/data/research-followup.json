@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:43:29Z",
+  "updated_at": "2026-12-26T00:53:37Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -1585,11 +1585,17 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+        "https://clinicaltrials.gov/study/NCT06410924",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+      ],
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
+      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-AM-check-3",
@@ -1600,11 +1606,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000264"
+      ],
+      "evidence": "회차별 원문 대조 대기 거래소 문서 조회 실패. 금감원 접수번호와 거래소 번호의 일치 여부는 확인되지 않았다.",
+      "next_action": "거래소 종목별 목록에서 원문 링크 재확인",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-AM-check-4",
@@ -1615,11 +1623,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264"
+      ],
+      "evidence": "회차별 원문 대조 대기 올릭스 공시 20261223900264는 23일 수록한 주금 납입과 동일한 접수번호다. 금감원 본문 재조회는 실패했다.",
+      "next_action": "두 회사의 기간별 접수번호 대조",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-AM-check-5",
@@ -1630,11 +1640,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://patentscope.wipo.int/",
+        "https://patents.google.com/"
+      ],
+      "evidence": "회차별 원문 대조 대기 국제특허 및 공개 특허 색인 대상 보조 검색에서 DD18과 무관한 동명 자료를 제외했다. 국내 출원·권리 변동은 미확인이다.",
+      "next_action": "KIPRIS에서 출원인명과 공개일 기준 조회",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-AM-check-6",
@@ -2073,11 +2086,17 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+        "https://clinicaltrials.gov/study/NCT06410924",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+      ],
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
+      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-PM-check-4",
@@ -2088,11 +2107,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000264"
+      ],
+      "evidence": "회차별 원문 대조 대기 거래소 문서 조회 실패. 금감원 접수번호와 거래소 번호의 일치 여부는 확인되지 않았다.",
+      "next_action": "거래소 종목별 목록에서 원문 링크 재확인",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-PM-check-5",
@@ -2103,11 +2124,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264"
+      ],
+      "evidence": "회차별 원문 대조 대기 올릭스 공시 20261223900264는 23일 수록한 주금 납입과 동일한 접수번호다. 금감원 본문 재조회는 실패했다.",
+      "next_action": "두 회사의 기간별 접수번호 대조",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-PM-check-6",
@@ -2118,11 +2141,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://patentscope.wipo.int/",
+        "https://patents.google.com/"
+      ],
+      "evidence": "회차별 원문 대조 대기 국제특허 및 공개 특허 색인 대상 보조 검색에서 DD18과 무관한 동명 자료를 제외했다. 국내 출원·권리 변동은 미확인이다.",
+      "next_action": "KIPRIS에서 출원인명과 공개일 기준 조회",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261224-PM-check-7",
@@ -2565,11 +2591,17 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+        "https://clinicaltrials.gov/study/NCT06410924",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+      ],
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
+      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-AM-check-4",
@@ -2580,11 +2612,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000264"
+      ],
+      "evidence": "회차별 원문 대조 대기 거래소 문서 조회 실패. 금감원 접수번호와 거래소 번호의 일치 여부는 확인되지 않았다.",
+      "next_action": "거래소 종목별 목록에서 원문 링크 재확인",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-AM-check-5",
@@ -2595,11 +2629,13 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264"
+      ],
+      "evidence": "회차별 원문 대조 대기 올릭스 공시 20261223900264는 23일 수록한 주금 납입과 동일한 접수번호다. 금감원 본문 재조회는 실패했다.",
+      "next_action": "두 회사의 기간별 접수번호 대조",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-AM-check-6",
@@ -2610,11 +2646,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://patentscope.wipo.int/",
+        "https://patents.google.com/"
+      ],
+      "evidence": "회차별 원문 대조 대기 국제특허 및 공개 특허 색인 대상 보조 검색에서 DD18과 무관한 동명 자료를 제외했다. 국내 출원·권리 변동은 미확인이다.",
+      "next_action": "KIPRIS에서 출원인명과 공개일 기준 조회",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-AM-check-7",
@@ -3056,11 +3095,17 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+        "https://clinicaltrials.gov/study/NCT06410924",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+      ],
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
+      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-PM-check-4",
@@ -3071,11 +3116,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000264"
+      ],
+      "evidence": "회차별 원문 대조 대기 거래소 문서 조회 실패. 금감원 접수번호와 거래소 번호의 일치 여부는 확인되지 않았다.",
+      "next_action": "거래소 종목별 목록에서 원문 링크 재확인",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-PM-check-5",
@@ -3086,11 +3133,13 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264"
+      ],
+      "evidence": "회차별 원문 대조 대기 올릭스 공시 20261223900264는 23일 수록한 주금 납입과 동일한 접수번호다. 금감원 본문 재조회는 실패했다.",
+      "next_action": "두 회사의 기간별 접수번호 대조",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-PM-check-6",
@@ -3101,11 +3150,14 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "attempted_routes": [
+        "https://patentscope.wipo.int/",
+        "https://patents.google.com/"
+      ],
+      "evidence": "회차별 원문 대조 대기 국제특허 및 공개 특허 색인 대상 보조 검색에서 DD18과 무관한 동명 자료를 제외했다. 국내 출원·권리 변동은 미확인이다.",
+      "next_action": "KIPRIS에서 출원인명과 공개일 기준 조회",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261225-PM-check-7",
@@ -3546,13 +3598,18 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T00:53:37Z",
       "attempted_routes": [
-        "https://clinicaltrials.gov/"
+        "https://clinicaltrials.gov/",
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+        "https://clinicaltrials.gov/study/NCT06410924",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
       ],
-      "evidence": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
+      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261226-AM-check-4",
@@ -3563,13 +3620,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T00:53:37Z",
       "attempted_routes": [
-        "https://kind.krx.co.kr/"
+        "https://kind.krx.co.kr/",
+        "https://kind.krx.co.kr/common/disclsviewer.do?method=search&acptno=20261223000264"
       ],
-      "evidence": "목록 본문 미표시. 외부 검색에서 확인된 두 회사의 기존 IR 자료로는 신규 공시 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "목록 본문 미표시. 외부 검색에서 확인된 두 회사의 기존 IR 자료로는 신규 공시 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기 거래소 문서 조회 실패. 금감원 접수번호와 거래소 번호의 일치 여부는 확인되지 않았다.",
+      "next_action": "거래소 종목별 목록에서 원문 링크 재확인",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261226-AM-check-5",
@@ -3580,13 +3638,14 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T00:53:37Z",
       "attempted_routes": [
-        "https://dart.fss.or.kr/"
+        "https://dart.fss.or.kr/",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264"
       ],
-      "evidence": "웹 도구로 홈페이지 접근 실패. 외부 검색에서 해당 회차 공시 원문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "웹 도구로 홈페이지 접근 실패. 외부 검색에서 해당 회차 공시 원문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기 올릭스 공시 20261223900264는 23일 수록한 주금 납입과 동일한 접수번호다. 금감원 본문 재조회는 실패했다.",
+      "next_action": "두 회사의 기간별 접수번호 대조",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261226-AM-check-6",
@@ -3597,13 +3656,15 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T00:53:37Z",
       "attempted_routes": [
-        "https://www.kipris.or.kr/"
+        "https://www.kipris.or.kr/",
+        "https://patentscope.wipo.int/",
+        "https://patents.google.com/"
       ],
-      "evidence": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기 국제특허 및 공개 특허 색인 대상 보조 검색에서 DD18과 무관한 동명 자료를 제외했다. 국내 출원·권리 변동은 미확인이다.",
+      "next_action": "KIPRIS에서 출원인명과 공개일 기준 조회",
+      "next_retry_at": "2026-12-26T01:53:37.000Z"
     },
     {
       "id": "20261226-AM-check-7",
