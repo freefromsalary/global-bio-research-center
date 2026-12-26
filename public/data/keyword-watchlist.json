@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-27",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -133,7 +133,8 @@
         "OLX702R",
         "OLX702X",
         "OLX40X",
-        "OLX72021"
+        "OLX72021",
+        "OLX75016"
       ],
       "patterns": [
         "\\bOLX[\\s-]?\\d{2,4}[A-Z]*\\b"
@@ -146,6 +147,14 @@
         {
           "label": "올릭스 공식 소통",
           "url": "https://t.me/s/olix_official"
+        },
+        {
+          "label": "KIND 올릭스 OLX75016(OLX702A) 계약 공시",
+          "url": "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm"
+        },
+        {
+          "label": "호주 ANZCTR OLX75016 연구",
+          "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561"
         }
       ]
     },

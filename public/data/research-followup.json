@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:18:11Z",
+  "updated_at": "2026-12-26T19:28:14Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4622,13 +4622,15 @@
       "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:28:14Z",
       "attempted_routes": [
-        "https://www.olixpharma.com/pr/news.php"
+        "https://www.olixpharma.com/pr/news.php",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 KIND 계약 공시에서 OLX75016과 OLX702A의 동일성을 대조했다. 호주 등록번호 ACTRN12624001111561은 OliX AU가 의뢰한 연구로 2024년 9월 16일 등록, 2026년 9월 22일 최종 갱신, 최종 31명이다. 기존 임상과 중복되어 신규에서 제외했다. ANZCTR은 12월 18일~1월 4일 제출·갱신 처리를 중단한다고 공지했다.",
+      "next_action": "크롬에서 KIND·ANZCTR 직접 재확인 후 OLX75016 및 릴리 후속 개발 코드로 별도 신규 시험 검색",
+      "next_retry_at": "2026-12-26T20:28:14.000Z"
     },
     {
       "id": "20261226-PM-route-2",

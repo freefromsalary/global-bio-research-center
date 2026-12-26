@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:08:21Z",
+  "updated_at": "2026-12-26T19:28:14Z",
   "status": "partial",
   "items": [
     {
@@ -8923,6 +8923,20 @@
       "checked_at": "2026-12-26T19:08:21Z",
       "section": "social",
       "reason": "화이자 미국 뉴욕 공고 4968563 영문 원문은 지원 마감일을 01/03/2027로 표시한다. 최초 게시일과 구별하며 비만 관련 적응증의 상업 전략을 담당하는 직무다. 프랑스어판 본문 조회 실패. 브라우저 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "올릭스 KIND·ANZCTR",
+      "url": "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm",
+      "checked_urls": [
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm"
+      ],
+      "query": "\"OLX75016\" \"OLX702A\" site:kind.krx.co.kr OR site:olixpharma.com OR site:anzctr.org.au / site:anzctr.org.au \"OLX75016\" date registered ACTRN12624001111561",
+      "checked_at": "2026-12-26T19:28:14Z",
+      "reason": "KIND 계약 공시에서 OLX75016과 OLX702A의 동일성을 대조했다. 호주 등록번호 ACTRN12624001111561은 OliX AU가 의뢰한 연구로 2024년 9월 16일 등록, 2026년 9월 22일 최종 갱신, 최종 31명이다. 기존 임상과 중복되어 신규에서 제외했다. ANZCTR은 12월 18일~1월 4일 제출·갱신 처리를 중단한다고 공지했다. 별도 신규 연구와 브라우저 직접 확인은 보류.",
       "status": "unverified"
     }
   ],
@@ -20824,7 +20838,7 @@
     {
       "report_date": "2026-12-26",
       "slot": "PM",
-      "updated_at": "2026-12-26T18:58:20Z",
+      "updated_at": "2026-12-26T19:28:14Z",
       "status": "partial",
       "coverage": [
         {
@@ -21065,6 +21079,20 @@
           "checked_at": "2026-12-26T18:58:20Z",
           "section": "clinical",
           "reason": "일본 후생노동성 12월 16일 통지에서 jRCT 운영 일시 중단과 임시 절차를 확인했다. 현재 재개 여부와 개별 연구 공개일은 미확인이다. 브라우저 직접 검증 대기.",
+          "status": "unverified"
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "source": "올릭스 KIND·ANZCTR",
+          "url": "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm",
+          "checked_urls": [
+            "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+            "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm"
+          ],
+          "query": "\"OLX75016\" \"OLX702A\" site:kind.krx.co.kr OR site:olixpharma.com OR site:anzctr.org.au / site:anzctr.org.au \"OLX75016\" date registered ACTRN12624001111561",
+          "checked_at": "2026-12-26T19:28:14Z",
+          "reason": "KIND 계약 공시에서 OLX75016과 OLX702A의 동일성을 대조했다. 호주 등록번호 ACTRN12624001111561은 OliX AU가 의뢰한 연구로 2024년 9월 16일 등록, 2026년 9월 22일 최종 갱신, 최종 31명이다. 기존 임상과 중복되어 신규에서 제외했다. ANZCTR은 12월 18일~1월 4일 제출·갱신 처리를 중단한다고 공지했다. 별도 신규 연구와 브라우저 직접 확인은 보류.",
           "status": "unverified"
         }
       ],
