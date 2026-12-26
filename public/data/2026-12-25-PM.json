@@ -870,7 +870,7 @@
   "report_date": "2026-12-25",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-25T23:46:01Z",
+  "updated_at": "2026-12-26T00:23:35Z",
   "window": {
     "start": "2026-12-24T23:00:00.000Z",
     "end": "2026-12-25T07:00:00.000Z"
@@ -1629,6 +1629,22 @@
       "checked_at": null,
       "report_date": "2026-12-25",
       "slot": "PM"
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "주가이제약 교차 확인",
+      "url": "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261225_jISAC.pdf&rep=2%2C1655&src=%5B%250%5D%2C%5B%251%5D#page=3",
+      "checked_urls": [
+        "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261225_jISAC.pdf&rep=2%2C1655&src=%5B%250%5D%2C%5B%251%5D#page=3",
+        "https://www.chugai-pharm.co.jp/news/cont_file_dl.php?f=261225_jISAC.pdf&rep=2%2C1655&src=%5B%250%5D%2C%5B%251%5D",
+        "https://www.chugai-pharm.co.jp/news/detail/20261225153000_1655.html"
+      ],
+      "section": "news",
+      "query": "site:chugai-pharm.co.jp J-Pharma-ISAC pdf 2026 12月25日",
+      "checked_at": "2026-12-26T00:23:35Z",
+      "reason": "일본어 공식 발표와 PDF 조회 오류. 검색 발췌에 2027년 2월 설립 예정으로 표시돼 현시점 설립 완료로 해석하지 않는다. 브라우저 창 활성화 실패로 직접 검증 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

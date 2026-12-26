@@ -1133,7 +1133,7 @@
   "report_date": "2026-12-24",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-25T23:46:01Z",
+  "updated_at": "2026-12-26T00:23:35Z",
   "window": {
     "start": "2026-12-23T07:00:00.000Z",
     "end": "2026-12-23T23:00:00.000Z"
@@ -1881,6 +1881,20 @@
       "checked_at": null,
       "report_date": "2026-12-24",
       "slot": "AM"
+    },
+    {
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "source": "Oak Hill Bio 교차 확인",
+      "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705d8k.htm",
+      "checked_urls": [
+        "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705d8k.htm"
+      ],
+      "section": "news",
+      "query": "site:sec.gov \"Oak Hill Bio\" \"December 23, 2026\" RACC merger closing",
+      "checked_at": "2026-12-26T00:23:35Z",
+      "reason": "미국 SEC 8-K에 기업결합 종결일은 12월 23일로 기재됐다. 사모 투자와 총조달액을 구분한다. 브라우저 창 활성화 실패로 직접 검증 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {
