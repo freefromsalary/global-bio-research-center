@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:13:51Z",
+  "updated_at": "2026-12-26T01:23:14Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4475,15 +4475,21 @@
       "slot": "AM",
       "verification_goal": "공식 공고의 회사·직무·최초 게시일과 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:23:14Z",
       "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "attempted_routes": [
         "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
-        "https://www.madrigalpharma.com/careers-culture/"
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://www.linkedin.com/jobs/view/executive-medical-director-medical-strategy-hepatologist-at-madrigal-pharmaceuticals-4414713550",
+        "https://www.linkedin.com/jobs/view/health-systems-regional-scientific-director-at-madrigal-pharmaceuticals-4474634960",
+        "https://www.linkedin.com/jobs/view/director-medical-society-relations-and-alliance-development-at-madrigal-pharmaceuticals-4440792071"
       ],
-      "evidence": "회사 채용 홈페이지에서 Workday 연결 확인. 공고 목록은 동적 화면으로 본문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "회사 채용 홈페이지에서 Workday 연결 확인. 공고 목록은 동적 화면으로 본문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기 마드리갈 임상 과학 책임자 JR_000749의 두 주소는 같은 공고다. JR_000735와 함께 Workday 본문이 표시되지 않았고 공개 LinkedIn 3개 링크도 열리지 않았다.",
+      "next_action": "공식 Workday에서 공고번호 두 개를 직접 검색해 모집 상태와 최초 게시일 대조",
+      "next_retry_at": "2026-12-26T02:23:14.000Z"
     },
     {
       "id": "20261226-AM-check-33",
@@ -4493,14 +4499,18 @@
       "slot": "AM",
       "verification_goal": "공식 공고의 회사·직무·최초 게시일과 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "last_attempt_at": "2026-12-26T01:23:14Z",
       "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "attempted_routes": [
-        "https://www.novonordisk.com/careers.html"
+        "https://www.novonordisk.com/careers.html",
+        "https://www.novonordisk.com/careers/find-a-job/job-ad.349728.en_GB.html",
+        "https://www.novonordisk.com/careers/find-a-job/job-ad.349578.en_GB.html",
+        "https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.350541.en_GB.html",
+        "Novo SuccessFactors 350541"
       ],
-      "evidence": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기",
-      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
-      "next_retry_at": "2026-12-26T00:43:49.000Z"
+      "evidence": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기 노보 노디스크 350541은 인도 벵갈루루 대사질환 사업전략 부책임자 공고다. 제약·생명과학 10~12년 중 리더 경력 5~7년을 요구한다. 104개 회차에서 같은 번호는 찾지 못했으나 최초 게시일은 미확인이다. 지원 플랫폼 조회 실패, 349728 본문 미표시, 349578 접근 실패.",
+      "next_action": "공식 홈페이지에서 350541의 현재 모집 여부 확인. 최초 게시일 불명 시 첫 발견 회차에 현재 공고로만 처리",
+      "next_retry_at": "2026-12-26T02:23:14.000Z"
     },
     {
       "id": "20261226-AM-pfizer-4968563",
