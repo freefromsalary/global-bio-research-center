@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:04:53Z",
+  "updated_at": "2026-12-26T00:13:49Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -3466,421 +3466,479 @@
       "id": "20261226-AM-check-3",
       "source": "임상 등록처",
       "url": "https://clinicaltrials.gov/",
-      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "query": "site:clinicaltrials.gov/study \"zabopegdutide\" DD01 NCT / OLX702A",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/"
+      ],
+      "evidence": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-4",
       "source": "KIND",
       "url": "https://kind.krx.co.kr/",
-      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "query": "site:kind.krx.co.kr 올릭스 2026.12.24 디앤디파마텍",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/"
+      ],
+      "evidence": "목록 본문 미표시. 외부 검색에서 확인된 두 회사의 기존 IR 자료로는 신규 공시 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-5",
       "source": "DART",
       "url": "https://dart.fss.or.kr/",
-      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "query": "site:dart.fss.or.kr 디앤디파마텍 올릭스 2026.12.25",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/"
+      ],
+      "evidence": "웹 도구로 홈페이지 접근 실패. 외부 검색에서 해당 회차 공시 원문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-6",
       "source": "KIPRIS",
       "url": "https://www.kipris.or.kr/",
-      "query": "올릭스 디앤디파마텍 226950 347850 DD01 OLX702A",
+      "query": "site:patentscope.wipo.int \"OLIX\" \"2026\" December 24 siRNA",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "회차별 원문 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.kipris.or.kr/"
+      ],
+      "evidence": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 두 회사의 코드와 회사명으로 기간 조회 후 개별 원문 비교",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-7",
       "source": "Arrowhead 공식 채용",
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+      ],
+      "evidence": "심혈관·대사 MSL 공고 5124573007과 5321074007은 기존 수집 후보와 동일해 추가 제외 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-8",
       "source": "Eli Lilly 공식 채용",
       "url": "https://careers.lilly.com/us/en/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-9",
       "source": "Pfizer 공식 채용",
       "url": "https://www.pfizer.com/about/careers/join-us",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/join-us"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-10",
       "source": "Roche 공식 채용",
       "url": "https://careers.roche.com/global/en/search-results",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/search-results"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-11",
       "source": "Bristol Myers Squibb 공식 채용",
       "url": "https://careers.bms.com/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.bms.com/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-12",
       "source": "GSK 공식 채용",
       "url": "https://www.gsk.com/en-gb/careers/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.gsk.com/en-gb/careers/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-13",
       "source": "Genentech 공식 채용",
       "url": "https://careers.gene.com/us/en/search-results",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/search-results"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-14",
       "source": "Alnylam Pharmaceuticals 공식 채용",
       "url": "https://www.alnylam.com/careers#jsblk-search",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.alnylam.com/careers#jsblk-search"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-15",
       "source": "Ionis Pharmaceuticals 공식 채용",
       "url": "https://ionis.com/careers",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://ionis.com/careers"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-16",
       "source": "Merck & Co. (MSD) 공식 채용",
       "url": "https://jobs.merck.com/us/en",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://jobs.merck.com/us/en"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-17",
       "source": "Altimmune 공식 채용",
       "url": "https://altimmune.com/careers/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://altimmune.com/careers/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-18",
       "source": "Boehringer Ingelheim 공식 채용",
       "url": "https://www.boehringer-ingelheim.com/careers",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.boehringer-ingelheim.com/careers"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-19",
       "source": "AstraZeneca 공식 채용",
       "url": "https://careers.astrazeneca.com/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.astrazeneca.com/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-20",
       "source": "Novartis 공식 채용",
       "url": "https://www.novartis.com/careers",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.novartis.com/careers"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-21",
       "source": "Sanofi 공식 채용",
       "url": "https://jobs.sanofi.com/en",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://jobs.sanofi.com/en"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-22",
       "source": "Amgen 공식 채용",
       "url": "https://careers.amgen.com/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.amgen.com/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-23",
       "source": "Gilead Sciences 공식 채용",
       "url": "https://www.gilead.com/careers",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.gilead.com/careers"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-24",
       "source": "Regeneron 공식 채용",
       "url": "https://careers.regeneron.com/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.regeneron.com/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-25",
       "source": "Vertex Pharmaceuticals 공식 채용",
       "url": "https://www.vrtx.com/careers/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.vrtx.com/careers/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-26",
       "source": "Johnson & Johnson 공식 채용",
       "url": "https://www.careers.jnj.com/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.careers.jnj.com/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-27",
       "source": "L’Oréal 공식 연구·혁신 채용",
       "url": "https://careers.loreal.com/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://careers.loreal.com/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-28",
       "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
       "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-29",
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
       "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-30",
       "source": "CSIRO 공식 바이오 연구 채용",
       "url": "https://jobs.csiro.au/go/Science/7829200/",
-      "query": "비만·대사·심혈관·안과·연구직",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": null,
-      "attempted_routes": [],
-      "evidence": "브라우저 개별 대조 대기",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "attempted_routes": [
+        "https://jobs.csiro.au/go/Science/7829200/"
+      ],
+      "evidence": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     },
     {
       "id": "20261226-AM-check-junshi",
@@ -4025,6 +4083,41 @@
       "evidence": "목록에 24일 Recordati 노출. 25일 오전 후보와 중복 대조 필요 · 웹 조회 후 브라우저 확인 대기",
       "next_action": "브라우저로 해당 목록과 개별 원문을 열어 이전 회차와 대조",
       "next_retry_at": "2026-12-26T00:34:53.000Z"
+    },
+    {
+      "id": "20261226-AM-check-32",
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "verification_goal": "공식 공고의 회사·직무·최초 게시일과 과거 중복 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "attempted_routes": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://www.madrigalpharma.com/careers-culture/"
+      ],
+      "evidence": "회사 채용 홈페이지에서 Workday 연결 확인. 공고 목록은 동적 화면으로 본문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
+    },
+    {
+      "id": "20261226-AM-check-33",
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "verification_goal": "공식 공고의 회사·직무·최초 게시일과 과거 중복 대조",
+      "status": "pending",
+      "last_attempt_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "attempted_routes": [
+        "https://www.novonordisk.com/careers.html"
+      ],
+      "evidence": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기",
+      "next_action": "브라우저에서 개별 공고 본문·요구 전문성·게시일과 전체 아카이브 대조",
+      "next_retry_at": "2026-12-26T00:43:49.000Z"
     }
   ],
   "completed_evidence": [

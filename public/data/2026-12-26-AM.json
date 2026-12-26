@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T00:04:53Z",
+  "updated_at": "2026-12-26T00:13:49Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -1365,6 +1365,429 @@
       "reason": "목록에 24일 Recordati 노출. 25일 오전 후보와 중복 대조 필요 · 웹 조회 후 브라우저 확인 대기",
       "status": "unverified",
       "checked_at": "2026-12-26T00:04:53Z"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "checked_urls": [
+        "https://clinicaltrials.gov/"
+      ],
+      "section": "clinical",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:clinicaltrials.gov/study \"zabopegdutide\" DD01 NCT / OLX702A",
+      "status": "unverified",
+      "reason": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "checked_urls": [
+        "https://kind.krx.co.kr/"
+      ],
+      "section": "news",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:kind.krx.co.kr 올릭스 2026.12.24 디앤디파마텍",
+      "status": "unverified",
+      "reason": "목록 본문 미표시. 외부 검색에서 확인된 두 회사의 기존 IR 자료로는 신규 공시 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "checked_urls": [
+        "https://dart.fss.or.kr/"
+      ],
+      "section": "news",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:dart.fss.or.kr 디앤디파마텍 올릭스 2026.12.25",
+      "status": "unverified",
+      "reason": "웹 도구로 홈페이지 접근 실패. 외부 검색에서 해당 회차 공시 원문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "checked_urls": [
+        "https://www.kipris.or.kr/"
+      ],
+      "section": "news",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:patentscope.wipo.int \"OLIX\" \"2026\" December 24 siRNA",
+      "status": "unverified",
+      "reason": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "checked_urls": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007?gh_jid=5124573007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007?gh_jid=5321074007"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "심혈관·대사 MSL 공고 5124573007과 5321074007은 기존 수집 후보와 동일해 추가 제외 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "checked_urls": [
+        "https://careers.lilly.com/us/en/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "checked_urls": [
+        "https://www.pfizer.com/about/careers/join-us"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "checked_urls": [
+        "https://careers.roche.com/global/en/search-results"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "checked_urls": [
+        "https://careers.bms.com/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "checked_urls": [
+        "https://www.gsk.com/en-gb/careers/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "checked_urls": [
+        "https://careers.gene.com/us/en/search-results"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "checked_urls": [
+        "https://www.alnylam.com/careers#jsblk-search"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "checked_urls": [
+        "https://ionis.com/careers"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "checked_urls": [
+        "https://jobs.merck.com/us/en"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "checked_urls": [
+        "https://altimmune.com/careers/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "checked_urls": [
+        "https://www.boehringer-ingelheim.com/careers"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "checked_urls": [
+        "https://careers.astrazeneca.com/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "checked_urls": [
+        "https://www.novartis.com/careers"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "checked_urls": [
+        "https://jobs.sanofi.com/en"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "checked_urls": [
+        "https://careers.amgen.com/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "checked_urls": [
+        "https://www.gilead.com/careers"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "checked_urls": [
+        "https://careers.regeneron.com/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "checked_urls": [
+        "https://www.vrtx.com/careers/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "checked_urls": [
+        "https://www.careers.jnj.com/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "checked_urls": [
+        "https://careers.loreal.com/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "checked_urls": [
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "checked_urls": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "checked_urls": [
+        "https://jobs.csiro.au/go/Science/7829200/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 페이지의 웹 조회 본문에서 관련 직무 키워드 탐색. 개별 공고와 게시일 추가 검증 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "checked_urls": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://www.madrigalpharma.com/careers-culture/"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "회사 채용 홈페이지에서 Workday 연결 확인. 공고 목록은 동적 화면으로 본문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "checked_urls": [
+        "https://www.novonordisk.com/careers.html"
+      ],
+      "section": "social",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
+      "status": "unverified",
+      "reason": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기"
     }
   ],
   "section_status": {
@@ -1375,7 +1798,7 @@
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "message": "공식 채용 사이트 26곳을 웹으로 조회했습니다. Arrowhead 심혈관·대사 MSL 공고 2건은 기존 수집분과 겹칩니다. 개별 공고의 최초 게시일과 브라우저 원문은 추가 확인 중입니다."
     }
   }
 }

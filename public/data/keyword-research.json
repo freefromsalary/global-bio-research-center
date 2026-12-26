@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:54:06Z",
+  "updated_at": "2026-12-26T00:13:49Z",
   "status": "partial",
   "items": [
     {
@@ -7499,6 +7499,62 @@
       "status": "unverified",
       "checked_at": "2026-12-25T23:54:06Z",
       "reason": "웹 원문 대조 결과 25일 보도는 애브비 21일 발표와 중국 공시의 기존 계약이다. 22일 오전 수록분과 중복돼 재발행하지 않았다. 브라우저 검증은 대기 중이다."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "checked_urls": [
+        "https://clinicaltrials.gov/"
+      ],
+      "section": "clinical",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:clinicaltrials.gov/study \"zabopegdutide\" DD01 NCT / OLX702A",
+      "status": "unverified",
+      "reason": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "checked_urls": [
+        "https://kind.krx.co.kr/"
+      ],
+      "section": "news",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:kind.krx.co.kr 올릭스 2026.12.24 디앤디파마텍",
+      "status": "unverified",
+      "reason": "목록 본문 미표시. 외부 검색에서 확인된 두 회사의 기존 IR 자료로는 신규 공시 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "checked_urls": [
+        "https://dart.fss.or.kr/"
+      ],
+      "section": "news",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:dart.fss.or.kr 디앤디파마텍 올릭스 2026.12.25",
+      "status": "unverified",
+      "reason": "웹 도구로 홈페이지 접근 실패. 외부 검색에서 해당 회차 공시 원문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "checked_urls": [
+        "https://www.kipris.or.kr/"
+      ],
+      "section": "news",
+      "checked_at": "2026-12-26T00:13:49Z",
+      "query": "site:patentscope.wipo.int \"OLIX\" \"2026\" December 24 siRNA",
+      "status": "unverified",
+      "reason": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
     }
   ],
   "sessions": [
@@ -18136,7 +18192,7 @@
       "report_date": "2026-12-26",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-25T23:54:06Z",
+      "updated_at": "2026-12-26T00:13:49Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -18207,6 +18263,62 @@
           "status": "unverified",
           "checked_at": "2026-12-25T23:54:06Z",
           "reason": "웹 원문 대조 결과 25일 보도는 애브비 21일 발표와 중국 공시의 기존 계약이다. 22일 오전 수록분과 중복돼 재발행하지 않았다. 브라우저 검증은 대기 중이다."
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "source": "임상 등록처",
+          "url": "https://clinicaltrials.gov/",
+          "checked_urls": [
+            "https://clinicaltrials.gov/"
+          ],
+          "section": "clinical",
+          "checked_at": "2026-12-26T00:13:49Z",
+          "query": "site:clinicaltrials.gov/study \"zabopegdutide\" DD01 NCT / OLX702A",
+          "status": "unverified",
+          "reason": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기"
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "source": "KIND",
+          "url": "https://kind.krx.co.kr/",
+          "checked_urls": [
+            "https://kind.krx.co.kr/"
+          ],
+          "section": "news",
+          "checked_at": "2026-12-26T00:13:49Z",
+          "query": "site:kind.krx.co.kr 올릭스 2026.12.24 디앤디파마텍",
+          "status": "unverified",
+          "reason": "목록 본문 미표시. 외부 검색에서 확인된 두 회사의 기존 IR 자료로는 신규 공시 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "source": "DART",
+          "url": "https://dart.fss.or.kr/",
+          "checked_urls": [
+            "https://dart.fss.or.kr/"
+          ],
+          "section": "news",
+          "checked_at": "2026-12-26T00:13:49Z",
+          "query": "site:dart.fss.or.kr 디앤디파마텍 올릭스 2026.12.25",
+          "status": "unverified",
+          "reason": "웹 도구로 홈페이지 접근 실패. 외부 검색에서 해당 회차 공시 원문 미확보 · 브라우저 창 활성화 실패로 직접 검증 대기"
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "source": "KIPRIS",
+          "url": "https://www.kipris.or.kr/",
+          "checked_urls": [
+            "https://www.kipris.or.kr/"
+          ],
+          "section": "news",
+          "checked_at": "2026-12-26T00:13:49Z",
+          "query": "site:patentscope.wipo.int \"OLIX\" \"2026\" December 24 siRNA",
+          "status": "unverified",
+          "reason": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
         }
       ],
       "summary": "애브비의 RAY1225 도입 보도는 12월 22일 오전에 소개한 계약과 중복됩니다. 나머지 원문은 브라우저 확인 대기 중입니다."
