@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:28:33Z",
+  "updated_at": "2026-12-26T20:38:15Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4903,13 +4903,17 @@
       "query": "Eli Lilly 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:38:15Z",
       "attempted_routes": [
-        "https://careers.lilly.com/us/en/"
+        "https://careers.lilly.com/us/en/",
+        "https://careers.lilly.com/us/en/job/R-117064/Senior-Director-Medical-Development-Obesity",
+        "https://careers.lilly.com/us/en/job/R-117415",
+        "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-Boston-MA/Advisor---Obesity-Research--Neuroscience-and-Metabolism_R-117415",
+        "https://careers.lilly.com/it/it/job/R-117415/Advisor-Obesity-Research-Neuroscience-and-Metabolism"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 릴리 미국 채용 페이지에서 인디애나폴리스 비만 임상개발 R-117064와 보스턴 비만 연구 R-117415 모두 현재 지원을 받지 않는다고 안내한다. R-117415는 12월 22일 오후에도 실린 공고다. Workday 본문은 미표시로 두 건 모두 재게시에서 제외했다.",
+      "next_action": "두 ID 재게시 제외. 크롬에서 릴리 공식 채용 목록의 다른 신규 공고만 대조",
+      "next_retry_at": "2026-12-26T21:38:15.000Z"
     },
     {
       "id": "20261226-PM-route-17",

@@ -5,7 +5,7 @@
   "report_date": "2026-12-26",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T20:28:33Z",
+  "updated_at": "2026-12-26T20:38:15Z",
   "window": {
     "start": "2026-12-25T23:00:00.000Z",
     "end": "2026-12-26T07:00:00.000Z"
@@ -1096,6 +1096,21 @@
       "query": "site:job-boards.greenhouse.io arrowhead pharmaceuticals obesity scientist metabolism",
       "checked_at": "2026-12-26T20:28:33Z",
       "reason": "회사에서 연결한 공식 채용 목록과 상세 페이지에서 보스턴 전임상 약리 연구원 공고 5295048007을 확인했다. 비만·심혈관대사 및 신경과학 분야로 약리학·생리학 등 관련 박사 학위를 요구한다. 기존 105회차 공고와 중복되지 않으나 최초 게시일 미확인. 크롬 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/job/R-117064/Senior-Director-Medical-Development-Obesity",
+      "checked_urls": [
+        "https://careers.lilly.com/us/en/job/R-117064/Senior-Director-Medical-Development-Obesity",
+        "https://careers.lilly.com/us/en/job/R-117415",
+        "https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/US-Boston-MA/Advisor---Obesity-Research--Neuroscience-and-Metabolism_R-117415",
+        "https://careers.lilly.com/it/it/job/R-117415/Advisor-Obesity-Research-Neuroscience-and-Metabolism"
+      ],
+      "query": "site:careers.lilly.com obesity cardiometabolic physician job December 2026 clinical development / \"R-117064\" site:jobsearch.lilly.com OR site:lilly.wd5.myworkdayjobs.com OR site:careers.lilly.com / \"R-117415\" Lilly obesity site:myworkdayjobs.com OR site:careers.lilly.com",
+      "checked_at": "2026-12-26T20:38:15Z",
+      "reason": "릴리 미국 채용 페이지에서 인디애나폴리스 비만 임상개발 R-117064와 보스턴 비만 연구 R-117415 모두 현재 지원을 받지 않는다고 안내한다. R-117415는 12월 22일 오후에도 실린 공고다. Workday 본문은 미표시로 두 건 모두 재게시에서 제외했다. 브라우저 직접 확인 대기.",
       "status": "unverified"
     }
   ],
