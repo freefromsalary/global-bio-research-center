@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:13:49Z",
+  "updated_at": "2026-12-26T00:43:29Z",
   "status": "partial",
   "items": [
     {
@@ -7555,6 +7555,781 @@
       "query": "site:patentscope.wipo.int \"OLIX\" \"2026\" December 24 siRNA",
       "status": "unverified",
       "reason": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
+    },
+    {
+      "source": "디앤디파마텍",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+      "checked_urls": [
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+      "checked_urls": [
+        "https://www.olixpharma.com/pr/news.php"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+      "checked_urls": [
+        "https://www.pfizer.com/newsroom/press-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "GSK",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+      "checked_urls": [
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "길리어드",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://investors.gilead.com/news/",
+      "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+      "checked_urls": [
+        "https://investors.gilead.com/news/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "애브비",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://news.abbvie.com/news-archive",
+      "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+      "checked_urls": [
+        "https://news.abbvie.com/news-archive"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "마드리갈",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+      "checked_urls": [
+        "https://ir.madrigalpharma.com/news-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자 임상 자료",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "clinical",
+      "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+      "query": "PF-08653944 VESPER-OSA 1",
+      "checked_urls": [
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "LinkedIn 공개 게시물",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+      "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스 공식 채널",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://t.me/s/olix_official/169",
+      "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+      "checked_urls": [
+        "https://t.me/s/olix_official/169"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "X 공개 게시물",
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://x.com/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "디앤디파마텍",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+      "checked_urls": [
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+      "checked_urls": [
+        "https://www.olixpharma.com/pr/news.php"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+      "checked_urls": [
+        "https://www.pfizer.com/newsroom/press-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "GSK",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+      "checked_urls": [
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "길리어드",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://investors.gilead.com/news/",
+      "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+      "checked_urls": [
+        "https://investors.gilead.com/news/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "애브비",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://news.abbvie.com/news-archive",
+      "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+      "checked_urls": [
+        "https://news.abbvie.com/news-archive"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "마드리갈",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+      "checked_urls": [
+        "https://ir.madrigalpharma.com/news-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자 임상 자료",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "clinical",
+      "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+      "query": "PF-08653944 VESPER-OSA 1",
+      "checked_urls": [
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "LinkedIn 공개 게시물",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+      "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스 공식 채널",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "social",
+      "url": "https://t.me/s/olix_official/169",
+      "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+      "checked_urls": [
+        "https://t.me/s/olix_official/169"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "X 공개 게시물",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://x.com/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "디앤디파마텍",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+      "checked_urls": [
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+      "checked_urls": [
+        "https://www.olixpharma.com/pr/news.php"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+      "checked_urls": [
+        "https://www.pfizer.com/newsroom/press-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "GSK",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+      "checked_urls": [
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "길리어드",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://investors.gilead.com/news/",
+      "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+      "checked_urls": [
+        "https://investors.gilead.com/news/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "애브비",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://news.abbvie.com/news-archive",
+      "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+      "checked_urls": [
+        "https://news.abbvie.com/news-archive"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "마드리갈",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+      "checked_urls": [
+        "https://ir.madrigalpharma.com/news-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자 임상 자료",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "clinical",
+      "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+      "query": "PF-08653944 VESPER-OSA 1",
+      "checked_urls": [
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "LinkedIn 공개 게시물",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+      "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스 공식 채널",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://t.me/s/olix_official/169",
+      "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+      "checked_urls": [
+        "https://t.me/s/olix_official/169"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "X 공개 게시물",
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://x.com/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "디앤디파마텍",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+      "checked_urls": [
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+      "checked_urls": [
+        "https://www.olixpharma.com/pr/news.php"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+      "checked_urls": [
+        "https://www.pfizer.com/newsroom/press-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "GSK",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+      "checked_urls": [
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "길리어드",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://investors.gilead.com/news/",
+      "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+      "checked_urls": [
+        "https://investors.gilead.com/news/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "애브비",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://news.abbvie.com/news-archive",
+      "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+      "checked_urls": [
+        "https://news.abbvie.com/news-archive"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "마드리갈",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+      "checked_urls": [
+        "https://ir.madrigalpharma.com/news-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자 임상 자료",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "clinical",
+      "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+      "query": "PF-08653944 VESPER-OSA 1",
+      "checked_urls": [
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "LinkedIn 공개 게시물",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+      "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스 공식 채널",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "social",
+      "url": "https://t.me/s/olix_official/169",
+      "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+      "checked_urls": [
+        "https://t.me/s/olix_official/169"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "X 공개 게시물",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://x.com/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "디앤디파마텍",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+      "checked_urls": [
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+      "checked_urls": [
+        "https://www.olixpharma.com/pr/news.php"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+      "checked_urls": [
+        "https://www.pfizer.com/newsroom/press-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "GSK",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+      "checked_urls": [
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "길리어드",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://investors.gilead.com/news/",
+      "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+      "checked_urls": [
+        "https://investors.gilead.com/news/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "애브비",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://news.abbvie.com/news-archive",
+      "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+      "checked_urls": [
+        "https://news.abbvie.com/news-archive"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "마드리갈",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "news",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+      "checked_urls": [
+        "https://ir.madrigalpharma.com/news-releases"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "화이자 임상 자료",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "clinical",
+      "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+      "query": "PF-08653944 VESPER-OSA 1",
+      "checked_urls": [
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "LinkedIn 공개 게시물",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+      "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "올릭스 공식 채널",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://t.me/s/olix_official/169",
+      "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+      "checked_urls": [
+        "https://t.me/s/olix_official/169"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+    },
+    {
+      "source": "X 공개 게시물",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+      "checked_urls": [
+        "https://x.com/"
+      ],
+      "status": "unverified",
+      "checked_at": "2026-12-26T00:43:29Z",
+      "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
     }
   ],
   "sessions": [
@@ -17936,7 +18711,7 @@
       "report_date": "2026-12-24",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-25T23:46:01Z",
+      "updated_at": "2026-12-26T00:43:29Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -17992,6 +18767,161 @@
           "checked_at": null,
           "report_date": "2026-12-24",
           "slot": "AM"
+        },
+        {
+          "source": "디앤디파마텍",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+          "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+          "checked_urls": [
+            "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.olixpharma.com/pr/news.php",
+          "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+          "checked_urls": [
+            "https://www.olixpharma.com/pr/news.php"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+          "checked_urls": [
+            "https://www.pfizer.com/newsroom/press-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "GSK",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+          "checked_urls": [
+            "https://www.gsk.com/en-gb/media/press-releases/",
+            "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "길리어드",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://investors.gilead.com/news/",
+          "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+          "checked_urls": [
+            "https://investors.gilead.com/news/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "애브비",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://news.abbvie.com/news-archive",
+          "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+          "checked_urls": [
+            "https://news.abbvie.com/news-archive"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "마드리갈",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+          "checked_urls": [
+            "https://ir.madrigalpharma.com/news-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자 임상 자료",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "clinical",
+          "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+          "query": "PF-08653944 VESPER-OSA 1",
+          "checked_urls": [
+            "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "LinkedIn 공개 게시물",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+          "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://www.linkedin.com/company/olix-pharmaceuticals/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스 공식 채널",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://t.me/s/olix_official/169",
+          "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+          "checked_urls": [
+            "https://t.me/s/olix_official/169"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "X 공개 게시물",
+          "report_date": "2026-12-24",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://x.com/",
+          "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://x.com/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
         }
       ],
       "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
@@ -18000,7 +18930,7 @@
       "report_date": "2026-12-24",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-25T23:46:01Z",
+      "updated_at": "2026-12-26T00:43:29Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -18056,6 +18986,161 @@
           "checked_at": null,
           "report_date": "2026-12-24",
           "slot": "PM"
+        },
+        {
+          "source": "디앤디파마텍",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+          "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+          "checked_urls": [
+            "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.olixpharma.com/pr/news.php",
+          "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+          "checked_urls": [
+            "https://www.olixpharma.com/pr/news.php"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+          "checked_urls": [
+            "https://www.pfizer.com/newsroom/press-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "GSK",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+          "checked_urls": [
+            "https://www.gsk.com/en-gb/media/press-releases/",
+            "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "길리어드",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://investors.gilead.com/news/",
+          "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+          "checked_urls": [
+            "https://investors.gilead.com/news/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "애브비",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://news.abbvie.com/news-archive",
+          "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+          "checked_urls": [
+            "https://news.abbvie.com/news-archive"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "마드리갈",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+          "checked_urls": [
+            "https://ir.madrigalpharma.com/news-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자 임상 자료",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "clinical",
+          "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+          "query": "PF-08653944 VESPER-OSA 1",
+          "checked_urls": [
+            "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "LinkedIn 공개 게시물",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "social",
+          "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+          "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://www.linkedin.com/company/olix-pharmaceuticals/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스 공식 채널",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "social",
+          "url": "https://t.me/s/olix_official/169",
+          "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+          "checked_urls": [
+            "https://t.me/s/olix_official/169"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "X 공개 게시물",
+          "report_date": "2026-12-24",
+          "slot": "PM",
+          "section": "social",
+          "url": "https://x.com/",
+          "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://x.com/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
         }
       ],
       "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
@@ -18064,7 +19149,7 @@
       "report_date": "2026-12-25",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-25T23:46:01Z",
+      "updated_at": "2026-12-26T00:43:29Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -18120,6 +19205,161 @@
           "checked_at": null,
           "report_date": "2026-12-25",
           "slot": "AM"
+        },
+        {
+          "source": "디앤디파마텍",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+          "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+          "checked_urls": [
+            "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.olixpharma.com/pr/news.php",
+          "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+          "checked_urls": [
+            "https://www.olixpharma.com/pr/news.php"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+          "checked_urls": [
+            "https://www.pfizer.com/newsroom/press-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "GSK",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+          "checked_urls": [
+            "https://www.gsk.com/en-gb/media/press-releases/",
+            "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "길리어드",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://investors.gilead.com/news/",
+          "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+          "checked_urls": [
+            "https://investors.gilead.com/news/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "애브비",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://news.abbvie.com/news-archive",
+          "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+          "checked_urls": [
+            "https://news.abbvie.com/news-archive"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "마드리갈",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+          "checked_urls": [
+            "https://ir.madrigalpharma.com/news-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자 임상 자료",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "clinical",
+          "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+          "query": "PF-08653944 VESPER-OSA 1",
+          "checked_urls": [
+            "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "LinkedIn 공개 게시물",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+          "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://www.linkedin.com/company/olix-pharmaceuticals/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스 공식 채널",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://t.me/s/olix_official/169",
+          "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+          "checked_urls": [
+            "https://t.me/s/olix_official/169"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "X 공개 게시물",
+          "report_date": "2026-12-25",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://x.com/",
+          "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://x.com/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
         }
       ],
       "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
@@ -18128,7 +19368,7 @@
       "report_date": "2026-12-25",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-25T23:46:01Z",
+      "updated_at": "2026-12-26T00:43:29Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -18184,6 +19424,161 @@
           "checked_at": null,
           "report_date": "2026-12-25",
           "slot": "PM"
+        },
+        {
+          "source": "디앤디파마텍",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+          "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+          "checked_urls": [
+            "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.olixpharma.com/pr/news.php",
+          "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+          "checked_urls": [
+            "https://www.olixpharma.com/pr/news.php"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+          "checked_urls": [
+            "https://www.pfizer.com/newsroom/press-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "GSK",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+          "checked_urls": [
+            "https://www.gsk.com/en-gb/media/press-releases/",
+            "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "길리어드",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://investors.gilead.com/news/",
+          "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+          "checked_urls": [
+            "https://investors.gilead.com/news/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "애브비",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://news.abbvie.com/news-archive",
+          "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+          "checked_urls": [
+            "https://news.abbvie.com/news-archive"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "마드리갈",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+          "checked_urls": [
+            "https://ir.madrigalpharma.com/news-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자 임상 자료",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "clinical",
+          "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+          "query": "PF-08653944 VESPER-OSA 1",
+          "checked_urls": [
+            "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "LinkedIn 공개 게시물",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "social",
+          "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+          "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://www.linkedin.com/company/olix-pharmaceuticals/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스 공식 채널",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "social",
+          "url": "https://t.me/s/olix_official/169",
+          "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+          "checked_urls": [
+            "https://t.me/s/olix_official/169"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "X 공개 게시물",
+          "report_date": "2026-12-25",
+          "slot": "PM",
+          "section": "social",
+          "url": "https://x.com/",
+          "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://x.com/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
         }
       ],
       "summary": "공개 검색에서 확인한 후보를 원문과 대조 중입니다. 신규 건수는 아직 확정하지 않았습니다."
@@ -18192,7 +19587,7 @@
       "report_date": "2026-12-26",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2026-12-26T00:13:49Z",
+      "updated_at": "2026-12-26T00:43:29Z",
       "coverage": [
         {
           "source": "키워드 공개 웹 검색",
@@ -18319,6 +19714,161 @@
           "query": "site:patentscope.wipo.int \"OLIX\" \"2026\" December 24 siRNA",
           "status": "unverified",
           "reason": "검색 본문 미표시. WIPO 보조 검색만으로 국내 권리 변동 판정 불가 · 브라우저 창 활성화 실패로 직접 검증 대기"
+        },
+        {
+          "source": "디앤디파마텍",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+          "query": "site:ddpharmatech.com DD01 DD18 2026 12월 디앤디파마텍 12월 24일",
+          "checked_urls": [
+            "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 웹 목록에서 확인된 11월 자료는 기간 밖이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.olixpharma.com/pr/news.php",
+          "query": "site:olixpharma.com 2026 12월 24일 올릭스 OLX702A 소식",
+          "checked_urls": [
+            "https://www.olixpharma.com/pr/news.php"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "뉴스룸 메뉴는 열렸으나 기사별 날짜가 표시되지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "query": "site:pfizer.com December 24 2026 obesity berobenatide phase 3 PF-08653944",
+          "checked_urls": [
+            "https://www.pfizer.com/newsroom/press-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "웹 목록의 12월 17일 컨콜 예고는 이전 발표다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "GSK",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "query": "site:gsk.com December 24 2026 licensing MASH acquisition",
+          "checked_urls": [
+            "https://www.gsk.com/en-gb/media/press-releases/",
+            "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "기간 검색으로 찾은 알파시그마 계약은 공식 원문 기준 3월 9일이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "길리어드",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://investors.gilead.com/news/",
+          "query": "site:gilead.com December 24 2026 collaboration MASH licensing",
+          "checked_urls": [
+            "https://investors.gilead.com/news/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "IR 연도 선택 화면만 표시돼 발표일 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "애브비",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://news.abbvie.com/news-archive",
+          "query": "site:news.abbvie.com \"Dec. 24, 2026\" licensing MASH",
+          "checked_urls": [
+            "https://news.abbvie.com/news-archive"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레이노벤트 계약은 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "마드리갈",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "news",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "query": "site:ir.madrigalpharma.com December 24 2026 MASH releases partnership",
+          "checked_urls": [
+            "https://ir.madrigalpharma.com/news-releases"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "12월 21일 레즈디프라 2년 데이터는 22일 오전 수록분과 중복이다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "화이자 임상 자료",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "clinical",
+          "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+          "query": "PF-08653944 VESPER-OSA 1",
+          "checked_urls": [
+            "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "공식 임상 목록은 11월 3일 기준이다. 해당 기간 신규 임상 판단에 사용하지 않았다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "LinkedIn 공개 게시물",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://www.linkedin.com/company/olix-pharmaceuticals/",
+          "query": "site:linkedin.com/posts \"DD01\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://www.linkedin.com/company/olix-pharmaceuticals/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "회사 페이지 접근 실패. 검색에서 확인한 DD01 협상 보도는 6개월 전 글로 계약 근거가 아니다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "올릭스 공식 채널",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://t.me/s/olix_official/169",
+          "query": "\"올릭스\" \"2026.12.24\" OLX702A OR OLX104C OR OLX",
+          "checked_urls": [
+            "https://t.me/s/olix_official/169"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "게시물 본문 조회 실패. 회사 공지 및 공시 대조가 필요하다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
+        },
+        {
+          "source": "X 공개 게시물",
+          "report_date": "2026-12-26",
+          "slot": "AM",
+          "section": "social",
+          "url": "https://x.com/",
+          "query": "site:x.com \"UCN2\" OR \"zabopegdutide\" OR \"OLX702A\" after:2026-12-22 before:2026-12-26",
+          "checked_urls": [
+            "https://x.com/"
+          ],
+          "status": "unverified",
+          "checked_at": "2026-12-26T00:43:29Z",
+          "reason": "검색 결과만으로 공개 발언 유무를 판정할 수 없다. 12월 24일 오전~26일 오전 통합 웹 대조. 브라우저 원문 확인 대기."
         }
       ],
       "summary": "애브비의 RAY1225 도입 보도는 12월 22일 오전에 소개한 계약과 중복됩니다. 나머지 원문은 브라우저 확인 대기 중입니다."

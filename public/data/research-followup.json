@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:33:22Z",
+  "updated_at": "2026-12-26T00:43:29Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -1555,14 +1555,26 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-26T00:43:29Z",
       "attempted_routes": [
         "웹 검색",
-        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111"
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://www.olixpharma.com/pr/news.php",
+        "https://www.pfizer.com/newsroom/press-releases",
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://investors.gilead.com/news/",
+        "https://news.abbvie.com/news-archive",
+        "https://ir.madrigalpharma.com/news-releases",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/",
+        "https://t.me/s/olix_official/169",
+        "https://x.com/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
       ],
-      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다. 7개사 공식 사이트와 공개 소셜을 웹으로 대조했다. GSK의 3월 계약과 22일 수록된 마드리갈·애브비 발표는 제외했다.",
+      "next_action": "브라우저 복구 후 올릭스 뉴스룸, 길리어드 IR, GSK 날짜 필터와 기업별 원문·공개 발언 대조",
+      "next_retry_at": "2026-12-26T01:43:29.000Z"
     },
     {
       "id": "20261224-AM-check-2",
@@ -2031,14 +2043,26 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-26T00:43:29Z",
       "attempted_routes": [
         "웹 검색",
-        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111"
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://www.olixpharma.com/pr/news.php",
+        "https://www.pfizer.com/newsroom/press-releases",
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://investors.gilead.com/news/",
+        "https://news.abbvie.com/news-archive",
+        "https://ir.madrigalpharma.com/news-releases",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/",
+        "https://t.me/s/olix_official/169",
+        "https://x.com/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
       ],
-      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다. 7개사 공식 사이트와 공개 소셜을 웹으로 대조했다. GSK의 3월 계약과 22일 수록된 마드리갈·애브비 발표는 제외했다.",
+      "next_action": "브라우저 복구 후 올릭스 뉴스룸, 길리어드 IR, GSK 날짜 필터와 기업별 원문·공개 발언 대조",
+      "next_retry_at": "2026-12-26T01:43:29.000Z"
     },
     {
       "id": "20261224-PM-check-3",
@@ -2511,14 +2535,26 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-26T00:43:29Z",
       "attempted_routes": [
         "웹 검색",
-        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111"
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://www.olixpharma.com/pr/news.php",
+        "https://www.pfizer.com/newsroom/press-releases",
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://investors.gilead.com/news/",
+        "https://news.abbvie.com/news-archive",
+        "https://ir.madrigalpharma.com/news-releases",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/",
+        "https://t.me/s/olix_official/169",
+        "https://x.com/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
       ],
-      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다. 7개사 공식 사이트와 공개 소셜을 웹으로 대조했다. GSK의 3월 계약과 22일 수록된 마드리갈·애브비 발표는 제외했다.",
+      "next_action": "브라우저 복구 후 올릭스 뉴스룸, 길리어드 IR, GSK 날짜 필터와 기업별 원문·공개 발언 대조",
+      "next_retry_at": "2026-12-26T01:43:29.000Z"
     },
     {
       "id": "20261225-AM-check-3",
@@ -2990,14 +3026,26 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:46:01Z",
+      "last_attempt_at": "2026-12-26T00:43:29Z",
       "attempted_routes": [
         "웹 검색",
-        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111"
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://www.olixpharma.com/pr/news.php",
+        "https://www.pfizer.com/newsroom/press-releases",
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://investors.gilead.com/news/",
+        "https://news.abbvie.com/news-archive",
+        "https://ir.madrigalpharma.com/news-releases",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/",
+        "https://t.me/s/olix_official/169",
+        "https://x.com/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
       ],
-      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다.",
-      "next_action": "브라우저 연결 복구 후 공식 본문 검증 및 회차별 편집",
-      "next_retry_at": "2026-12-25T23:56:01.000Z"
+      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다. 7개사 공식 사이트와 공개 소셜을 웹으로 대조했다. GSK의 3월 계약과 22일 수록된 마드리갈·애브비 발표는 제외했다.",
+      "next_action": "브라우저 복구 후 올릭스 뉴스룸, 길리어드 IR, GSK 날짜 필터와 기업별 원문·공개 발언 대조",
+      "next_retry_at": "2026-12-26T01:43:29.000Z"
     },
     {
       "id": "20261225-PM-check-3",
@@ -3466,16 +3514,28 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-25T23:54:06Z",
+      "last_attempt_at": "2026-12-26T00:43:29Z",
       "attempted_routes": [
         "웹 검색",
         "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=111",
         "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent%2C-Expanding-Obesity-Pipeline?hl=ko-KR",
-        "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737627.PDF"
+        "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737627.PDF",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://www.olixpharma.com/pr/news.php",
+        "https://www.pfizer.com/newsroom/press-releases",
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://investors.gilead.com/news/",
+        "https://news.abbvie.com/news-archive",
+        "https://ir.madrigalpharma.com/news-releases",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/",
+        "https://t.me/s/olix_official/169",
+        "https://x.com/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-alfasigma-announce-agreement/"
       ],
-      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다. 웹 원문 대조 결과 25일 보도는 애브비 21일 발표와 중국 공시의 기존 계약이다. 22일 오전 수록분과 중복돼 재발행하지 않았다. 브라우저 검증은 대기 중이다.",
-      "next_action": "브라우저 복구 후 원문과 이전 회차 대조",
-      "next_retry_at": "2026-12-26T00:24:06.000Z"
+      "evidence": "검색 결과 중 디앤디파마텍 11월 9일 발표는 기간 밖이다. 회차별 공식 공시 및 소셜 본문 대조가 남아 있다. 웹 원문 대조 결과 25일 보도는 애브비 21일 발표와 중국 공시의 기존 계약이다. 22일 오전 수록분과 중복돼 재발행하지 않았다. 브라우저 검증은 대기 중이다. 7개사 공식 사이트와 공개 소셜을 웹으로 대조했다. GSK의 3월 계약과 22일 수록된 마드리갈·애브비 발표는 제외했다.",
+      "next_action": "브라우저 복구 후 올릭스 뉴스룸, 길리어드 IR, GSK 날짜 필터와 기업별 원문·공개 발언 대조",
+      "next_retry_at": "2026-12-26T01:43:29.000Z"
     },
     {
       "id": "20261226-AM-check-3",
