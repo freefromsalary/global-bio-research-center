@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T21:28:14Z",
+  "updated_at": "2026-12-26T21:38:17Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -3763,16 +3763,17 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T01:43:22Z",
+      "last_attempt_at": "2026-12-26T21:38:17Z",
       "attempted_routes": [
         "웹 검색",
         "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81013435&gather=1&id=12783098",
         "https://egs.stcn.com/news/detail/2377583.html",
-        "https://ifnews.com/article/2026/12/25/897581.html"
+        "https://ifnews.com/article/2026/12/25/897581.html",
+        "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-25/9178ACBFF9-BD977DEB9CC0DD19DA9A6341046FC106.PDF"
       ],
-      "evidence": "25일 중국 17시대 보도. 다파글리플로진 10mg 관련 자회사 등록증 수령 공시의 실제 발행 시각과 중요도 확인. 검색에 표시된 증서 번호는 2026S04629, 허가번호는 H20267014다. 공시 원문과 대조 전이다. 공시 재게시본에 장쑤선화 다파글리플로진 10mg의 증서 2026S04629, 허가번호 H20267014가 기재됐다. 25일은 공시일이며 허가일은 특정하지 않는다.",
-      "next_action": "거래소 원공시와 의약품 허가번호 대조",
-      "next_retry_at": "2026-12-26T02:43:22.000Z"
+      "evidence": "25일 중국 17시대 보도. 다파글리플로진 10mg 관련 자회사 등록증 수령 공시의 실제 발행 시각과 중요도 확인. 검색에 표시된 증서 번호는 2026S04629, 허가번호는 H20267014다. 공시 원문과 대조 전이다. 공시 재게시본에 장쑤선화 다파글리플로진 10mg의 증서 2026S04629, 허가번호 H20267014가 기재됐다. 25일은 공시일이며 허가일은 특정하지 않는다. 시나가 제공하는 회사 공시 PDF에서 화런젠캉(301408) 공시번호 2026-061, 허가권자 江苏神华药业有限公司, 다파글리플로진 10mg, 증서 2026S04629와 허가번호 H20267014를 대조했다. 공시 서명일은 12월 25일이며 승인 시각은 확인되지 않는다.",
+      "next_action": "거래소에서 301408 공시 2026-061의 실제 게시일시를 확인하고 중국 약품감독관리국 허가일과 구분",
+      "next_retry_at": "2026-12-26T22:38:17.000Z"
     },
     {
       "id": "20261226-AM-check-1",
@@ -4347,15 +4348,17 @@
         "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
         "https://rss.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
         "https://doi.org/10.1200/JCO-26-01366.",
-        "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html"
+        "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+        "https://doi.org/10.1200/JCO-26-01366",
+        "https://ascopubs.org/doi/10.1200/JCO-26-01366"
       ],
       "verification_goal": "논문과 후속 보도 구분",
-      "evidence": "학술지 원문 날짜는 12월 21일로 25일 회사 배포일과 다르다. 원문 대비 실질 후속이 있는지 검토한다. JCO 12월 21일 논문 초록은 2025년 6월 24일 기준 전체생존기간 중앙값을 토리팔리맙 병용군 64.8개월, 대조군 33.7개월로 제시한다. 회사 보도문 일반 및 RSS 경로 본문 조회 실패. 준시의 25일 10시 51분 미국 동부 발표는 한국 26일 0시 51분이다. 전체생존기간 중앙값 64.8개월과 33.7개월, 바이러스 DNA 소실과 생존의 연관성, 삶의 질 유지 내용은 21일 JCO 발표와 겹친다. 독립된 후속 결과로 집계하지 않았다.",
+      "evidence": "학술지 원문 날짜는 12월 21일로 25일 회사 배포일과 다르다. 원문 대비 실질 후속이 있는지 검토한다. JCO 12월 21일 논문 초록은 2025년 6월 24일 기준 전체생존기간 중앙값을 토리팔리맙 병용군 64.8개월, 대조군 33.7개월로 제시한다. 회사 보도문 일반 및 RSS 경로 본문 조회 실패. 준시의 25일 10시 51분 미국 동부 발표는 한국 26일 0시 51분이다. 전체생존기간 중앙값 64.8개월과 33.7개월, 바이러스 DNA 소실과 생존의 연관성, 삶의 질 유지 내용은 21일 JCO 발표와 겹친다. 독립된 후속 결과로 집계하지 않았다. 끝에 마침표가 붙었던 DOI를 수정해 학술지 원문과 연결했다. JUPITER-02(NCT03581786)의 분석 기준일은 2025년 6월 24일, 전체생존 위험비는 0.62(95% 신뢰구간 0.45~0.85)다. 회사의 논문 소개는 신규 결과가 아니다.",
       "status": "pending",
       "query": "JUPITER-02 NCT03581786 JCO-26-01366",
-      "last_attempt_at": "2026-12-26T01:33:24Z",
-      "next_action": "브라우저로 회사 발표와 학술지 본문 대조 후 기존 연구 재소개 제외",
-      "next_retry_at": "2026-12-26T02:33:24.000Z"
+      "last_attempt_at": "2026-12-26T21:38:17Z",
+      "next_action": "중복 제외 유지. 크롬으로 수정된 DOI 원문 직접 확인",
+      "next_retry_at": "2026-12-26T22:38:17.000Z"
     },
     {
       "id": "20261226-AM-alt-0",

@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T19:08:21Z",
+  "updated_at": "2026-12-26T21:38:17Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -2754,6 +2754,31 @@
       "checked_at": "2026-12-26T19:08:21Z",
       "section": "social",
       "reason": "독일어·이탈리아어 검색 결과에도 같은 R51108 번호가 나타나 별도 공고로 세지 않는다. 독일어 원문 조회 실패로 최초 게시일은 보류한다. 브라우저 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "화런건강",
+      "section": "news",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-25/9178ACBFF9-BD977DEB9CC0DD19DA9A6341046FC106.PDF",
+      "checked_urls": [
+        "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-25/9178ACBFF9-BD977DEB9CC0DD19DA9A6341046FC106.PDF"
+      ],
+      "query": "\"江苏神华\" \"达格列净片\" site:cninfo.com.cn OR site:szse.cn OR site:hrjk.com / \"江苏神华\" 达格列净片 \"2026\" \"公告编号\" 华人健康 12月 pdf",
+      "checked_at": "2026-12-26T21:38:17Z",
+      "reason": "시나가 제공하는 회사 공시 PDF에서 화런젠캉(301408) 공시번호 2026-061, 허가권자 江苏神华药业有限公司, 다파글리플로진 10mg, 증서 2026S04629와 허가번호 H20267014를 대조했다. 공시 서명일은 12월 25일이며 승인 시각은 확인되지 않는다. 크롬 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Junshi Biosciences · JCO",
+      "section": "news",
+      "url": "https://doi.org/10.1200/JCO-26-01366",
+      "checked_urls": [
+        "https://doi.org/10.1200/JCO-26-01366",
+        "https://ascopubs.org/doi/10.1200/JCO-26-01366"
+      ],
+      "query": "JUPITER-02 NCT03581786 JCO-26-01366 64.8",
+      "checked_at": "2026-12-26T21:38:17Z",
+      "reason": "끝에 마침표가 붙었던 DOI를 수정해 학술지 원문과 연결했다. JUPITER-02(NCT03581786)의 분석 기준일은 2025년 6월 24일, 전체생존 위험비는 0.62(95% 신뢰구간 0.45~0.85)다. 회사의 논문 소개는 신규 결과가 아니다. 크롬 직접 확인 대기.",
       "status": "unverified"
     }
   ],
