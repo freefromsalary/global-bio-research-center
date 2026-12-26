@@ -5,7 +5,7 @@
   "report_date": "2026-12-26",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T18:29:33Z",
+  "updated_at": "2026-12-26T18:58:20Z",
   "window": {
     "start": "2026-12-25T23:00:00.000Z",
     "end": "2026-12-26T07:00:00.000Z"
@@ -1040,6 +1040,22 @@
       "checked_urls": [
         "https://jrct.mhlw.go.jp/"
       ]
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "일본 임상 등록처 대체 출처",
+      "url": "https://www.mhlw.go.jp/content/11201250/001784599.pdf#page=1",
+      "checked_urls": [
+        "https://www.mhlw.go.jp/content/11201250/001784599.pdf#page=1",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html",
+        "https://www.who.int/tools/clinical-trials-registry-platform/the-ictrp-search-portal"
+      ],
+      "query": "site:mhlw.go.jp \"jRCT\" \"一時停止\" 2026 12 月 不正アクセス 臨床研究等提出・公開システム",
+      "checked_at": "2026-12-26T18:58:20Z",
+      "section": "clinical",
+      "reason": "일본 후생노동성 12월 16일 통지에서 jRCT 운영 일시 중단과 임시 절차를 확인했다. 현재 재개 여부와 개별 연구 공개일은 미확인이다. 브라우저 직접 검증 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

@@ -870,7 +870,7 @@
   "report_date": "2026-12-25",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T18:29:33Z",
+  "updated_at": "2026-12-26T18:58:20Z",
   "window": {
     "start": "2026-12-24T23:00:00.000Z",
     "end": "2026-12-25T07:00:00.000Z"
@@ -2049,6 +2049,22 @@
         "https://stemrim.com/ir_library_cat/kaiji/",
         "https://komori.app/company/4599/disclosure/20261224502910"
       ]
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "source": "스템림 대체 출처",
+      "url": "https://www.ipaustralia.gov.au/patents/how-to-respond-to-an-opposition",
+      "checked_urls": [
+        "https://patents.google.com/patent/AU2020209687A1/en",
+        "https://patents.google.com/patent/AU2020209687B2/en",
+        "https://www.ipaustralia.gov.au/patents/how-to-respond-to-an-opposition"
+      ],
+      "query": "site:ipaustralia.gov.au 2020209687 StemRIM patent application 2020209687 / \"AU2020209687\" Stemrim patent grant date australia site:patents.google.com OR site:patentscope.wipo.int",
+      "checked_at": "2026-12-26T18:58:20Z",
+      "section": "news",
+      "reason": "보조 색인에는 11월 12일 B2 공개가 표시되나 12월 25일 회사 공시는 등록번호 미정이다. 호주 특허청의 일반 절차상 수리 공고 이후 3개월의 이의신청 기간이 있어 색인만으로 최종 등록을 확정하지 않았다. 브라우저 직접 검증 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {

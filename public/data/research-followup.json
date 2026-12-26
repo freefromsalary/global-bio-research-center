@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T18:48:17Z",
+  "updated_at": "2026-12-26T18:58:20Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -5314,13 +5314,16 @@
       "query": "site:mhlw.go.jp 臨床研究 5システム 停止 2026年12月25日 jRCT",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T18:58:20Z",
       "attempted_routes": [
-        "https://jrct.mhlw.go.jp/"
+        "https://jrct.mhlw.go.jp/",
+        "https://www.mhlw.go.jp/content/11201250/001784599.pdf#page=1",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html",
+        "https://www.who.int/tools/clinical-trials-registry-platform/the-ictrp-search-portal"
       ],
-      "evidence": "등록처 본문 접속 실패. 대상 연구 등록 여부 미확인.",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "등록처 본문 접속 실패. 대상 연구 등록 여부 미확인. 일본 후생노동성 12월 16일 통지에서 jRCT 운영 일시 중단과 임시 절차를 확인했다. 현재 재개 여부와 개별 연구 공개일은 미확인이다.",
+      "next_action": "후생노동성 재개 공지와 WHO ICTRP·의뢰자 등록번호 대조",
+      "next_retry_at": "2026-12-26T19:58:20.000Z"
     },
     {
       "id": "20261225-PM-stemrim",
@@ -5331,15 +5334,18 @@
       "query": "ステムリム オーストラリア 2026年12月25日 SR-GT1 特許登録 開示 pdf",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T18:58:20Z",
       "attempted_routes": [
         "https://stemrim.com/wp/wp-content/uploads/2026/12/140120261224502910.pdf",
         "https://stemrim.com/ir_library_cat/kaiji/",
-        "https://komori.app/company/4599/disclosure/20261224502910"
+        "https://komori.app/company/4599/disclosure/20261224502910",
+        "https://patents.google.com/patent/AU2020209687A1/en",
+        "https://patents.google.com/patent/AU2020209687B2/en",
+        "https://www.ipaustralia.gov.au/patents/how-to-respond-to-an-opposition"
       ],
-      "evidence": "지연 발견. 25일 15시 30분 공시로 표시된 SR-GT1 호주 출원 2020209687은 회사 공시상 등록번호 미정이다. 등록 완료로 집계하지 않고 호주 특허청과 브라우저 확인 대기.",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "지연 발견. 25일 15시 30분 공시로 표시된 SR-GT1 호주 출원 2020209687은 회사 공시상 등록번호 미정이다. 등록 완료로 집계하지 않고 호주 특허청과 브라우저 확인 대기. 보조 색인에는 11월 12일 B2 공개가 표시되나 12월 25일 회사 공시는 등록번호 미정이다. 호주 특허청의 일반 절차상 수리 공고 이후 3개월의 이의신청 기간이 있어 색인만으로 최종 등록을 확정하지 않았다.",
+      "next_action": "호주 특허청 출원번호 2020209687의 개별 사건 이력에서 수리 공고와 최종 등록일 구분",
+      "next_retry_at": "2026-12-26T19:58:20.000Z"
     }
   ],
   "completed_evidence": [
