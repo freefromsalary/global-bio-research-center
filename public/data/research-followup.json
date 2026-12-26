@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:38:15Z",
+  "updated_at": "2026-12-26T20:48:24Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4924,13 +4924,14 @@
       "query": "Pfizer 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:48:24Z",
       "attempted_routes": [
-        "https://www.pfizer.com/about/careers/join-us"
+        "https://www.pfizer.com/about/careers/join-us",
+        "https://www.pfizer.com/about/careers/job/4968510"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 화이자 뉴욕 제2형 당뇨병 글로벌 사업개발 총괄 4968510은 업계 경력 12년 이상을 요구하며 미국 공고상 마감은 01/03/2027이다. 앞선 조사에서 발견한 공고로 최초 게시일은 미확인이다.",
+      "next_action": "크롬에서 공식 채용 목록과 개별 직무·접수 상태·최초 게시일 대조",
+      "next_retry_at": "2026-12-26T21:48:24.000Z"
     },
     {
       "id": "20261226-PM-route-18",
@@ -4941,13 +4942,14 @@
       "query": "Roche 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:48:24Z",
       "attempted_routes": [
-        "https://careers.roche.com/global/en/search-results"
+        "https://careers.roche.com/global/en/search-results",
+        "https://careers.roche.com/global/en/job/202612-131891/Global-Patient-Experience-Reach-Lead-Obesity"
       ],
-      "evidence": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 조회 실패 · 브라우저 창 활성화 오류로 직접 확인 대기 비만 환자 경험 책임자 202612-131891은 12월 22일 오후에 이미 실렸고 현재 회사 페이지에 지원 불가 안내가 있어 제외했다.",
+      "next_action": "마감 공고 제외 후 공식 채용 목록에서 다른 공고 확인",
+      "next_retry_at": "2026-12-26T21:48:24.000Z"
     },
     {
       "id": "20261226-PM-route-19",
@@ -4958,13 +4960,14 @@
       "query": "Bristol Myers Squibb 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:48:24Z",
       "attempted_routes": [
-        "https://careers.bms.com/"
+        "https://careers.bms.com/",
+        "https://careers.bms.com/research/"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 연구 조직 소개와 펠로십 안내는 개별 심혈관 임상 직무 공고가 아니므로 제외했다.",
+      "next_action": "크롬에서 공식 채용 목록과 개별 직무·접수 상태·최초 게시일 대조",
+      "next_retry_at": "2026-12-26T21:48:24.000Z"
     },
     {
       "id": "20261226-PM-route-20",
@@ -4975,13 +4978,14 @@
       "query": "GSK 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:48:24Z",
       "attempted_routes": [
-        "https://www.gsk.com/en-gb/careers/"
+        "https://www.gsk.com/en-gb/careers/",
+        "https://jobs.gsk.com/be/en/job/450828/Clinical-Scientist-Hepatology-Clinical-Development"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 간질환 임상개발 연구원 450828은 회사가 충원 완료로 안내해 제외했다.",
+      "next_action": "마감 공고 제외 후 공식 채용 목록에서 다른 공고 확인",
+      "next_retry_at": "2026-12-26T21:48:24.000Z"
     },
     {
       "id": "20261226-PM-route-21",
@@ -4992,13 +4996,14 @@
       "query": "Genentech 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:48:24Z",
       "attempted_routes": [
-        "https://careers.gene.com/us/en/search-results"
+        "https://careers.gene.com/us/en/search-results",
+        "https://careers.gene.com/us/en/job/202612-132113/2027-Summer-Intern-Computational-Biology-Medicine"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 전산생물학 인턴 202612-132113은 회사 소개만으로 망막 연구 직무와 지원 가능 여부를 확정할 수 없다.",
+      "next_action": "크롬에서 공식 채용 목록과 개별 직무·접수 상태·최초 게시일 대조",
+      "next_retry_at": "2026-12-26T21:48:24.000Z"
     },
     {
       "id": "20261226-PM-route-22",
@@ -5009,13 +5014,14 @@
       "query": "Alnylam Pharmaceuticals 공식 채용 obesity retina metabolism organoid skin research",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T20:48:24Z",
       "attempted_routes": [
-        "https://www.alnylam.com/careers#jsblk-search"
+        "https://www.alnylam.com/careers#jsblk-search",
+        "https://opportunities.alnylam.com/job/Cambridge-Scientist-MA-02142/1410720800/"
       ],
-      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "공식 직무 본문과 공고번호·게시일 대조 후 이전 회차 중복 제외",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 개별 공고·발언의 최초 게시일 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 대사체학 공고 1410720800은 공식 상세 페이지 조회에 실패했다. 마감 여부는 미확인이다.",
+      "next_action": "크롬에서 공식 채용 목록과 개별 직무·접수 상태·최초 게시일 대조",
+      "next_retry_at": "2026-12-26T21:48:24.000Z"
     },
     {
       "id": "20261226-PM-route-23",

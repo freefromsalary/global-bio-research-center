@@ -5,7 +5,7 @@
   "report_date": "2026-12-26",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T20:38:15Z",
+  "updated_at": "2026-12-26T20:48:24Z",
   "window": {
     "start": "2026-12-25T23:00:00.000Z",
     "end": "2026-12-26T07:00:00.000Z"
@@ -1111,6 +1111,60 @@
       "query": "site:careers.lilly.com obesity cardiometabolic physician job December 2026 clinical development / \"R-117064\" site:jobsearch.lilly.com OR site:lilly.wd5.myworkdayjobs.com OR site:careers.lilly.com / \"R-117415\" Lilly obesity site:myworkdayjobs.com OR site:careers.lilly.com",
       "checked_at": "2026-12-26T20:38:15Z",
       "reason": "릴리 미국 채용 페이지에서 인디애나폴리스 비만 임상개발 R-117064와 보스턴 비만 연구 R-117415 모두 현재 지원을 받지 않는다고 안내한다. R-117415는 12월 22일 오후에도 실린 공고다. Workday 본문은 미표시로 두 건 모두 재게시에서 제외했다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "section": "social",
+      "url": "https://www.pfizer.com/about/careers/job/4968510",
+      "query": "site:pfizer.com/about/careers/job \"obesity\" \"2027\" pipeline commercial development director obesity clinical strategy",
+      "checked_at": "2026-12-26T20:48:24Z",
+      "reason": "화이자 뉴욕 제2형 당뇨병 글로벌 사업개발 총괄 4968510은 업계 경력 12년 이상을 요구하며 미국 공고상 마감은 01/03/2027이다. 앞선 조사에서 발견한 공고로 최초 게시일은 미확인이다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "section": "social",
+      "url": "https://careers.roche.com/global/en/job/202612-131891/Global-Patient-Experience-Reach-Lead-Obesity",
+      "query": "site:careers.roche.com \"obesity\" metabolic diseases clinical development scientist Basel 2026 December",
+      "checked_at": "2026-12-26T20:48:24Z",
+      "reason": "비만 환자 경험 책임자 202612-131891은 12월 22일 오후에 이미 실렸고 현재 회사 페이지에 지원 불가 안내가 있어 제외했다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "section": "social",
+      "url": "https://careers.bms.com/research/",
+      "query": "site:careers.bms.com cardiovascular translational scientist cardiomyopathy December 2026 / site:careers.bms.com/job \"cardiovascular\" medical director cardiology",
+      "checked_at": "2026-12-26T20:48:24Z",
+      "reason": "연구 조직 소개와 펠로십 안내는 개별 심혈관 임상 직무 공고가 아니므로 제외했다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "section": "social",
+      "url": "https://jobs.gsk.com/be/en/job/450828/Clinical-Scientist-Hepatology-Clinical-Development",
+      "query": "site:jobs.gsk.com hepatology clinical development MASH scientist liver December 2026",
+      "checked_at": "2026-12-26T20:48:24Z",
+      "reason": "간질환 임상개발 연구원 450828은 회사가 충원 완료로 안내해 제외했다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "section": "social",
+      "url": "https://careers.gene.com/us/en/job/202612-132113/2027-Summer-Intern-Computational-Biology-Medicine",
+      "query": "site:careers.gene.com ophthalmology retinal scientist December 2026 job / site:careers.gene.com \"retina\" ophthalmology scientist South San Francisco \"retinal\" research",
+      "checked_at": "2026-12-26T20:48:24Z",
+      "reason": "전산생물학 인턴 202612-132113은 회사 소개만으로 망막 연구 직무와 지원 가능 여부를 확정할 수 없다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://opportunities.alnylam.com/job/Cambridge-Scientist-MA-02142/1410720800/",
+      "query": "site:alnylam.com/careers metabolic obesity cardiometabolic scientist RNAi / site:opportunities.alnylam.com \"Scientist, Metabolomics\" Cambridge 1410720800",
+      "checked_at": "2026-12-26T20:48:24Z",
+      "reason": "대사체학 공고 1410720800은 공식 상세 페이지 조회에 실패했다. 마감 여부는 미확인이다. 브라우저 직접 확인 대기.",
       "status": "unverified"
     }
   ],
