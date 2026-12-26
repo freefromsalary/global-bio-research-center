@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T18:58:20Z",
+  "updated_at": "2026-12-26T19:08:21Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4545,15 +4545,17 @@
       "query": "4968563 Pfizer Obesity Lifecycle Management",
       "attempted_routes": [
         "https://www.pfizer.com/about/careers/job/4968563",
-        "Pfizer Workday 지원 링크 본문 조회 실패"
+        "Pfizer Workday 지원 링크 본문 조회 실패",
+        "https://www.pfizer.com/about/careers/job/4968563?langcode=fr",
+        "https://www.pfizer.com/about/careers/job/4968563?langcode=en"
       ],
       "verification_goal": "브라우저로 뉴욕 직무·지원 기한·최초 게시일 및 104회차 이후 추가 중복 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T01:03:55Z",
+      "last_attempt_at": "2026-12-26T19:08:21Z",
       "first_seen_at": "2026-12-26T01:03:55Z",
-      "evidence": "뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다.",
+      "evidence": "뉴욕 비만 사업개발 책임자 4968563은 수면무호흡과 무릎 골관절염 통증 등 관련 질환의 시장성을 검토할 경력 8년 이상 전문가를 찾는다. 4968510은 제2형 당뇨병 사업개발 총괄이다. 영문 본문에 특정 약물명이 없으며 공고일이 상대 표기여서 신규로 집계하지 않았다. 화이자 미국 뉴욕 공고 4968563 영문 원문은 지원 마감일을 01/03/2027로 표시한다. 최초 게시일과 구별하며 비만 관련 적응증의 상업 전략을 담당하는 직무다. 프랑스어판 본문 조회 실패.",
       "next_action": "검증 후 게시일 불명 시 첫 발견 회차의 현재 공고로만 분류. 비만 약물 적응증 확대 확정으로 해석하지 않음",
-      "next_retry_at": "2026-12-26T02:03:55.000Z"
+      "next_retry_at": "2026-12-26T20:08:21.000Z"
     },
     {
       "id": "20261226-AM-regeneron-R51108",
@@ -4563,15 +4565,16 @@
       "slot": "AM",
       "query": "R51108 Associate Scientist Ocular Immunology",
       "attempted_routes": [
-        "https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/"
+        "https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/",
+        "https://careers.regeneron.com/de/stellen/r51108/associate-scientist-ocular-immunology/"
       ],
       "verification_goal": "현재 모집 여부·실제 게시일과 직무 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T01:13:51Z",
+      "last_attempt_at": "2026-12-26T19:08:21Z",
       "first_seen_at": "2026-12-26T01:13:51Z",
-      "evidence": "태리타운 안구면역 연구원 R51108은 관련 학사와 생명과학 경력 0~2년을 요구하며 세포배양·유세포분석 경험을 우대한다. 104회차에서 동일 번호 미발견. 최초 게시일 미확인",
+      "evidence": "태리타운 안구면역 연구원 R51108은 관련 학사와 생명과학 경력 0~2년을 요구하며 세포배양·유세포분석 경험을 우대한다. 104회차에서 동일 번호 미발견. 최초 게시일 미확인 독일어·이탈리아어 검색 결과에도 같은 R51108 번호가 나타나 별도 공고로 세지 않는다. 독일어 원문 조회 실패로 최초 게시일은 보류한다.",
       "next_action": "브라우저 직접 검토 후 날짜 불명 시 현재 공고로만 분류",
-      "next_retry_at": "2026-12-26T02:13:51.000Z"
+      "next_retry_at": "2026-12-26T20:08:21.000Z"
     },
     {
       "id": "20261226-PM-route-0",

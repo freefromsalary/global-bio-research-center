@@ -870,7 +870,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T02:53:21.902Z",
+  "updated_at": "2026-12-26T19:08:21Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -2726,6 +2726,35 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 브라우저 검토 대상;서버 자동수집 어댑터 미연결. 등록은매회전체검증완료를뜻하지 않음."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "화이자 비만 사업개발",
+      "url": "https://www.pfizer.com/about/careers/job/4968563?langcode=en",
+      "checked_urls": [
+        "https://www.pfizer.com/about/careers/job/4968563?langcode=fr",
+        "https://www.pfizer.com/about/careers/job/4968563?langcode=en"
+      ],
+      "query": "site:pfizer.com \"4968563\" obesity clinical job",
+      "checked_at": "2026-12-26T19:08:21Z",
+      "section": "social",
+      "reason": "화이자 미국 뉴욕 공고 4968563 영문 원문은 지원 마감일을 01/03/2027로 표시한다. 최초 게시일과 구별하며 비만 관련 적응증의 상업 전략을 담당하는 직무다. 프랑스어판 본문 조회 실패. 브라우저 직접 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "source": "Regeneron 안구면역 연구직",
+      "url": "https://careers.regeneron.com/de/stellen/r51108/associate-scientist-ocular-immunology/",
+      "checked_urls": [
+        "https://careers.regeneron.com/de/stellen/r51108/associate-scientist-ocular-immunology/"
+      ],
+      "query": "site:careers.regeneron.com \"R51108\" eye immunology scientist",
+      "checked_at": "2026-12-26T19:08:21Z",
+      "section": "social",
+      "reason": "독일어·이탈리아어 검색 결과에도 같은 R51108 번호가 나타나 별도 공고로 세지 않는다. 독일어 원문 조회 실패로 최초 게시일은 보류한다. 브라우저 직접 검증 대기.",
+      "status": "unverified"
     }
   ],
   "section_status": {
