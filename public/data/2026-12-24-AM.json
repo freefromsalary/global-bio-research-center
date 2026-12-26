@@ -1133,7 +1133,7 @@
   "report_date": "2026-12-24",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T01:43:22Z",
+  "updated_at": "2026-12-26T18:48:17Z",
   "window": {
     "start": "2026-12-23T07:00:00.000Z",
     "end": "2026-12-23T23:00:00.000Z"
@@ -2251,6 +2251,24 @@
       "query": "\"Oak Hill Bio\" \"176 million\" ASO RACC site:sec.gov 2026 December 23 Angelman syndrome OHB",
       "checked_at": "2026-12-26T01:43:22Z",
       "reason": "SEC 8-K 부속서 99.4에 따르면 약 1억 7600만 달러는 계약 당시 납입한 SAFE 4500만 달러와 종결 시 PIPE 5500만 달러 등을 합친 총액이다. 루고네르센 BEACON 3상 결과 발표는 2029년 초 목표다. 브라우저 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-24",
+      "slot": "AM",
+      "source": "나스닥·오크힐바이오",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-971",
+      "checked_urls": [
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-971",
+        "https://www.oakhillbio.com/news/oak-hill-bio-announces-dosing-of-first-participant-in-beacon-phase-3-clinical-trial-of-rugonersen-in-angelman-syndrome",
+        "https://clinicaltrials.gov/study/NCT07605429",
+        "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508731/d110498ds1.htm",
+        "https://www.oakhillbio.com/news/oak-hill-bio-debuts-as-publicly-traded-company-focused-on-clinical-development-of-aso-therapy-for-angelman-syndrome"
+      ],
+      "section": "news",
+      "query": "site:nasdaqtrader.com RACC OAKH Oak Hill Bio 2026 ticker / site:oakhillbio.com BEACON NCT07605429 rugonersen phase III study",
+      "checked_at": "2026-12-26T18:48:17Z",
+      "reason": "나스닥 공지 ECA2026-971에서 RACC→OAKH 변경 효력일은 12월 24일이다. 회사의 7월 28일 발표에서 BEACON 3상(NCT07605429) 첫 투약이 이미 공개돼 12월의 기업결합과 중복 집계하지 않는다. 미국 등록처는 보안 확인 화면, 회사의 12월 보도문은 조회 오류로 SEC 부속서와 거래소 공지를 우선한다. 브라우저 검증 대기.",
       "status": "unverified"
     }
   ],

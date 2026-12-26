@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T18:38:16Z",
+  "updated_at": "2026-12-26T18:48:17Z",
   "reports": [
     {
       "date": "2026-12-26",
@@ -53,7 +53,7 @@
       "file": "2026-12-24-AM.json",
       "count": 31,
       "status": "partial",
-      "updated_at": "2026-12-26T01:43:22Z",
+      "updated_at": "2026-12-26T18:48:17Z",
       "briefing_count": 0
     },
     {
