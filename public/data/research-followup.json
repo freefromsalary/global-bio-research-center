@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:48:23Z",
+  "updated_at": "2026-12-26T19:58:18Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4733,13 +4733,17 @@
       "query": "site:clinicaltrials.gov \"2026-12-26\" obesity retina cardiovascular kidney clinical trial",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-26T19:58:18Z",
       "attempted_routes": [
-        "https://clinicaltrials.gov/"
+        "https://clinicaltrials.gov/",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07823608-apnea-trial",
+        "https://clinicaltrials.gov/study/NCT07823608?tab=history",
+        "https://clinicaltrials.gov/study/NCT07881757"
       ],
-      "evidence": "등록처 상세 필드와 최초 공개일 대조 필요 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "등록처 상세 필드와 최초 공개일 대조 필요 · 브라우저 창 활성화 오류로 직접 확인 대기 화이자 임상 자료에서 베로베나타이드 월 1회 투여와 위약을 비교하는 수면무호흡증 3상 두 건을 구분했다. VESPER-OSA 1(NCT07823608)은 양압기 사용자, VESPER-OSA 2(NCT07881757)는 미사용자가 대상이며 주요 평가변수는 무호흡·저호흡 지수 변화다. 등록 이력 접근 제한 및 상세 본문 미표시로 최초 공개일과 회차 내 변경은 미확인이다. 신규로 집계하지 않았다.",
+      "next_action": "크롬에서 두 시험의 최초 공개일 및 구조화 이력을 각각 대조하고 접근 제한 시 WHO ICTRP 조회",
+      "next_retry_at": "2026-12-26T20:58:18.000Z"
     },
     {
       "id": "20261226-PM-route-8",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:48:23Z",
+  "updated_at": "2026-12-26T19:58:18Z",
   "status": "partial",
   "items": [
     {
@@ -9004,6 +9004,22 @@
       "query": "site:madrigalpharma.com \"December 2026\" MASH Rezdiffra license after:2026-12-22 / site:ir.madrigalpharma.com December 2026 Madrigal acquisition MASH licensing pipeline",
       "checked_at": "2026-12-26T19:48:23Z",
       "reason": "12월 17일 공지는 2027년 1월 학회가 아닌 JP모건 헬스케어 콘퍼런스 참여 일정으로, 신규 계약 근거가 없다. 해당 회차 신규 후속 여부는 브라우저 검증 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "화이자 임상 자료·ClinicalTrials.gov",
+      "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+      "checked_urls": [
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07823608-apnea-trial",
+        "https://clinicaltrials.gov/study/NCT07823608?tab=history",
+        "https://clinicaltrials.gov/study/NCT07881757"
+      ],
+      "query": "site:clinicaltrials.gov berobenatide NCT07823608 VESPER OSA 1 / site:pfizerclinicaltrials.com VESPER OSA 1 NCT07823608 Pfizer trial / site:pfizerclinicaltrials.com \"NCT07881757\" monthly sleep apnea / site:cdn.pfizer.com \"NCT07881757\" \"NCT07823608\"",
+      "checked_at": "2026-12-26T19:58:18Z",
+      "reason": "화이자 임상 자료에서 베로베나타이드 월 1회 투여와 위약을 비교하는 수면무호흡증 3상 두 건을 구분했다. VESPER-OSA 1(NCT07823608)은 양압기 사용자, VESPER-OSA 2(NCT07881757)는 미사용자가 대상이며 주요 평가변수는 무호흡·저호흡 지수 변화다. 등록 이력 접근 제한 및 상세 본문 미표시로 최초 공개일과 회차 내 변경은 미확인이다. 신규로 집계하지 않았다. 크롬 직접 확인 대기.",
       "status": "unverified"
     }
   ],
@@ -20905,7 +20921,7 @@
     {
       "report_date": "2026-12-26",
       "slot": "PM",
-      "updated_at": "2026-12-26T19:48:23Z",
+      "updated_at": "2026-12-26T19:58:18Z",
       "status": "partial",
       "coverage": [
         {
@@ -21227,6 +21243,22 @@
           "query": "site:madrigalpharma.com \"December 2026\" MASH Rezdiffra license after:2026-12-22 / site:ir.madrigalpharma.com December 2026 Madrigal acquisition MASH licensing pipeline",
           "checked_at": "2026-12-26T19:48:23Z",
           "reason": "12월 17일 공지는 2027년 1월 학회가 아닌 JP모건 헬스케어 콘퍼런스 참여 일정으로, 신규 계약 근거가 없다. 해당 회차 신규 후속 여부는 브라우저 검증 대기.",
+          "status": "unverified"
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "source": "화이자 임상 자료·ClinicalTrials.gov",
+          "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+          "checked_urls": [
+            "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf#page=13",
+            "https://www.pfizerclinicaltrials.com/find-a-trial/nct07823608-apnea-trial",
+            "https://clinicaltrials.gov/study/NCT07823608?tab=history",
+            "https://clinicaltrials.gov/study/NCT07881757"
+          ],
+          "query": "site:clinicaltrials.gov berobenatide NCT07823608 VESPER OSA 1 / site:pfizerclinicaltrials.com VESPER OSA 1 NCT07823608 Pfizer trial / site:pfizerclinicaltrials.com \"NCT07881757\" monthly sleep apnea / site:cdn.pfizer.com \"NCT07881757\" \"NCT07823608\"",
+          "checked_at": "2026-12-26T19:58:18Z",
+          "reason": "화이자 임상 자료에서 베로베나타이드 월 1회 투여와 위약을 비교하는 수면무호흡증 3상 두 건을 구분했다. VESPER-OSA 1(NCT07823608)은 양압기 사용자, VESPER-OSA 2(NCT07881757)는 미사용자가 대상이며 주요 평가변수는 무호흡·저호흡 지수 변화다. 등록 이력 접근 제한 및 상세 본문 미표시로 최초 공개일과 회차 내 변경은 미확인이다. 신규로 집계하지 않았다. 크롬 직접 확인 대기.",
           "status": "unverified"
         }
       ],
