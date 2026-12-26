@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T20:08:06Z",
+  "updated_at": "2026-12-26T20:18:07Z",
   "status": "partial",
   "items": [
     {
@@ -9048,6 +9048,22 @@
       "query": "site:dart.fss.or.kr \"올릭스\" after:2026-12-23 before:2026-12-27 / 올릭스 226950 기업 공시 2026.12.24 올릭스 공시 목록 12월 / 디앤디파마텍 공시 347850 2026.12.24 최근공시 목록 12월",
       "checked_at": "2026-12-26T20:08:06Z",
       "reason": "DART의 기업별 검색 페이지에서 두 회사 모두 본문을 불러오지 못했다. 보조 색인의 올릭스 OLX75016 결과보고서 수령과 디앤디파마텍 IR 개최 공시는 각각 12월 7일과 16일 자료로 제외했다. 크롬 직접 확인 대기.",
+      "status": "unverified"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "WIPO·EPO 발행 일정 및 특허별 대조",
+      "url": "https://www.wipo.int/en/web/pct-system/pct-newsletter-2026-11",
+      "checked_urls": [
+        "https://www.wipo.int/en/web/pct-system/pct-newsletter-2026-11",
+        "https://www.epo.org/en/searching-for-patents/legal/bulletin",
+        "https://patents.google.com/patent/EP4849614A1/en",
+        "https://patents.google.com/patent/EP4849615A1/en"
+      ],
+      "query": "site:epo.org 2026 European patent bulletin 52 23 December publication schedule / site:wipo.int PCT international publication December 2026 December 24 publication schedule holidays / site:kipris.or.kr \"디앤디파마텍\" \"올릭스\" 특허 2026년 12월 / \"EP4849614A1\" neurocrine application number EP / \"EP4849615A1\" neurocrine application number EP / site:data.epo.org \"4 849 614\" CRFR2 Neurocrine",
+      "checked_at": "2026-12-26T20:18:07Z",
+      "reason": "WIPO 연말 공지상 국제출원 공개일은 12월 24일과 30일이며 EPO 주간 공보 발행일은 수요일이다. 26일 발견만으로 신규 공개로 보지 않는다. EP4849614A1·EP4849615A1의 보조 색인 본문은 열리지 않았다. 개별 권리 변동 및 국내 공보는 미확인이다. 크롬 직접 확인 대기.",
       "status": "unverified"
     }
   ],
@@ -20949,7 +20965,7 @@
     {
       "report_date": "2026-12-26",
       "slot": "PM",
-      "updated_at": "2026-12-26T20:08:06Z",
+      "updated_at": "2026-12-26T20:18:07Z",
       "status": "partial",
       "coverage": [
         {
@@ -21315,6 +21331,22 @@
           "query": "site:dart.fss.or.kr \"올릭스\" after:2026-12-23 before:2026-12-27 / 올릭스 226950 기업 공시 2026.12.24 올릭스 공시 목록 12월 / 디앤디파마텍 공시 347850 2026.12.24 최근공시 목록 12월",
           "checked_at": "2026-12-26T20:08:06Z",
           "reason": "DART의 기업별 검색 페이지에서 두 회사 모두 본문을 불러오지 못했다. 보조 색인의 올릭스 OLX75016 결과보고서 수령과 디앤디파마텍 IR 개최 공시는 각각 12월 7일과 16일 자료로 제외했다. 크롬 직접 확인 대기.",
+          "status": "unverified"
+        },
+        {
+          "report_date": "2026-12-26",
+          "slot": "PM",
+          "source": "WIPO·EPO 발행 일정 및 특허별 대조",
+          "url": "https://www.wipo.int/en/web/pct-system/pct-newsletter-2026-11",
+          "checked_urls": [
+            "https://www.wipo.int/en/web/pct-system/pct-newsletter-2026-11",
+            "https://www.epo.org/en/searching-for-patents/legal/bulletin",
+            "https://patents.google.com/patent/EP4849614A1/en",
+            "https://patents.google.com/patent/EP4849615A1/en"
+          ],
+          "query": "site:epo.org 2026 European patent bulletin 52 23 December publication schedule / site:wipo.int PCT international publication December 2026 December 24 publication schedule holidays / site:kipris.or.kr \"디앤디파마텍\" \"올릭스\" 특허 2026년 12월 / \"EP4849614A1\" neurocrine application number EP / \"EP4849615A1\" neurocrine application number EP / site:data.epo.org \"4 849 614\" CRFR2 Neurocrine",
+          "checked_at": "2026-12-26T20:18:07Z",
+          "reason": "WIPO 연말 공지상 국제출원 공개일은 12월 24일과 30일이며 EPO 주간 공보 발행일은 수요일이다. 26일 발견만으로 신규 공개로 보지 않는다. EP4849614A1·EP4849615A1의 보조 색인 본문은 열리지 않았다. 개별 권리 변동 및 국내 공보는 미확인이다. 크롬 직접 확인 대기.",
           "status": "unverified"
         }
       ],
