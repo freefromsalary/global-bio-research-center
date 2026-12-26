@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:55:47.306Z",
+  "updated_at": "2026-12-26T02:53:21.902Z",
   "items": [
     {
       "section": "clinical",
@@ -430794,6 +430794,467 @@
         "regulatory_hold_confirmed": false
       },
       "updated_at": "2026-12-22T14:47:23Z"
+    },
+    {
+      "report_date": "2026-12-02",
+      "slot": "AM",
+      "collected_at": "2026-12-01T23:11:03Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-12-01T23:11:03Z"
+      },
+      "nct": [
+        "NCT07834372",
+        "NCT07853716"
+      ],
+      "id": "heartflow-rct-enrollment-20261201",
+      "event_key": "heartflow:rewrite-cad-refine-cac:first-patients:20261201",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "Heartflow, 무증상 고위험 관상동맥질환 RCT 2건 첫 환자 등록",
+      "summary": "[사실] REWRITE-CAD(350명)와 REFINE-CAC(500명)는 CCTA 후 플라크 분석 결과를 의사에게 제공하는 군과 통상 관리군을 비교한다. 주요 지표는 90일 지질저하치료 시작·강화 또는 변경이며, 주요 결과는 2028년 4분기 예정이다. [해석] 약물 효능시험이 아닌 영상 기반 치료 의사결정 연구의 진행 소식이다. 신규 임상 등록이나 심혈관 사건 감소 결과로 집계하지 않는다.",
+      "highlight": "회사: Heartflow · 무증상 CAD · 영상 분석 기반 치료 결정 RCT · 결과 미발표",
+      "company": "Heartflow",
+      "drug": "해당 없음(Heartflow Plaque Analysis)",
+      "tags": [
+        "심혈관",
+        "CAD",
+        "첫 환자 등록",
+        "영상 AI",
+        "신규 등록 아님"
+      ],
+      "clinical": {
+        "sponsor": "Heartflow",
+        "conditions": [
+          "무증상 고위험 관상동맥질환"
+        ],
+        "phase": "해당 없음(진료전략·영상기술 RCT)",
+        "enrollment": 850,
+        "status": "첫 환자 등록(회사 발표)",
+        "primary_endpoint": "90일 지질저하치료 시작·강화/변경",
+        "design": "CCTA 후 분석결과 공유 대 통상 관리 무작위 비교"
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "evidence": "회사 공식 첫 환자 등록 발표. 최초 등록일·이전 스냅샷 중요변경 비교로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Heartflow 공식 배포문",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412855/0/en/heartflow-begins-enrollment-in-high-risk-asymptomatic-randomized-controlled-trials-appoints-preventive-cardiology-leader-ron-blankstein-m-d-as-chief-scientific-officer.html"
+        }
+      ],
+      "published_at": "2026-12-01T13:00:00Z",
+      "content_hash": "a5d05a28",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "innocare-zurletrectinib-pediatric-cn-20261127",
+      "event_key": "innocare:zurletrectinib:pediatric-cn-approval:20261127",
+      "section": "news",
+      "kind": "regulatory_approval",
+      "title": "이노케어, 중국서 zurletrectinib 소아 NTRK 융합 고형암 승인",
+      "summary": "[사실] NMPA가 ICP-723의 2~12세 NTRK 융합 양성 고형암 적응증을 승인했다. 기존 12세 이상 허가에 이은 연령 확대이며 소아용 구강붕해정도 소개했다. [해석] 분자진단으로 선별하는 소아 환자의 치료 접근성 확대다. 회사가 제시한 반응률을 타 약제 대비 우월성의 확정 근거로 해석하지 않는다.",
+      "highlight": "성인·청소년에서 소아로 중국 허가 범위 확대",
+      "company": [
+        "InnoCare Pharma"
+      ],
+      "drug": [
+        "zurletrectinib",
+        "ICP-723"
+      ],
+      "tags": [
+        "중국",
+        "NMPA",
+        "소아암",
+        "NTRK",
+        "적응증 확대"
+      ],
+      "sources": [
+        {
+          "label": "InnoCare 공식 발표 · GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/11/27/3411068/0/en/innocare-announces-approval-of-the-next-generation-trk-inhibitor-zurletrectinib-for-the-treatment-of-pediatric-patients-with-solid-tumors-in-china.html"
+        }
+      ],
+      "published_at": "2026-11-27T05:13:00Z",
+      "content_hash": "13e392a2",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "biocon-hertuzo-brazil-20261127",
+      "event_key": "biocon:hertuzo:anvisa-approval:20261127",
+      "section": "news",
+      "kind": "regulatory_approval",
+      "title": "바이오콘, HER2 양성 유방암 바이오시밀러 Hertuzo 브라질 승인",
+      "summary": "[사실] 바이오콘은 파트너 Bionovis에 허여한 pertuzumab 바이오시밀러 Hertuzo가 ANVISA 승인을 받았다고 발표했다. 적응증은 승인 라벨에 따른 HER2 양성 유방암이다. Bionovis·Bahiafarma와의 기존 10년 PDP 공급 협력에 이어진 허가다. [해석] 브라질 공공의료 접근성 확대의 기반이다. 기존 계약을 오늘 새로 체결한 계약으로 집계하지 않는다. 원문은 날짜만 확인되어 회차 내 정확한 발행 시각은 미확인이다.",
+      "highlight": "기존 10년 브라질 공급 협력의 허가 단계 진전",
+      "company": [
+        "Biocon",
+        "Bionovis",
+        "Bahiafarma"
+      ],
+      "drug": [
+        "Hertuzo",
+        "pertuzumab"
+      ],
+      "tags": [
+        "브라질",
+        "ANVISA",
+        "바이오시밀러",
+        "HER2",
+        "발행 시각 미확인"
+      ],
+      "sources": [
+        {
+          "label": "Biocon 공식 발표",
+          "url": "https://www.biocon.com/biocon-announces-approval-for-biosimilar-pertuzumab-in-brazil-through-local-partner-bionovis/"
+        },
+        {
+          "label": "NSE 공식 공시",
+          "url": "https://nsearchives.nseindia.in/corporate/BIOCON_27112026082717_Pressrelease27112026-Signed.pdf"
+        }
+      ],
+      "published_at": null,
+      "content_hash": "215ed620",
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-27",
+      "slot": "PM",
+      "nct": [],
+      "collected_at": "2026-11-27T12:56:09Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-27T12:56:09Z"
+      },
+      "id": "novartis-job-REQ-10093210",
+      "event_key": "job:novartis:REQ-10093210",
+      "section": "social",
+      "kind": "job",
+      "title": "노바티스, 인도 임상개발 과학자 채용 · 임상 데이터 검토 전문가",
+      "summary": "[사실] 공식 공고 REQ-10093210은 임상 데이터 검토, 환자 안전·평가변수 추세 분석과 시험 문서 작성을 맡는 Clinical Development Scientist를 모집한다. 생명과학·보건 관련 고급학위와 임상시험 관련 경험을 요구한다. [해석] 임상개발 운영·과학 역량 채용이다. 특정 질환이나 신규 파이프라인 확대의 증거는 아니다. 공식 페이지 표시일은 11월 26일이나 최초 게시일인지 수정일인지는 확인되지 않아 현재 공고로만 소개한다.",
+      "highlight": "회사: Novartis · 분야: 임상개발 · 전문가: 임상 데이터·환자 안전 분석",
+      "company": [
+        "Novartis"
+      ],
+      "drug": [],
+      "tags": [
+        "임상개발",
+        "인도",
+        "현재 공고",
+        "당일 신규 아님"
+      ],
+      "job": {
+        "id": "REQ-10093210",
+        "field": "임상개발·임상 데이터 검토",
+        "expertise": "생명과학·보건 관련 고급학위, 임상시험 수행·보고 경험 및 GCP 지식",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-27T12:56:09Z",
+        "temporal_status": "current_listing",
+        "status": "active",
+        "displayed_date": "2026-11-26"
+      },
+      "sources": [
+        {
+          "label": "Novartis 공식 채용 공고",
+          "url": "https://www.novartis.com/careers/career-search/job/details/req-10093210-clinical-development-scientist"
+        }
+      ],
+      "published_at": null,
+      "content_hash": "6628c705",
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Novartis / University of Oxford",
+      "drug": [
+        "inclisiran",
+        "Leqvio"
+      ],
+      "nct": [
+        "NCT03705234"
+      ],
+      "tags": [
+        "심혈관",
+        "ASCVD",
+        "siRNA",
+        "3상",
+        "결과 발표"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": "2026-11-23T06:00:00Z",
+      "id": "novartis-orion4-results-20261123",
+      "event_key": "novartis:orion4:topline:2026-11-23",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "title": "노바티스, inclisiran ORION-4 3상서 주요 심혈관 사건 감소 발표",
+      "highlight": "ASCVD 환자 1만6천 명 이상 참여 · 1차 평가변수 충족 · 상세 결과는 2027년 상반기 예정",
+      "summary": "[사실] 노바티스는 ASCVD 환자 대상 ORION-4에서 표준 지질강하치료에 inclisiran을 추가했을 때 주요 심혈관 사건(MACE)이 통계적으로 유의하고 임상적으로 의미 있게 감소했다고 발표했다. 1만6천 명 이상을 무작위 배정한 이중눈가림·위약대조 3상이며 옥스퍼드대와 공동 의뢰했다. 초기·3개월 투여 후 6개월마다 투여한다. 위험비·절대위험 감소 등 상세 수치는 이번 발표에 없고 전체 결과는 2027년 상반기 공개 예정이다. [해석] LDL-C 감소를 넘어 임상 사건 감소 근거를 제시한 점이 핵심이다. 효과 크기·하위군·안전성 세부 평가는 상세 공개 후 가능하다. 국내 급여·허가 변화는 이 발표만으로 확정할 수 없다. 신규 등록이 아닌 기존 시험의 결과 발표다.",
+      "clinical": {
+        "conditions": [
+          "죽상경화성 심혈관질환 (ASCVD)"
+        ],
+        "phase": "PHASE3",
+        "status": "결과 발표",
+        "enrollment": ">16000",
+        "sponsor": "University of Oxford / Novartis",
+        "primary_outcomes": [
+          "관상동맥질환 사망·심근경색·허혈성 뇌졸중·긴급 관상동맥 재관류술 복합 MACE"
+        ]
+      },
+      "clinical_event": {
+        "type": "result",
+        "evidence": "회사 공식 배포 원문 확인. 등록처 신규·필드 변경으로 집계하지 않음."
+      },
+      "sources": [
+        {
+          "label": "Novartis 공식 배포 원문 · GlobeNewswire",
+          "url": "https://rss.globenewswire.com/news-release/2026/11/23/3408011/0/en/twice-yearly-leqvio-inclisiran-reduced-cardiovascular-event-risk-in-first-outcomes-study-of-an-sirna-therapy-in-ascvd.html"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "31e1ed82",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "규제",
+        "priority": 45
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Nykode Therapeutics",
+      "drug": [
+        "abi-suva",
+        "VB10.NEO"
+      ],
+      "nct": [],
+      "tags": [
+        "실적",
+        "컨콜",
+        "암 백신"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": "2026-11-23T06:00:00Z",
+      "id": "nykode-q3-2026-results",
+      "event_key": "nykode:earnings:2026q3",
+      "section": "news",
+      "kind": "earnings",
+      "title": "Nykode 3분기 실적: 현금 6,730만 달러·2029년까지 운영자금 전망",
+      "highlight": "Abili-T 중간 결과는 2027년 예정 · 실적 웹캐스트는 한국시간 23일 22시",
+      "summary": "[사실] Nykode는 9월 말 현금 6,730만 달러와 2029년까지의 운영자금 전망을 발표했다. 두경부암 대상 abi-suva 무작위 2상 Abili-T의 첫 중간 결과는 2027년 예정이며, 보고기간 이후 벨기에에서 프로토콜 승인을 받아 승인 국가가 10개로 늘었다. 실적 발표 웹캐스트는 11월 23일 14시 CET(한국시간 22시) 예정으로 오후 수집 구간 이후다. [해석] 현금 잔액과 운영자금 전망은 임상 결과가 아니다. 운영기간은 회사 추정이며 신규 효능 결과 발표로 해석하지 않는다. 이번 회차에는 아직 열리지 않은 웹캐스트 발언을 포함하지 않았다.",
+      "sources": [
+        {
+          "label": "Nykode 회사 발표 · MFN 공시 배포",
+          "url": "https://www.mfn.se/ob/a/nykode-therapeutics/nykode-therapeutics-quarterly-report-q3-2026-5ae9e1da"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "e131c80f",
+      "research": {
+        "topics": [],
+        "category": "실적·컨콜",
+        "priority": 35
+      }
+    },
+    {
+      "report_date": "2026-11-23",
+      "slot": "PM",
+      "company": "Johnson & Johnson",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "안과",
+        "임상개발",
+        "현재 공고 · 신규 아님"
+      ],
+      "infographic": null,
+      "collected_at": "2026-11-23T08:54:20Z",
+      "published_at": null,
+      "id": "jnj-job-r106638",
+      "event_key": "job:johnson-johnson:r-106638",
+      "section": "social",
+      "kind": "job",
+      "title": "J&J, 안과 초기 임상개발 Clinical Sciences 부디렉터 채용 — 기존 공고 첫 소개",
+      "highlight": "안과 초기 임상·FIH 경험자 · 미국 뉴저지 하이브리드 · 11월 17일 게시",
+      "summary": "[사실] J&J는 안과 초기 임상개발에서 시험 설계·실행과 의료 데이터 검토를 담당할 Associate Director를 모집한다. 과학 관련 학사 이상과 제약·바이오·CRO 등 임상연구개발 경력 6년 이상, 최초 인체투여(FIH) 경험이 필수이며 고급 학위와 안과 개발 경험은 우대한다. 미국 뉴저지 Raritan 또는 Titusville 하이브리드 근무다. 공식 게시일은 11월 17일, 예상 마감은 12월 3일로 이번 수집 구간 신규 공고는 아니다. [해석] 기존 공고를 처음 소개하며 특정 후보물질의 성공이나 조직 확대를 뜻하지 않는다.",
+      "job": {
+        "id": "R-106638",
+        "field": "안과 초기 임상개발·Clinical Sciences",
+        "expertise": "과학 관련 학사 이상, 임상연구개발 6년 이상 및 FIH 경험 필수; 안과 개발·고급학위 우대",
+        "first_posted_at": null,
+        "first_posted_date": "2026-11-17",
+        "first_seen_at": "2026-11-23T08:54:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "sources": [
+        {
+          "label": "J&J 공식 채용 R-106638",
+          "url": "https://www.careers.jnj.com/en/jobs/r-106638/associate-director-clinical-sciences-ophthalmology-early-development/"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T08:54:20Z"
+      },
+      "content_hash": "8a3f2be7",
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
+    },
+    {
+      "id": "job-pfizer-4961972",
+      "event_key": "job:pfizer:4961972",
+      "content_hash": "d980eb42",
+      "report_date": "2026-11-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "화이자, 비만·심혈관대사 후기 임상개발 총괄 채용 — 현재 공고",
+      "summary": "[사실] Global Development Lead(시니어 디렉터)가 담당 자산의 임상전략·시험 설계·허가 제출을 총괄하며 비만 포트폴리오도 지원한다. 제2형 당뇨를 포함한 후기 심혈관대사 개발 경험과 학사+관련 경력 12년 또는 박사+7년을 요구한다. 공고에 ‘27일 전 게시’가 표시되지만 최초 게시일의 정확한 날짜·시각은 확정하지 않았다. 미국·캐나다 복수 근무지 공고이며 하이브리드 조건은 원문 확인 필요. [해석] 기존 공고의 첫 소개로, 신규 조직 확대나 계약 신호로 단정할 수 없다.",
+      "company": "Pfizer",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "현재 공고 · 신규 아님",
+        "비만",
+        "임상개발"
+      ],
+      "sources": [
+        {
+          "label": "Pfizer 공식 채용",
+          "url": "https://www.pfizer.com/about/careers/job/4961972"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-11-23T00:23:20Z",
+      "infographic": null,
+      "highlight": "비만·심혈관대사 후기 임상개발 전문가 채용 · 최초 공고일 미확인",
+      "job": {
+        "id": "4961972",
+        "field": "비만·심혈관대사 후기 임상개발",
+        "expertise": "후기 심혈관대사·제2형 당뇨 임상 리더십, 학사+12년 또는 박사+7년 관련 경력",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-23T00:23:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T00:23:20Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
+    },
+    {
+      "id": "job-regeneron-R51589",
+      "event_key": "job:regeneron:R51589",
+      "content_hash": "90905efa",
+      "report_date": "2026-11-23",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "리제네론, 비만·동반질환 임상개발 시니어 메디컬 디렉터 채용 — 현재 공고",
+      "summary": "[사실] 심혈관·신장·대사 팀에서 비만과 동반질환 개발을 담당한다. 2/3상 설계와 초기 임상 계획·허가 문서를 이끌며 MD 또는 동등 의학 학위와 산업계 임상개발 경력 4년 이상을 요구한다. 내과·내분비·심장 전문 수련을 우대한다. 근무지는 뉴욕 태리타운·매사추세츠 케임브리지·뉴저지 워런이다. 최초 공고일은 미확인으로 이번 회차 신규 채용으로 집계하지 않는다. [해석] 공고로 확인되는 업무 범위이며 특정 약물의 성과나 조직 확대를 입증하지 않는다.",
+      "company": "Regeneron",
+      "drug": [],
+      "nct": [],
+      "tags": [
+        "현재 공고 · 신규 아님",
+        "비만",
+        "임상개발"
+      ],
+      "sources": [
+        {
+          "label": "Regeneron 공식 채용",
+          "url": "https://careers.regeneron.com/de/stellen/r51589/senior-medical-director-clinical-development-cvrenalmetabolism/"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-11-23T00:23:20Z",
+      "infographic": null,
+      "highlight": "비만·심혈관·신장·대사 임상개발 전문가 채용 · 최초 공고일 미확인",
+      "job": {
+        "id": "R51589",
+        "field": "비만·심혈관·신장·대사 임상개발",
+        "expertise": "MD 또는 동등 의학학위, 산업계 임상개발 4년 이상; 내과·내분비·심장 수련 우대",
+        "first_posted_at": null,
+        "first_seen_at": "2026-11-23T00:23:20Z",
+        "temporal_status": "current_listing",
+        "status": "active"
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "reviewed_at": "2026-11-23T00:23:20Z"
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      }
     },
     {
       "report_date": "2026-12-02",
