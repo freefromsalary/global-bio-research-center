@@ -416,7 +416,7 @@
     },
     {
       "name": "KIPRIS 관심 자산·출원인 특허",
-      "url": "https://www.kipris.or.kr/",
+      "url": "https://www.kipris.or.kr/khome/main.do",
       "section": "news",
       "enabled": false,
       "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."

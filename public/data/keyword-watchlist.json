@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:08:00Z",
+  "updated_at": "2026-12-27T13:18:22Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "label": "KIPRIS 특허",
-      "url": "https://www.kipris.or.kr/"
+      "url": "https://www.kipris.or.kr/khome/main.do"
     }
   ],
   "groups": [
@@ -99,12 +99,24 @@
         "유로코르틴2",
         "DD18",
         "CRHR2",
-        "CRF2"
+        "CRF2",
+        "EP4849614A1",
+        "EP25724216.4",
+        "EP4849615A1",
+        "EP25796325.6"
       ],
       "sources": [
         {
           "label": "DD18·UCN2 공식 발표",
           "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=110"
+        },
+        {
+          "label": "뉴로크린 EP4849614A1 · EPO 공개문헌",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html"
+        },
+        {
+          "label": "뉴로크린 EP4849615A1 · EPO 공개문헌",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html"
         }
       ]
     },

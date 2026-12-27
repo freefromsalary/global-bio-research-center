@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:08:00Z",
+  "updated_at": "2026-12-27T13:18:22Z",
   "status": "partial",
   "items": [
     {
@@ -970,6 +970,10 @@
       ],
       "sources": [
         {
+          "label": "EPO 공식 공개문헌 · 출원번호 25724216.4",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html"
+        },
+        {
           "label": "유럽 공개특허 본문 · Google Patents",
           "url": "https://patents.google.com/patent/EP4849614A1/en"
         },
@@ -1032,7 +1036,13 @@
         "ucn2"
       ],
       "content_hash": "fnv1a:f19d50fd",
-      "updated_at": "2026-12-22T16:43:34Z"
+      "updated_at": "2026-12-22T16:43:34Z",
+      "patent_bibliography": {
+        "application_number": "25724216.4",
+        "publication_number": "EP4849614A1",
+        "publication_date": "2026-12-09",
+        "verified_at": "2026-12-27T13:17:48.499Z"
+      }
     },
     {
       "id": "patent-ep4849615a1",
@@ -1053,6 +1063,10 @@
         "지연 보완"
       ],
       "sources": [
+        {
+          "label": "EPO 공식 공개문헌 · 출원번호 25796325.6",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html"
+        },
         {
           "label": "유럽 공개특허 본문 · Google Patents",
           "url": "https://patents.google.com/patent/EP4849615A1/en"
@@ -1116,7 +1130,13 @@
         "ucn2"
       ],
       "content_hash": "fnv1a:737776c0",
-      "updated_at": "2026-12-22T16:43:34Z"
+      "updated_at": "2026-12-22T16:43:34Z",
+      "patent_bibliography": {
+        "application_number": "25796325.6",
+        "publication_number": "EP4849615A1",
+        "publication_date": "2026-12-09",
+        "verified_at": "2026-12-27T13:17:50.643Z"
+      }
     },
     {
       "id": "job-pfizer-4969397",
@@ -9591,6 +9611,88 @@
       "query": "site:anzctr.org.au OLX702A \"OliX\" obesity \"ACTRN\" / site:clinicaltrials.gov \"NCT06410924\" DD01 \"D&D\" / site:trialsearch.who.int \"OLX702A\" OR \"OLX-702A\" Australia / site:olixpharma.com OLX702A Australia phase trial code / site:clinicaltrials.gov OLX702A Eli Lilly NCT / site:ddpharmatech.com DD18 UCN2 2026 December after:2026-12-24 / biopharma \"Dec 27, 2026\" clinical trial release obesity drug approval site:prnewswire.com OR site:businesswire.com / \"OLX702A\" \"ACTRN\" Phase I clinical trial Australia OliX Pharmaceuticals / \"OLX702A\" \"trial registration\" MARC1 Lilly siRNA investigational drug first in human Australia / site:anzctr.org.au \"OliX\" fatty liver oligonucleotide / \"NCT06410924\" \"DD01\" sponsor / site:kind.krx.co.kr OR site:dart.fss.or.kr \"OLX75016\" \"2026-12-27\" 올릭스 / site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.27 / site:linkedin.com/posts \"OLX75016\" OR \"DD18\" UCN2 after:2026-12-24 / site:clinicaltrials.gov \"NCT06410924\" DD01-DN-02 metabolic dysfunction steatohepatitis",
       "reason": "검색 결과만으로 공시·특허 유무를 확정할 수 없어 직접 조회 대상으로 유지했다.",
       "status": "unverified"
+    },
+    {
+      "source": "EPO 공개문헌 EP4849614A1",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:17:48.499Z",
+      "browser_job": 161144323480,
+      "status": "ok",
+      "query": "EP4849614 Neurocrine 09.12.2026 A1",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
+      "reason": "뉴로크린 출원번호 25724216.4, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다."
+    },
+    {
+      "source": "EPO 공개문헌 EP4849615A1",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:17:50.643Z",
+      "browser_job": 161144323480,
+      "status": "ok",
+      "query": "EP4849615 Neurocrine 09.12.2026 A1",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+      "reason": "뉴로크린 출원번호 25796325.6, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다."
+    },
+    {
+      "source": "KIPRIS 검색 홈",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:17:04.904Z",
+      "browser_job": 161143922053,
+      "status": "ok",
+      "query": "KIPRIS 특허 검색",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "reason": "공식 검색 홈의 새 경로를 확인했다. 개별 권리 변동은 미확인이다."
+    },
+    {
+      "source": "EPO 등록부 EP4849614",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:17:06.449Z",
+      "browser_job": 161143922053,
+      "status": "unverified",
+      "query": "4849614 Neurocrine Status",
+      "url": "https://register.epo.org/smartSearch?query=pn%3DEP4849614",
+      "reason": "유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다."
+    },
+    {
+      "source": "EPO 등록부 EP4849615",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:17:07.422Z",
+      "browser_job": 161143922053,
+      "status": "unverified",
+      "query": "4849615 Neurocrine Status",
+      "url": "https://register.epo.org/smartSearch?query=pn%3DEP4849615",
+      "reason": "유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다."
+    },
+    {
+      "source": "길리어드 IR",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:17:07.861Z",
+      "browser_job": 161143922053,
+      "status": "unverified",
+      "query": "Gilead December 22, 2026 ZENDDMYA accelerated approval",
+      "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+      "reason": "웹 본문은 22일 발표로 23일 오전 게재된 기존 사건이다. 서버 브라우저는 403 응답."
+    },
+    {
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 웹·출원인 및 전문매체 검색",
+      "query": "\"EP4849614\" OR \"EP4849615\" site:register.epo.org OR site:data.epo.org Neurocrine CRFR2 / site:epo.org European Patent Register application number search EP publication number link patent status / site:kipris.or.kr 올릭스 MARC1 디앤디파마텍 UCN2 특허 2026 / site:patentscope.wipo.int \"OliX Pharmaceuticals\" OR \"D&D Pharmatech\" after:2026-12-23 / \"December 27, 2026\" pharmaceutical press licensing regulatory obesity FDA biotech news trial MASH after:2026-12-26 / site:data.epo.org \"publication-server\" \"document.html\" EP 2026 A1 NW / site:epo.org European publication server REST v1.2 EP document html B1 A1 publication-dates / site:investors.praxismedicines.com relutrigine FDA December 2026 approval / site:gilead.com December 2026 FDA approval after:2026-12-20 / \"Neurocrine\" \"EP4849614\" application number patent UCN2 / \"EP4849615A1\" corticotropin patent \"Neurocrine\" UCN2 / site:epo.org register deep linking pn publication number SmartSearch year format / site:patentscope.wipo.int \"Neurocrine\" \"CRFR2\" urocortin December 2026 / site:linkedin.com/posts OR site:x.com \"OLX702A\" OR \"zabopegdutide\" after:2026-12-26 before:2026-12-28",
+      "status": "unverified",
+      "checked_at": "2026-12-27T13:18:22Z",
+      "reason": "기존 승인 보도와 심사 예정일 자료를 제외했다. 국내 권리 변동 및 공개 소셜 본문은 미확인이다."
     }
   ],
   "sessions": [
@@ -22053,7 +22155,7 @@
       "report_date": "2026-12-27",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-27T13:08:00Z",
+      "updated_at": "2026-12-27T13:18:22Z",
       "coverage": [
         {
           "source": "디앤디파마텍",
@@ -22371,9 +22473,91 @@
           "query": "site:anzctr.org.au OLX702A \"OliX\" obesity \"ACTRN\" / site:clinicaltrials.gov \"NCT06410924\" DD01 \"D&D\" / site:trialsearch.who.int \"OLX702A\" OR \"OLX-702A\" Australia / site:olixpharma.com OLX702A Australia phase trial code / site:clinicaltrials.gov OLX702A Eli Lilly NCT / site:ddpharmatech.com DD18 UCN2 2026 December after:2026-12-24 / biopharma \"Dec 27, 2026\" clinical trial release obesity drug approval site:prnewswire.com OR site:businesswire.com / \"OLX702A\" \"ACTRN\" Phase I clinical trial Australia OliX Pharmaceuticals / \"OLX702A\" \"trial registration\" MARC1 Lilly siRNA investigational drug first in human Australia / site:anzctr.org.au \"OliX\" fatty liver oligonucleotide / \"NCT06410924\" \"DD01\" sponsor / site:kind.krx.co.kr OR site:dart.fss.or.kr \"OLX75016\" \"2026-12-27\" 올릭스 / site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.27 / site:linkedin.com/posts \"OLX75016\" OR \"DD18\" UCN2 after:2026-12-24 / site:clinicaltrials.gov \"NCT06410924\" DD01-DN-02 metabolic dysfunction steatohepatitis",
           "reason": "검색 결과만으로 공시·특허 유무를 확정할 수 없어 직접 조회 대상으로 유지했다.",
           "status": "unverified"
+        },
+        {
+          "source": "EPO 공개문헌 EP4849614A1",
+          "section": "news",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "checked_at": "2026-12-27T13:17:48.499Z",
+          "browser_job": 161144323480,
+          "status": "ok",
+          "query": "EP4849614 Neurocrine 09.12.2026 A1",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
+          "reason": "뉴로크린 출원번호 25724216.4, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다."
+        },
+        {
+          "source": "EPO 공개문헌 EP4849615A1",
+          "section": "news",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "checked_at": "2026-12-27T13:17:50.643Z",
+          "browser_job": 161144323480,
+          "status": "ok",
+          "query": "EP4849615 Neurocrine 09.12.2026 A1",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+          "reason": "뉴로크린 출원번호 25796325.6, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다."
+        },
+        {
+          "source": "KIPRIS 검색 홈",
+          "section": "news",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "checked_at": "2026-12-27T13:17:04.904Z",
+          "browser_job": 161143922053,
+          "status": "ok",
+          "query": "KIPRIS 특허 검색",
+          "url": "https://www.kipris.or.kr/khome/main.do",
+          "reason": "공식 검색 홈의 새 경로를 확인했다. 개별 권리 변동은 미확인이다."
+        },
+        {
+          "source": "EPO 등록부 EP4849614",
+          "section": "news",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "checked_at": "2026-12-27T13:17:06.449Z",
+          "browser_job": 161143922053,
+          "status": "unverified",
+          "query": "4849614 Neurocrine Status",
+          "url": "https://register.epo.org/smartSearch?query=pn%3DEP4849614",
+          "reason": "유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다."
+        },
+        {
+          "source": "EPO 등록부 EP4849615",
+          "section": "news",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "checked_at": "2026-12-27T13:17:07.422Z",
+          "browser_job": 161143922053,
+          "status": "unverified",
+          "query": "4849615 Neurocrine Status",
+          "url": "https://register.epo.org/smartSearch?query=pn%3DEP4849615",
+          "reason": "유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다."
+        },
+        {
+          "source": "길리어드 IR",
+          "section": "news",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "checked_at": "2026-12-27T13:17:07.861Z",
+          "browser_job": 161143922053,
+          "status": "unverified",
+          "query": "Gilead December 22, 2026 ZENDDMYA accelerated approval",
+          "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+          "reason": "웹 본문은 22일 발표로 23일 오전 게재된 기존 사건이다. 서버 브라우저는 403 응답."
+        },
+        {
+          "section": "news",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 웹·출원인 및 전문매체 검색",
+          "query": "\"EP4849614\" OR \"EP4849615\" site:register.epo.org OR site:data.epo.org Neurocrine CRFR2 / site:epo.org European Patent Register application number search EP publication number link patent status / site:kipris.or.kr 올릭스 MARC1 디앤디파마텍 UCN2 특허 2026 / site:patentscope.wipo.int \"OliX Pharmaceuticals\" OR \"D&D Pharmatech\" after:2026-12-23 / \"December 27, 2026\" pharmaceutical press licensing regulatory obesity FDA biotech news trial MASH after:2026-12-26 / site:data.epo.org \"publication-server\" \"document.html\" EP 2026 A1 NW / site:epo.org European publication server REST v1.2 EP document html B1 A1 publication-dates / site:investors.praxismedicines.com relutrigine FDA December 2026 approval / site:gilead.com December 2026 FDA approval after:2026-12-20 / \"Neurocrine\" \"EP4849614\" application number patent UCN2 / \"EP4849615A1\" corticotropin patent \"Neurocrine\" UCN2 / site:epo.org register deep linking pn publication number SmartSearch year format / site:patentscope.wipo.int \"Neurocrine\" \"CRFR2\" urocortin December 2026 / site:linkedin.com/posts OR site:x.com \"OLX702A\" OR \"zabopegdutide\" after:2026-12-26 before:2026-12-28",
+          "status": "unverified",
+          "checked_at": "2026-12-27T13:18:22Z",
+          "reason": "기존 승인 보도와 심사 예정일 자료를 제외했다. 국내 권리 변동 및 공개 소셜 본문은 미확인이다."
         }
       ],
-      "summary": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다."
+      "summary": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다. 뉴로크린 유럽 공개문헌 2건의 출원번호를 대조했습니다. 12월 9일 자료로, 새 등록이나 권리 이전으로 집계하지 않았습니다."
     }
   ],
   "pending_after_cutoff": [
