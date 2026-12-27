@@ -784,6 +784,76 @@
       "checked_at": "2026-12-27T13:27:18Z",
       "status": "unverified",
       "reason": "일본 등록처의 재개일과 중국 시험별 최초 공개일은 미확인이다. 검색된 과거 공시와 임상 예정일은 제외했다."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "query": "Madrigal / JR_000749 / Clinical Scientist / Apply",
+      "browser_job": 161152306021,
+      "checked_at": "2026-12-27T13:38:52.849Z",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Executive-Director--Clinical-Scientist_JR_000749-1",
+      "reason": "마드리갈 JR_000749 본문이 비어 있어 접수 여부를 확정하지 않았다. 이전 확인 기록상 30일 이상 지난 공고다."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "query": "Madrigal / JR_000735 / Clinical Development / MASH / Apply",
+      "browser_job": 161152306021,
+      "checked_at": "2026-12-27T13:38:53.112Z",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+      "reason": "마드리갈 JR_000735 공식 상세 페이지 요청 제한(429). 검색 색인의 MASH 임상개발 설명만으로 모집 중이라고 판단하지 않았다."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "query": "Biologie Peau / Aulnay / 15 Dec 2026",
+      "browser_job": 161152306021,
+      "checked_at": "2026-12-27T13:38:54.006Z",
+      "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+      "reason": "로레알 피부생물학 47800057280 영어·스페인어 주소가 모두 404를 반환했다. 검색 색인상 12월 15일 자료로 회차에서 제외했다. 마감 여부는 미확인이다."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "query": "Genentech / 202612-132113 / retinal organoids / PhD / Apply",
+      "browser_job": 161152306021,
+      "checked_at": "2026-12-27T13:38:54.619Z",
+      "url": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine_202612-132113",
+      "reason": "제넨텍 202612-132113 로슈 채용 플랫폼 요청 제한(429). 망막 오가노이드 내용은 검색 결과에서만 확인해 게재를 보류했다."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "query": "Genentech / Computational Biology / retinal organoids / PhD / Apply",
+      "browser_job": 161152306021,
+      "checked_at": "2026-12-27T13:39:02.092Z",
+      "url": "https://careers.gene.com/us/en/job/202612-132113/2027-Summer-Intern-Computational-Biology-Medicine",
+      "reason": "제넨텍 202612-132113의 회사 채용 페이지에서 직무 본문이 표시되지 않았다. 로슈 공고와 같은 번호로 관리한다."
+    },
+    {
+      "source": "공개 채용 및 전문매체 검색",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T13:39:28Z",
+      "query": "site:madrigalpharma.wd501.myworkdayjobs.com \"000735\" MASH / site:madrigalpharma.com careers MASH December 2026 \"Director\" US metabolic medical / site:careers.gene.com \"retina\" ophthalmology research scientist December 2026 / site:careers.loreal.com \"hair follicle\" OR \"follicule\" biologie cutanée décembre 2026 / site:careers.lilly.com \"Posted\" \"December 27, 2026\" obesity / site:jobs.bms.com OR site:careers.bms.com \"cardiovascular\" \"December 2026\" clinical development / site:jobs.pfizer.com OR site:pfizer.com careers obesity pipeline \"December 2026\" after:2026-12-24 / \"47800057280\" site:careers.loreal.com peau / \"JR_000749\" Madrigal Clinical Scientist MASH \"2026\" / \"JR_000735\" Madrigal Clinical Development 2026 / \"202612-132113\" Genentech retina workday biology / site:careers.loreal.com \"Ingénieur\" \"Biologie Peau\" 2026 Aulnay / site:jobs.roche.com \"202612-132113\" OR \"retinal organoids\" Genentech / site:linkedin.com/jobs \"202612-132113\" Genentech / \"December 27, 2026\" biotech \"phase 3\" obesity FDA pharma licensing deals after:2026-12-26",
+      "reason": "모발·두피 재생 공고 47068927552는 12월 18일 게재분과 중복돼 제외했다. 허가 예정일은 승인으로 집계하지 않았다."
     }
   ],
   "section_status": {
@@ -798,5 +868,5 @@
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-27T13:27:18Z"
+  "updated_at": "2026-12-27T13:39:28Z"
 }
