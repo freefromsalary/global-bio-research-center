@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:57:06Z",
+  "updated_at": "2026-12-27T13:08:00Z",
   "status": "partial",
   "items": [
     {
@@ -9473,6 +9473,124 @@
       "report_date": "2026-12-27",
       "slot": "PM",
       "reason": "화이자 연구지원 공고와 규제 일정표는 약물 개발 사건으로 집계하지 않았다."
+    },
+    {
+      "source": "ANZCTR 환자군",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "ok",
+      "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "query": "ACTRN12624001111561 / 16/09/2024 / OLX75016-01 / patient cohort / ACTRN12624000023550",
+      "checked_at": "2026-12-27T13:06:41.547Z",
+      "browser_job": 161140105914,
+      "reason": "올릭스 OLX75016-01 환자군은 2024년 9월 16일 등록됐다. 건강인군과 연결된 별도 기록이다."
+    },
+    {
+      "source": "ANZCTR 건강인군",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "ok",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+      "query": "ACTRN12624000023550 / 11/01/2024 / OLX75016-01 / Healthy Volunteers",
+      "checked_at": "2026-12-27T13:06:44.027Z",
+      "browser_job": 161140105914,
+      "reason": "올릭스 OLX75016-01 건강인군은 2024년 1월 11일 등록됐다. 두 코호트를 각각 신규 임상으로 집계하지 않았다."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "unverified",
+      "url": "https://clinicaltrials.gov/study/NCT06410924",
+      "query": "NCT06410924 / DD01 / MASLD",
+      "checked_at": "2026-12-27T13:06:50.946Z",
+      "browser_job": 161140105914,
+      "reason": "미국 등록처 상세 화면에서 필수 항목이 모두 표시되지 않았다."
+    },
+    {
+      "source": "PubMed",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "unverified",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+      "query": "DD01-DN-02 / NCT06410924 / 12-week results",
+      "checked_at": "2026-12-27T13:06:51.283Z",
+      "browser_job": 161140105914,
+      "reason": "논문 초록 웹 본문에서 DD01-DN-02와 NCT06410924를 대조했다. 격리 브라우저는 403으로 직접 확인하지 못했다."
+    },
+    {
+      "source": "KIND",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "status": "ok",
+      "url": "https://kind.krx.co.kr/external/2026/05/27/000151/20260527000196/72095.htm",
+      "query": "2026-05-27 / DD01 / MASH / 임상시험결과",
+      "checked_at": "2026-12-27T13:06:52.340Z",
+      "browser_job": 161140105914,
+      "reason": "KIND의 5월 27일 DD01 2상 결과 정정 자료는 기간 밖이다."
+    },
+    {
+      "source": "디앤디파마텍 DD18",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "status": "ok",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=110",
+      "query": "DD18 / UCN2 / 2026.11.05 / 디앤디파마텍",
+      "checked_at": "2026-12-27T13:06:54.622Z",
+      "browser_job": 161140105914,
+      "reason": "11월 5일 DD18·UCN2 파트너링 논의는 신규 계약이 아니다."
+    },
+    {
+      "source": "디앤디파마텍 연구 소개",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "ok",
+      "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+      "query": "DD01-DN-02 / NCT06410924 / D&D Pharmatech / 12 centers",
+      "checked_at": "2026-12-27T13:07:36.295Z",
+      "browser_job": 161140435994,
+      "reason": "회사 연구 소개에서 DD01-DN-02와 NCT06410924를 대조했다."
+    },
+    {
+      "source": "디앤디파마텍 2상",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "unverified",
+      "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+      "query": "DD01-DN-02 / NCT06410924 / D&D Pharmatech / 2026.05.27",
+      "checked_at": "2026-12-27T13:07:45.156Z",
+      "browser_job": 161140435994,
+      "reason": "연구번호와 근거 필드를 격리 브라우저에서 함께 확인하지 못했다. missing required evidence"
+    },
+    {
+      "source": "ClinicalTrials.gov API",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "clinical",
+      "status": "ok",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+      "query": "NCT06410924 / DD01-DN-02 / studyFirstPostDateStruct",
+      "checked_at": "2026-12-27T13:07:45.460Z",
+      "browser_job": 161140435994,
+      "reason": "미국 등록처 구조화 자료에서 DD01-DN-02와 NCT06410924 및 최초 공개일 필드 존재를 확인했다."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공시·특허·공개 소셜 및 업계 검색",
+      "section": "news",
+      "checked_at": "2026-12-27T13:08:00Z",
+      "query": "site:anzctr.org.au OLX702A \"OliX\" obesity \"ACTRN\" / site:clinicaltrials.gov \"NCT06410924\" DD01 \"D&D\" / site:trialsearch.who.int \"OLX702A\" OR \"OLX-702A\" Australia / site:olixpharma.com OLX702A Australia phase trial code / site:clinicaltrials.gov OLX702A Eli Lilly NCT / site:ddpharmatech.com DD18 UCN2 2026 December after:2026-12-24 / biopharma \"Dec 27, 2026\" clinical trial release obesity drug approval site:prnewswire.com OR site:businesswire.com / \"OLX702A\" \"ACTRN\" Phase I clinical trial Australia OliX Pharmaceuticals / \"OLX702A\" \"trial registration\" MARC1 Lilly siRNA investigational drug first in human Australia / site:anzctr.org.au \"OliX\" fatty liver oligonucleotide / \"NCT06410924\" \"DD01\" sponsor / site:kind.krx.co.kr OR site:dart.fss.or.kr \"OLX75016\" \"2026-12-27\" 올릭스 / site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.27 / site:linkedin.com/posts \"OLX75016\" OR \"DD18\" UCN2 after:2026-12-24 / site:clinicaltrials.gov \"NCT06410924\" DD01-DN-02 metabolic dysfunction steatohepatitis",
+      "reason": "검색 결과만으로 공시·특허 유무를 확정할 수 없어 직접 조회 대상으로 유지했다.",
+      "status": "unverified"
     }
   ],
   "sessions": [
@@ -21935,7 +22053,7 @@
       "report_date": "2026-12-27",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-27T12:57:06Z",
+      "updated_at": "2026-12-27T13:08:00Z",
       "coverage": [
         {
           "source": "디앤디파마텍",
@@ -22135,9 +22253,127 @@
           "report_date": "2026-12-27",
           "slot": "PM",
           "reason": "화이자 연구지원 공고와 규제 일정표는 약물 개발 사건으로 집계하지 않았다."
+        },
+        {
+          "source": "ANZCTR 환자군",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "query": "ACTRN12624001111561 / 16/09/2024 / OLX75016-01 / patient cohort / ACTRN12624000023550",
+          "checked_at": "2026-12-27T13:06:41.547Z",
+          "browser_job": 161140105914,
+          "reason": "올릭스 OLX75016-01 환자군은 2024년 9월 16일 등록됐다. 건강인군과 연결된 별도 기록이다."
+        },
+        {
+          "source": "ANZCTR 건강인군",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+          "query": "ACTRN12624000023550 / 11/01/2024 / OLX75016-01 / Healthy Volunteers",
+          "checked_at": "2026-12-27T13:06:44.027Z",
+          "browser_job": 161140105914,
+          "reason": "올릭스 OLX75016-01 건강인군은 2024년 1월 11일 등록됐다. 두 코호트를 각각 신규 임상으로 집계하지 않았다."
+        },
+        {
+          "source": "ClinicalTrials.gov",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "unverified",
+          "url": "https://clinicaltrials.gov/study/NCT06410924",
+          "query": "NCT06410924 / DD01 / MASLD",
+          "checked_at": "2026-12-27T13:06:50.946Z",
+          "browser_job": 161140105914,
+          "reason": "미국 등록처 상세 화면에서 필수 항목이 모두 표시되지 않았다."
+        },
+        {
+          "source": "PubMed",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "unverified",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+          "query": "DD01-DN-02 / NCT06410924 / 12-week results",
+          "checked_at": "2026-12-27T13:06:51.283Z",
+          "browser_job": 161140105914,
+          "reason": "논문 초록 웹 본문에서 DD01-DN-02와 NCT06410924를 대조했다. 격리 브라우저는 403으로 직접 확인하지 못했다."
+        },
+        {
+          "source": "KIND",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "news",
+          "status": "ok",
+          "url": "https://kind.krx.co.kr/external/2026/05/27/000151/20260527000196/72095.htm",
+          "query": "2026-05-27 / DD01 / MASH / 임상시험결과",
+          "checked_at": "2026-12-27T13:06:52.340Z",
+          "browser_job": 161140105914,
+          "reason": "KIND의 5월 27일 DD01 2상 결과 정정 자료는 기간 밖이다."
+        },
+        {
+          "source": "디앤디파마텍 DD18",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "news",
+          "status": "ok",
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=110",
+          "query": "DD18 / UCN2 / 2026.11.05 / 디앤디파마텍",
+          "checked_at": "2026-12-27T13:06:54.622Z",
+          "browser_job": 161140105914,
+          "reason": "11월 5일 DD18·UCN2 파트너링 논의는 신규 계약이 아니다."
+        },
+        {
+          "source": "디앤디파마텍 연구 소개",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+          "query": "DD01-DN-02 / NCT06410924 / D&D Pharmatech / 12 centers",
+          "checked_at": "2026-12-27T13:07:36.295Z",
+          "browser_job": 161140435994,
+          "reason": "회사 연구 소개에서 DD01-DN-02와 NCT06410924를 대조했다."
+        },
+        {
+          "source": "디앤디파마텍 2상",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "unverified",
+          "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+          "query": "DD01-DN-02 / NCT06410924 / D&D Pharmatech / 2026.05.27",
+          "checked_at": "2026-12-27T13:07:45.156Z",
+          "browser_job": 161140435994,
+          "reason": "연구번호와 근거 필드를 격리 브라우저에서 함께 확인하지 못했다. missing required evidence"
+        },
+        {
+          "source": "ClinicalTrials.gov API",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+          "query": "NCT06410924 / DD01-DN-02 / studyFirstPostDateStruct",
+          "checked_at": "2026-12-27T13:07:45.460Z",
+          "browser_job": 161140435994,
+          "reason": "미국 등록처 구조화 자료에서 DD01-DN-02와 NCT06410924 및 최초 공개일 필드 존재를 확인했다."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공시·특허·공개 소셜 및 업계 검색",
+          "section": "news",
+          "checked_at": "2026-12-27T13:08:00Z",
+          "query": "site:anzctr.org.au OLX702A \"OliX\" obesity \"ACTRN\" / site:clinicaltrials.gov \"NCT06410924\" DD01 \"D&D\" / site:trialsearch.who.int \"OLX702A\" OR \"OLX-702A\" Australia / site:olixpharma.com OLX702A Australia phase trial code / site:clinicaltrials.gov OLX702A Eli Lilly NCT / site:ddpharmatech.com DD18 UCN2 2026 December after:2026-12-24 / biopharma \"Dec 27, 2026\" clinical trial release obesity drug approval site:prnewswire.com OR site:businesswire.com / \"OLX702A\" \"ACTRN\" Phase I clinical trial Australia OliX Pharmaceuticals / \"OLX702A\" \"trial registration\" MARC1 Lilly siRNA investigational drug first in human Australia / site:anzctr.org.au \"OliX\" fatty liver oligonucleotide / \"NCT06410924\" \"DD01\" sponsor / site:kind.krx.co.kr OR site:dart.fss.or.kr \"OLX75016\" \"2026-12-27\" 올릭스 / site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.27 / site:linkedin.com/posts \"OLX75016\" OR \"DD18\" UCN2 after:2026-12-24 / site:clinicaltrials.gov \"NCT06410924\" DD01-DN-02 metabolic dysfunction steatohepatitis",
+          "reason": "검색 결과만으로 공시·특허 유무를 확정할 수 없어 직접 조회 대상으로 유지했다.",
+          "status": "unverified"
         }
       ],
-      "summary": "디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다."
+      "summary": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다."
     }
   ],
   "pending_after_cutoff": [

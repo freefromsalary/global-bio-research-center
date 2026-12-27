@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:57:06Z",
+  "updated_at": "2026-12-27T13:08:00Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -1592,17 +1592,19 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
         "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
         "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
         "https://clinicaltrials.gov/study/NCT06410924",
         "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550"
       ],
-      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
-      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
-      "next_retry_at": "2026-12-26T01:53:37.000Z"
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다. OLX75016-01의 2024년 등록 기록은 건강인군 ACTRN12624000023550, 환자군 ACTRN12624001111561로 구분된다.",
+      "next_action": "연결된 두 코호트는 과거 기준자료로 보존하고 등록처별 신규 공개와 실질 변경만 대조",
+      "next_retry_at": "2026-12-27T14:08:00.000Z"
     },
     {
       "id": "20261224-AM-check-3",
@@ -2153,17 +2155,19 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
         "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
         "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
         "https://clinicaltrials.gov/study/NCT06410924",
         "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550"
       ],
-      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
-      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
-      "next_retry_at": "2026-12-26T01:53:37.000Z"
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다. OLX75016-01의 2024년 등록 기록은 건강인군 ACTRN12624000023550, 환자군 ACTRN12624001111561로 구분된다.",
+      "next_action": "연결된 두 코호트는 과거 기준자료로 보존하고 등록처별 신규 공개와 실질 변경만 대조",
+      "next_retry_at": "2026-12-27T14:08:00.000Z"
     },
     {
       "id": "20261224-PM-check-4",
@@ -2718,17 +2722,19 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
         "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
         "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
         "https://clinicaltrials.gov/study/NCT06410924",
         "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550"
       ],
-      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
-      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
-      "next_retry_at": "2026-12-26T01:53:37.000Z"
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다. OLX75016-01의 2024년 등록 기록은 건강인군 ACTRN12624000023550, 환자군 ACTRN12624001111561로 구분된다.",
+      "next_action": "연결된 두 코호트는 과거 기준자료로 보존하고 등록처별 신규 공개와 실질 변경만 대조",
+      "next_retry_at": "2026-12-27T14:08:00.000Z"
     },
     {
       "id": "20261225-AM-check-4",
@@ -3281,17 +3287,19 @@
       "slot": "PM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
         "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
         "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
         "https://clinicaltrials.gov/study/NCT06410924",
         "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550"
       ],
-      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
-      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
-      "next_retry_at": "2026-12-26T01:53:37.000Z"
+      "evidence": "회차별 원문 대조 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다. OLX75016-01의 2024년 등록 기록은 건강인군 ACTRN12624000023550, 환자군 ACTRN12624001111561로 구분된다.",
+      "next_action": "연결된 두 코호트는 과거 기준자료로 보존하고 등록처별 신규 공개와 실질 변경만 대조",
+      "next_retry_at": "2026-12-27T14:08:00.000Z"
     },
     {
       "id": "20261225-PM-check-4",
@@ -3841,18 +3849,20 @@
       "slot": "AM",
       "verification_goal": "공식 본문·최초 발행일 및 과거 중복 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T00:53:37Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
         "https://clinicaltrials.gov/",
         "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
         "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
         "https://clinicaltrials.gov/study/NCT06410924",
         "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-        "https://pubmed.ncbi.nlm.nih.gov/42480572/"
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550"
       ],
-      "evidence": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다.",
-      "next_action": "미국 등록처 최초 공개일·이전 기록 대조 및 호주 등록처 의뢰자 검색",
-      "next_retry_at": "2026-12-26T01:53:37.000Z"
+      "evidence": "등록처 검색 화면 확인. 개별 연구의 최초 공개일 및 변경 내역 대조 필요 · 브라우저 창 활성화 실패로 직접 검증 대기 디앤디파마텍 공식 발표 두 건에서 자보페그두타이드 2상 연구코드와 미국 등록번호를 연결했다. 과거 연구의 검색어 보완이다. 미국 등록처 상세 필드와 OLX702A의 호주 등록번호는 미확인이다. OLX75016-01의 2024년 등록 기록은 건강인군 ACTRN12624000023550, 환자군 ACTRN12624001111561로 구분된다.",
+      "next_action": "연결된 두 코호트는 과거 기준자료로 보존하고 등록처별 신규 공개와 실질 변경만 대조",
+      "next_retry_at": "2026-12-27T14:08:00.000Z"
     },
     {
       "id": "20261226-AM-check-4",
@@ -4637,15 +4647,17 @@
       "query": "2026년 12월 26일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T19:28:14Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
         "https://www.olixpharma.com/pr/news.php",
         "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
-        "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm"
+        "https://kind.krx.co.kr/external/2025/02/07/000927/20250206001794/72050.htm",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 KIND 계약 공시에서 OLX75016과 OLX702A의 동일성을 대조했다. 호주 등록번호 ACTRN12624001111561은 OliX AU가 의뢰한 연구로 2024년 9월 16일 등록, 2026년 9월 22일 최종 갱신, 최종 31명이다. 기존 임상과 중복되어 신규에서 제외했다. ANZCTR은 12월 18일~1월 4일 제출·갱신 처리를 중단한다고 공지했다.",
-      "next_action": "크롬에서 KIND·ANZCTR 직접 재확인 후 OLX75016 및 릴리 후속 개발 코드로 별도 신규 시험 검색",
-      "next_retry_at": "2026-12-26T20:28:14.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 KIND 계약 공시에서 OLX75016과 OLX702A의 동일성을 대조했다. 호주 등록번호 ACTRN12624001111561은 OliX AU가 의뢰한 연구로 2024년 9월 16일 등록, 2026년 9월 22일 최종 갱신, 최종 31명이다. 기존 임상과 중복되어 신규에서 제외했다. ANZCTR은 12월 18일~1월 4일 제출·갱신 처리를 중단한다고 공지했다. OLX75016-01의 2024년 등록 기록은 건강인군 ACTRN12624000023550, 환자군 ACTRN12624001111561로 구분된다.",
+      "next_action": "연결된 두 코호트는 과거 기준자료로 보존하고 등록처별 신규 공개와 실질 변경만 대조",
+      "next_retry_at": "2026-12-27T14:08:00.000Z"
     },
     {
       "id": "20261226-PM-route-2",
@@ -6343,12 +6355,13 @@
       "slot": "PM",
       "id": "20261227-PM-route-0",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:57:06Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
         "https://www.ddpharmatech.com/board/board.php?bo_table=press",
-        "서버 브라우저 161136139677 https://www.ddpharmatech.com/board/board.php?bo_table=press"
+        "서버 브라우저 161136139677 https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://ddpharmatech.com/board/board.php?bo_table=press&idx=110"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 디앤디파마텍 공식 목록의 11월 12일 지알파 투자와 11월 10일 자보페그두타이드 발표는 조사 기간 밖이다.",
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 디앤디파마텍 공식 목록의 11월 12일 지알파 투자와 11월 10일 자보페그두타이드 발표는 조사 기간 밖이다. 11월 5일 DD18·UCN2 파트너링 논의는 신규 계약이 아니다.",
       "next_action": null,
       "next_retry_at": null
     },
@@ -6488,13 +6501,20 @@
       "slot": "PM",
       "id": "20261227-PM-route-7",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
-        "https://clinicaltrials.gov/"
+        "https://clinicaltrials.gov/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+        "https://clinicaltrials.gov/study/NCT06410924",
+        "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+        "https://clinicaltrials.gov/api/v2/studies/NCT06410924"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 OLX75016-01의 2024년 등록 기록은 건강인군 ACTRN12624000023550, 환자군 ACTRN12624001111561로 구분된다. 미국 등록처 상세 화면에서 필수 항목이 모두 표시되지 않았다. 논문 초록 웹 본문에서 DD01-DN-02와 NCT06410924를 대조했다. 격리 브라우저는 403으로 직접 확인하지 못했다. 회사 연구 소개에서 DD01-DN-02와 NCT06410924를 대조했다. 연구번호와 근거 필드를 격리 브라우저에서 함께 확인하지 못했다. missing required evidence 미국 등록처 구조화 자료에서 DD01-DN-02와 NCT06410924 및 최초 공개일 필드 존재를 확인했다.",
+      "next_action": "연결된 두 코호트는 과거 기준자료로 보존하고 등록처별 신규 공개와 실질 변경만 대조",
+      "next_retry_at": "2026-12-27T14:08:00.000Z"
     },
     {
       "source": "KIND",
@@ -6508,11 +6528,12 @@
       "slot": "PM",
       "id": "20261227-PM-route-8",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T13:08:00Z",
       "attempted_routes": [
-        "https://kind.krx.co.kr/"
+        "https://kind.krx.co.kr/",
+        "https://kind.krx.co.kr/external/2026/05/27/000151/20260527000196/72095.htm"
       ],
-      "evidence": "본문 미표시. 상세 페이지 확인 필요",
+      "evidence": "본문 미표시. 상세 페이지 확인 필요 KIND의 5월 27일 DD01 2상 결과 정정 자료는 기간 밖이다.",
       "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
       "next_retry_at": "2026-12-27T13:41:39.000Z"
     },
