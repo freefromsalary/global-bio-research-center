@@ -1,31 +1,58 @@
 [
   {
-    "id": "20261227-PM-regdate-0",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+    "id": "20261227-PM-jobcheck-0",
+    "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
     "terms": [
-      "NCT06410924",
-      "DD01-DN-02",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
+      "Associate Scientist III, Bioassays",
+      "Senior Manager, Process Development (Oligonucleotides)",
+      "Cardiometabolic Medical Science Liaison"
     ]
   },
   {
-    "id": "20261227-PM-regdate-1",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+    "id": "20261227-PM-jobcheck-1",
+    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301367007",
     "terms": [
-      "DD01-DN-02",
-      "NCT06410924",
-      "12-week results"
+      "Associate Scientist III, Bioassays",
+      "Madison, Wisconsin",
+      "immunoassays",
+      "5+ years"
     ]
   },
   {
-    "id": "20261227-PM-regdate-2",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06815471",
+    "id": "20261227-PM-jobcheck-2",
+    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5214164007",
     "terms": [
-      "NCT06815471",
-      "COR-1167",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
+      "Senior Manager, Process Development",
+      "Verona, Wisconsin",
+      "oligonucleotide synthesis",
+      "4+ years"
+    ]
+  },
+  {
+    "id": "20261227-PM-jobcheck-3",
+    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007",
+    "terms": [
+      "Cardiometabolic Medical Science Liaison",
+      "Office Location: Remote",
+      "Medical Affairs"
+    ]
+  },
+  {
+    "id": "20261227-PM-jobcheck-4",
+    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007",
+    "terms": [
+      "Cardiometabolic Medical Science Liaison",
+      "Office Location: Remote",
+      "territory specific"
+    ]
+  },
+  {
+    "id": "20261227-PM-jobcheck-5",
+    "url": "https://www.novonordisk.com/careers/find-a-job/job-ad.349838.en_GB.html",
+    "terms": [
+      "Advanced Analytics Coordinator",
+      "Brazil",
+      "by December 27, 2026"
     ]
   }
 ]
