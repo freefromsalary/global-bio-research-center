@@ -854,6 +854,124 @@
       "checked_at": "2026-12-27T13:39:28Z",
       "query": "site:madrigalpharma.wd501.myworkdayjobs.com \"000735\" MASH / site:madrigalpharma.com careers MASH December 2026 \"Director\" US metabolic medical / site:careers.gene.com \"retina\" ophthalmology research scientist December 2026 / site:careers.loreal.com \"hair follicle\" OR \"follicule\" biologie cutanée décembre 2026 / site:careers.lilly.com \"Posted\" \"December 27, 2026\" obesity / site:jobs.bms.com OR site:careers.bms.com \"cardiovascular\" \"December 2026\" clinical development / site:jobs.pfizer.com OR site:pfizer.com careers obesity pipeline \"December 2026\" after:2026-12-24 / \"47800057280\" site:careers.loreal.com peau / \"JR_000749\" Madrigal Clinical Scientist MASH \"2026\" / \"JR_000735\" Madrigal Clinical Development 2026 / \"202612-132113\" Genentech retina workday biology / site:careers.loreal.com \"Ingénieur\" \"Biologie Peau\" 2026 Aulnay / site:jobs.roche.com \"202612-132113\" OR \"retinal organoids\" Genentech / site:linkedin.com/jobs \"202612-132113\" Genentech / \"December 27, 2026\" biotech \"phase 3\" obesity FDA pharma licensing deals after:2026-12-26",
       "reason": "모발·두피 재생 공고 47068927552는 12월 18일 게재분과 중복돼 제외했다. 허가 예정일은 승인으로 집계하지 않았다."
+    },
+    {
+      "source": "GSK 에피모스퍼민 인수",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+      "query": "GSK / 07 July 2025 / efimosfermin alfa / Boston Pharmaceuticals",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:46:30.144Z",
+      "browser_job": 161155228721,
+      "status": "ok",
+      "reason": "2025년 7월 7일 공지된 보스턴파마슈티컬스 자산 인수 완료 건이다."
+    },
+    {
+      "source": "GSK BOS-580 명칭",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-s-investigational-liver-therapy-efimosfermin-receives-us-fda-breakthrough-therapy/",
+      "query": "27 April 2026 / Efimosfermin alfa (BOS-580) / MASH / GSK",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:46:30.686Z",
+      "browser_job": 161155228721,
+      "status": "ok",
+      "reason": "2026년 4월 27일 GSK 발표에서 efimosfermin alfa와 BOS-580의 관계를 확인했다."
+    },
+    {
+      "source": "화이자 야오파마 제휴",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+      "query": "December 09, 2025 / YaoPharma / YP05002 / Pfizer",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:46:30.923Z",
+      "browser_job": 161155228721,
+      "status": "unverified",
+      "reason": "2025년 12월 제휴는 과거 자료다. 화이자 웹 본문 확인 후 서버에서 403 응답."
+    },
+    {
+      "source": "ClinicalTrials.gov YP05002",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+      "query": "NCT07089823 / YP05002 / studyFirstPostDateStruct / Healthy Participants",
+      "section": "clinical",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:46:31.267Z",
+      "browser_job": 161155228721,
+      "status": "ok",
+      "reason": "건강인 대상 YP05002 시험 번호 NCT07089823을 대조했다. 신규 시험이나 화이자 직접 의뢰로 분류하지 않는다."
+    },
+    {
+      "source": "GSK 개발 현황",
+      "url": "https://www.gsk.com/en-gb/innovation/pipeline/",
+      "query": "28 October 2026 / GSK / Pipeline",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:46:31.945Z",
+      "browser_job": 161155228721,
+      "status": "ok",
+      "reason": "10월 28일 기준 자료다."
+    },
+    {
+      "source": "화이자 개발 현황",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "query": "November 3, 2026 / Pfizer / Pipeline",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:46:32.128Z",
+      "browser_job": 161155228721,
+      "status": "unverified",
+      "reason": "11월 3일 기준 목록은 웹에서 확인했으나 격리 브라우저에서 403 응답."
+    },
+    {
+      "source": "GSK 306300 · NCT07701993",
+      "url": "https://www.gsk-studyregister.com/trials/306300",
+      "query": "efimosfermin alfa / MASH / Phase 3 / NCT07701993 / 306300",
+      "section": "clinical",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:47:22.076Z",
+      "browser_job": 161155543746,
+      "status": "ok",
+      "reason": "MASH에 따른 보상성 간경변 환자 대상 3상이다. GSK 308623과 구분한다."
+    },
+    {
+      "source": "GSK 308623 · NCT07704892",
+      "url": "https://www.gsk-studyregister.com/trials/308623",
+      "query": "efimosfermin alfa / MASH / Phase 3 / NCT07704892 / 308623",
+      "section": "clinical",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:47:22.694Z",
+      "browser_job": 161155543746,
+      "status": "ok",
+      "reason": "MASH에 따른 보상성 간경변 환자 대상 두 부분으로 구성된 3상이다. GSK 306300과 별도 시험이다."
+    },
+    {
+      "source": "야오파마 공식 제휴 발표",
+      "url": "https://en.yaopharma.com/Item/1966.aspx",
+      "query": "Pfizer / YaoPharma / YP05002 / December 9, 2025",
+      "section": "news",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:47:23.886Z",
+      "browser_job": 161155543746,
+      "status": "unverified",
+      "reason": "야오파마 본문에서 2025년 12월 9일자 계약 안내를 대조했다. 격리 브라우저 로딩 실패."
+    },
+    {
+      "source": "기업 발표·공시·공개 소셜 검색",
+      "query": "site:pfizer.com oral obesity pipeline December 2026 Metsera YaoPharma PF- after:2026-12-20 / site:pfizer.com obesity pipeline \"December 2026\" oral GLP-1 PF- pdf / site:gsk.com/en-gb/media/press-releases after:2026-12-22 MASH acquisition licensing liver / site:olixpharma.com OR site:kind.krx.co.kr OR site:dart.fss.or.kr 올릭스 2026년 12월 27일 올릭스 유상증자 after:2026-12-23 / site:sec.gov/Archives Pfizer obesity deal 2026 after:2026-12-22 / biopharma partnership \"27 December 2026\" clinical trials acquisition ophthalmology after:2026-12-26 / site:gsk.com \"efimosfermin\" \"GSK\" \"BOS\" MASH GSK code alfa / site:clinicaltrials.gov \"efimosfermin\" MASH GSK BOS-580 \"GSK\" / site:clinicaltrials.gov \"YP05002\" Pfizer PF- obesity oral synonyms / site:pfizer.com \"PF-07999415\" YP05002 GIPR oral / \"NCT07089823\" \"YP05002\" YaoPharma sponsor study 2025 phase 1 / \"NCT07701993\" \"GSK\" MASH efimosfermin site:gsk-studyregister.com OR site:clinicaltrials.gov / \"NCT07704892\" GSK MASH clinical study site:gsk-studyregister.com OR site:clinicaltrials.gov / \"December 27, 2026\" site:linkedin.com/posts OR site:x.com \"oral GLP-1\" orforglipron obesity clinical trial after:2026-12-26 before:2026-12-28 / site:yaopharma.com YP05002 Pfizer 2025 辉瑞 / site:businesswire.com \"Pfizer Enters into Exclusive Collaboration\" YP05002 Pfizer YaoPharma 2025",
+      "section": "news",
+      "status": "unverified",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T13:47:56Z",
+      "reason": "임상 식별번호를 대조했으며 과거 계약과 기존 연구는 신규에서 제외했다. 공개 소셜 및 당일 공시 전수 확인은 미완료다."
     }
   ],
   "section_status": {
@@ -868,5 +986,5 @@
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-27T13:39:28Z"
+  "updated_at": "2026-12-27T13:47:56Z"
 }

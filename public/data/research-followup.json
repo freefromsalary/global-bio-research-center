@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:39:28Z",
+  "updated_at": "2026-12-27T13:47:56Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -6406,13 +6406,17 @@
       "slot": "PM",
       "id": "20261227-PM-route-2",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T13:47:56Z",
       "attempted_routes": [
-        "https://www.pfizer.com/newsroom/press-releases"
+        "https://www.pfizer.com/newsroom/press-releases",
+        "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+        "https://www.pfizer.com/science/drug-product-pipeline",
+        "https://en.yaopharma.com/Item/1966.aspx"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 2025년 12월 제휴는 과거 자료다. 화이자 웹 본문 확인 후 서버에서 403 응답. 건강인 대상 YP05002 시험 번호 NCT07089823을 대조했다. 신규 시험이나 화이자 직접 의뢰로 분류하지 않는다. 11월 3일 기준 목록은 웹에서 확인했으나 격리 브라우저에서 403 응답. 야오파마 본문에서 2025년 12월 9일자 계약 안내를 대조했다. 격리 브라우저 로딩 실패.",
+      "next_action": "공식 뉴스룸·공시에서 12월 27일 후속 발표 여부 확인. 대조한 시험 번호를 신규로 재집계하지 않음",
+      "next_retry_at": "2026-12-27T14:47:56.000Z"
     },
     {
       "source": "GSK",
@@ -6426,13 +6430,18 @@
       "slot": "PM",
       "id": "20261227-PM-route-3",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T13:47:56Z",
       "attempted_routes": [
-        "https://www.gsk.com/en-gb/media/press-releases/"
+        "https://www.gsk.com/en-gb/media/press-releases/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-s-investigational-liver-therapy-efimosfermin-receives-us-fda-breakthrough-therapy/",
+        "https://www.gsk.com/en-gb/innovation/pipeline/",
+        "https://www.gsk-studyregister.com/trials/306300",
+        "https://www.gsk-studyregister.com/trials/308623"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 2025년 7월 7일 공지된 보스턴파마슈티컬스 자산 인수 완료 건이다. 2026년 4월 27일 GSK 발표에서 efimosfermin alfa와 BOS-580의 관계를 확인했다. 10월 28일 기준 자료다. MASH에 따른 보상성 간경변 환자 대상 3상이다. GSK 308623과 구분한다. MASH에 따른 보상성 간경변 환자 대상 두 부분으로 구성된 3상이다. GSK 306300과 별도 시험이다.",
+      "next_action": "공식 뉴스룸·공시에서 12월 27일 후속 발표 여부 확인. 대조한 시험 번호를 신규로 재집계하지 않음",
+      "next_retry_at": "2026-12-27T14:47:56.000Z"
     },
     {
       "source": "길리어드",

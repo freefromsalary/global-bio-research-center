@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:18:22Z",
+  "updated_at": "2026-12-27T13:47:56Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -211,7 +211,8 @@
         "야오파마",
         "ecnoglutide injection",
         "에크노글루타이드 주사제",
-        "埃诺格鲁肽注射液"
+        "埃诺格鲁肽注射液",
+        "NCT07089823"
       ],
       "companies": [
         "Pfizer",
@@ -245,6 +246,10 @@
         {
           "label": "중국 본토 주사제 독점 상업화 · 사이윈드",
           "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/132/category_id/5.html"
+        },
+        {
+          "label": "ClinicalTrials.gov YP05002",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823"
         }
       ]
     },
@@ -285,9 +290,31 @@
         "인수",
         "M&A",
         "deal",
-        "계약"
+        "계약",
+        "efimosfermin",
+        "에피모스퍼민",
+        "BOS-580",
+        "NCT07701993",
+        "NCT07704892"
       ],
-      "sources": []
+      "sources": [
+        {
+          "label": "GSK 에피모스퍼민 인수",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/"
+        },
+        {
+          "label": "GSK BOS-580 명칭",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-s-investigational-liver-therapy-efimosfermin-receives-us-fda-breakthrough-therapy/"
+        },
+        {
+          "label": "GSK 306300 · NCT07701993",
+          "url": "https://www.gsk-studyregister.com/trials/306300"
+        },
+        {
+          "label": "GSK 308623 · NCT07704892",
+          "url": "https://www.gsk-studyregister.com/trials/308623"
+        }
+      ]
     },
     {
       "id": "gilead",
