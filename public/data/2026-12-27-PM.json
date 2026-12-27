@@ -2196,6 +2196,192 @@
       "browser_job": 161257705940,
       "reason": "길리어드 캐나다의 16일 델타간염 치료제 협상 소식은 대상 기간 밖이다. 글로벌 제휴 발표는 별도로 확인한다.",
       "section": "news"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "query": "Altimmune / VIEW JOB LISTINGS / serious liver diseases",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:16:35.415Z",
+      "browser_job": 161261653690,
+      "reason": "공식 채용 페이지에서 ApplicantPro 연결 확인. 격리 브라우저 307 응답."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "Current Job Listings / Sign Up For Job Alerts",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:16:39.906Z",
+      "browser_job": 161261653690,
+      "reason": "채용 플랫폼 웹 목록에서 개별 공고일 미확인. 격리 브라우저 503. 검색에 나온 과거 직무기술서 4026781은 현재 접수 근거가 없어 제외."
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets",
+      "query": "Pluripotent Cell Culture / 7 January 2027 / iPSC",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:16:40.997Z",
+      "browser_job": 161261653690,
+      "reason": "췌장섬·iPSC 연구직은 14일 오후 수록. 1월 7일은 접수 마감일이다."
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "url": "https://jobs.csiro.au/job/Canberra%2C-ACT-Molecular-Laboratory-Developer-National-Biodiversity-DNA-Library/1371906566/",
+      "query": "104784 / 21 Dec 2026 / DNA Library",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:16:43.532Z",
+      "browser_job": 161261653690,
+      "reason": "분자유전체 연구직 104784는 21일 오후 수록한 공고다."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+      "query": "8 January 2027 / iPSC-derived astrocytes / Amsterdam UMC",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:16:44.988Z",
+      "browser_job": 161261653690,
+      "reason": "성상세포 지질 대사 박사과정은 23일 오전 수록. 1월 8일은 마감일이다."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/en/research-innovation-careers",
+      "query": "Research & Innovation / Episkin / Melasyl",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:16:45.575Z",
+      "browser_job": 161261653690,
+      "reason": "로레알 연구·혁신 공식 페이지의 채용 검색 연결 경로 확인."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/en/search-jobs",
+      "query": "Research & Innovation / Search Jobs",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:16:52.651Z",
+      "browser_job": 161261653690,
+      "reason": "검색 화면 제목이 확인어와 달라 원문 표기로 재대조."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/en/search-jobs",
+      "query": "Research & Innovation / Your job search results / Filters",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:17:24.743Z",
+      "browser_job": 161262017549,
+      "reason": "공식 구인 검색 화면과 필터 확인. 개별 공고는 별도 대조 필요."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:careers.loreal.com/fr/emploi \"follicule\" biologie cheveux recherche décembre 2026",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:jobs.csiro.au scientist genomics biology \"Dec 2026\" research",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:uu.nl/en/organisation/working-at-utrecht-university/jobs organoid \"2027\" diabetes",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:werkenbijamsterdamumc.nl organoids immunology January 2027 research",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:altimmune.com careers employment pemvidutide clinical development",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:careers.loreal.com/en/job/ \"skin biology\" \"December\" 2026 hair follicle",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:careers.loreal.com/fr/emploi \"biologie\" \"12/2026\" recherche peau in vitro",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:altimmune.applicantpro.com/jobs/ \"Altimmune\" clinical MASH 2026 opening",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 채용 검색",
+      "query": "site:linkedin.com/jobs Altimmune \"December 2026\" clinical development MASH",
+      "checked_at": "2026-12-27T18:17:36Z",
+      "status": "unverified",
+      "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
     }
   ],
   "section_status": {
@@ -2206,9 +2392,9 @@
       "message": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 신규·변경 여부는 별도 검토 중입니다."
     },
     "social": {
-      "message": "공식 발표 시각과 원문을 대조 중입니다. 미확인 자료는 집계에서 제외했습니다."
+      "message": "위트레흐트대·CSIRO·암스테르담 UMC의 기존 공고 3건은 다시 싣지 않았습니다. 다른 공고의 최초 게시일은 확인 중입니다."
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-27T18:07:44Z"
+  "updated_at": "2026-12-27T18:17:36Z"
 }
