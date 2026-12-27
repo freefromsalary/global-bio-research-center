@@ -1,34 +1,65 @@
 [
   {
-    "url": "https://www.gsk-studyregister.com/trials/306300",
-    "id": "20261227-PM-asset-6",
+    "id": "20261227-PM-disclosure-0",
+    "url": "https://t.me/s/olix_official",
     "terms": [
-      "efimosfermin alfa",
-      "MASH",
-      "Phase 3",
-      "NCT07701993",
-      "306300"
+      "올릭스",
+      "OLX702A",
+      "11월 24일"
     ]
   },
   {
-    "url": "https://www.gsk-studyregister.com/trials/308623",
-    "id": "20261227-PM-asset-7",
+    "id": "20261227-PM-disclosure-1",
+    "url": "https://dart.fss.or.kr/dsac001/mainK.do",
     "terms": [
-      "efimosfermin alfa",
-      "MASH",
-      "Phase 3",
-      "NCT07704892",
-      "308623"
+      "코스닥시장",
+      "2026.12.27",
+      "조회된 데이터가 없습니다"
     ]
   },
   {
-    "url": "https://en.yaopharma.com/Item/1966.aspx",
-    "id": "20261227-PM-asset-8",
+    "id": "20261227-PM-disclosure-2",
+    "url": "https://kind.krx.co.kr/disclosure/todaydisclosure.do?method=searchTodayDisclosureMain",
     "terms": [
-      "Pfizer",
-      "YaoPharma",
-      "YP05002",
-      "December 9, 2025"
+      "오늘의공시",
+      "코스닥시장",
+      "2026-12-27"
+    ]
+  },
+  {
+    "id": "20261227-PM-disclosure-3",
+    "url": "https://www.olixpharma.com/pr/news.php",
+    "terms": [
+      "올릭스",
+      "뉴스룸",
+      "IR Book"
+    ]
+  },
+  {
+    "id": "20261227-PM-disclosure-4",
+    "url": "https://www.linkedin.com/company/olix",
+    "terms": [
+      "OliX Pharmaceuticals",
+      "OLX104C",
+      "OLX501A"
+    ]
+  },
+  {
+    "id": "20261227-PM-disclosure-5",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900264",
+    "terms": [
+      "올릭스",
+      "2026.12.23",
+      "증권 발행결과"
+    ]
+  },
+  {
+    "id": "20261227-PM-disclosure-6",
+    "url": "https://dart.fss.or.kr/dsac001/mainAll.do",
+    "terms": [
+      "최근공시",
+      "2026.12.27",
+      "조회된 데이터가 없습니다"
     ]
   }
 ]
