@@ -1,61 +1,31 @@
 [
   {
-    "id": "20261227-PM-registry-0",
-    "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
-    "terms": [
-      "ACTRN12624001111561",
-      "16/09/2024",
-      "OLX75016-01",
-      "patient cohort",
-      "ACTRN12624000023550"
-    ]
-  },
-  {
-    "id": "20261227-PM-registry-1",
-    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
-    "terms": [
-      "ACTRN12624000023550",
-      "11/01/2024",
-      "OLX75016-01",
-      "Healthy Volunteers"
-    ]
-  },
-  {
-    "id": "20261227-PM-registry-2",
-    "url": "https://clinicaltrials.gov/study/NCT06410924",
-    "terms": [
-      "NCT06410924",
-      "DD01",
-      "MASLD"
-    ]
-  },
-  {
-    "id": "20261227-PM-registry-3",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+    "id": "20261227-PM-DD01-0",
+    "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
     "terms": [
       "DD01-DN-02",
       "NCT06410924",
-      "12-week results"
+      "D&D Pharmatech",
+      "12 centers"
     ]
   },
   {
-    "id": "20261227-PM-registry-4",
-    "url": "https://kind.krx.co.kr/external/2026/05/27/000151/20260527000196/72095.htm",
+    "id": "20261227-PM-DD01-1",
+    "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
     "terms": [
-      "2026-05-27",
-      "DD01",
-      "MASH",
-      "임상시험결과"
+      "DD01-DN-02",
+      "NCT06410924",
+      "D&D Pharmatech",
+      "2026.05.27"
     ]
   },
   {
-    "id": "20261227-PM-registry-5",
-    "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=110",
+    "id": "20261227-PM-DD01-2",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
     "terms": [
-      "DD18",
-      "UCN2",
-      "2026.11.05",
-      "디앤디파마텍"
+      "NCT06410924",
+      "DD01-DN-02",
+      "studyFirstPostDateStruct"
     ]
   }
 ]
