@@ -1,52 +1,61 @@
 [
   {
-    "id": "20261226-AM-regeneron-R51108",
-    "url": "https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/",
+    "id": "20261227-PM-registry-0",
+    "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
     "terms": [
-      "R51108",
-      "Tarrytown",
-      "Ocular Immunology",
-      "Regeneron",
-      "flow cytometry",
-      "Apply now"
+      "ACTRN12624001111561",
+      "16/09/2024",
+      "OLX75016-01",
+      "patient cohort",
+      "ACTRN12624000023550"
     ]
   },
   {
-    "id": "20261226-AM-check-33",
-    "url": "https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.350541.en_GB.html",
+    "id": "20261227-PM-registry-1",
+    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
     "terms": [
-      "Novo Nordisk",
-      "Metabolic Care",
-      "Bangalore",
-      "22 December 2026"
+      "ACTRN12624000023550",
+      "11/01/2024",
+      "OLX75016-01",
+      "Healthy Volunteers"
     ]
   },
   {
-    "id": "20261227-PM-route-0",
-    "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+    "id": "20261227-PM-registry-2",
+    "url": "https://clinicaltrials.gov/study/NCT06410924",
     "terms": [
-      "디앤디파마텍",
-      "자보페그두타이드",
-      "2026.11.12"
+      "NCT06410924",
+      "DD01",
+      "MASLD"
     ]
   },
   {
-    "id": "20261227-PM-route-5",
-    "url": "https://news.abbvie.com/news-archive",
+    "id": "20261227-PM-registry-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42480572/",
     "terms": [
-      "AbbVie",
-      "RAY1225",
-      "December 21, 2026"
+      "DD01-DN-02",
+      "NCT06410924",
+      "12-week results"
     ]
   },
   {
-    "id": "20261227-PM-route-6",
-    "url": "https://ir.madrigalpharma.com/news-releases",
+    "id": "20261227-PM-registry-4",
+    "url": "https://kind.krx.co.kr/external/2026/05/27/000151/20260527000196/72095.htm",
     "terms": [
-      "Madrigal",
+      "2026-05-27",
+      "DD01",
       "MASH",
-      "Rezdiffra",
-      "December 21, 2026"
+      "임상시험결과"
+    ]
+  },
+  {
+    "id": "20261227-PM-registry-5",
+    "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=110",
+    "terms": [
+      "DD18",
+      "UCN2",
+      "2026.11.05",
+      "디앤디파마텍"
     ]
   }
 ]
