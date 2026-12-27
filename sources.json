@@ -484,6 +484,13 @@
       "mode": "web_review",
       "enabled": false,
       "reason": "회사 홈페이지에서 연결한 공식 공고 목록. 브라우저 검토 대상이며 서버 자동 수집은 미연결."
+    },
+    {
+      "name": "올릭스 공식 LinkedIn",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix",
+      "enabled": false,
+      "reason": "공개 기업 게시물 대조용. 상대 시각과 실제 발표일·사건일을 구분한다."
     }
   ]
 }
