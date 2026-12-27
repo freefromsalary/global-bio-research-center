@@ -922,7 +922,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-27T12:57:06Z",
+  "updated_at": "2026-12-27T17:57:42Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -2865,6 +2865,30 @@
       "status": "ok",
       "reason": "노보 노디스크 350541 공고는 지원 버튼이 남아 있으나 본문상 지원 기한이 12월 22일로 지났다. 26일 모집 목록에서 제외.",
       "browser_job": 161136139677
+    },
+    {
+      "source": "준시 회사 발표",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+      "query": "December 25, 2026 / Junshi Biosciences / 64.8 months / 33.7 months",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T17:56:49.089Z",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "browser_job": 161253741280,
+      "reason": "25일 발표의 전체생존기간 중앙값 64.8개월 및 33.7개월은 21일 논문과 같다. 웹 본문 확인, 격리 브라우저 접근 제한(403)."
+    },
+    {
+      "source": "JCO 논문",
+      "url": "https://ascopubs.org/doi/full/10.1200/JCO-26-01366",
+      "query": "JUPITER-02 / December 21, 2026 / 64.8 months / 33.7 months",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T17:57:15.409Z",
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "browser_job": 161253907672,
+      "reason": "21일 JCO 논문에서 전체생존 위험비 0.62와 중앙값을 재확인했다. 웹 본문 확인, 격리 브라우저 접근 제한(403)."
     }
   ],
   "section_status": {
