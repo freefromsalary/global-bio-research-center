@@ -1,24 +1,38 @@
 [
   {
-    "id": "abbvie-official-search",
-    "url": "https://careers.abbvie.com/en/jobs",
+    "id": "20261227-PM-verify-0",
+    "url": "https://www.tga.gov.au/news/media-releases",
     "terms": [
-      "AbbVie",
-      "Location",
-      "Job"
+      "Media releases",
+      "24 December 2026",
+      "18 December 2026"
     ]
   },
   {
-    "id": "abbvie-R00146221",
-    "url": "https://careers.abbvie.com/en/job/associate-director-pipeline-commercial-strategy-retina-eye-care-in-mettawa-il-jid-29573",
+    "id": "20261227-PM-verify-1",
+    "url": "https://www.tga.gov.au/news/whats-new",
     "terms": [
-      "R00146221",
-      "Mettawa",
-      "AbbVie",
-      "Retina Eye Care",
-      "Apply",
-      "Bachelor",
-      "marketing experience"
+      "What's new",
+      "24 December 2026",
+      "4 January 2027"
+    ]
+  },
+  {
+    "id": "20261227-PM-verify-2",
+    "url": "https://register.epo.org/application?number=EP25724216&lng=en",
+    "terms": [
+      "EP25724216",
+      "Neurocrine",
+      "Status"
+    ]
+  },
+  {
+    "id": "20261227-PM-verify-3",
+    "url": "https://register.epo.org/application?number=EP25796325&lng=en",
+    "terms": [
+      "EP25796325",
+      "Neurocrine",
+      "Status"
     ]
   }
 ]
