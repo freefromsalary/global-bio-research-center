@@ -1,0 +1,17 @@
+name: Check official research evidence
+on:
+  push:
+    branches: [main]
+    paths: ['review/official.json']
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.56.1
+      - run: node review/verify.mjs
