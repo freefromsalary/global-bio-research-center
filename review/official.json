@@ -1,58 +1,43 @@
 [
   {
-    "id": "20261227-PM-jobcheck-0",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+    "id": "20261227-PM-krroute-0",
+    "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
     "terms": [
-      "Associate Scientist III, Bioassays",
-      "Senior Manager, Process Development (Oligonucleotides)",
-      "Cardiometabolic Medical Science Liaison"
+      "회사별검색",
+      "회사명",
+      "보고서명"
     ]
   },
   {
-    "id": "20261227-PM-jobcheck-1",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301367007",
+    "id": "20261227-PM-krroute-1",
+    "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
     "terms": [
-      "Associate Scientist III, Bioassays",
-      "Madison, Wisconsin",
-      "immunoassays",
-      "5+ years"
+      "특허",
+      "검색"
     ]
   },
   {
-    "id": "20261227-PM-jobcheck-2",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5214164007",
+    "id": "20261227-PM-krroute-2",
+    "url": "https://www.ddpharmatech.com/m52.php",
     "terms": [
-      "Senior Manager, Process Development",
-      "Verona, Wisconsin",
-      "oligonucleotide synthesis",
-      "4+ years"
+      "공시정보",
+      "디앤디파마텍"
     ]
   },
   {
-    "id": "20261227-PM-jobcheck-3",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007",
+    "id": "20261227-PM-krroute-3",
+    "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.27",
     "terms": [
-      "Cardiometabolic Medical Science Liaison",
-      "Office Location: Remote",
-      "Medical Affairs"
+      "2026.12.27",
+      "최근공시"
     ]
   },
   {
-    "id": "20261227-PM-jobcheck-4",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007",
+    "id": "20261227-PM-krroute-4",
+    "url": "https://dart.fss.or.kr/dsac001/mainK.do?selectDate=2026.12.27",
     "terms": [
-      "Cardiometabolic Medical Science Liaison",
-      "Office Location: Remote",
-      "territory specific"
-    ]
-  },
-  {
-    "id": "20261227-PM-jobcheck-5",
-    "url": "https://www.novonordisk.com/careers/find-a-job/job-ad.349838.en_GB.html",
-    "terms": [
-      "Advanced Analytics Coordinator",
-      "Brazil",
-      "by December 27, 2026"
+      "2026.12.27",
+      "코스닥"
     ]
   }
 ]
