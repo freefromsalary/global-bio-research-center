@@ -2112,6 +2112,90 @@
       "slot": "PM",
       "browser_job": 161253741280,
       "reason": "2일 파이퍼 샌들러 행사 확인. 웹 본문 확인, 격리 브라우저 접근 제한(403)."
+    },
+    {
+      "source": "애브비 배포문",
+      "url": "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html",
+      "query": "Dec 21, 2026, 07:30 ET / AbbVie / RAY1225 / $150 million / $2.05 billion",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:06.561Z",
+      "browser_job": 161257705940,
+      "reason": "애브비 배포문에서 21일 미국 동부 07시 30분과 계약 금액을 확인했다. 격리 브라우저 403으로 기존 카드 시각 수정은 보류했다.",
+      "section": "news"
+    },
+    {
+      "source": "올릭스 뉴스룸",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "2026-12-15 / 450억원 / OLX301A / 2026-12-14",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:09.557Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 뉴스룸의 15일 투자 유치와 14일 OLX301A 뉴질랜드 승인 발표는 기존 수록 건이다.",
+      "section": "news"
+    },
+    {
+      "source": "올릭스 공시정보",
+      "url": "https://www.olixpharma.com/ir/public_info.php",
+      "query": "2026/12/23 / 증권 발행결과 / 올릭스",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:12.278Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 공시 목록 최상단은 23일 증권 발행결과다. 기존 수록한 BOLD 납입 공시와 날짜·제목이 일치한다.",
+      "section": "news"
+    },
+    {
+      "source": "올릭스 IR 자료",
+      "url": "https://www.olixpharma.com/ir/irbook.php",
+      "query": "OliX IR BOOK / 2026-08-20",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:14.567Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 IR 자료실 최신 표시일은 8월 20일이다.",
+      "section": "news"
+    },
+    {
+      "source": "올릭스 공지",
+      "url": "https://www.olixpharma.com/pr/notice.php",
+      "query": "개인주주 대상 기업설명회 / 2026-10-15",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:17.011Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 공지사항 상단은 10월 15일 개인주주 설명회 공지다.",
+      "section": "news"
+    },
+    {
+      "source": "화이자 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "12.17.2026 / Pfizer Invites Public / February 2",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:17.221Z",
+      "browser_job": 161257705940,
+      "reason": "화이자 뉴스룸 상단은 17일 발표한 2월 2일 컨콜 예고다. 격리 브라우저 403.",
+      "section": "news"
+    },
+    {
+      "source": "길리어드 캐나다",
+      "url": "https://www.gilead.com/en-ca/news/gilead-concludes-pan-canadian-negotiations-for-hepcludex-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta",
+      "query": "December 16, 2026 / HEPCLUDEX / Gilead",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:17.994Z",
+      "browser_job": 161257705940,
+      "reason": "길리어드 캐나다의 16일 델타간염 치료제 협상 소식은 대상 기간 밖이다. 글로벌 제휴 발표는 별도로 확인한다.",
+      "section": "news"
     }
   ],
   "section_status": {
@@ -2126,5 +2210,5 @@
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-27T17:57:42Z"
+  "updated_at": "2026-12-27T18:07:44Z"
 }

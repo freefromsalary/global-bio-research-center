@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T17:57:42Z",
+  "updated_at": "2026-12-27T18:07:44Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -6378,7 +6378,7 @@
       "source": "올릭스",
       "url": "https://www.olixpharma.com/pr/news.php",
       "section": "news",
-      "status": "pending",
+      "status": "completed",
       "checked_at": "2026-12-27T12:41:39Z",
       "query": "2026년 12월 27일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
       "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
@@ -6386,15 +6386,17 @@
       "slot": "PM",
       "id": "20261227-PM-route-1",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T13:58:15Z",
+      "last_attempt_at": "2026-12-27T18:07:17.011Z",
       "attempted_routes": [
         "https://www.olixpharma.com/pr/news.php",
         "https://t.me/s/olix_official",
-        "https://www.olixpharma.com/pr/news.php"
+        "https://www.olixpharma.com/ir/public_info.php",
+        "https://www.olixpharma.com/ir/irbook.php",
+        "https://www.olixpharma.com/pr/notice.php"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 공식 채널에서 확인한 11월 24일 자료는 조사 기간 밖이다. 올릭스 뉴스룸 경로를 확인했다. 게시물별 날짜 검토는 별도로 필요하다.",
-      "next_action": "공식 게시물의 절대 게시일과 회사 발표일 대조",
-      "next_retry_at": "2026-12-27T14:58:15.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 공식 채널에서 확인한 11월 24일 자료는 조사 기간 밖이다. 올릭스 뉴스룸 경로를 확인했다. 게시물별 날짜 검토는 별도로 필요하다. 올릭스 뉴스룸의 15일 투자 유치와 14일 OLX301A 뉴질랜드 승인 발표는 기존 수록 건이다. 올릭스 공시 목록 최상단은 23일 증권 발행결과다. 기존 수록한 BOLD 납입 공시와 날짜·제목이 일치한다. 올릭스 IR 자료실 최신 표시일은 8월 20일이다. 올릭스 공지사항 상단은 10월 15일 개인주주 설명회 공지다.",
+      "next_action": "회사 뉴스룸·공시·IR·공지 목록 대조 완료. KIND·DART는 별도 관리",
+      "next_retry_at": null
     },
     {
       "source": "화이자",
@@ -6408,7 +6410,7 @@
       "slot": "PM",
       "id": "20261227-PM-route-2",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T13:47:56Z",
+      "last_attempt_at": "2026-12-27T18:07:17.221Z",
       "attempted_routes": [
         "https://www.pfizer.com/newsroom/press-releases",
         "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
@@ -6416,9 +6418,9 @@
         "https://www.pfizer.com/science/drug-product-pipeline",
         "https://en.yaopharma.com/Item/1966.aspx"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 2025년 12월 제휴는 과거 자료다. 화이자 웹 본문 확인 후 서버에서 403 응답. 건강인 대상 YP05002 시험 번호 NCT07089823을 대조했다. 신규 시험이나 화이자 직접 의뢰로 분류하지 않는다. 11월 3일 기준 목록은 웹에서 확인했으나 격리 브라우저에서 403 응답. 야오파마 본문에서 2025년 12월 9일자 계약 안내를 대조했다. 격리 브라우저 로딩 실패.",
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 2025년 12월 제휴는 과거 자료다. 화이자 웹 본문 확인 후 서버에서 403 응답. 건강인 대상 YP05002 시험 번호 NCT07089823을 대조했다. 신규 시험이나 화이자 직접 의뢰로 분류하지 않는다. 11월 3일 기준 목록은 웹에서 확인했으나 격리 브라우저에서 403 응답. 야오파마 본문에서 2025년 12월 9일자 계약 안내를 대조했다. 격리 브라우저 로딩 실패. 화이자 뉴스룸 상단은 17일 발표한 2월 2일 컨콜 예고다. 격리 브라우저 403.",
       "next_action": "공식 뉴스룸·공시에서 12월 27일 후속 발표 여부 확인. 대조한 시험 번호를 신규로 재집계하지 않음",
-      "next_retry_at": "2026-12-27T14:47:56.000Z"
+      "next_retry_at": "2026-12-27T19:07:44.000Z"
     },
     {
       "source": "GSK",
@@ -6457,14 +6459,15 @@
       "slot": "PM",
       "id": "20261227-PM-route-4",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T13:18:22Z",
+      "last_attempt_at": "2026-12-27T18:07:17.994Z",
       "attempted_routes": [
         "https://investors.gilead.com/news/",
-        "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
+        "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+        "https://www.gilead.com/en-ca/news/gilead-concludes-pan-canadian-negotiations-for-hepcludex-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 웹 본문은 22일 발표로 23일 오전 게재된 기존 사건이다. 서버 브라우저는 403 응답.",
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 웹 본문은 22일 발표로 23일 오전 게재된 기존 사건이다. 서버 브라우저는 403 응답. 길리어드 캐나다의 16일 델타간염 치료제 협상 소식은 대상 기간 밖이다. 글로벌 제휴 발표는 별도로 확인한다.",
       "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T14:18:22.000Z"
+      "next_retry_at": "2026-12-27T19:07:44.000Z"
     },
     {
       "source": "애브비",
@@ -6478,15 +6481,15 @@
       "slot": "PM",
       "id": "20261227-PM-route-5",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:57:06Z",
+      "last_attempt_at": "2026-12-27T18:07:06.561Z",
       "attempted_routes": [
         "https://news.abbvie.com/news-archive",
         "서버 브라우저 161136139677 https://news.abbvie.com/news-archive",
         "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 애브비 RAY1225 계약은 22일 이미 수록했다. 격리 브라우저에서 목록 접근 제한, 배포처 추가 확인 필요.",
-      "next_action": "기업 공식 IR 및 공시에서 27일 후속 발표 확인",
-      "next_retry_at": "2026-12-27T13:57:06.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 애브비 RAY1225 계약은 22일 이미 수록했다. 격리 브라우저에서 목록 접근 제한, 배포처 추가 확인 필요. 애브비 배포문에서 21일 미국 동부 07시 30분과 계약 금액을 확인했다. 격리 브라우저 403으로 기존 카드 시각 수정은 보류했다.",
+      "next_action": "레이노벤트 또는 공시 원문으로 계약 배포시간 대조",
+      "next_retry_at": "2026-12-27T19:07:44.000Z"
     },
     {
       "source": "마드리갈",

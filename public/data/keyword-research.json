@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T17:57:42Z",
+  "updated_at": "2026-12-27T18:07:44Z",
   "status": "partial",
   "items": [
     {
@@ -10098,6 +10098,146 @@
       "slot": "PM",
       "status": "unverified",
       "reason": "해당 회차의 신규 사건을 뒷받침할 원문 미확보. 사이트 내부 검증과 구분."
+    },
+    {
+      "source": "애브비 배포문",
+      "url": "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html",
+      "query": "Dec 21, 2026, 07:30 ET / AbbVie / RAY1225 / $150 million / $2.05 billion",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:06.561Z",
+      "browser_job": 161257705940,
+      "reason": "애브비 배포문에서 21일 미국 동부 07시 30분과 계약 금액을 확인했다. 격리 브라우저 403으로 기존 카드 시각 수정은 보류했다."
+    },
+    {
+      "source": "올릭스 뉴스룸",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "2026-12-15 / 450억원 / OLX301A / 2026-12-14",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:09.557Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 뉴스룸의 15일 투자 유치와 14일 OLX301A 뉴질랜드 승인 발표는 기존 수록 건이다."
+    },
+    {
+      "source": "올릭스 공시정보",
+      "url": "https://www.olixpharma.com/ir/public_info.php",
+      "query": "2026/12/23 / 증권 발행결과 / 올릭스",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:12.278Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 공시 목록 최상단은 23일 증권 발행결과다. 기존 수록한 BOLD 납입 공시와 날짜·제목이 일치한다."
+    },
+    {
+      "source": "올릭스 IR 자료",
+      "url": "https://www.olixpharma.com/ir/irbook.php",
+      "query": "OliX IR BOOK / 2026-08-20",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:14.567Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 IR 자료실 최신 표시일은 8월 20일이다."
+    },
+    {
+      "source": "올릭스 공지",
+      "url": "https://www.olixpharma.com/pr/notice.php",
+      "query": "개인주주 대상 기업설명회 / 2026-10-15",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:17.011Z",
+      "browser_job": 161257705940,
+      "reason": "올릭스 공지사항 상단은 10월 15일 개인주주 설명회 공지다."
+    },
+    {
+      "source": "화이자 뉴스룸",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "query": "12.17.2026 / Pfizer Invites Public / February 2",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:17.221Z",
+      "browser_job": 161257705940,
+      "reason": "화이자 뉴스룸 상단은 17일 발표한 2월 2일 컨콜 예고다. 격리 브라우저 403."
+    },
+    {
+      "source": "길리어드 캐나다",
+      "url": "https://www.gilead.com/en-ca/news/gilead-concludes-pan-canadian-negotiations-for-hepcludex-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta",
+      "query": "December 16, 2026 / HEPCLUDEX / Gilead",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "status": "ok",
+      "checked_at": "2026-12-27T18:07:17.994Z",
+      "browser_job": 161257705940,
+      "reason": "길리어드 캐나다의 16일 델타간염 치료제 협상 소식은 대상 기간 밖이다. 글로벌 제휴 발표는 별도로 확인한다."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 검색 보조 대조",
+      "query": "site:gsk.com/en-gb/media/press-releases/ \"December 2026\" licensing acquisition GSK after:2026-12-20",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:44Z",
+      "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 검색 보조 대조",
+      "query": "site:gilead.com/news/news-details/2026 \"December\" partnership after:2026-12-21",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:44Z",
+      "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 검색 보조 대조",
+      "query": "site:olixpharma.com \"2026.12\" 올릭스 공지사항 IR 12월",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:44Z",
+      "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 검색 보조 대조",
+      "query": "site:prnewswire.com Abbvie RAY1225 2026 December license agreement",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:44Z",
+      "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 검색 보조 대조",
+      "query": "\"올릭스\" \"증권 발행결과\" \"2026.12.23\" 납입 전환우선주",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:44Z",
+      "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 검색 보조 대조",
+      "query": "site:kind.krx.co.kr \"올릭스\" \"2026년 12월 23일\" 유상증자 450억",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:44Z",
+      "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "source": "공개 검색 보조 대조",
+      "query": "site:dart.fss.or.kr \"올릭스\" \"2026.12.23\" 증권발행결과",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:07:44Z",
+      "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
     }
   ],
   "sessions": [
@@ -22618,7 +22758,7 @@
       "report_date": "2026-12-27",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-27T17:57:42Z",
+      "updated_at": "2026-12-27T18:07:44Z",
       "coverage": [
         {
           "source": "디앤디파마텍",
@@ -23365,9 +23505,149 @@
           "slot": "PM",
           "status": "unverified",
           "reason": "해당 회차의 신규 사건을 뒷받침할 원문 미확보. 사이트 내부 검증과 구분."
+        },
+        {
+          "source": "애브비 배포문",
+          "url": "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html",
+          "query": "Dec 21, 2026, 07:30 ET / AbbVie / RAY1225 / $150 million / $2.05 billion",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:06.561Z",
+          "browser_job": 161257705940,
+          "reason": "애브비 배포문에서 21일 미국 동부 07시 30분과 계약 금액을 확인했다. 격리 브라우저 403으로 기존 카드 시각 수정은 보류했다."
+        },
+        {
+          "source": "올릭스 뉴스룸",
+          "url": "https://www.olixpharma.com/pr/news.php",
+          "query": "2026-12-15 / 450억원 / OLX301A / 2026-12-14",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-27T18:07:09.557Z",
+          "browser_job": 161257705940,
+          "reason": "올릭스 뉴스룸의 15일 투자 유치와 14일 OLX301A 뉴질랜드 승인 발표는 기존 수록 건이다."
+        },
+        {
+          "source": "올릭스 공시정보",
+          "url": "https://www.olixpharma.com/ir/public_info.php",
+          "query": "2026/12/23 / 증권 발행결과 / 올릭스",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-27T18:07:12.278Z",
+          "browser_job": 161257705940,
+          "reason": "올릭스 공시 목록 최상단은 23일 증권 발행결과다. 기존 수록한 BOLD 납입 공시와 날짜·제목이 일치한다."
+        },
+        {
+          "source": "올릭스 IR 자료",
+          "url": "https://www.olixpharma.com/ir/irbook.php",
+          "query": "OliX IR BOOK / 2026-08-20",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-27T18:07:14.567Z",
+          "browser_job": 161257705940,
+          "reason": "올릭스 IR 자료실 최신 표시일은 8월 20일이다."
+        },
+        {
+          "source": "올릭스 공지",
+          "url": "https://www.olixpharma.com/pr/notice.php",
+          "query": "개인주주 대상 기업설명회 / 2026-10-15",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-27T18:07:17.011Z",
+          "browser_job": 161257705940,
+          "reason": "올릭스 공지사항 상단은 10월 15일 개인주주 설명회 공지다."
+        },
+        {
+          "source": "화이자 뉴스룸",
+          "url": "https://www.pfizer.com/newsroom/press-releases",
+          "query": "12.17.2026 / Pfizer Invites Public / February 2",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:17.221Z",
+          "browser_job": 161257705940,
+          "reason": "화이자 뉴스룸 상단은 17일 발표한 2월 2일 컨콜 예고다. 격리 브라우저 403."
+        },
+        {
+          "source": "길리어드 캐나다",
+          "url": "https://www.gilead.com/en-ca/news/gilead-concludes-pan-canadian-negotiations-for-hepcludex-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta",
+          "query": "December 16, 2026 / HEPCLUDEX / Gilead",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "status": "ok",
+          "checked_at": "2026-12-27T18:07:17.994Z",
+          "browser_job": 161257705940,
+          "reason": "길리어드 캐나다의 16일 델타간염 치료제 협상 소식은 대상 기간 밖이다. 글로벌 제휴 발표는 별도로 확인한다."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 검색 보조 대조",
+          "query": "site:gsk.com/en-gb/media/press-releases/ \"December 2026\" licensing acquisition GSK after:2026-12-20",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:44Z",
+          "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 검색 보조 대조",
+          "query": "site:gilead.com/news/news-details/2026 \"December\" partnership after:2026-12-21",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:44Z",
+          "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 검색 보조 대조",
+          "query": "site:olixpharma.com \"2026.12\" 올릭스 공지사항 IR 12월",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:44Z",
+          "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 검색 보조 대조",
+          "query": "site:prnewswire.com Abbvie RAY1225 2026 December license agreement",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:44Z",
+          "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 검색 보조 대조",
+          "query": "\"올릭스\" \"증권 발행결과\" \"2026.12.23\" 납입 전환우선주",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:44Z",
+          "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 검색 보조 대조",
+          "query": "site:kind.krx.co.kr \"올릭스\" \"2026년 12월 23일\" 유상증자 450억",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:44Z",
+          "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
+        },
+        {
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "source": "공개 검색 보조 대조",
+          "query": "site:dart.fss.or.kr \"올릭스\" \"2026.12.23\" 증권발행결과",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:07:44Z",
+          "reason": "기존 발표의 중복 및 게시일 조사. 해당 기간의 신규 공시로 확정하지 않음."
         }
       ],
-      "summary": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다. 뉴로크린 유럽 공개문헌 2건의 출원번호를 대조했습니다. 12월 9일 자료로, 새 등록이나 권리 이전으로 집계하지 않았습니다."
+      "summary": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다. 뉴로크린 유럽 공개문헌 2건의 출원번호를 대조했습니다. 12월 9일 자료로, 새 등록이나 권리 이전으로 집계하지 않았습니다. 올릭스 뉴스룸·공시·IR·공지 목록을 대조해 14일 OLX301A 승인, 15일 투자 유치 및 23일 납입 공시의 중복을 제외했습니다."
     }
   ],
   "pending_after_cutoff": [
