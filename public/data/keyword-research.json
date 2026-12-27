@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:58:15Z",
+  "updated_at": "2026-12-27T14:08:58Z",
   "status": "partial",
   "items": [
     {
@@ -10021,6 +10021,16 @@
       "checked_at": "2026-12-27T13:58:15Z",
       "status": "unverified",
       "reason": "과거 임상 단계와 유상증자 발표를 제외했다. 일자별 공시 결과 대조는 진행 중이다."
+    },
+    {
+      "source": "공개 웹·기업 채용 및 전문매체",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "query": "site:jobs.smartrecruiters.com/AbbVie \"retina\" or ophthalmology scientist December 2026 / site:jobs.smartrecruiters.com/AbbVie \"MASH\" liver \"clinical\" development / site:careers.abbvie.com \"obesity\" metabolic disease scientist 2026 / site:careers.alnylam.com OR site:alnylam.com \"cardiometabolic\" scientist jobs December 2026 / site:jobs.ionis.com OR site:ionis.com cardiometabolic medical director obesity \"careers\" 2026 / site:careers.astrazeneca.com \"December 2026\" \"Obesity\" scientist \"Date posted\" / site:novartis.com/careers \"Dec\" 2026 \"retina\" job December clinical ophthalmology / site:jobs.sanofi.com \"12/27/2026\" scientist immunology December / \"Associate Director, Pipeline Commercial Strategy\" Retina site:careers.abbvie.com Chicago job / \"1410720800\" Alnylam \"metabolomics\" Cambridge date scientist / \"R-112456\" \"Scientist\" site:careers.jnj.com / \"REQ-30460\" Vertex fellow research T1D site:vrtx.com OR site:myworkdayjobs.com / site:investors.madrigalpharma.com OR site:abbvie.com OR site:gilead.com \"December 27, 2026\" MASH obesity liver BD / \"December 27, 2026\" biotech investment clinical development site:fiercebiotech.com OR site:biopharmadive.com OR site:reuters.com",
+      "checked_at": "2026-12-27T14:08:58Z",
+      "status": "unverified",
+      "reason": "안과·대사 연구직과 MASH 관련 사업개발을 검색했다. 마감일과 최초 공개일이 불분명한 공고는 회차 내 신규로 집계하지 않았다."
     }
   ],
   "sessions": [
@@ -22541,7 +22551,7 @@
       "report_date": "2026-12-27",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-27T13:58:15Z",
+      "updated_at": "2026-12-27T14:08:58Z",
       "coverage": [
         {
           "source": "디앤디파마텍",
@@ -23211,6 +23221,16 @@
           "checked_at": "2026-12-27T13:58:15Z",
           "status": "unverified",
           "reason": "과거 임상 단계와 유상증자 발표를 제외했다. 일자별 공시 결과 대조는 진행 중이다."
+        },
+        {
+          "source": "공개 웹·기업 채용 및 전문매체",
+          "section": "social",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "query": "site:jobs.smartrecruiters.com/AbbVie \"retina\" or ophthalmology scientist December 2026 / site:jobs.smartrecruiters.com/AbbVie \"MASH\" liver \"clinical\" development / site:careers.abbvie.com \"obesity\" metabolic disease scientist 2026 / site:careers.alnylam.com OR site:alnylam.com \"cardiometabolic\" scientist jobs December 2026 / site:jobs.ionis.com OR site:ionis.com cardiometabolic medical director obesity \"careers\" 2026 / site:careers.astrazeneca.com \"December 2026\" \"Obesity\" scientist \"Date posted\" / site:novartis.com/careers \"Dec\" 2026 \"retina\" job December clinical ophthalmology / site:jobs.sanofi.com \"12/27/2026\" scientist immunology December / \"Associate Director, Pipeline Commercial Strategy\" Retina site:careers.abbvie.com Chicago job / \"1410720800\" Alnylam \"metabolomics\" Cambridge date scientist / \"R-112456\" \"Scientist\" site:careers.jnj.com / \"REQ-30460\" Vertex fellow research T1D site:vrtx.com OR site:myworkdayjobs.com / site:investors.madrigalpharma.com OR site:abbvie.com OR site:gilead.com \"December 27, 2026\" MASH obesity liver BD / \"December 27, 2026\" biotech investment clinical development site:fiercebiotech.com OR site:biopharmadive.com OR site:reuters.com",
+          "checked_at": "2026-12-27T14:08:58Z",
+          "status": "unverified",
+          "reason": "안과·대사 연구직과 MASH 관련 사업개발을 검색했다. 마감일과 최초 공개일이 불분명한 공고는 회차 내 신규로 집계하지 않았다."
         }
       ],
       "summary": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다. 뉴로크린 유럽 공개문헌 2건의 출원번호를 대조했습니다. 12월 9일 자료로, 새 등록이나 권리 이전으로 집계하지 않았습니다."

@@ -56,14 +56,22 @@ jobs:
       - name: Preserve report and source coverage
         if: steps.collection.outcome == 'success' || steps.collection.outcome == 'failure'
         run: |
-          node scripts/build-archive.mjs "$REPORT_DATE" "$SLOT"
           git config user.name 'research-archive[bot]'
           git config user.email 'research-archive[bot]@users.noreply.github.com'
-          git add public/data
-          if ! git diff --cached --quiet; then
+          # Keep the collected input and rebuild against the latest main on a race.
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin refs/heads/main
+            base=$(git rev-parse FETCH_HEAD)
+            git switch --detach "$base"
+            node scripts/build-archive.mjs "$REPORT_DATE" "$SLOT"
+            git add public/data
+            if git diff --cached --quiet; then break; fi
             git commit -m "Archive $REPORT_DATE $SLOT official sources"
-            git push
-          fi
+            if git push origin HEAD:refs/heads/main; then break; fi
+            git fetch --no-tags origin refs/heads/main
+            if [ "$(git rev-parse FETCH_HEAD)" = "$base" ] || [ "$attempt" = 3 ]; then exit 1; fi
+            echo "Main changed while saving. Rebuilding from the latest archive."
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:

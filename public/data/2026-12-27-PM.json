@@ -1066,6 +1066,112 @@
       "checked_at": "2026-12-27T13:58:15Z",
       "status": "unverified",
       "reason": "과거 임상 단계와 유상증자 발표를 제외했다. 일자별 공시 결과 대조는 진행 중이다."
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://careers.abbvie.com/job/principal-scientist-i-obesity-neurobiology-in-north-chicago-il-jid-34014",
+      "query": "AbbVie / Obesity Neurobiology / Apply",
+      "reason": "애브비 비만 신경생물학 공고 주소는 404로 모집 여부 미확인.",
+      "checked_at": "2026-12-27T14:06:24.237Z",
+      "browser_job": 161162766223,
+      "status": "unverified"
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016726126-associate-director-pipeline-commercial-strategy-retina-eye-care",
+      "query": "AbbVie / Retina Eye Care / retina market / qualifications",
+      "reason": "애브비 망막 전략 직무는 회차 마감 후 처음 발견했다. 게시일 미확인으로 27일 신규 집계에서 제외했다.",
+      "checked_at": "2026-12-27T14:06:25.250Z",
+      "browser_job": 161162766223,
+      "status": "ok"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://opportunities.alnylam.com/job/Cambridge-Scientist-MA-02142/1410720800/",
+      "query": "Alnylam / Metabolomics / Apply now",
+      "reason": "앨나일람 1410720800 상세 페이지 로딩 실패.",
+      "checked_at": "2026-12-27T14:06:25.510Z",
+      "browser_job": 161162766223,
+      "status": "unverified"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+      "query": "Ionis Pharmaceuticals / Opportunities",
+      "reason": "아이오니스 공식 UKG 목록에서 개별 공고 본문 미표시.",
+      "checked_at": "2026-12-27T14:06:33.117Z",
+      "browser_job": 161162766223,
+      "status": "unverified"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/Sr-Scientist--Inflammation-Biomarkers-and-Translational-Research_R0054036-2",
+      "query": "Gilead / R0054036 / Inflammation / Apply",
+      "reason": "길리어드 R0054036 요청 제한.",
+      "checked_at": "2026-12-27T14:06:33.386Z",
+      "browser_job": 161162766223,
+      "status": "unverified"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Stem-Cell-Research-Scientist_REQ-29934",
+      "query": "Vertex / REQ-29934 / Stem Cell / Apply",
+      "reason": "버텍스 REQ-29934 요청 제한.",
+      "checked_at": "2026-12-27T14:06:33.624Z",
+      "browser_job": 161162766223,
+      "status": "unverified"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/T1D--Research-Fellow_REQ-30460",
+      "query": "Vertex / REQ-30460 / T1D / Apply",
+      "reason": "버텍스 REQ-30460 요청 제한.",
+      "checked_at": "2026-12-27T14:06:33.860Z",
+      "browser_job": 161162766223,
+      "status": "unverified"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "url": "https://www.careers.jnj.com/ja-jp/jobs/r-112456/scientist-ophthalmology-discovery/",
+      "query": "Johnson / R-112456 / Ophthalmology",
+      "reason": "존슨앤드존슨 R-112456은 공식 일본어 페이지 접근 제한. 검색 색인상 11월 30일 게시로 신규에서 제외했다.",
+      "checked_at": "2026-12-27T14:06:34.149Z",
+      "browser_job": 161162766223,
+      "status": "unverified"
+    },
+    {
+      "source": "공개 웹·기업 채용 및 전문매체",
+      "section": "social",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "query": "site:jobs.smartrecruiters.com/AbbVie \"retina\" or ophthalmology scientist December 2026 / site:jobs.smartrecruiters.com/AbbVie \"MASH\" liver \"clinical\" development / site:careers.abbvie.com \"obesity\" metabolic disease scientist 2026 / site:careers.alnylam.com OR site:alnylam.com \"cardiometabolic\" scientist jobs December 2026 / site:jobs.ionis.com OR site:ionis.com cardiometabolic medical director obesity \"careers\" 2026 / site:careers.astrazeneca.com \"December 2026\" \"Obesity\" scientist \"Date posted\" / site:novartis.com/careers \"Dec\" 2026 \"retina\" job December clinical ophthalmology / site:jobs.sanofi.com \"12/27/2026\" scientist immunology December / \"Associate Director, Pipeline Commercial Strategy\" Retina site:careers.abbvie.com Chicago job / \"1410720800\" Alnylam \"metabolomics\" Cambridge date scientist / \"R-112456\" \"Scientist\" site:careers.jnj.com / \"REQ-30460\" Vertex fellow research T1D site:vrtx.com OR site:myworkdayjobs.com / site:investors.madrigalpharma.com OR site:abbvie.com OR site:gilead.com \"December 27, 2026\" MASH obesity liver BD / \"December 27, 2026\" biotech investment clinical development site:fiercebiotech.com OR site:biopharmadive.com OR site:reuters.com",
+      "checked_at": "2026-12-27T14:08:58Z",
+      "status": "unverified",
+      "reason": "안과·대사 연구직과 MASH 관련 사업개발을 검색했다. 마감일과 최초 공개일이 불분명한 공고는 회차 내 신규로 집계하지 않았다."
     }
   ],
   "section_status": {
@@ -1080,5 +1186,5 @@
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-27T13:58:15Z"
+  "updated_at": "2026-12-27T14:08:58Z"
 }

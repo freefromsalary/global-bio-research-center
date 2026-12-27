@@ -438,6 +438,13 @@
       "section": "social",
       "url": "https://www.linkedin.com/company/olix",
       "mode": "web_review"
+    },
+    {
+      "section": "social",
+      "name": "AbbVie 공식 채용",
+      "company": "AbbVie",
+      "url": "https://careers.abbvie.com/en/jobs",
+      "mode": "web_review"
     }
   ]
 }

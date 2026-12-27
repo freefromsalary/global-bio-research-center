@@ -491,6 +491,14 @@
       "url": "https://www.linkedin.com/company/olix",
       "enabled": false,
       "reason": "공개 기업 게시물 대조용. 상대 시각과 실제 발표일·사건일을 구분한다."
+    },
+    {
+      "section": "social",
+      "name": "AbbVie 공식 채용",
+      "company": "AbbVie",
+      "url": "https://careers.abbvie.com/en/jobs",
+      "enabled": false,
+      "reason": "공식 직무 상세와 공고번호를 브라우저에서 대조한다."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:58:15Z",
+  "updated_at": "2026-12-27T14:08:58Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -6840,13 +6840,14 @@
       "slot": "PM",
       "id": "20261227-PM-route-22",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T14:08:58Z",
       "attempted_routes": [
-        "https://www.alnylam.com/careers#jsblk-search"
+        "https://www.alnylam.com/careers#jsblk-search",
+        "https://opportunities.alnylam.com/job/Cambridge-Scientist-MA-02142/1410720800/"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 앨나일람 1410720800 상세 페이지 로딩 실패.",
+      "next_action": "기업별 공식 직무 검색 목록과 게시일 대조. 요청 제한 중 재접속 보류",
+      "next_retry_at": "2026-12-27T15:08:58.000Z"
     },
     {
       "source": "Ionis Pharmaceuticals 공식 채용",
@@ -6860,13 +6861,14 @@
       "slot": "PM",
       "id": "20261227-PM-route-23",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T14:08:58Z",
       "attempted_routes": [
-        "https://ionis.com/careers"
+        "https://ionis.com/careers",
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q="
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 아이오니스 공식 UKG 목록에서 개별 공고 본문 미표시.",
+      "next_action": "기업별 공식 직무 검색 목록과 게시일 대조. 요청 제한 중 재접속 보류",
+      "next_retry_at": "2026-12-27T15:08:58.000Z"
     },
     {
       "source": "Merck & Co. (MSD) 공식 채용",
@@ -7020,13 +7022,14 @@
       "slot": "PM",
       "id": "20261227-PM-route-31",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T14:08:58Z",
       "attempted_routes": [
-        "https://www.gilead.com/careers"
+        "https://www.gilead.com/careers",
+        "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/Sr-Scientist--Inflammation-Biomarkers-and-Translational-Research_R0054036-2"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 길리어드 R0054036 요청 제한.",
+      "next_action": "기업별 공식 직무 검색 목록과 게시일 대조. 요청 제한 중 재접속 보류",
+      "next_retry_at": "2026-12-27T15:08:58.000Z"
     },
     {
       "source": "Regeneron 공식 채용",
@@ -7060,13 +7063,15 @@
       "slot": "PM",
       "id": "20261227-PM-route-33",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T14:08:58Z",
       "attempted_routes": [
-        "https://www.vrtx.com/careers/"
+        "https://www.vrtx.com/careers/",
+        "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Stem-Cell-Research-Scientist_REQ-29934",
+        "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/T1D--Research-Fellow_REQ-30460"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 버텍스 REQ-29934 요청 제한. 버텍스 REQ-30460 요청 제한.",
+      "next_action": "기업별 공식 직무 검색 목록과 게시일 대조. 요청 제한 중 재접속 보류",
+      "next_retry_at": "2026-12-27T15:08:58.000Z"
     },
     {
       "source": "Johnson & Johnson 공식 채용",
@@ -7080,13 +7085,14 @@
       "slot": "PM",
       "id": "20261227-PM-route-34",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T14:08:58Z",
       "attempted_routes": [
-        "https://www.careers.jnj.com/"
+        "https://www.careers.jnj.com/",
+        "https://www.careers.jnj.com/ja-jp/jobs/r-112456/scientist-ophthalmology-discovery/"
       ],
-      "evidence": "웹 조회 오류. 다른 공식 경로 확인 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹 조회 오류. 다른 공식 경로 확인 필요 존슨앤드존슨 R-112456은 공식 일본어 페이지 접근 제한. 검색 색인상 11월 30일 게시로 신규에서 제외했다.",
+      "next_action": "기업별 공식 직무 검색 목록과 게시일 대조. 요청 제한 중 재접속 보류",
+      "next_retry_at": "2026-12-27T15:08:58.000Z"
     },
     {
       "source": "L’Oréal 공식 연구·혁신 채용",
@@ -7284,6 +7290,26 @@
       "evidence": "뉴로크린 출원번호 25796325.6, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다. 유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다.",
       "next_action": "요청 제한 해제 후 출원번호 기준 EPO 등록부 이력 확인",
       "next_retry_at": "2026-12-27T14:18:22.000Z"
+    },
+    {
+      "id": "20261228-AM-abbvie-R00146221",
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "source": "AbbVie 공식 채용",
+      "url": "https://careers.abbvie.com/en/job/associate-director-pipeline-commercial-strategy-retina-eye-care-in-mettawa-il-jid-29573",
+      "query": "R00146221 / Mettawa / AbbVie / Retina Eye Care / Apply / Bachelor / marketing experience",
+      "status": "pending",
+      "verification_goal": "첫 발견 회차에 모집 여부와 과거 중복을 최종 대조",
+      "first_seen_at": "2026-12-27T14:06:25.250Z",
+      "last_attempt_at": "2026-12-27T14:08:58Z",
+      "attempted_routes": [
+        "https://jobs.smartrecruiters.com/AbbVie/3743990016726126-associate-director-pipeline-commercial-strategy-retina-eye-care",
+        "https://careers.abbvie.com/en/jobs",
+        "https://careers.abbvie.com/en/job/associate-director-pipeline-commercial-strategy-retina-eye-care-in-mettawa-il-jid-29573"
+      ],
+      "evidence": "공식 채용번호 R00146221, 플랫폼 번호 3743990016726126. 미국 메타와 망막 파이프라인 사업전략 부책임자. 학사 및 마케팅 경력 필수. 161163174981에서 회사 7개 항목 및 공식 검색 홈 3개 항목 대조. 최초 게시일 미확인.",
+      "next_action": "지원 가능 시 28일 오전 기존 공고로만 수록. MASH 또는 계약으로 분류하지 않음.",
+      "next_retry_at": "2026-12-27T23:00:00Z"
     }
   ],
   "completed_evidence": [
