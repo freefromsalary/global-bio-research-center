@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:08:58Z",
+  "updated_at": "2026-12-27T17:47:58Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -7207,13 +7207,15 @@
       "slot": "PM",
       "id": "20261227-PM-route-40",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T17:47:25.664Z",
       "attempted_routes": [
-        "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts"
+        "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+        "https://www.tga.gov.au/news/media-releases",
+        "https://www.tga.gov.au/news/whats-new"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 2026-12-27T17:47:25.299Z TGA 보도자료 목록에서 최신 표시일 12월 24일 확인. 별도 브라우저 로딩 실패. 공식 RSS 주소는 현재 목록 링크와 일치. 2026-12-27T17:47:25.664Z TGA 새 소식에서 12월 24일 휴무 안내 확인. 별도 브라우저 로딩 실패. 안전성 공지 확인은 별도로 필요.",
+      "next_action": "공식 안전성 공지 상세 페이지 및 RSS 재확인",
+      "next_retry_at": "2026-12-27T18:47:58.000Z"
     },
     {
       "source": "제약 발표",
@@ -7264,14 +7266,15 @@
       "slot": "PM",
       "status": "pending",
       "verification_goal": "출원 상태와 권리 변동 확인",
-      "last_attempt_at": "2026-12-27T13:18:22Z",
+      "last_attempt_at": "2026-12-27T17:47:26.569Z",
       "attempted_routes": [
         "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
-        "https://register.epo.org/smartSearch?query=pn%3DEP4849614"
+        "https://register.epo.org/smartSearch?query=pn%3DEP4849614",
+        "https://register.epo.org/application?number=EP25724216&lng=en"
       ],
-      "evidence": "뉴로크린 출원번호 25724216.4, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다. 유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다.",
-      "next_action": "요청 제한 해제 후 출원번호 기준 EPO 등록부 이력 확인",
-      "next_retry_at": "2026-12-27T14:18:22.000Z"
+      "evidence": "뉴로크린 출원번호 25724216.4, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다. 유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다. 2026-12-27T17:47:26.569Z 출원번호 직접 조회도 EPO 요청 제한(429). 등록 및 권리 이전 미확인.",
+      "next_action": "요청 제한을 존중하고 EPO 유럽특허공보에서 출원 이후 법적 사건을 별도 확인",
+      "next_retry_at": "2026-12-27T18:47:58.000Z"
     },
     {
       "id": "20261227-PM-EPO-25796325.6",
@@ -7282,14 +7285,15 @@
       "slot": "PM",
       "status": "pending",
       "verification_goal": "출원 상태와 권리 변동 확인",
-      "last_attempt_at": "2026-12-27T13:18:22Z",
+      "last_attempt_at": "2026-12-27T17:47:27.325Z",
       "attempted_routes": [
         "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
-        "https://register.epo.org/smartSearch?query=pn%3DEP4849615"
+        "https://register.epo.org/smartSearch?query=pn%3DEP4849615",
+        "https://register.epo.org/application?number=EP25796325&lng=en"
       ],
-      "evidence": "뉴로크린 출원번호 25796325.6, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다. 유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다.",
-      "next_action": "요청 제한 해제 후 출원번호 기준 EPO 등록부 이력 확인",
-      "next_retry_at": "2026-12-27T14:18:22.000Z"
+      "evidence": "뉴로크린 출원번호 25796325.6, 공개일 2026년 12월 9일을 EPO에서 대조했다. 기존 공개문헌이며 등록·이전 여부는 별도 확인이 필요하다. 유럽 등록부 요청 제한(429). 공개 문헌과 권리 상태는 별개로 관리한다. 2026-12-27T17:47:27.325Z 출원번호 직접 조회도 EPO 요청 제한(429). 등록 및 권리 이전 미확인.",
+      "next_action": "요청 제한을 존중하고 EPO 유럽특허공보에서 출원 이후 법적 사건을 별도 확인",
+      "next_retry_at": "2026-12-27T18:47:58.000Z"
     },
     {
       "id": "20261228-AM-abbvie-R00146221",
