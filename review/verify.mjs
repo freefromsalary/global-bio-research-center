@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 import {readFileSync} from 'node:fs';
 const checks=JSON.parse(readFileSync('review/official.json'));
-const hosts=new Set(['www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
+const hosts=new Set(['www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
