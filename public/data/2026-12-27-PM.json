@@ -2382,6 +2382,53 @@
       "checked_at": "2026-12-27T18:17:36Z",
       "status": "unverified",
       "reason": "개별 원문 검증은 별도 기록. 검색 결과만으로 신규 공고를 집계하지 않음."
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T18:26:43.113Z",
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "query": "NCT06410924 / DD01-DN-02 / studyFirstPostDateStruct / lastUpdatePostDateStruct",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+      "status": "ok",
+      "reason": "DD01-DN-02(NCT06410924)의 최초 공개일은 2024년 5월 13일, 마지막 갱신 공개일은 2026년 5월 1일이다.",
+      "browser_job": 161265579477
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T18:26:43.386Z",
+      "source": "PubMed",
+      "section": "clinical",
+      "query": "DD01-DN-02 / NCT06410924 / 12-week results",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42480572/",
+      "status": "unverified",
+      "reason": "PubMed에서 7월 21일 온라인 공개된 DD01 12주 분석과 등록번호를 대조했다. 격리 브라우저에서는 403 응답.",
+      "browser_job": 161265579477
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T18:26:43.545Z",
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "query": "NCT06815471 / COR-1167 / studyFirstPostDateStruct / lastUpdatePostDateStruct",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06815471",
+      "status": "ok",
+      "reason": "UCN2 관련 검색에서 나온 COR-1167(NCT06815471)은 2025년 2월 7일 최초 공개, 2026년 11월 16일 갱신 공개됐다. DD18과 합치지 않았다.",
+      "browser_job": 161265579477
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T18:27:15Z",
+      "source": "미국 FDA 보완요구서",
+      "section": "news",
+      "url": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf",
+      "query": "site:fda.gov relutrigine 2026 approval epilepsy SCN2A December",
+      "status": "unverified",
+      "reason": "FDA 원문에서 렐루트리진 NDA 221226의 현 신청 상태로는 승인할 수 없다는 결정을 확인했다. 27일 심사 예정일을 새 승인으로 집계하지 않았다. PDF 별도 브라우저 대조 미완료."
     }
   ],
   "section_status": {
@@ -2389,12 +2436,12 @@
       "message": "바이오·제약 발표 목록의 25일·24일 자료를 제외했습니다. 기업별 공시와 컨콜은 추가 확인 중입니다."
     },
     "clinical": {
-      "message": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 신규·변경 여부는 별도 검토 중입니다."
+      "message": "디앤디파마텍 DD01 2상은 2024년 5월, 올릭스 OLX75016-01 두 코호트는 2024년에 처음 공개돼 신규 집계에서 제외했습니다. 나머지 등록처는 확인 중입니다."
     },
     "social": {
       "message": "위트레흐트대·CSIRO·암스테르담 UMC의 기존 공고 3건은 다시 싣지 않았습니다. 다른 공고의 최초 게시일은 확인 중입니다."
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-27T18:17:36Z"
+  "updated_at": "2026-12-27T18:27:15Z"
 }
