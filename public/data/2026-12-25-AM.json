@@ -1,6 +1,65 @@
 {
   "items": [
     {
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "id": "paramount-p101-20261224",
+      "company": "Moderna · Recordati",
+      "section": "clinical",
+      "kind": "clinical_result",
+      "event_key": "clinical:NCT04159103:Paramount-P101-part2-20261224",
+      "title": "모더나·레코르다티, 프로피온산혈증 환자에서 대사 위기 연간 발생률 54% 감소 보고",
+      "highlight": "24명이 참여한 연구에서 치료 전과 비교해 질환 관련 연간 입원율도 52% 낮아졌다.",
+      "summary": "[사실] 모더나의 Paramount 임상 2부에서 약 12개월간 2주마다 mRNA-3927을 정맥 투여했다. 두 지표 모두 같은 환자의 치료 전 유사 기간과 비교했다. [해석] 일상에 직접 영향을 주는 입원과 대사 위기가 함께 줄었다. 다만 동시 대조군과 비교한 효과로 해석할 수 없다. [시점] 25일 오전 발표를 뒤늦게 확인해 보완했다.",
+      "tags": [
+        "대사",
+        "프로피온산혈증",
+        "임상 결과",
+        "Paramount"
+      ],
+      "drug": "mRNA-3927",
+      "nct": "NCT04159103",
+      "published_at": "2026-12-24T16:12:00Z",
+      "collected_at": "2026-12-25T23:46:01Z",
+      "first_discovered_at": "2026-12-25T23:46:01Z",
+      "infographic": null,
+      "sources": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+          "label": "Moderna · Recordati 공동 발표"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-27T12:38:28Z"
+      },
+      "clinical_event": {
+        "type": "company_update",
+        "evidence": "12월 25일 한국시간 01:12 기업 결과 발표. 등록 변경 아님"
+      },
+      "clinical": {
+        "sponsor": "Moderna",
+        "conditions": [
+          "프로피온산혈증"
+        ],
+        "interventions": [
+          {
+            "type": "GENETIC",
+            "name": "mRNA-3927"
+          }
+        ]
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:52c683a2"
+    },
+    {
       "section": "social",
       "kind": "job",
       "title": "Associate Director, Medical Value, Evidence, and Outcomes (MVEO)",
@@ -870,7 +929,7 @@
   "report_date": "2026-12-25",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T21:28:14Z",
+  "updated_at": "2026-12-27T12:41:39Z",
   "window": {
     "start": "2026-12-24T07:00:00.000Z",
     "end": "2026-12-24T23:00:00.000Z"
@@ -2034,6 +2093,15 @@
       "checked_at": "2026-12-26T21:28:14Z",
       "reason": "일본 PMDA 첨부문서 목록에서 폰데이오 캡슐 6개 함량을 확인했다. 제품 페이지 본문은 표시되지 않았다. 일간약업의 12월 24일 19시 53분은 보도 시각으로 릴리 발표 시각이나 승인 시각에 사용하지 않는다. 12월 2일 부회 심의와 24일 승인도 구분한다. 크롬 직접 검증 대기.",
       "status": "unverified"
+    },
+    {
+      "source": "Moderna · Recordati",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+      "section": "clinical",
+      "checked_at": "2026-12-27T12:38:28Z",
+      "status": "ok",
+      "count": 1,
+      "reason": "24명이 참여한 연구에서 치료 전과 비교해 질환 관련 연간 입원율도 52% 낮아졌다."
     }
   ],
   "section_status": {
@@ -2041,7 +2109,7 @@
       "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "message": "기업이 발표한 임상 결과입니다. 신규 등록과 구분했습니다."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."

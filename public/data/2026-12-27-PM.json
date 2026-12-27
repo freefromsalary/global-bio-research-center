@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "display_mode": "research",
+  "items": [],
+  "report_date": "2026-12-27",
+  "slot": "PM",
+  "window": {
+    "start": "2026-12-26T23:00:00.000Z",
+    "end": "2026-12-27T07:00:00.000Z"
+  },
+  "coverage": [
+    {
+      "source": "디앤디파마텍",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "2026년 12월 27일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "올릭스",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "2026년 12월 27일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "화이자",
+      "url": "https://www.pfizer.com/newsroom/press-releases",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "길리어드",
+      "url": "https://investors.gilead.com/news/",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "애브비",
+      "url": "https://news.abbvie.com/news-archive",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "마드리갈",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "임상 등록처",
+      "url": "https://clinicaltrials.gov/",
+      "section": "clinical",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "site:clinicaltrials.gov \"2026-12-27\" obesity retina cardiovascular kidney clinical trial",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "KIND",
+      "url": "https://kind.krx.co.kr/",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" after:2026-12-25",
+      "reason": "본문 미표시. 상세 페이지 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "DART",
+      "url": "https://dart.fss.or.kr/",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" after:2026-12-25",
+      "reason": "웹 조회 오류. 다른 공식 경로 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "KIPRIS",
+      "url": "https://www.kipris.or.kr/",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" after:2026-12-25",
+      "reason": "웹 조회 오류. 다른 공식 경로 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "본문 미표시. 상세 페이지 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/careers.html",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "url": "https://www.linkedin.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹 조회 오류. 다른 공식 경로 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "url": "https://x.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹 조회 오류. 다른 공식 경로 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "url": "https://careers.lilly.com/us/en/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "url": "https://careers.bms.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "url": "https://ionis.com/careers",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "url": "https://jobs.merck.com/us/en",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "url": "https://altimmune.com/careers/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹 조회 오류. 다른 공식 경로 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "url": "https://careers.astrazeneca.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "url": "https://www.novartis.com/careers",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "url": "https://jobs.sanofi.com/en",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "url": "https://careers.amgen.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "url": "https://www.gilead.com/careers",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "url": "https://careers.regeneron.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "url": "https://www.vrtx.com/careers/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "url": "https://www.careers.jnj.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹 조회 오류. 다른 공식 경로 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "url": "https://careers.loreal.com/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "section": "social",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "일라이 릴리 IR",
+      "url": "https://investor.lilly.com/",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "호주 TGA",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "제약 발표",
+      "url": "https://www.globenewswire.com/news/healthcare/pharmaceuticals",
+      "section": "news",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "query": "\"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership",
+      "reason": "웹 조회 오류. 다른 공식 경로 확인 필요",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"December 27, 2026\" biotech pharmaceutical licensing clinical trial results after:2026-12-26 before:2026-12-28 / 2026年12月27日 上午 获批 药品 临床试验 肥胖 心血管 眼科 新药 公司 公告 / 2026년 12월 27일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A / \"December 27, 2026\" Pfizer obesity GSK AbbVie Madrigal Gilead MASH partnership / \"December 27, 2026\" site:linkedin.com/jobs skin organoid biopharma obesity research / site:clinicaltrials.gov \"2026-12-27\" obesity retina cardiovascular kidney clinical trial / site:x.com OR site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" after:2026-12-26 before:2026-12-28 / biotech FDA approval earnings deal clinical after:2026-12-25 before:2026-12-28 pharma Fiercebiotech Reuters / \"December 27, 2026\" site:globenewswire.com OR site:businesswire.com pharmaceutical clinical / site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" after:2026-12-25 / recherche follicule pileux ingénieur biologie recrutement site:careers.loreal.com after:2026-12-25",
+      "status": "unverified",
+      "checked_at": "2026-12-27T12:41:39Z",
+      "section": "news",
+      "reason": "예정된 허가 일정과 과거 보도는 제외. 회차별 원문 검증 진행 중.",
+      "report_date": "2026-12-27",
+      "slot": "PM"
+    }
+  ],
+  "section_status": {
+    "news": {
+      "message": "공식 발표 시각과 원문을 대조 중입니다. 미확인 자료는 집계에서 제외했습니다."
+    },
+    "social": {
+      "message": "공식 발표 시각과 원문을 대조 중입니다. 미확인 자료는 집계에서 제외했습니다."
+    },
+    "clinical": {
+      "message": "공식 발표 시각과 원문을 대조 중입니다. 미확인 자료는 집계에서 제외했습니다."
+    }
+  },
+  "status": "partial",
+  "updated_at": "2026-12-27T12:41:39Z"
+}

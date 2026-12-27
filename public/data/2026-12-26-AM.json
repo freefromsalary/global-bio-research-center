@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "id": "4968563",
+      "company": "Pfizer",
+      "section": "social",
+      "kind": "job",
+      "event_key": "job:Pfizer:4968563",
+      "title": "화이자, 비만 치료제의 후속 적응증을 검토할 글로벌 사업전략 책임자 모집",
+      "highlight": "뉴욕에서 수면무호흡증과 무릎 골관절염 통증 등 체중 관리 외의 치료 수요를 검토한다.",
+      "summary": "[사실] 임상 근거의 필요성, 시장 접근성, 매출 예측과 출시 준비를 담당한다. [해석] 비만 동반질환을 사업 기회로 평가하는 직무다. 특정 약물의 임상 진입이나 적응증 확대를 확정한 발표는 아니다. [시점] 최초 게시일과 수정일은 미확인입니다. 26일 오전에 처음 확인한 기존 공고로 신규 집계에서 제외했습니다.",
+      "tags": [
+        "화이자",
+        "비만",
+        "폐쇄성 수면무호흡증",
+        "글로벌 사업개발"
+      ],
+      "drug": null,
+      "nct": null,
+      "published_at": null,
+      "collected_at": "2026-12-26T01:03:55Z",
+      "first_discovered_at": "2026-12-26T01:03:55Z",
+      "infographic": null,
+      "sources": [
+        {
+          "url": "https://www.pfizer.com/about/careers/job/4968563?langcode=en",
+          "label": "Pfizer 공식 채용"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-27T12:38:28Z"
+      },
+      "job": {
+        "id": "4968563",
+        "field": "비만 치료제 생애주기 전략",
+        "expertise": "제약 사업전략 수립, 시장 예측 및 급여·출시 계획 경험",
+        "status": "current_opening",
+        "posting_date_verified": false,
+        "posted_at": null,
+        "modified_at": null
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:395d52c2"
+    },
+    {
       "section": "social",
       "kind": "job",
       "title": "Associate Director, Medical Value, Evidence, and Outcomes (MVEO)",
@@ -870,7 +922,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-26T21:38:17Z",
+  "updated_at": "2026-12-27T12:41:39Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -2780,6 +2832,15 @@
       "checked_at": "2026-12-26T21:38:17Z",
       "reason": "끝에 마침표가 붙었던 DOI를 수정해 학술지 원문과 연결했다. JUPITER-02(NCT03581786)의 분석 기준일은 2025년 6월 24일, 전체생존 위험비는 0.62(95% 신뢰구간 0.45~0.85)다. 회사의 논문 소개는 신규 결과가 아니다. 크롬 직접 확인 대기.",
       "status": "unverified"
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/about/careers/job/4968563?langcode=en",
+      "section": "social",
+      "checked_at": "2026-12-27T12:38:28Z",
+      "status": "ok",
+      "count": 1,
+      "reason": "뉴욕에서 수면무호흡증과 무릎 골관절염 통증 등 체중 관리 외의 치료 수요를 검토한다."
     }
   ],
   "section_status": {
@@ -2790,7 +2851,7 @@
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
     },
     "social": {
-      "message": "공식 채용 사이트 26곳을 웹으로 조회했습니다. Arrowhead 심혈관·대사 MSL 공고 2건은 기존 수집분과 겹칩니다. 개별 공고의 최초 게시일과 브라우저 원문은 추가 확인 중입니다."
+      "message": "첫 발견 회차에 기존 공고를 한 번만 수록했습니다."
     }
   }
 }
