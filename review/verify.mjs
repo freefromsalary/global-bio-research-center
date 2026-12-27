@@ -26,6 +26,15 @@ try {
       return terms.every(t=>body.includes(norm(t)));
     },terms,{timeout:6500});
     result='matched '+terms.length;
+    const studyPath=new URL(url).pathname;
+    if(new URL(url).hostname==='clinicaltrials.gov' && /^\/api\/v2\/studies\/NCT\d{8}$/.test(studyPath)){
+      const protocol=(await res.json())?.protocolSection;
+      if(protocol?.identificationModule?.nctId!==studyPath.split('/').pop())result='study identifier mismatch';
+      else for(const key of ['studyFirstPostDateStruct','lastUpdatePostDateStruct','resultsFirstPostDateStruct']){
+        const field=protocol.statusModule?.[key];
+        if(field?.type==='ACTUAL' && /^\d{4}-\d{2}-\d{2}$/.test(field.date)) result+=' '+key+'='+field.date;
+      }
+    }
     if(new URL(url).hostname==='data.epo.org'){
       const text=await page.locator('body').innerText();
       const filing=text.match(/(?:\(21\)|Application number)\D{0,60}((?:\d[ ]*){8}\.\d)/i);
