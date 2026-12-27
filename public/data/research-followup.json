@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:18:22Z",
+  "updated_at": "2026-12-27T13:27:18Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -5360,13 +5360,14 @@
       "query": "\"December 26, 2026\" biotech pharmaceutical licensing clinical trial results after:2026-12-25 before:2026-12-27",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-27T13:27:18Z",
       "attempted_routes": [
-        "https://investor.lilly.com/"
+        "https://investor.lilly.com/",
+        "서버 검증 161147702912 https://investor.lilly.com/"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 웹에서 확인한 경구 비만약 EU 승인 안내는 16일 자료다. 격리 브라우저는 403 응답으로 개별 신규 발표 대조를 보류했다.",
+      "next_action": "릴리 뉴스룸과 SEC 공시에서 추가 시각 확인",
+      "next_retry_at": "2026-12-27T14:27:18.000Z"
     },
     {
       "id": "20261226-PM-route-40",
@@ -5377,13 +5378,14 @@
       "query": "\"December 26, 2026\" biotech pharmaceutical licensing clinical trial results after:2026-12-25 before:2026-12-27",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:29:33Z",
+      "last_attempt_at": "2026-12-27T13:27:18Z",
       "attempted_routes": [
-        "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts"
+        "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+        "서버 검증 161147702912 https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts"
       ],
-      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기",
-      "next_action": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
-      "next_retry_at": "2026-12-26T18:59:33.000Z"
+      "evidence": "웹 페이지 조회. 해당 회차의 개별 발표 시각 미확인 · 브라우저 창 활성화 오류로 직접 확인 대기 웹에서 12월 24일~1월 4일 휴무와 일부 시스템 일시 중단 안내를 확인했다. 격리 브라우저에서 페이지 로딩 실패. 전체 공시 중단으로 판단하지 않았다.",
+      "next_action": "TGA 의약품 결정 요약과 등록부 대조",
+      "next_retry_at": "2026-12-27T14:27:18.000Z"
     },
     {
       "id": "20261226-PM-route-41",
@@ -5429,16 +5431,18 @@
       "query": "site:mhlw.go.jp 臨床研究 5システム 停止 2026年12月25日 jRCT",
       "verification_goal": "브라우저에서 원문 내용·최초 공개 시각과 최초 수집 회차 대조",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T18:58:20Z",
+      "last_attempt_at": "2026-12-27T13:27:18Z",
       "attempted_routes": [
         "https://jrct.mhlw.go.jp/",
         "https://www.mhlw.go.jp/content/11201250/001784599.pdf#page=1",
         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html",
-        "https://www.who.int/tools/clinical-trials-registry-platform/the-ictrp-search-portal"
+        "https://www.who.int/tools/clinical-trials-registry-platform/the-ictrp-search-portal",
+        "서버 검증 161147702912 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html",
+        "서버 검증 161147702912 https://www.mhlw.go.jp/stf/newpage_78019.html"
       ],
-      "evidence": "등록처 본문 접속 실패. 대상 연구 등록 여부 미확인. 일본 후생노동성 12월 16일 통지에서 jRCT 운영 일시 중단과 임시 절차를 확인했다. 현재 재개 여부와 개별 연구 공개일은 미확인이다.",
-      "next_action": "후생노동성 재개 공지와 WHO ICTRP·의뢰자 등록번호 대조",
-      "next_retry_at": "2026-12-26T19:58:20.000Z"
+      "evidence": "등록처 본문 접속 실패. 대상 연구 등록 여부 미확인. 일본 후생노동성 12월 16일 통지에서 jRCT 운영 일시 중단과 임시 절차를 확인했다. 현재 재개 여부와 개별 연구 공개일은 미확인이다. 12월 16일 일시 중지 공지 게시를 확인했다. 개별 시험의 등록일과 구분한다. 후생노동성은 jRCT 등 운영 중단과 재개 전까지의 임시 제출 방식을 안내했다. 재개일 및 개별 시험의 공개 여부는 확인되지 않았다.",
+      "next_action": "후생노동성 후속 공지에서 재개일 확인 및 시험번호별 WHO 자료 비교",
+      "next_retry_at": "2026-12-27T14:27:18.000Z"
     },
     {
       "id": "20261225-PM-stemrim",

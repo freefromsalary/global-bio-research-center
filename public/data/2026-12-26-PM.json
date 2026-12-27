@@ -5,7 +5,7 @@
   "report_date": "2026-12-26",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T21:18:21Z",
+  "updated_at": "2026-12-27T13:27:18Z",
   "window": {
     "start": "2026-12-25T23:00:00.000Z",
     "end": "2026-12-26T07:00:00.000Z"
@@ -1306,6 +1306,64 @@
       "checked_at": "2026-12-26T21:18:21Z",
       "reason": "CSIRO 바이오의약품 품질관리 선임 분석직 104697은 12월 16일 게시됐고 1월 10일 마감으로 이번 회차 밖이다. 크롬 직접 검증 대기.",
       "status": "unverified"
+    },
+    {
+      "section": "clinical",
+      "source": "일본 후생노동성 공지 목록",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html",
+      "query": "2026年12月16日 / オンライン手続サイトの一時的停止 / 臨床研究法",
+      "status": "ok",
+      "checked_at": "2026-12-27T13:26:50.774Z",
+      "browser_job": 161147702912,
+      "reason": "12월 16일 일시 중지 공지 게시를 확인했다. 개별 시험의 등록일과 구분한다.",
+      "report_date": "2026-12-26",
+      "slot": "PM"
+    },
+    {
+      "section": "clinical",
+      "source": "일본 후생노동성 jRCT 임시 절차",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78019.html",
+      "query": "jRCT / 運用が再開されるまでの間 / 電子メール / 不正アクセス",
+      "status": "ok",
+      "checked_at": "2026-12-27T13:26:51.421Z",
+      "browser_job": 161147702912,
+      "reason": "후생노동성은 jRCT 등 운영 중단과 재개 전까지의 임시 제출 방식을 안내했다. 재개일 및 개별 시험의 공개 여부는 확인되지 않았다.",
+      "report_date": "2026-12-26",
+      "slot": "PM"
+    },
+    {
+      "section": "news",
+      "source": "릴리 IR",
+      "url": "https://investor.lilly.com/",
+      "query": "December 16, 2026 / Foundayo / orforglipron",
+      "status": "unverified",
+      "checked_at": "2026-12-27T13:26:51.563Z",
+      "browser_job": 161147702912,
+      "reason": "웹에서 확인한 경구 비만약 EU 승인 안내는 16일 자료다. 격리 브라우저는 403 응답으로 개별 신규 발표 대조를 보류했다.",
+      "report_date": "2026-12-26",
+      "slot": "PM"
+    },
+    {
+      "section": "news",
+      "source": "호주 TGA 안전성 공지",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+      "query": "24 December 2026 / 4 January 2027 / temporarily disconnecting / TGA",
+      "status": "unverified",
+      "checked_at": "2026-12-27T13:26:51.737Z",
+      "browser_job": 161147702912,
+      "reason": "웹에서 12월 24일~1월 4일 휴무와 일부 시스템 일시 중단 안내를 확인했다. 격리 브라우저에서 페이지 로딩 실패. 전체 공시 중단으로 판단하지 않았다.",
+      "report_date": "2026-12-26",
+      "slot": "PM"
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "PM",
+      "source": "일본·중국·미국 등록처 및 기업 발표 검색",
+      "query": "site:mhlw.go.jp 令和8年12月 jRCT 再開 臨床研究 登録 システム 停止 12月25日 / site:jrct.mhlw.go.jp 2026年12月 jRCT 復旧 再開 / site:amed.go.jp OR site:niph.go.jp 令和8年12月 jRCT 稼働再開 代替 / site:newsroom.lilly.com OR site:investor.lilly.com \"December 26, 2026\" obesity clinical trial after:2026-12-25 / site:tga.gov.au \"27 December 2026\" OR \"26 December 2026\" new medicines approvals / \"2026年12月27日\" 医薬品 業績 提携 新薬 治験 糖尿病 肥満 / site:who.int ICTRP last data import Japan registry jRCT \"2026\" data updates last update / site:mhlw.go.jp \"臨床研究\" \"一時的停止\" \"再開\" 令和8年12月 after:2026-12-16 / site:trialsearch.who.int \"OLX75016\" OR \"DD01-DN-02\" / site:pfizer.com OR site:gilead.com OR site:gsk.com OR site:madrigalpharma.com \"December 27, 2026\" obesity MASH licensing BD / \"H20267014\" \"江苏神华\" site:cninfo.com.cn OR site:nmpa.gov.cn OR site:szse.cn / \"达格列净片\" \"华人健康\" 2026年12月25日 301408 site:cninfo.com.cn OR site:szse.cn / site:chinadrugtrials.org.cn 2026年12月27日 减重 2型糖尿病 试验 / site:clinicaltrials.gov \"2026-12-27\" obesity cardiovascular renal retina first posted / site:linkedin.com/jobs \"December 27, 2026\" scientist obesity liver skin hair organoids",
+      "section": "clinical",
+      "checked_at": "2026-12-27T13:27:18Z",
+      "status": "unverified",
+      "reason": "일본 등록처의 재개일과 중국 시험별 최초 공개일은 미확인이다. 검색된 과거 공시와 임상 예정일은 제외했다."
     }
   ],
   "section_status": {
@@ -1313,7 +1371,7 @@
       "message": "12월 26일 오후 발표를 확인 중입니다. 전날 발표가 재인용된 기사와 지난 회차 중복을 제외했습니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "message": "일본 후생노동성의 12월 16일 등록 시스템 일시 중단 공지를 확인했습니다. 재개 시점과 개별 시험 공개일은 확인 중입니다."
     },
     "social": {
       "message": "공식 채용 사이트 26곳에 웹 조회를 시도했습니다. 최초 게시일과 개별 공고의 브라우저 검증이 남아 있습니다."
