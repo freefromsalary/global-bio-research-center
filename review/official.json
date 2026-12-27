@@ -1,60 +1,34 @@
 [
   {
-    "id": "20261227-PM-asset-0",
-    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+    "url": "https://www.gsk-studyregister.com/trials/306300",
+    "id": "20261227-PM-asset-6",
     "terms": [
-      "GSK",
-      "07 July 2025",
       "efimosfermin alfa",
-      "Boston Pharmaceuticals"
-    ]
-  },
-  {
-    "id": "20261227-PM-asset-1",
-    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-s-investigational-liver-therapy-efimosfermin-receives-us-fda-breakthrough-therapy/",
-    "terms": [
-      "27 April 2026",
-      "Efimosfermin alfa (BOS-580)",
       "MASH",
-      "GSK"
+      "Phase 3",
+      "NCT07701993",
+      "306300"
     ]
   },
   {
-    "id": "20261227-PM-asset-2",
-    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+    "url": "https://www.gsk-studyregister.com/trials/308623",
+    "id": "20261227-PM-asset-7",
     "terms": [
-      "December 09, 2025",
+      "efimosfermin alfa",
+      "MASH",
+      "Phase 3",
+      "NCT07704892",
+      "308623"
+    ]
+  },
+  {
+    "url": "https://en.yaopharma.com/Item/1966.aspx",
+    "id": "20261227-PM-asset-8",
+    "terms": [
+      "Pfizer",
       "YaoPharma",
       "YP05002",
-      "Pfizer"
-    ]
-  },
-  {
-    "id": "20261227-PM-asset-3",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
-    "terms": [
-      "NCT07089823",
-      "YP05002",
-      "studyFirstPostDateStruct",
-      "Healthy Participants"
-    ]
-  },
-  {
-    "id": "20261227-PM-asset-4",
-    "url": "https://www.gsk.com/en-gb/innovation/pipeline/",
-    "terms": [
-      "28 October 2026",
-      "GSK",
-      "Pipeline"
-    ]
-  },
-  {
-    "id": "20261227-PM-asset-5",
-    "url": "https://www.pfizer.com/science/drug-product-pipeline",
-    "terms": [
-      "November 3, 2026",
-      "Pfizer",
-      "Pipeline"
+      "December 9, 2025"
     ]
   }
 ]
