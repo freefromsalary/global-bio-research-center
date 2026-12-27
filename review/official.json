@@ -1,22 +1,40 @@
 [
   {
-    "id": "20261227-PM-patent-check-0",
-    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
+    "id": "20261226-PM-sources-0",
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html",
     "terms": [
-      "EP4849614",
-      "Neurocrine",
-      "09.12.2026",
-      "A1"
+      "2026年12月16日",
+      "オンライン手続サイトの一時的停止",
+      "臨床研究法"
     ]
   },
   {
-    "id": "20261227-PM-patent-check-1",
-    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+    "id": "20261226-PM-sources-1",
+    "url": "https://www.mhlw.go.jp/stf/newpage_78019.html",
     "terms": [
-      "EP4849615",
-      "Neurocrine",
-      "09.12.2026",
-      "A1"
+      "jRCT",
+      "運用が再開されるまでの間",
+      "電子メール",
+      "不正アクセス"
+    ]
+  },
+  {
+    "id": "20261226-PM-sources-2",
+    "url": "https://investor.lilly.com/",
+    "terms": [
+      "December 16, 2026",
+      "Foundayo",
+      "orforglipron"
+    ]
+  },
+  {
+    "id": "20261226-PM-sources-3",
+    "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts",
+    "terms": [
+      "24 December 2026",
+      "4 January 2027",
+      "temporarily disconnecting",
+      "TGA"
     ]
   }
 ]
