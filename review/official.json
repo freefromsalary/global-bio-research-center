@@ -1,6 +1,6 @@
 [
   {
-    "id": "20261227-PM-krroute-0",
+    "id": "20261227-PM-krfilter-0",
     "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
     "terms": [
       "회사별검색",
@@ -9,7 +9,7 @@
     ]
   },
   {
-    "id": "20261227-PM-krroute-1",
+    "id": "20261227-PM-krfilter-1",
     "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
     "terms": [
       "특허",
@@ -17,7 +17,7 @@
     ]
   },
   {
-    "id": "20261227-PM-krroute-2",
+    "id": "20261227-PM-krfilter-2",
     "url": "https://www.ddpharmatech.com/m52.php",
     "terms": [
       "공시정보",
@@ -25,7 +25,7 @@
     ]
   },
   {
-    "id": "20261227-PM-krroute-3",
+    "id": "20261227-PM-krfilter-3",
     "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.27",
     "terms": [
       "2026.12.27",
@@ -33,7 +33,7 @@
     ]
   },
   {
-    "id": "20261227-PM-krroute-4",
+    "id": "20261227-PM-krfilter-4",
     "url": "https://dart.fss.or.kr/dsac001/mainK.do?selectDate=2026.12.27",
     "terms": [
       "2026.12.27",
