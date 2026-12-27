@@ -49,6 +49,15 @@ try {
    const norm=t=>t.normalize('NFKC').replace(/\s/g,'').toLowerCase();
    result+=' terms='+terms.map(t=>norm(visible).includes(norm(t))?1:0).join('')+' state='+(!visible.trim()?'empty':/job is no longer available|job has been filled|job you are looking for does not exist/i.test(visible)?'unavailable':'unconfirmed');
   }
+  if(['kind.krx.co.kr','www.kipris.or.kr','dart.fss.or.kr','www.ddpharmatech.com'].includes(new URL(url).hostname)&&(result.startsWith('matched ')||result.startsWith('missing required evidence'))){
+    await page.waitForTimeout(2200);
+    const info=await page.evaluate(()=>{
+      const txt=document.body.innerText;
+      const fields=Array.from(document.querySelectorAll('input,select')).filter(e=>e.getClientRects().length&&['text','search','date','select-one'].includes(e.type)).map(e=>e.id||e.name).filter(n=>/^[a-zA-Z][a-zA-Z0-9_-]{0,36}$/.test(n));
+      return {fields:[...new Set(fields)].slice(0,12),dates:[...new Set(txt.match(/2026[.\/-]12[.\/-]\d{2}/g)||[])].slice(0,8),empty:/조회된 (데이터|자료)가 없습니다|검색결과가 없습니다|조회 결과가 없습니다/.test(txt)};
+    });
+    result+=' publicSearch='+JSON.stringify(info);
+  }
   console.log('::notice::'+id+' '+result+' '+new Date().toISOString());
   await page.close();
  }
