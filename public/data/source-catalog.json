@@ -365,13 +365,15 @@
       "name": "KIND 관심 기업 공시·IR",
       "url": "https://kind.krx.co.kr/",
       "section": "news",
-      "mode": "web_review"
+      "mode": "web_review",
+      "recovery_url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain"
     },
     {
       "name": "KIPRIS 관심 자산·출원인 특허",
       "url": "https://www.kipris.or.kr/khome/main.do",
       "section": "news",
-      "mode": "web_review"
+      "mode": "web_review",
+      "recovery_url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent"
     },
     {
       "name": "ClinicalTrials.gov 관심 자산 검색",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T18:27:15Z",
+  "updated_at": "2026-12-27T18:51:18Z",
   "status": "partial",
   "items": [
     {
@@ -10301,6 +10301,80 @@
       "query": "\"NCT06410924\" \"First Posted\" May 2024 DD01 trial date | \"NCT06815471\" COR-1167 official Corvia heart failure company | \"DD18\" \"UCN2\" D&D Pharmatech after:2026-12-25 | \"2026년 12월 27일\" 임상 비만 심혈관 안과 바이오 제약 신약 | \"December 27, 2026\" biopharma MASH retinal trial announcement after:2026-12-26",
       "status": "unverified",
       "reason": "등록처 확인 내역은 시험별로 기록했다. 검색 결과만으로 신규 임상이나 실질 변경을 판단하지 않았다."
+    },
+    {
+      "source": "KIND 회사별검색",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+      "query": "회사별검색 / 회사명 / 보고서명",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:50:09.729Z",
+      "browser_job": 161274816092,
+      "route_verified": true,
+      "reason": "회사별 검색의 회사명·시작일·종료일 입력란 확인. 조회 결과 미확인."
+    },
+    {
+      "source": "KIPRIS 특허검색",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "query": "특허 / 검색",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:50:25.465Z",
+      "browser_job": 161274816092,
+      "route_verified": true,
+      "reason": "특허·실용신안 상세검색 경로 확인. 출원인별 권리 변동 미확인."
+    },
+    {
+      "source": "디앤디파마텍 공시정보",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://www.ddpharmatech.com/m52.php",
+      "query": "공시정보 / 디앤디파마텍",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:50:29.647Z",
+      "browser_job": 161274816092,
+      "route_verified": true,
+      "reason": "디앤디파마텍 공시 페이지는 열렸으나 12월 접수일을 대조할 수 없었다."
+    },
+    {
+      "source": "DART 전체",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.27",
+      "query": "2026.12.27 / 최근공시",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:50:41.094Z",
+      "browser_job": 161274816092,
+      "route_verified": false,
+      "reason": "전체 공시 화면에 요청일이 표시되지 않아 27일 조회로 인정하지 않았다."
+    },
+    {
+      "source": "DART 코스닥",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/dsac001/mainK.do?selectDate=2026.12.27",
+      "query": "2026.12.27 / 코스닥",
+      "status": "unverified",
+      "checked_at": "2026-12-27T18:50:52.510Z",
+      "browser_job": 161274816092,
+      "route_verified": false,
+      "reason": "코스닥 공시 화면에서도 요청일이 확인되지 않았다."
+    },
+    {
+      "source": "공개 웹 공시·특허 보완 검색",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "checked_at": "2026-12-27T18:51:18Z",
+      "query": "site:dart.fss.or.kr/dsac001/mainAll.do selectDate 공시 2026 코스닥 접수 | site:kind.krx.co.kr \"2026-12-27\" 올릭스 디앤디파마텍 공시 | site:dart.fss.or.kr 디앤디파마텍 \"2026.12\" 347850 12월 수시공시 | site:kipris.or.kr 올릭스 디앤디파마텍 \"UCN2\" 특허 공개 2026 | site:ddpharmatech.com 공시정보 공시 IR 주가 디앤디파마텍 전자공시 | site:dart.fss.or.kr \"2026.12.27\" 최근공시 코스닥시장",
+      "status": "unverified",
+      "reason": "기간 내 개별 공시 또는 권리 변동을 확인할 근거 부족"
     }
   ],
   "sessions": [
@@ -22821,7 +22895,7 @@
       "report_date": "2026-12-27",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2026-12-27T18:27:15Z",
+      "updated_at": "2026-12-27T18:51:18Z",
       "coverage": [
         {
           "source": "디앤디파마텍",
@@ -23771,6 +23845,80 @@
           "query": "\"NCT06410924\" \"First Posted\" May 2024 DD01 trial date | \"NCT06815471\" COR-1167 official Corvia heart failure company | \"DD18\" \"UCN2\" D&D Pharmatech after:2026-12-25 | \"2026년 12월 27일\" 임상 비만 심혈관 안과 바이오 제약 신약 | \"December 27, 2026\" biopharma MASH retinal trial announcement after:2026-12-26",
           "status": "unverified",
           "reason": "등록처 확인 내역은 시험별로 기록했다. 검색 결과만으로 신규 임상이나 실질 변경을 판단하지 않았다."
+        },
+        {
+          "source": "KIND 회사별검색",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+          "query": "회사별검색 / 회사명 / 보고서명",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:50:09.729Z",
+          "browser_job": 161274816092,
+          "route_verified": true,
+          "reason": "회사별 검색의 회사명·시작일·종료일 입력란 확인. 조회 결과 미확인."
+        },
+        {
+          "source": "KIPRIS 특허검색",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+          "query": "특허 / 검색",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:50:25.465Z",
+          "browser_job": 161274816092,
+          "route_verified": true,
+          "reason": "특허·실용신안 상세검색 경로 확인. 출원인별 권리 변동 미확인."
+        },
+        {
+          "source": "디앤디파마텍 공시정보",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://www.ddpharmatech.com/m52.php",
+          "query": "공시정보 / 디앤디파마텍",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:50:29.647Z",
+          "browser_job": 161274816092,
+          "route_verified": true,
+          "reason": "디앤디파마텍 공시 페이지는 열렸으나 12월 접수일을 대조할 수 없었다."
+        },
+        {
+          "source": "DART 전체",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.27",
+          "query": "2026.12.27 / 최근공시",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:50:41.094Z",
+          "browser_job": 161274816092,
+          "route_verified": false,
+          "reason": "전체 공시 화면에 요청일이 표시되지 않아 27일 조회로 인정하지 않았다."
+        },
+        {
+          "source": "DART 코스닥",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "section": "news",
+          "url": "https://dart.fss.or.kr/dsac001/mainK.do?selectDate=2026.12.27",
+          "query": "2026.12.27 / 코스닥",
+          "status": "unverified",
+          "checked_at": "2026-12-27T18:50:52.510Z",
+          "browser_job": 161274816092,
+          "route_verified": false,
+          "reason": "코스닥 공시 화면에서도 요청일이 확인되지 않았다."
+        },
+        {
+          "source": "공개 웹 공시·특허 보완 검색",
+          "report_date": "2026-12-27",
+          "slot": "PM",
+          "checked_at": "2026-12-27T18:51:18Z",
+          "query": "site:dart.fss.or.kr/dsac001/mainAll.do selectDate 공시 2026 코스닥 접수 | site:kind.krx.co.kr \"2026-12-27\" 올릭스 디앤디파마텍 공시 | site:dart.fss.or.kr 디앤디파마텍 \"2026.12\" 347850 12월 수시공시 | site:kipris.or.kr 올릭스 디앤디파마텍 \"UCN2\" 특허 공개 2026 | site:ddpharmatech.com 공시정보 공시 IR 주가 디앤디파마텍 전자공시 | site:dart.fss.or.kr \"2026.12.27\" 최근공시 코스닥시장",
+          "status": "unverified",
+          "reason": "기간 내 개별 공시 또는 권리 변동을 확인할 근거 부족"
         }
       ],
       "summary": "올릭스 OLX75016-01의 건강인군과 환자군 등록번호를 검색어에 반영했습니다. 모두 2024년 등록 자료입니다. 디앤디파마텍의 11월 발표와 22일 이미 다룬 애브비·마드리갈 소식은 제외했습니다. 등록처·공시·특허 확인은 진행 중입니다. 뉴로크린 유럽 공개문헌 2건의 출원번호를 대조했습니다. 12월 9일 자료로, 새 등록이나 권리 이전으로 집계하지 않았습니다. 올릭스 뉴스룸·공시·IR·공지 목록을 대조해 14일 OLX301A 승인, 15일 투자 유치 및 23일 납입 공시의 중복을 제외했습니다. DD01 2상은 2024년 5월 13일 처음 공개됐고 최근 갱신 공개일도 이번 회차 이전입니다."

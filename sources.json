@@ -414,14 +414,16 @@
       "url": "https://kind.krx.co.kr/",
       "section": "news",
       "enabled": false,
-      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결.",
+      "recovery_url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain"
     },
     {
       "name": "KIPRIS 관심 자산·출원인 특허",
       "url": "https://www.kipris.or.kr/khome/main.do",
       "section": "news",
       "enabled": false,
-      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결."
+      "reason": "별도 키워드 브라우저 원문 조사 대상. 서버 자동 수집 어댑터 미연결.",
+      "recovery_url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent"
     },
     {
       "name": "ClinicalTrials.gov 관심 자산 검색",
