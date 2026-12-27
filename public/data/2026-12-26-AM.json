@@ -922,7 +922,7 @@
   "report_date": "2026-12-26",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-27T12:41:39Z",
+  "updated_at": "2026-12-27T12:57:06Z",
   "window": {
     "start": "2026-12-25T07:00:00.000Z",
     "end": "2026-12-25T23:00:00.000Z"
@@ -2841,6 +2841,30 @@
       "status": "ok",
       "count": 1,
       "reason": "뉴욕에서 수면무호흡증과 무릎 골관절염 통증 등 체중 관리 외의 치료 수요를 검토한다."
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "social",
+      "source": "Regeneron 안구면역 연구직",
+      "url": "https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/",
+      "checked_at": "2026-12-27T12:56:11.571Z",
+      "query": "R51108 / Tarrytown / Ocular Immunology / Regeneron / flow cytometry / Apply now",
+      "status": "unverified",
+      "reason": "리제네론 R51108 영문 웹 본문에서 직무와 요건을 확인했으나 격리 브라우저는 403 응답. 이탈리아어판도 본문 미확인으로 발행 보류.",
+      "browser_job": 161136139677
+    },
+    {
+      "report_date": "2026-12-26",
+      "slot": "AM",
+      "section": "social",
+      "source": "Novo 공식 채용",
+      "url": "https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.350541.en_GB.html",
+      "checked_at": "2026-12-27T12:56:13.871Z",
+      "query": "Novo Nordisk / Metabolic Care / Bangalore / 22 December 2026",
+      "status": "ok",
+      "reason": "노보 노디스크 350541 공고는 지원 버튼이 남아 있으나 본문상 지원 기한이 12월 22일로 지났다. 26일 모집 목록에서 제외.",
+      "browser_job": 161136139677
     }
   ],
   "section_status": {

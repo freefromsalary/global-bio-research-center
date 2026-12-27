@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:48:22Z",
+  "updated_at": "2026-12-27T12:57:06Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -4533,19 +4533,20 @@
       "report_date": "2026-12-26",
       "slot": "AM",
       "verification_goal": "공식 공고의 회사·직무·최초 게시일과 과거 중복 대조",
-      "status": "pending",
-      "last_attempt_at": "2026-12-26T01:23:14Z",
+      "status": "completed",
+      "last_attempt_at": "2026-12-27T12:57:06Z",
       "query": "obesity, MASH, metabolic, cardio, retina, ophthalmology, kidney, organoid, hair follicle",
       "attempted_routes": [
         "https://www.novonordisk.com/careers.html",
         "https://www.novonordisk.com/careers/find-a-job/job-ad.349728.en_GB.html",
         "https://www.novonordisk.com/careers/find-a-job/job-ad.349578.en_GB.html",
         "https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.350541.en_GB.html",
-        "Novo SuccessFactors 350541"
+        "Novo SuccessFactors 350541",
+        "서버 브라우저 161136139677 https://www.novonordisk.com/content/nncorp/global/en/careers/find-a-job/job-ad.350541.en_GB.html"
       ],
-      "evidence": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기 노보 노디스크 350541은 인도 벵갈루루 대사질환 사업전략 부책임자 공고다. 제약·생명과학 10~12년 중 리더 경력 5~7년을 요구한다. 104개 회차에서 같은 번호는 찾지 못했으나 최초 게시일은 미확인이다. 지원 플랫폼 조회 실패, 349728 본문 미표시, 349578 접근 실패.",
-      "next_action": "공식 홈페이지에서 350541의 현재 모집 여부 확인. 최초 게시일 불명 시 첫 발견 회차에 현재 공고로만 처리",
-      "next_retry_at": "2026-12-26T02:23:14.000Z"
+      "evidence": "공식 채용 홈에서 Find a job 연결 확인. 개별 공고 시점 미확인 · 브라우저 창 활성화 실패로 직접 검증 대기 노보 노디스크 350541은 인도 벵갈루루 대사질환 사업전략 부책임자 공고다. 제약·생명과학 10~12년 중 리더 경력 5~7년을 요구한다. 104개 회차에서 같은 번호는 찾지 못했으나 최초 게시일은 미확인이다. 지원 플랫폼 조회 실패, 349728 본문 미표시, 349578 접근 실패. 노보 노디스크 350541 공고는 지원 버튼이 남아 있으나 본문상 지원 기한이 12월 22일로 지났다. 26일 모집 목록에서 제외.",
+      "next_action": null,
+      "next_retry_at": null
     },
     {
       "id": "20261226-AM-pfizer-4968563",
@@ -4578,15 +4579,17 @@
       "query": "R51108 Associate Scientist Ocular Immunology",
       "attempted_routes": [
         "https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/",
-        "https://careers.regeneron.com/de/stellen/r51108/associate-scientist-ocular-immunology/"
+        "https://careers.regeneron.com/de/stellen/r51108/associate-scientist-ocular-immunology/",
+        "서버 브라우저 161136139677 https://careers.regeneron.com/en/jobs/r51108/associate-scientist-ocular-immunology/",
+        "https://careers.regeneron.com/it/lavori/r51108/associate-scientist-ocular-immunology/"
       ],
       "verification_goal": "현재 모집 여부·실제 게시일과 직무 확인",
       "status": "pending",
-      "last_attempt_at": "2026-12-26T19:08:21Z",
+      "last_attempt_at": "2026-12-27T12:57:06Z",
       "first_seen_at": "2026-12-26T01:13:51Z",
-      "evidence": "태리타운 안구면역 연구원 R51108은 관련 학사와 생명과학 경력 0~2년을 요구하며 세포배양·유세포분석 경험을 우대한다. 104회차에서 동일 번호 미발견. 최초 게시일 미확인 독일어·이탈리아어 검색 결과에도 같은 R51108 번호가 나타나 별도 공고로 세지 않는다. 독일어 원문 조회 실패로 최초 게시일은 보류한다.",
-      "next_action": "브라우저 직접 검토 후 날짜 불명 시 현재 공고로만 분류",
-      "next_retry_at": "2026-12-26T20:08:21.000Z"
+      "evidence": "태리타운 안구면역 연구원 R51108은 관련 학사와 생명과학 경력 0~2년을 요구하며 세포배양·유세포분석 경험을 우대한다. 104회차에서 동일 번호 미발견. 최초 게시일 미확인 독일어·이탈리아어 검색 결과에도 같은 R51108 번호가 나타나 별도 공고로 세지 않는다. 독일어 원문 조회 실패로 최초 게시일은 보류한다. 리제네론 R51108 영문 웹 본문에서 직무와 요건을 확인했으나 격리 브라우저는 403 응답. 이탈리아어판도 본문 미확인으로 발행 보류.",
+      "next_action": "공식 직무별 채용 목록과 채용 플랫폼에서 R51108 교차 검토",
+      "next_retry_at": "2026-12-27T13:57:06.000Z"
     },
     {
       "id": "20261226-PM-route-0",
@@ -6332,7 +6335,7 @@
       "source": "디앤디파마텍",
       "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
       "section": "news",
-      "status": "pending",
+      "status": "completed",
       "checked_at": "2026-12-27T12:41:39Z",
       "query": "2026년 12월 27일 제약 바이오 공시 올릭스 디앤디파마텍 DD01 DD18 UCN2 OLX702A",
       "reason": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
@@ -6340,13 +6343,14 @@
       "slot": "PM",
       "id": "20261227-PM-route-0",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T12:57:06Z",
       "attempted_routes": [
-        "https://www.ddpharmatech.com/board/board.php?bo_table=press"
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "서버 브라우저 161136139677 https://www.ddpharmatech.com/board/board.php?bo_table=press"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 디앤디파마텍 공식 목록의 11월 12일 지알파 투자와 11월 10일 자보페그두타이드 발표는 조사 기간 밖이다.",
+      "next_action": null,
+      "next_retry_at": null
     },
     {
       "source": "올릭스",
@@ -6440,13 +6444,15 @@
       "slot": "PM",
       "id": "20261227-PM-route-5",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T12:57:06Z",
       "attempted_routes": [
-        "https://news.abbvie.com/news-archive"
+        "https://news.abbvie.com/news-archive",
+        "서버 브라우저 161136139677 https://news.abbvie.com/news-archive",
+        "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 애브비 RAY1225 계약은 22일 이미 수록했다. 격리 브라우저에서 목록 접근 제한, 배포처 추가 확인 필요.",
+      "next_action": "기업 공식 IR 및 공시에서 27일 후속 발표 확인",
+      "next_retry_at": "2026-12-27T13:57:06.000Z"
     },
     {
       "source": "마드리갈",
@@ -6460,13 +6466,15 @@
       "slot": "PM",
       "id": "20261227-PM-route-6",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T12:57:06Z",
       "attempted_routes": [
-        "https://ir.madrigalpharma.com/news-releases"
+        "https://ir.madrigalpharma.com/news-releases",
+        "서버 브라우저 161136139677 https://ir.madrigalpharma.com/news-releases",
+        "https://www.globenewswire.com/news-release/2026/12/21/3425073/0/en/madrigal-announces-publication-of-positive-two-year-rezdiffra-data-in-patients-with-well-compensated-mash-cirrhosis-in-hepatology.html"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 마드리갈의 12월 21일 레즈디프라 발표는 22일 수록했다. 공식 배포문과 대조해 중복 제외. 격리 브라우저 목록 접근 제한.",
+      "next_action": "기업 공식 IR 및 공시에서 27일 후속 발표 확인",
+      "next_retry_at": "2026-12-27T13:57:06.000Z"
     },
     {
       "source": "임상 등록처",

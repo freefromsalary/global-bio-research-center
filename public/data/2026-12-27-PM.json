@@ -480,6 +480,52 @@
       "reason": "예정된 허가 일정과 과거 보도는 제외. 회차별 원문 검증 진행 중.",
       "report_date": "2026-12-27",
       "slot": "PM"
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "source": "디앤디파마텍",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "checked_at": "2026-12-27T12:56:15.495Z",
+      "query": "디앤디파마텍 / 자보페그두타이드 / 2026.11.12",
+      "status": "ok",
+      "reason": "디앤디파마텍 공식 목록의 11월 12일 지알파 투자와 11월 10일 자보페그두타이드 발표는 조사 기간 밖이다.",
+      "browser_job": 161136139677
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "source": "애브비",
+      "url": "https://news.abbvie.com/news-archive",
+      "checked_at": "2026-12-27T12:56:15.787Z",
+      "query": "AbbVie / RAY1225 / December 21, 2026",
+      "status": "unverified",
+      "reason": "애브비 RAY1225 계약은 22일 이미 수록했다. 격리 브라우저에서 목록 접근 제한, 배포처 추가 확인 필요.",
+      "browser_job": 161136139677
+    },
+    {
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "section": "news",
+      "source": "마드리갈",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "checked_at": "2026-12-27T12:56:16.067Z",
+      "query": "Madrigal / MASH / Rezdiffra / December 21, 2026",
+      "status": "unverified",
+      "reason": "마드리갈의 12월 21일 레즈디프라 발표는 22일 수록했다. 공식 배포문과 대조해 중복 제외. 격리 브라우저 목록 접근 제한.",
+      "browser_job": 161136139677
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"zabopegdutide\" OR \"DD18\" OR \"OLX702A\" after:2026-12-25 before:2026-12-28 site:linkedin.com OR site:clinicaltrials.gov OR site:ddpharmatech.com OR site:olixpharma.com / site:pfizer.com obesity \"December 27, 2026\" OR \"December 26, 2026\" oral GLP-1 / site:gsk.com OR site:gilead.com OR site:abbvie.com OR site:madrigalpharma.com MASH licensing after:2026-12-25 before:2026-12-28 / \"December 27, 2026\" biotechnology regulatory approval acquisition clinical trial data pharma after:2026-12-26",
+      "section": "news",
+      "checked_at": "2026-12-27T12:57:06Z",
+      "status": "unverified",
+      "report_date": "2026-12-27",
+      "slot": "PM",
+      "reason": "화이자 연구지원 공고와 규제 일정표는 약물 개발 사건으로 집계하지 않았다."
     }
   ],
   "section_status": {
@@ -494,5 +540,5 @@
     }
   },
   "status": "partial",
-  "updated_at": "2026-12-27T12:41:39Z"
+  "updated_at": "2026-12-27T12:57:06Z"
 }
