@@ -23,6 +23,13 @@ try {
       return terms.every(t=>body.includes(norm(t)));
     },terms,{timeout:6500});
     result='matched '+terms.length;
+    if(new URL(url).hostname==='data.epo.org'){
+      const text=await page.locator('body').innerText();
+      const filing=text.match(/(?:\(21\)|Application number)\D{0,60}((?:\d[ ]*){8}\.\d)/i);
+      const publication=text.match(/(?:\(43\)|Date of publication)\D{0,80}(\d{2}\.\d{2}\.\d{4})/i);
+      if(filing) result+=' filing='+filing[1].replace(/ /g,'');
+      if(publication) result+=' published='+publication[1];
+    }
    }
   }catch(e){if(result==='unavailable')result=e.name==='TimeoutError'?'timeout':'navigation failed'}
   console.log('::notice::'+id+' '+result+' '+new Date().toISOString());
