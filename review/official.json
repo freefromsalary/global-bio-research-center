@@ -1,31 +1,55 @@
 [
   {
-    "id": "20261227-PM-DD01-0",
-    "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+    "id": "20261227-PM-patent-check-0",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
     "terms": [
-      "DD01-DN-02",
-      "NCT06410924",
-      "D&D Pharmatech",
-      "12 centers"
+      "EP4849614",
+      "Neurocrine"
     ]
   },
   {
-    "id": "20261227-PM-DD01-1",
-    "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=20",
+    "id": "20261227-PM-patent-check-1",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
     "terms": [
-      "DD01-DN-02",
-      "NCT06410924",
-      "D&D Pharmatech",
-      "2026.05.27"
+      "EP4849615",
+      "Neurocrine"
     ]
   },
   {
-    "id": "20261227-PM-DD01-2",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+    "id": "20261227-PM-patent-check-2",
+    "url": "https://www.kipris.or.kr/khome/main.do",
     "terms": [
-      "NCT06410924",
-      "DD01-DN-02",
-      "studyFirstPostDateStruct"
+      "KIPRIS",
+      "특허",
+      "검색"
+    ]
+  },
+  {
+    "id": "20261227-PM-patent-check-3",
+    "url": "https://register.epo.org/smartSearch?query=pn%3DEP4849614",
+    "terms": [
+      "4849614",
+      "Neurocrine",
+      "Status"
+    ]
+  },
+  {
+    "id": "20261227-PM-patent-check-4",
+    "url": "https://register.epo.org/smartSearch?query=pn%3DEP4849615",
+    "terms": [
+      "4849615",
+      "Neurocrine",
+      "Status"
+    ]
+  },
+  {
+    "id": "20261227-PM-patent-check-5",
+    "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx",
+    "terms": [
+      "Gilead",
+      "December 22, 2026",
+      "ZENDDMYA",
+      "accelerated approval"
     ]
   }
 ]
