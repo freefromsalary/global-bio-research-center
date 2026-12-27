@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "id": "news-20261225-PM-check-0",
+      "event_key": "news-20261225-PM-check-0",
+      "report_date": "2026-12-25",
+      "slot": "PM",
+      "section": "news",
+      "kind": "industry",
+      "title": "일본 제약사 8곳, 사이버 위협 정보를 공유할 공동 협의체 설립 추진",
+      "highlight": "주가이 등 8개사가 2027년 2월에 제약업계 공동 정보공유·분석센터를 설립할 계획이다.",
+      "summary": "[사실] 주가이가 공개한 J-Pharma-ISAC 계획에 따르면 참여사들은 사이버 위협 정보를 공유하고 공동 분석한다. [해석] 연구·생산 정보를 보호하기 위한 업계 협력이다. 실제 출범은 내년 2월로 예정돼 있다. [시점] 주가이 영문 게시일은 25일이며 본문 작성일은 24일이다. 27일 저녁 원문 대조 후 보완했다.",
+      "company": "Chugai Pharmaceutical 등 일본 제약사 8곳",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "제약산업",
+        "정보보호",
+        "J-Pharma-ISAC"
+      ],
+      "sources": [
+        {
+          "label": "Chugai Pharmaceutical 등 일본 제약사 8곳 공식 발표",
+          "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261225153000_1323.html"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-25",
+      "collected_at": "2026-12-25T23:46:01Z",
+      "first_discovered_at": "2026-12-25T23:46:01Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-27T12:46:24.951Z",
+        "job_id": 161132535934
+      },
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 15
+      },
+      "content_hash": "fnv1a:bcd15963"
+    },
+    {
       "section": "social",
       "kind": "job",
       "title": "Associate Director, Medical Value, Evidence, and Outcomes (MVEO)",
@@ -870,7 +912,7 @@
   "report_date": "2026-12-25",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T18:58:20Z",
+  "updated_at": "2026-12-27T12:48:22Z",
   "window": {
     "start": "2026-12-24T23:00:00.000Z",
     "end": "2026-12-25T07:00:00.000Z"
@@ -2065,11 +2107,21 @@
       "section": "news",
       "reason": "보조 색인에는 11월 12일 B2 공개가 표시되나 12월 25일 회사 공시는 등록번호 미정이다. 호주 특허청의 일반 절차상 수리 공고 이후 3개월의 이의신청 기간이 있어 색인만으로 최종 등록을 확정하지 않았다. 브라우저 직접 검증 대기.",
       "status": "unverified"
+    },
+    {
+      "source": "Chugai Pharmaceutical 등 일본 제약사 8곳",
+      "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261225153000_1323.html",
+      "query": "J-Pharma-ISAC",
+      "section": "news",
+      "status": "ok",
+      "count": 1,
+      "checked_at": "2026-12-27T12:46:24.951Z",
+      "reason": "주가이 등 8개사가 2027년 2월에 제약업계 공동 정보공유·분석센터를 설립할 계획이다."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "공식 원문에서 확인한 발표를 지연 반영했습니다. 전체 조사 범위는 출처별 기록을 참조하세요."
     },
     "clinical": {
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."

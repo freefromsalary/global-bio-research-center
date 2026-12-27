@@ -1,6 +1,93 @@
 {
   "items": [
     {
+      "id": "news-20261224-PM-check-1",
+      "event_key": "news-20261224-PM-check-1",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "kind": "approval",
+      "title": "주가이, 엔스프링의 MOG 항체 관련 질환 재발 예방 적응증 일본 승인",
+      "highlight": "일본에서 MOG 항체 관련 질환의 재발 예방에 허가된 첫 치료제다.",
+      "summary": "[사실] 주가이는 사트랄리주맙의 적응증 확대와 180mg 자동주입기 신규 규격 승인을 함께 발표했다. [해석] 재발을 예방하는 용도에 대한 승인이다. 급성 발작 치료와는 구분해야 한다. [시점] 24일자 주가이 발표 기준. 27일 저녁 원문 대조 후 보완했다.",
+      "company": "Chugai Pharmaceutical",
+      "drug": "satralizumab",
+      "nct": null,
+      "tags": [
+        "MOGAD",
+        "재발예방",
+        "IL-6R"
+      ],
+      "sources": [
+        {
+          "label": "Chugai Pharmaceutical 공식 발표",
+          "url": "https://www.chugai-pharm.co.jp/news/detail/20261224153000_1654.html"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-24",
+      "collected_at": "2026-12-25T23:46:01Z",
+      "first_discovered_at": "2026-12-25T23:46:01Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-27T12:46:22.333Z",
+        "job_id": 161132535934
+      },
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      },
+      "content_hash": "fnv1a:e9447376"
+    },
+    {
+      "id": "news-20261224-PM-check-0",
+      "event_key": "news-20261224-PM-check-0",
+      "report_date": "2026-12-24",
+      "slot": "PM",
+      "section": "news",
+      "kind": "approval",
+      "title": "로토제약, 거대세포바이러스 각막내피염 치료용 간시클로버 점안 겔 일본 허가",
+      "highlight": "일본이 간시클로버 0.15% 점안 겔을 거대세포바이러스 각막내피염 치료제로 승인했다.",
+      "summary": "[사실] 로토제약은 24일 점안 겔 비르간(ROH-101)의 일본 제조판매 허가를 받았다. 일본 내 판매는 로토닛텐이 담당한다. [해석] 안과용 항바이러스제의 특정 적응증 허가다. 모든 각막염으로 적용 범위를 넓혀 해석할 수 없다. [시점] 24일 발표. 일본 공시 재배포 시각 기준으로 오후에 수록했다. 27일 저녁 원문 대조 후 보완했다.",
+      "company": "Rohto Pharmaceutical",
+      "drug": "ganciclovir",
+      "nct": null,
+      "tags": [
+        "안과",
+        "각막내피염",
+        "CMV",
+        "ROH-101"
+      ],
+      "sources": [
+        {
+          "label": "Rohto Pharmaceutical 공식 발표",
+          "url": "https://www.rohto.co.jp/news/release/2026/1224_01"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-24",
+      "collected_at": "2026-12-25T23:46:01Z",
+      "first_discovered_at": "2026-12-25T23:46:01Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-27T12:46:20.964Z",
+        "job_id": 161132535934
+      },
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "규제",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:157b791f"
+    },
+    {
       "section": "social",
       "kind": "job",
       "title": "Associate Director, Medical Value, Evidence, and Outcomes (MVEO)",
@@ -870,7 +957,7 @@
   "report_date": "2026-12-24",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-26T18:38:16Z",
+  "updated_at": "2026-12-27T12:48:22Z",
   "window": {
     "start": "2026-12-23T23:00:00.000Z",
     "end": "2026-12-24T07:00:00.000Z"
@@ -2030,11 +2117,31 @@
       "checked_at": "2026-12-26T18:38:16Z",
       "reason": "주가이 영문 발표와 로슈 시험 안내, 유럽 임상등록부를 대조했다. 로슈 의뢰 METEOROID 3상은 NCT05271409·WN43194·2021-003192-34로 연결된다. 일차 평가변수는 눈가림 기간 중 판정위원회가 확인한 첫 MOGAD 재발까지의 시간이다. 일본 적응증 확대 건으로만 검토한다. 브라우저 창 활성화 실패로 직접 확인 대기.",
       "status": "unverified"
+    },
+    {
+      "source": "Rohto Pharmaceutical",
+      "url": "https://www.rohto.co.jp/news/release/2026/1224_01",
+      "query": "ROH-101 CMV",
+      "section": "news",
+      "status": "ok",
+      "count": 1,
+      "checked_at": "2026-12-27T12:46:20.964Z",
+      "reason": "일본이 간시클로버 0.15% 점안 겔을 거대세포바이러스 각막내피염 치료제로 승인했다."
+    },
+    {
+      "source": "Chugai Pharmaceutical",
+      "url": "https://www.chugai-pharm.co.jp/news/detail/20261224153000_1654.html",
+      "query": "Enspryng MOGAD",
+      "section": "news",
+      "status": "ok",
+      "count": 1,
+      "checked_at": "2026-12-27T12:46:22.333Z",
+      "reason": "일본에서 MOG 항체 관련 질환의 재발 예방에 허가된 첫 치료제다."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "공식 원문에서 확인한 발표를 지연 반영했습니다. 전체 조사 범위는 출처별 기록을 참조하세요."
     },
     "clinical": {
       "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."

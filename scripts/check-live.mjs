@@ -12,8 +12,11 @@ try {
  for (const section of ['news','clinical','social','keyword']) {
    const kw=section==='keyword';
    const items=kw?data('keyword-research.json').items:reports.flatMap(r=>r.items).filter(i=>i.section===section);
-   const item=items.filter(i=>i.editorial_review?.status==='reviewed' && i.report_date && i.slot && i.title).sort((a,b)=>(b.report_date+b.slot).localeCompare(a.report_date+a.slot))[0];
-   if (!item) { console.log('No reviewed sample',section);continue; }
+   const candidates=items.filter(i=>i.editorial_review?.status==='reviewed' && i.report_date && i.slot && i.title).sort((a,b)=>(b.report_date+b.slot).localeCompare(a.report_date+a.slot));
+   const changed = candidates.filter(i=>reports.some(r=>r.updated_at===reports.map(x=>x.updated_at).sort().at(-1)&&r.items.includes(i)));
+   const samples=changed.length?changed.slice(0,6):candidates.slice(0,1);
+   if (!samples.length) { console.log('No reviewed sample',section);continue; }
+   for(const item of samples){
    if(kw){
      await page.goto(base+'keywords.html',{waitUntil:'networkidle'});
      await set('keywordPeriod','day');await set('keywordDate',item.report_date);await set('keywordSlot',item.slot);
@@ -24,5 +27,6 @@ try {
    const cards=page.locator(kw?'#keywordCards':'#cards');
    await cards.getByText(item.title,{exact:false}).first().waitFor({state:'visible',timeout:18000});
    console.log('Visible',section,item.report_date,item.slot,item.id);
+   }
  }
 } finally { await browser.close(); }

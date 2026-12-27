@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "job-bi-1460183033",
+      "event_key": "job:boehringer:1460183033",
+      "report_date": "2026-12-27",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "베링거인겔하임, 심혈관·신장·대사 치료제 글로벌 인허가 전략 책임자 모집",
+      "highlight": "독일 잉겔하임에서 미국 또는 유럽 인허가와 임상개발 전략에 경험이 있는 전문가를 찾는다.",
+      "summary": "[사실] 약학·생명과학 전공자로 임상자료를 해석하고 규제 당국 요구에 맞춰 개발 전략을 제안할 경력자를 모집한다. 비만·간질환을 포함한 관련 분야 경험을 우대한다. [해석] 질환군 전체에 걸친 직무로 특정 약물의 허가 신청을 뜻하지 않는다. [시점] 27일 오전 첫 발견. 게시·수정일을 확인할 수 없어 기존 공고로만 표시한다. 27일 저녁 원문 대조 후 보완했다.",
+      "company": "Boehringer Ingelheim",
+      "drug": null,
+      "nct": null,
+      "tags": [
+        "비만",
+        "심혈관",
+        "신장",
+        "대사",
+        "인허가"
+      ],
+      "sources": [
+        {
+          "label": "Boehringer Ingelheim 공식 채용",
+          "url": "https://jobs.boehringer-ingelheim.com/job/Ingelheim-Global-Regulatory-Strategy-Lead-%28Cardiovascular%2C-Renal-%26-Metabolism%29-Germ/1460183033/"
+        }
+      ],
+      "published_at": null,
+      "published_date": null,
+      "collected_at": "2026-12-26T20:58:20Z",
+      "first_discovered_at": "2026-12-26T20:58:20Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-27T12:47:35.840Z",
+        "job_id": 161132993007
+      },
+      "job": {
+        "id": "1460183033",
+        "field": "심혈관·신장·대사 글로벌 인허가 전략",
+        "expertise": "약학·생명과학 전공, 미국 또는 유럽 인허가 및 임상개발 경력",
+        "status": "current_opening",
+        "posting_date_verified": false,
+        "posted_at": null,
+        "modified_at": null
+      },
+      "research": {
+        "topics": [
+          "대사",
+          "심혈관"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "content_hash": "fnv1a:8770d05b"
+    },
+    {
       "report_date": "2026-12-27",
       "slot": "AM",
       "id": "R47444",
@@ -110,7 +166,7 @@
   "report_date": "2026-12-27",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-27T12:41:39Z",
+  "updated_at": "2026-12-27T12:48:22Z",
   "window": {
     "start": "2026-12-26T07:00:00.000Z",
     "end": "2026-12-26T23:00:00.000Z"
@@ -1024,6 +1080,16 @@
       "status": "ok",
       "count": 1,
       "reason": "초기 또는 후기 임상개발 경력을 갖춘 안과 의사를 찾는다."
+    },
+    {
+      "source": "Boehringer Ingelheim",
+      "url": "https://jobs.boehringer-ingelheim.com/job/Ingelheim-Global-Regulatory-Strategy-Lead-%28Cardiovascular%2C-Renal-%26-Metabolism%29-Germ/1460183033/",
+      "query": "Boehringer Ingelheim 공식 채용 obesity retina metabolism organoid skin research",
+      "section": "social",
+      "status": "ok",
+      "count": 1,
+      "checked_at": "2026-12-27T12:47:35.840Z",
+      "reason": "독일 잉겔하임에서 미국 또는 유럽 인허가와 임상개발 전략에 경험이 있는 전문가를 찾는다."
     }
   ],
   "section_status": {
@@ -1034,7 +1100,7 @@
       "message": "공식 발표 시각과 원문을 대조 중입니다. 미확인 자료는 집계에서 제외했습니다."
     },
     "social": {
-      "message": "첫 발견 회차에 기존 공고를 한 번만 수록했습니다."
+      "message": "기존 공고를 첫 발견 회차에 한 번만 표시합니다."
     }
   }
 }
