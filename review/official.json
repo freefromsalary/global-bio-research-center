@@ -1,54 +1,60 @@
 [
   {
-    "id": "20261226-PM-role-0",
-    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Executive-Director--Clinical-Scientist_JR_000749-1",
+    "id": "20261227-PM-asset-0",
+    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
     "terms": [
-      "Madrigal",
-      "JR_000749",
-      "Clinical Scientist",
-      "Apply"
+      "GSK",
+      "07 July 2025",
+      "efimosfermin alfa",
+      "Boston Pharmaceuticals"
     ]
   },
   {
-    "id": "20261226-PM-role-1",
-    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+    "id": "20261227-PM-asset-1",
+    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-s-investigational-liver-therapy-efimosfermin-receives-us-fda-breakthrough-therapy/",
     "terms": [
-      "Madrigal",
-      "JR_000735",
-      "Clinical Development",
+      "27 April 2026",
+      "Efimosfermin alfa (BOS-580)",
       "MASH",
-      "Apply"
+      "GSK"
     ]
   },
   {
-    "id": "20261226-PM-role-3",
-    "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+    "id": "20261227-PM-asset-2",
+    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
     "terms": [
-      "Biologie Peau",
-      "Aulnay",
-      "15 Dec 2026"
+      "December 09, 2025",
+      "YaoPharma",
+      "YP05002",
+      "Pfizer"
     ]
   },
   {
-    "id": "20261226-PM-role-4",
-    "url": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology---Medicine_202612-132113",
+    "id": "20261227-PM-asset-3",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
     "terms": [
-      "Genentech",
-      "202612-132113",
-      "retinal organoids",
-      "PhD",
-      "Apply"
+      "NCT07089823",
+      "YP05002",
+      "studyFirstPostDateStruct",
+      "Healthy Participants"
     ]
   },
   {
-    "id": "20261226-PM-role-2",
-    "url": "https://careers.gene.com/us/en/job/202612-132113/2027-Summer-Intern-Computational-Biology-Medicine",
+    "id": "20261227-PM-asset-4",
+    "url": "https://www.gsk.com/en-gb/innovation/pipeline/",
     "terms": [
-      "Genentech",
-      "Computational Biology",
-      "retinal organoids",
-      "PhD",
-      "Apply"
+      "28 October 2026",
+      "GSK",
+      "Pipeline"
+    ]
+  },
+  {
+    "id": "20261227-PM-asset-5",
+    "url": "https://www.pfizer.com/science/drug-product-pipeline",
+    "terms": [
+      "November 3, 2026",
+      "Pfizer",
+      "Pipeline"
     ]
   }
 ]
