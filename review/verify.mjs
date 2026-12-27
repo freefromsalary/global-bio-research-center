@@ -1,7 +1,7 @@
 import { chromium } from 'playwright';
 import {readFileSync} from 'node:fs';
 const checks=JSON.parse(readFileSync('review/official.json'));
-const hosts=new Set(["madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
+const hosts=new Set(["www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
@@ -9,7 +9,10 @@ try {
   const page=await browser.newPage({serviceWorkers:'block'});
   await page.route('**/*',route=>{
    const req=route.request(),u=new URL(req.url());
-   return u.protocol==='https:'&&u.host===new URL(url).host&&req.method()==='GET'&&['document','stylesheet','script','xhr','fetch'].includes(req.resourceType())?route.continue():route.abort();
+   const origin=new URL(url);
+   const own=u.origin===origin.origin&&['document','stylesheet','script','xhr','fetch'].includes(req.resourceType());
+   const cdn=origin.hostname.endsWith('.myworkdayjobs.com')&&['script','stylesheet'].includes(req.resourceType())&&['wd1.myworkdaycdn.com','wd3.myworkdaycdn.com','wd501.myworkdaycdn.com','wd5.myworkdaycdn.com'].includes(u.hostname);
+   return u.protocol==='https:'&&req.method()==='GET'&&(own||cdn)?route.continue():route.abort();
   });
   let result='unavailable';
   try{
@@ -32,6 +35,11 @@ try {
     }
    }
   }catch(e){if(result==='unavailable')result=e.name==='TimeoutError'?'timeout':'navigation failed'}
+  if(result==='missing required evidence'){
+   const visible=await page.locator('body').innerText({timeout:1500}).catch(()=>'');
+   const norm=t=>t.normalize('NFKC').replace(/\s/g,'').toLowerCase();
+   result+=' terms='+terms.map(t=>norm(visible).includes(norm(t))?1:0).join('')+' state='+(!visible.trim()?'empty':/job is no longer available|job has been filled|job you are looking for does not exist/i.test(visible)?'unavailable':'unconfirmed');
+  }
   console.log('::notice::'+id+' '+result+' '+new Date().toISOString());
   await page.close();
  }
