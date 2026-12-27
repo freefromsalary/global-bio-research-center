@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T18:27:15Z",
+  "updated_at": "2026-12-27T18:37:24Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -6619,13 +6619,15 @@
       "slot": "PM",
       "id": "20261227-PM-route-11",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T18:36:54.620Z",
       "attempted_routes": [
-        "https://arrowheadpharma.com/en-us/careers/job-openings"
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5321074007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5124573007"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 공식 목록의 심혈관·대사 의학연락직과 연구직을 개별 번호로 대조했다. 5321074007은 12월 9일 오전부터 수록한 공고다. 5124573007은 11월 5일 오전부터 수록한 공고다.",
+      "next_action": "기존 의학연락직 두 번호를 제외하고 나머지 직무의 최초 게시일 대조",
+      "next_retry_at": "2026-12-27T19:37:24.000Z"
     },
     {
       "source": "Madrigal 공식 채용",
@@ -6661,13 +6663,14 @@
       "slot": "PM",
       "id": "20261227-PM-route-13",
       "verification_goal": "회차 내 공식 원문과 최초 공개일 검증",
-      "last_attempt_at": "2026-12-27T12:41:39Z",
+      "last_attempt_at": "2026-12-27T18:36:57.283Z",
       "attempted_routes": [
-        "https://www.novonordisk.com/careers.html"
+        "https://www.novonordisk.com/careers.html",
+        "https://www.novonordisk.com/careers/find-a-job/job-ad.349838.en_GB.html"
       ],
-      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요",
-      "next_action": "분리된 서버 환경에서 공식 상세 본문과 날짜 확인",
-      "next_retry_at": "2026-12-27T13:41:39.000Z"
+      "evidence": "웹에서 목록 확인. 회차 내 개별 원문 날짜 대조 필요 브라질 분석 코디네이터 349838의 12월 27일은 지원 마감일이다. 신규 게시일로 집계하지 않았다.",
+      "next_action": "비만·대사 직무의 실제 게시일 기준으로 검토",
+      "next_retry_at": "2026-12-27T19:37:24.000Z"
     },
     {
       "source": "LinkedIn 공개 원문 검색",
@@ -7394,6 +7397,46 @@
       "status": "pending",
       "next_action": "회사 뉴스룸 또는 공식 공시에서 회차 내 발표 확인",
       "next_retry_at": "2026-12-27T18:57:42.000Z"
+    },
+    {
+      "id": "20261228-AM-arrowhead-5301367007",
+      "source": "Arrowhead 공식 채용",
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301367007",
+      "query": "Associate Scientist III, Bioassays / Madison, Wisconsin / immunoassays / 5+ years",
+      "status": "pending",
+      "verification_goal": "지원 가능 여부 및 게시일·공고번호 중복 대조",
+      "first_seen_at": "2026-12-27T18:36:12Z",
+      "last_attempt_at": "2026-12-27T18:36:53.027Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301367007"
+      ],
+      "evidence": "매디슨 생물활성 평가 연구원 III. 세포·분자생물학 분석 경험과 관련 학사 경력 5년 이상 또는 석사 경력 2년 이상. 격리 브라우저 작업 161269647778 목록과 상세 본문 일치. 전체 보고서에서 번호 중복 미발견. 최초 게시일·수정일 미확인.",
+      "next_action": "28일 오전 접수 상태와 과거 공고를 다시 확인해 현재 공고로만 분류. 게시일 추정 금지.",
+      "next_retry_at": "2026-12-27T23:00:00Z"
+    },
+    {
+      "id": "20261228-AM-arrowhead-5214164007",
+      "source": "Arrowhead 공식 채용",
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5214164007",
+      "query": "Senior Manager, Process Development / Verona, Wisconsin / oligonucleotide synthesis / 4+ years",
+      "status": "pending",
+      "verification_goal": "지원 가능 여부 및 게시일·공고번호 중복 대조",
+      "first_seen_at": "2026-12-27T18:36:12Z",
+      "last_attempt_at": "2026-12-27T18:36:53.863Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5214164007"
+      ],
+      "evidence": "베로나 올리고뉴클레오타이드 공정개발 선임 관리자. 합성·후속 공정 경험과 관련 박사 4년, 석사 10년 또는 학사 12년 이상 경력. 격리 브라우저 작업 161269647778 목록과 상세 본문 일치. 전체 보고서에서 번호 중복 미발견. 최초 게시일·수정일 미확인.",
+      "next_action": "28일 오전 접수 상태와 과거 공고를 다시 확인해 현재 공고로만 분류. 게시일 추정 금지.",
+      "next_retry_at": "2026-12-27T23:00:00Z"
     }
   ],
   "completed_evidence": [
