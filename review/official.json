@@ -1,57 +1,46 @@
 [
   {
-    "url": "https://www.yuhan.co.kr/Customer/NoticeList/index.asp?Cateid=221&IDX=60532&mode=view&no=291",
+    "id": "20261228-AM-nomel-0",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747912.PDF",
     "terms": [
-      "YH25724",
-      "2026년 05월 29일",
-      "임상 1상"
-    ],
-    "id": "20261228-AM-source-0"
+      "2026-055",
+      "D-2570",
+      "江苏先声",
+      "2.50亿元",
+      "12.45亿元",
+      "5,000万元",
+      "2026年12月28日"
+    ]
   },
   {
-    "url": "https://www.ddpharmatech.com/m22.php",
+    "id": "20261228-AM-nomel-1",
+    "url": "https://www.inventisbio.com/en/2026/11/02/inventisbio-announces-topline-results-of-a-phase-iii-study-of-nomelcitinib-tyk2-inhibitor-demonstrating-promising-efficacy-and-safety-in-patients-with-moderate-to-severe-plaque-psoriasis/",
     "terms": [
-      "Zabopegdutide",
-      "DD01",
-      "MASH",
-      "Fast Track"
-    ],
-    "id": "20261228-AM-source-1"
+      "InventisBio",
+      "Nomelcitinib",
+      "D-2570",
+      "TYK2",
+      "Plaque Psoriasis"
+    ]
   },
   {
-    "url": "https://www.olixpharma.com/ir/public_info.php",
+    "id": "20261228-AM-nomel-2",
+    "url": "https://stock.cfi.cn/p20261227000212.html",
     "terms": [
-      "2026/12/23",
-      "증권 발행결과",
-      "올릭스"
-    ],
-    "id": "20261228-AM-source-2"
+      "2026年12月27日",
+      "D-2570",
+      "江苏先声",
+      "12.45亿元"
+    ]
   },
   {
-    "url": "https://www.olixpharma.com/pr/news.php",
+    "id": "20261228-AM-nomel-3",
+    "url": "https://cn.investing.com/news/stock-market-news/article-3728712",
     "terms": [
-      "2026-12-15",
-      "OLX301A",
-      "2026-12-14"
-    ],
-    "id": "20261228-AM-source-3"
-  },
-  {
-    "url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
-    "terms": [
-      "December 25, 2026",
-      "Junshi Biosciences",
-      "JUPITER-02"
-    ],
-    "id": "20261228-AM-source-4"
-  },
-  {
-    "url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
-    "terms": [
-      "December 24, 2026",
-      "Recordati",
-      "mRNA-3927"
-    ],
-    "id": "20261228-AM-source-5"
+      "2026年12月27日 18:20",
+      "2026年12月25日",
+      "先声",
+      "D-2570"
+    ]
   }
 ]

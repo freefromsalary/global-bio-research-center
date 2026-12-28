@@ -1,7 +1,8 @@
+import {spawnSync} from 'node:child_process';
 import { chromium } from 'playwright';
 import {readFileSync} from 'node:fs';
 const checks=JSON.parse(readFileSync('review/official.json'));
-const hosts=new Set(["www.yuhan.co.kr","arrowheadpharma.com","altimmune.com","altimmune.applicantpro.com","www.uu.nl","jobs.csiro.au","werkenbij.amsterdamumc.org","www.prnewswire.com","www.gilead.com","ascopubs.org","rss.globenewswire.com","investors.adaptivebiotech.com","ir.harmonybiosciences.com","careers.abbvie.com","jobs.smartrecruiters.com","opportunities.alnylam.com","recruiting.ultipro.com","gilead.wd1.myworkdayjobs.com","vrtx.wd501.myworkdayjobs.com","www.careers.jnj.com","t.me","dart.fss.or.kr","www.olixpharma.com","www.linkedin.com","www.gsk-studyregister.com","en.yaopharma.com","www.gsk.com","www.pfizer.com","madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
+const hosts=new Set(["static.cninfo.com.cn","www.inventisbio.com","stock.cfi.cn","cn.investing.com","www.yuhan.co.kr","arrowheadpharma.com","altimmune.com","altimmune.applicantpro.com","www.uu.nl","jobs.csiro.au","werkenbij.amsterdamumc.org","www.prnewswire.com","www.gilead.com","ascopubs.org","rss.globenewswire.com","investors.adaptivebiotech.com","ir.harmonybiosciences.com","careers.abbvie.com","jobs.smartrecruiters.com","opportunities.alnylam.com","recruiting.ultipro.com","gilead.wd1.myworkdayjobs.com","vrtx.wd501.myworkdayjobs.com","www.careers.jnj.com","t.me","dart.fss.or.kr","www.olixpharma.com","www.linkedin.com","www.gsk-studyregister.com","en.yaopharma.com","www.gsk.com","www.pfizer.com","madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
@@ -16,6 +17,18 @@ try {
   });
   let result='unavailable';
   try{
+   // Display the official PDF's text layer as plain text in the isolated browser.
+   if(new URL(url).host==='static.cninfo.com.cn' && /^\/finalpage\/\d{4}-\d\d-\d\d\/\d+\.PDF$/i.test(new URL(url).pathname)){
+     await page.route(url,async route=>{
+       const pdf=await route.fetch({maxRedirects:0,timeout:16000});
+       if(!pdf.ok())return route.fulfill({response:pdf});
+       const bytes=await pdf.body();
+       if(bytes.length>8000000||bytes.subarray(0,5).toString()!=='%PDF-')return route.abort();
+       const out=spawnSync('pdftotext',['-enc','UTF-8','-','-'],{input:bytes,timeout:8000,maxBuffer:1500000});
+       if(out.status!==0)return route.abort();
+       await route.fulfill({contentType:'text/plain; charset=utf-8',body:out.stdout});
+     });
+   }
    const res=await page.goto(url,{waitUntil:'domcontentloaded',timeout:18000});
    result='HTTP '+res.status();
    if(res.ok()&&new URL(page.url()).pathname.replace(/\/$/,'')===new URL(url).pathname.replace(/\/$/,'')){
