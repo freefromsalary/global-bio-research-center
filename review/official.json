@@ -1,29 +1,85 @@
 [
   {
-    "id": "20261229-leqembi",
-    "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975205.html",
+    "id": "20261229-NCT08014435",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014435",
     "terms": [
-      "BioArctic",
-      "Eisai",
-      "China",
-      "initiation treatment",
-      "Dec 28, 2026"
+      "NCT08014435",
+      "GlaxoSmithKline",
+      "PHASE2",
+      "720",
+      "Parts A and B: Change from Baseline in UACR from First Morning Void Urine at Week 24",
+      "2026-12-28",
+      "Efimosfermin Alfa"
     ]
   },
   {
-    "id": "20261229-agamree",
-    "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427574/0/en/santhera-s-licensing-partner-nxera-pharma-announces-agamree-vamorolone-has-received-orphan-drug-designation-in-japan-for-the-treatment-of-duchenne-muscular-dystrophy.html",
+    "id": "20261229-NCT08010041",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010041",
     "terms": [
-      "Santhera",
-      "AGAMREE",
-      "24 December 2026",
-      "Nxera",
-      "Japan"
+      "NCT08010041",
+      "Eli Lilly and Company",
+      "PHASE2",
+      "312",
+      "Percentage Change From Baseline in Urinary Albumin-to-Creatinine Ratio (UACR)",
+      "2026-12-28",
+      "LY3971297"
     ]
   },
   {
-    "id": "20261229-rafael",
-    "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea031662901ex99-1.htm",
+    "id": "20261229-NCT08010028",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010028",
+    "terms": [
+      "NCT08010028",
+      "Eli Lilly and Company",
+      "PHASE2",
+      "240",
+      "Change from Baseline in Hemoglobin A1c (HbA1c)",
+      "2026-12-28",
+      "LY4086940"
+    ]
+  },
+  {
+    "id": "20261229-NCT08010132",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010132",
+    "terms": [
+      "NCT08010132",
+      "Biolexis Therapeutics",
+      "PHASE1",
+      "30",
+      "Number of participants reporting Treatment Emergent Adverse Events of severity grade 3 or above according to CTCAE v5.0.",
+      "2026-12-28",
+      "Drug: BLX-7006 administered as an oral capsule"
+    ]
+  },
+  {
+    "id": "20261229-NCT08013915",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08013915",
+    "terms": [
+      "NCT08013915",
+      "Ascletis Pharma (China) Co., Limited",
+      "PHASE1",
+      "72",
+      "Adverse Events",
+      "2026-12-28",
+      "Drug: ASC37 Injection B, for subcutaneous use Drug"
+    ]
+  },
+  {
+    "id": "20261229-NCT08012680",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08012680",
+    "terms": [
+      "NCT08012680",
+      "Eli Lilly and Company",
+      "PHASE1",
+      "34",
+      "Pharmacokinetics: Maximum Concentration (Cmax) of Ethinyl Estradiol and Drospirenone",
+      "2026-12-28",
+      "Orforglipron"
+    ]
+  },
+  {
+    "id": "20261229-raf",
+    "url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
     "terms": [
       "Rafael Holdings",
       "remibetadex",
@@ -33,54 +89,13 @@
     ]
   },
   {
-    "id": "20261229-lundbeck",
-    "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html",
+    "id": "20261229-gsk",
+    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
     "terms": [
-      "Lundbeck",
-      "bexicaserin",
-      "orphan drug designation",
-      "Japan",
-      "Dec 28, 2026"
-    ]
-  },
-  {
-    "id": "20261229-NCT07985666",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
-    "terms": [
-      "NCT07985666",
-      "OLX10212-02",
-      "OliX",
-      "studyFirstPostDateStruct"
-    ]
-  },
-  {
-    "id": "20261229-NCT05643118",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
-    "terms": [
-      "NCT05643118",
-      "OLX10212-01",
-      "OliX",
-      "studyFirstPostDateStruct"
-    ]
-  },
-  {
-    "id": "20261229-NCT07327359",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
-    "terms": [
-      "NCT07327359",
-      "OLX72021-02",
-      "OliX",
-      "studyFirstPostDateStruct"
-    ]
-  },
-  {
-    "id": "20261229-ANZ",
-    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
-    "terms": [
-      "ACTRN12623000117617",
-      "OLX72021-01",
-      "OliX",
-      "3/02/2023"
+      "GSK",
+      "efimosfermin",
+      "MASH",
+      "acquisition"
     ]
   }
 ]
