@@ -1,63 +1,20 @@
 [
   {
-    "id": "20261229-issuer-0",
-    "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+    "id": "20261229-ddalt",
+    "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
     "terms": [
       "디앤디파마텍",
-      "2026.11.12",
-      "지알파"
+      "지알파",
+      "2026.11.12"
     ]
   },
   {
-    "id": "20261229-issuer-1",
-    "url": "https://www.olixpharma.com/pr/news.php",
+    "id": "20261229-archive",
+    "url": "https://www.epo.org/en/searching-for-patents/legal/bulletin/download",
     "terms": [
-      "2026-12-15",
-      "OLX301A",
-      "2026-12-14"
-    ]
-  },
-  {
-    "id": "20261229-issuer-2",
-    "url": "https://www.olixpharma.com/ir/public_info.php",
-    "terms": [
-      "2026/12/23",
-      "증권 발행결과",
-      "올릭스"
-    ]
-  },
-  {
-    "id": "20261229-issuer-3",
-    "url": "https://www.ddpharmatech.com/m52.php",
-    "terms": [
-      "디앤디파마텍",
-      "공시정보",
+      "European Patent Bulletin",
+      "Download Bulletin",
       "2026"
-    ]
-  },
-  {
-    "id": "20261229-issuer-4",
-    "url": "https://register.epo.org/application?number=EP25724216&lng=en&tab=event",
-    "terms": [
-      "EP4849614",
-      "Event history"
-    ]
-  },
-  {
-    "id": "20261229-issuer-5",
-    "url": "https://register.epo.org/application?number=EP25796325&lng=en&tab=event",
-    "terms": [
-      "EP4849615",
-      "Event history"
-    ]
-  },
-  {
-    "id": "20261229-issuer-6",
-    "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
-    "terms": [
-      "디앤디파마텍",
-      "제12기",
-      "2026.03.03"
     ]
   }
 ]
