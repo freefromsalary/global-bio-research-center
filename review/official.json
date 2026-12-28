@@ -1,50 +1,57 @@
 [
   {
-    "id": "20261228-AM-confirm-0",
-    "url": "https://careers.abbvie.com/en/job/associate-director-pipeline-commercial-strategy-retina-eye-care-in-mettawa-il-jid-29573",
+    "url": "https://www.yuhan.co.kr/Customer/NoticeList/index.asp?Cateid=221&IDX=60532&mode=view&no=291",
     "terms": [
-      "R00146221",
-      "Retina Eye Care",
-      "Mettawa",
-      "Apply",
-      "marketing experience"
-    ]
+      "YH25724",
+      "2026년 05월 29일",
+      "임상 1상"
+    ],
+    "id": "20261228-AM-source-0"
   },
   {
-    "id": "20261228-AM-confirm-1",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301367007",
+    "url": "https://www.ddpharmatech.com/m22.php",
     "terms": [
-      "Associate Scientist III, Bioassays",
-      "Madison, Wisconsin",
-      "immunoassays",
-      "5+ years"
-    ]
+      "Zabopegdutide",
+      "DD01",
+      "MASH",
+      "Fast Track"
+    ],
+    "id": "20261228-AM-source-1"
   },
   {
-    "id": "20261228-AM-confirm-2",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5214164007",
+    "url": "https://www.olixpharma.com/ir/public_info.php",
     "terms": [
-      "Senior Manager, Process Development",
-      "Verona, Wisconsin",
-      "oligonucleotide synthesis",
-      "4+ years"
-    ]
+      "2026/12/23",
+      "증권 발행결과",
+      "올릭스"
+    ],
+    "id": "20261228-AM-source-2"
   },
   {
-    "id": "20261228-AM-confirm-3",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016726126-associate-director-pipeline-commercial-strategy-retina-eye-care",
+    "url": "https://www.olixpharma.com/pr/news.php",
     "terms": [
-      "AbbVie",
-      "Retina Eye Care",
-      "marketing experience"
-    ]
+      "2026-12-15",
+      "OLX301A",
+      "2026-12-14"
+    ],
+    "id": "20261228-AM-source-3"
   },
   {
-    "id": "20261228-AM-confirm-4",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+    "url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
     "terms": [
-      "Associate Scientist III, Bioassays",
-      "Senior Manager, Process Development (Oligonucleotides)"
-    ]
+      "December 25, 2026",
+      "Junshi Biosciences",
+      "JUPITER-02"
+    ],
+    "id": "20261228-AM-source-4"
+  },
+  {
+    "url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
+    "terms": [
+      "December 24, 2026",
+      "Recordati",
+      "mRNA-3927"
+    ],
+    "id": "20261228-AM-source-5"
   }
 ]
