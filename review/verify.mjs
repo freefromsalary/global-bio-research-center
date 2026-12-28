@@ -2,7 +2,7 @@ import {spawnSync} from 'node:child_process';
 import { chromium } from 'playwright';
 import {readFileSync} from 'node:fs';
 const checks=JSON.parse(readFileSync('review/official.json'));
-const hosts=new Set(["static.cninfo.com.cn","www.inventisbio.com","stock.cfi.cn","cn.investing.com","www.yuhan.co.kr","arrowheadpharma.com","altimmune.com","altimmune.applicantpro.com","www.uu.nl","jobs.csiro.au","werkenbij.amsterdamumc.org","www.prnewswire.com","www.gilead.com","ascopubs.org","rss.globenewswire.com","investors.adaptivebiotech.com","ir.harmonybiosciences.com","careers.abbvie.com","jobs.smartrecruiters.com","opportunities.alnylam.com","recruiting.ultipro.com","gilead.wd1.myworkdayjobs.com","vrtx.wd501.myworkdayjobs.com","www.careers.jnj.com","t.me","dart.fss.or.kr","www.olixpharma.com","www.linkedin.com","www.gsk-studyregister.com","en.yaopharma.com","www.gsk.com","www.pfizer.com","madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
+const hosts=new Set(["www.hkexnews.hk","asia.tools.euroland.com","cfi.net.cn","www.kintor.com.cn","static.cninfo.com.cn","www.inventisbio.com","stock.cfi.cn","cn.investing.com","www.yuhan.co.kr","arrowheadpharma.com","altimmune.com","altimmune.applicantpro.com","www.uu.nl","jobs.csiro.au","werkenbij.amsterdamumc.org","www.prnewswire.com","www.gilead.com","ascopubs.org","rss.globenewswire.com","investors.adaptivebiotech.com","ir.harmonybiosciences.com","careers.abbvie.com","jobs.smartrecruiters.com","opportunities.alnylam.com","recruiting.ultipro.com","gilead.wd1.myworkdayjobs.com","vrtx.wd501.myworkdayjobs.com","www.careers.jnj.com","t.me","dart.fss.or.kr","www.olixpharma.com","www.linkedin.com","www.gsk-studyregister.com","en.yaopharma.com","www.gsk.com","www.pfizer.com","madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
@@ -70,6 +70,10 @@ try {
       return {fields:[...new Set(fields)].slice(0,12),dates:[...new Set(txt.match(/2026[.\/-]12[.\/-]\d{2}/g)||[])].slice(0,8),empty:/조회된 (데이터|자료)가 없습니다|검색결과가 없습니다|조회 결과가 없습니다/.test(txt)};
     });
     result+=' publicSearch='+JSON.stringify(info);
+  }
+  if(['www.hkexnews.hk','asia.tools.euroland.com'].includes(new URL(url).hostname)){
+    const links=await page.locator('a[href]').evaluateAll(as=>as.filter(a=>/KX-826|LUNBOTINIB|D-2570|INVENTISBIO/i.test(a.innerText)).map(a=>a.href).filter(h=>/^https:\/\/(?:www1?\.hkexnews\.hk|asia\.tools\.euroland\.com)\/[a-z0-9_./-]+\.pdf$/i.test(h)).slice(0,5)).catch(()=>[]);
+    result+=' links='+links.join(',');
   }
   console.log('::notice::'+id+' '+result+' '+new Date().toISOString());
   await page.close();
