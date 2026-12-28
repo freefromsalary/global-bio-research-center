@@ -1,34 +1,86 @@
 [
   {
-    "id": "20261228-AM-Kintor-doc",
-    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf",
+    "id": "20261229-leqembi",
+    "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975205.html",
     "terms": [
-      "KX-826",
+      "BioArctic",
+      "Eisai",
+      "China",
+      "initiation treatment",
+      "Dec 28, 2026"
+    ]
+  },
+  {
+    "id": "20261229-agamree",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427574/0/en/santhera-s-licensing-partner-nxera-pharma-announces-agamree-vamorolone-has-received-orphan-drug-designation-in-japan-for-the-treatment-of-duchenne-muscular-dystrophy.html",
+    "terms": [
+      "Santhera",
+      "AGAMREE",
       "24 December 2026",
-      "27 December 2026",
-      "CDE",
-      "1.0%",
-      "AGA"
+      "Nxera",
+      "Japan"
     ]
   },
   {
-    "id": "20261225-AM-Kelun-pr",
-    "url": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc-302974744.html",
+    "id": "20261229-rafael",
+    "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea031662901ex99-1.htm",
     "terms": [
-      "Dec 24, 2026, 04:33 ET",
-      "Lunbotinib",
-      "RET fusion-positive",
-      "A400/EP0031"
+      "Rafael Holdings",
+      "remibetadex",
+      "Priority Review",
+      "June 28, 2027",
+      "December 28, 2026"
     ]
   },
   {
-    "id": "20261225-AM-Kelun-doc",
-    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf",
+    "id": "20261229-lundbeck",
+    "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html",
     "terms": [
-      "Kelun",
-      "NMPA",
-      "RET",
-      "lung cancer"
+      "Lundbeck",
+      "bexicaserin",
+      "orphan drug designation",
+      "Japan",
+      "Dec 28, 2026"
+    ]
+  },
+  {
+    "id": "20261229-NCT07985666",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+    "terms": [
+      "NCT07985666",
+      "OLX10212-02",
+      "OliX",
+      "studyFirstPostDateStruct"
+    ]
+  },
+  {
+    "id": "20261229-NCT05643118",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+    "terms": [
+      "NCT05643118",
+      "OLX10212-01",
+      "OliX",
+      "studyFirstPostDateStruct"
+    ]
+  },
+  {
+    "id": "20261229-NCT07327359",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+    "terms": [
+      "NCT07327359",
+      "OLX72021-02",
+      "OliX",
+      "studyFirstPostDateStruct"
+    ]
+  },
+  {
+    "id": "20261229-ANZ",
+    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
+    "terms": [
+      "ACTRN12623000117617",
+      "OLX72021-01",
+      "OliX",
+      "3/02/2023"
     ]
   }
 ]
