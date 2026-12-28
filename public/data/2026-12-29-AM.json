@@ -133,6 +133,58 @@
         "job_id": 162119620532,
         "reviewed_at": "2026-12-28T23:39:30.750Z"
       }
+    },
+    {
+      "id": "job-5318995007",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "title": "매니폴드바이오, 보스턴에서 올리고핵산 접합체 분석법 개발 연구원 모집",
+      "summary": "[직무] 항체·나노바디·펩타이드 등에 siRNA와 안티센스 올리고핵산(ASO)을 결합하고, 여러 접합체의 체내 분포와 활성을 염기서열 분석으로 비교하는 시험법을 개발한다. [자격] 화학생물학·생화학·분자생물학·생명공학 등 관련 박사와 박사후 또는 산업계 경력 0~3년을 요구한다. [해석] 전달체를 비교할 연구 역량을 확보하는 채용이다. 특정 후보물질의 임상 진입이나 제휴를 의미하지 않는다. [시점] 최초 게시·수정일 미확인. 29일 오전 확인한 현재 공고다.",
+      "highlight": "단백질과 올리고핵산의 접합·특성 분석, 세포 기반 시험법 개발 경험을 갖춘 박사급 연구원을 찾는다. 최초 게시일 미확인.",
+      "company": "Manifold Bio",
+      "event_key": "job:manifoldbio:5318995007",
+      "content_hash": "fnv1a:505d96f4",
+      "published_at": null,
+      "collected_at": "2026-12-28T23:47:57Z",
+      "first_discovered_at": "2026-12-28T23:39:24Z",
+      "drug": null,
+      "nct": null,
+      "infographic": null,
+      "tags": [
+        "보스턴",
+        "siRNA",
+        "ASO",
+        "핵산 전달",
+        "현재 공고"
+      ],
+      "sources": [
+        {
+          "label": "매니폴드바이오 공식 채용 5318995007",
+          "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007"
+        }
+      ],
+      "job": {
+        "id": "5318995007",
+        "status": "current_opening",
+        "posting_date_verified": false,
+        "posted_at": null,
+        "modified_at": null,
+        "field": "핵산 접합체 분석법 개발",
+        "expertise": "관련 분야 박사, 생화학·세포 기반 분석법 및 단백질-핵산 접합체 특성 분석 경험"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162123272070,
+        "reviewed_at": "2026-12-28T23:47:22.392Z"
+      }
     }
   ],
   "coverage": [
@@ -969,6 +1021,16 @@
       "status": "unverified",
       "checked_at": "2026-12-28T23:43:17Z",
       "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "section": "social",
+      "source": "Manifold Bio",
+      "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007",
+      "query": "Scientist, Assay Development (Oligonucleotide Conjugates) / Manifold Bio / Boston / siRNA / Apply",
+      "browser_job": 162123272070,
+      "checked_at": "2026-12-28T23:47:22.392Z",
+      "status": "verified",
+      "reason": "5318995007 직무와 지원 페이지 확인. 최초 게시일 미확인. 기존 신경계 약리 공고와 다른 직무."
     }
   ],
   "section_status": {
@@ -979,10 +1041,10 @@
       "message": "12월 28일 등록된 6건은 전날 오후 자료에 보완했습니다. 추가 등록처 대조 중입니다."
     },
     "social": {
-      "message": "리제네론 R53272는 공식 상세 페이지를 확인하지 못해 제외했습니다. 나머지 공고는 대조 중입니다."
+      "message": "매니폴드바이오의 현재 공고 1건을 확인했습니다. 최초 게시일이 없어 신규로 집계하지 않았습니다. 리제네론 R53272는 상세 확인이 필요합니다."
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-28T23:43:17Z",
+  "updated_at": "2026-12-28T23:47:57Z",
   "status": "partial"
 }

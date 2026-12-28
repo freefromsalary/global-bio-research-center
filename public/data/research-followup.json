@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:43:17Z",
+  "updated_at": "2026-12-28T23:47:57Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8670,22 +8670,23 @@
       "query": "2026年12月27日 18:20 / 2026年12月25日 / 先声 / D-2570",
       "checked_at": "2026-12-28T00:10:23.890Z",
       "browser_job": 161396367301,
-      "status": "pending",
+      "status": "completed",
       "reason": "계약일을 25일로 보도한 기사 본문은 웹에서 조회했으나 격리 브라우저 403. 계약일 확정 표기 보류.",
       "report_date": "2026-12-28",
       "slot": "AM",
       "id": "20261228-AM-simcere-hkex",
       "verification_goal": "심시어 홍콩거래소 공시에서 계약일과 공시 시각 확인",
-      "last_attempt_at": "2026-12-28T00:10:23.890Z",
+      "last_attempt_at": "2026-12-28T23:47:21.744Z",
       "attempted_routes": [
         "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747912.PDF",
         "https://www.inventisbio.com/en/2026/11/02/inventisbio-announces-topline-results-of-a-phase-iii-study-of-nomelcitinib-tyk2-inhibitor-demonstrating-promising-efficacy-and-safety-in-patients-with-moderate-to-severe-plaque-psoriasis/",
         "https://stock.cfi.cn/p20261227000212.html",
-        "https://cn.investing.com/news/stock-market-news/article-3728712"
+        "https://cn.investing.com/news/stock-market-news/article-3728712",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700008_c.pdf"
       ],
-      "evidence": "계약일을 25일로 보도한 기사 본문은 웹에서 조회했으나 격리 브라우저 403. 계약일 확정 표기 보류.",
-      "next_action": "홍콩거래소 종목번호 02096 공시 대조",
-      "next_retry_at": "2026-12-28T01:10:56.000Z"
+      "evidence": "홍콩거래소 공시 2096, 25일 체결·27일 문서 날짜 확인. 게시 시분 미확인.",
+      "next_action": "최초 게시 시각은 별도 근거 확보 시만 기록",
+      "next_retry_at": null
     },
     {
       "id": "20261228-AM-hk-disclosure-dates",
@@ -9914,19 +9915,20 @@
       "url": "https://job-boards.greenhouse.io/manifoldbio",
       "query": "Manifold Bio 신경과학·대사 연구 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-60",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-28T23:47:22.392Z",
       "attempted_routes": [
-        "https://job-boards.greenhouse.io/manifoldbio"
+        "https://job-boards.greenhouse.io/manifoldbio",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "5318995007 직무와 지원 페이지 확인. 최초 게시일 미확인. 기존 신경계 약리 공고와 다른 직무.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 목록의 다른 공고번호 대조",
+      "next_retry_at": "2026-12-29T00:47:57.000Z"
     },
     {
       "source": "올릭스 공식 LinkedIn",

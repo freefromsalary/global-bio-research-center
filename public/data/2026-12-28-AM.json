@@ -54,14 +54,14 @@
     {
       "id": "news-20261228-AM-inventisbio-d2570",
       "event_key": "license:inventisbio:simcere:d2570:202612",
-      "content_hash": "fnv1a:f6593129",
+      "content_hash": "fnv1a:81271fe8",
       "report_date": "2026-12-28",
       "slot": "AM",
       "section": "news",
       "kind": "licensing",
       "title": "인벤티스바이오, 심시어와 건선 치료제 D-2570 중화권 계약 체결",
       "highlight": "두 계약의 선급금은 총 3억 위안이다. 중국 본토에서 개발과 허가 신청은 인벤티스바이오가 맡고 심시어가 독점 판매한다.",
-      "summary": "[사실] 경구용 TYK2 억제제 노멜시티닙(D-2570)의 중국 본토 상업화 계약은 선급금 2억 5천만 위안에 개발·기술이전·매출 조건을 달성하면 최대 12억 4,500만 위안을 추가 지급하는 구조다. 홍콩·마카오·대만의 개발·제조·판매 권리는 선급금 5천만 위안과 순매출에 따른 단계별 로열티로 별도 계약했다. [해석] 본토에서는 인벤티스바이오가 임상·허가 책임을 유지한다. 조건부 금액은 확정 매출에 포함할 수 없다. [시점] 12월 27일 중국 현지 매체가 공시 내용을 게재했다. 회사 공시의 문서 날짜는 28일이며, 공시 원본의 최초 게시 시각은 미확인이다.",
+      "summary": "[사실] 경구용 TYK2 억제제 노멜시티닙(D-2570)의 중국 본토 상업화 계약은 선급금 2억 5천만 위안에 개발·기술이전·매출 조건을 달성하면 최대 12억 4,500만 위안을 추가 지급하는 구조다. 홍콩·마카오·대만의 개발·제조·판매 권리는 선급금 5천만 위안과 순매출에 따른 단계별 로열티로 별도 계약했다. [해석] 본토에서는 인벤티스바이오가 임상·허가 책임을 유지한다. 조건부 금액은 확정 매출에 포함할 수 없다. [시점] 심시어의 홍콩거래소 공시에 따르면 계약 체결일은 12월 25일이다. 심시어 공시 문서 날짜는 27일, 인벤티스바이오 공시 문서 날짜는 28일이다. 최초 게시 시각은 미확인이다.",
       "company": "InventisBio · Simcere Pharmaceutical Group",
       "drug": "Nomelcitinib (D-2570)",
       "nct": null,
@@ -75,6 +75,10 @@
         "BD"
       ],
       "sources": [
+        {
+          "label": "홍콩거래소 심시어 공시 · 계약일 확인",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700008_c.pdf"
+        },
         {
           "label": "인벤티스바이오 거래 공시 2026-055",
           "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747912.PDF"
@@ -97,13 +101,18 @@
         "status": "reviewed",
         "method": "browser",
         "reviewed_at": "2026-12-28T00:10:23.677Z",
-        "job_id": 161396367301
+        "job_id": 161396367301,
+        "additional_evidence": {
+          "job_id": 162123272070,
+          "reviewed_at": "2026-12-28T23:47:21.744Z"
+        }
       },
       "research": {
         "topics": [],
         "category": "계약·사업개발",
         "priority": 65
-      }
+      },
+      "event_date": "2026-12-25"
     },
     {
       "id": "job-R00146221",
@@ -2413,6 +2422,16 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 직무 상세와 공고번호를 브라우저에서 대조한다."
+    },
+    {
+      "section": "news",
+      "source": "HKEX",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700008_c.pdf",
+      "query": "Simcere / 2026年12月25日 / 2026年12月27日 / D-2570 / 益方生物",
+      "browser_job": 162123272070,
+      "checked_at": "2026-12-28T23:47:21.744Z",
+      "status": "verified",
+      "reason": "홍콩거래소 공시 2096, 25일 체결·27일 문서 날짜 확인. 게시 시분 미확인."
     }
   ],
   "display_mode": "research",
@@ -2433,5 +2452,5 @@
       "message": "애브비와 애로우헤드의 모집 중인 직무 3건을 처음 확인했습니다. 최초 게시일이 확인되지 않아 신규 공고로 집계하지 않았습니다."
     }
   },
-  "updated_at": "2026-12-28T02:47:16.383Z"
+  "updated_at": "2026-12-28T23:47:57Z"
 }
