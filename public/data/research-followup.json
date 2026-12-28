@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T00:10:56Z",
+  "updated_at": "2026-12-28T00:24:09Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8686,6 +8686,27 @@
       "evidence": "계약일을 25일로 보도한 기사 본문은 웹에서 조회했으나 격리 브라우저 403. 계약일 확정 표기 보류.",
       "next_action": "홍콩거래소 종목번호 02096 공시 대조",
       "next_retry_at": "2026-12-28T01:10:56.000Z"
+    },
+    {
+      "id": "20261228-AM-hk-disclosure-dates",
+      "source": "HKEX · 킨토",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf",
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "query": "KX-826 / 24 December 2026 / 27 December 2026 / CDE / 1.0% / AGA",
+      "status": "completed",
+      "verification_goal": "심사 접수일 및 발표일 대조",
+      "last_attempt_at": "2026-12-28T00:23:27.167Z",
+      "attempted_routes": [
+        "https://www.hkexnews.hk/listedco/listconews/index/lci.html",
+        "https://asia.tools.euroland.com/tools/pressreleases/?companycode=ky-9939&lang=zh-CN",
+        "https://cfi.net.cn/p20261227000531.html",
+        "https://www.kintor.com.cn/Announcements.html",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf"
+      ],
+      "evidence": "24일 접수·27일 공시. 홍콩거래소 문서와 중국어 공시 전문 일치.",
+      "next_action": "허가 결정 시 후속 검토",
+      "next_retry_at": null
     }
   ],
   "completed_evidence": [

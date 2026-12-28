@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "section": "news",
+      "slot": "AM",
+      "kind": "regulatory",
+      "nct": null,
+      "published_at": "2026-12-24T09:33:00Z",
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 35
+      },
+      "content_hash": "fnv1a:485913e2",
+      "id": "news-20261225-AM-kelun-lunbotinib",
+      "event_key": "regulatory:kelun:lunbotinib:cn-ret-nsclc:20261224",
+      "report_date": "2026-12-25",
+      "company": "Sichuan Kelun-Biotech",
+      "drug": "Lunbotinib (A400 / EP0031)",
+      "tags": [
+        "중국",
+        "항암제",
+        "RET 융합",
+        "비소세포폐암",
+        "NMPA"
+      ],
+      "title": "중국, 커룬바이오텍의 RET 융합 양성 폐암 치료제 룬보티닙 승인",
+      "highlight": "중국에서 RET 유전자 융합이 확인된 국소 진행성 또는 전이성 비소세포폐암 성인 환자에게 사용할 수 있게 됐다.",
+      "summary": "[사실] 커룬바이오텍은 중국 국가약품감독관리국이 선택적 RET 억제제 룬보티닙 캡슐의 시판을 승인했다고 발표했다. 허가 근거는 KL400-I/II-01 등록 임상시험의 두 환자군에서 나온 결과다. [해석] 대상은 유전자 검사로 RET 융합이 확인된 환자다. 이번 허가만으로 기존 치료제보다 효과가 우수하다고 판단할 수는 없다. [시점] 회사 배포문은 한국시간 12월 24일 18시 33분에 공개됐다. 28일에 확인해 25일 오전 회차에 보완했다.",
+      "sources": [
+        {
+          "label": "커룬바이오텍 공식 배포문",
+          "url": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc-302974744.html"
+        },
+        {
+          "label": "회사 뉴스룸 12월 24일 발표",
+          "url": "https://www.kelun-biotech.com/newsCenter.aspx?page=11"
+        }
+      ],
+      "published_date": "2026-12-24",
+      "first_discovered_at": "2026-12-28T00:20:14.899Z",
+      "collected_at": "2026-12-28T00:23:27.929Z",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-28T00:23:27.929Z",
+        "job_id": 161401536391
+      }
+    },
+    {
       "id": "news-20261225-AM-check-1",
       "event_key": "news-20261225-AM-check-1",
       "report_date": "2026-12-25",
@@ -974,7 +1022,7 @@
   "report_date": "2026-12-25",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-27T12:48:22Z",
+  "updated_at": "2026-12-28T00:24:09Z",
   "window": {
     "start": "2026-12-24T07:00:00.000Z",
     "end": "2026-12-24T23:00:00.000Z"
@@ -2157,6 +2205,42 @@
       "count": 1,
       "checked_at": "2026-12-27T12:46:23.419Z",
       "reason": "주가이가 발굴하고 릴리가 개발·판매권을 보유한 경구 비만 치료제가 일본 허가를 받았다."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "source": "www.kelun-biotech.com",
+      "url": "https://www.kelun-biotech.com/newsCenter.aspx?page=11",
+      "query": "2026年12月24日 / 仑博替尼 / RET / NSCLC",
+      "section": "news",
+      "status": "ok",
+      "browser_job": 161401210560,
+      "checked_at": "2026-12-28T00:22:37.737Z",
+      "reason": "커룬바이오텍 발표일·적응증 대조. 28일 지연 확인."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "source": "www.prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc-302974744.html",
+      "query": "Dec 24, 2026, 04:33 ET / Lunbotinib / RET fusion-positive / A400/EP0031",
+      "section": "news",
+      "status": "ok",
+      "browser_job": 161401536391,
+      "checked_at": "2026-12-28T00:23:27.929Z",
+      "reason": "커룬바이오텍 발표일·적응증 대조. 28일 지연 확인."
+    },
+    {
+      "report_date": "2026-12-25",
+      "slot": "AM",
+      "source": "www.hkexnews.hk",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf",
+      "query": "Kelun / NMPA / RET / lung cancer",
+      "section": "news",
+      "status": "unverified",
+      "browser_job": 161401536391,
+      "checked_at": "2026-12-28T00:23:34.906Z",
+      "reason": "필수 증거 미확보. 해당 경로는 기사 근거에서 제외."
     }
   ],
   "section_status": {

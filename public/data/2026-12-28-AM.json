@@ -3,6 +3,55 @@
   "slot": "AM",
   "items": [
     {
+      "section": "news",
+      "slot": "AM",
+      "kind": "regulatory",
+      "nct": null,
+      "published_at": null,
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 35
+      },
+      "content_hash": "fnv1a:7902c319",
+      "id": "news-20261228-AM-kintor-kx826",
+      "event_key": "regulatory:kintor:kx826:cn-nda-acceptance:20261224",
+      "report_date": "2026-12-28",
+      "company": "Kintor Pharmaceutical",
+      "drug": "KX-826",
+      "tags": [
+        "탈모",
+        "안드로겐성 탈모",
+        "외용제",
+        "Kintor",
+        "중국",
+        "허가 신청 접수"
+      ],
+      "title": "중국, 킨토의 남성 탈모 외용제 KX-826 1% 품목허가 신청 접수",
+      "highlight": "중국 성인 남성의 안드로겐성 탈모를 대상으로 허가 심사에 들어갔다. 판매 승인 여부는 아직 결정되지 않았다.",
+      "summary": "[사실] 킨토는 중국 국가약품감독관리국 산하 의약품심사센터가 12월 24일 KX-826 1% 외용액의 품목허가 신청을 접수했다고 27일 홍콩거래소에 공시했다. 신청 근거에는 핵심 3상 시험과 1년간의 장기 안전성 자료가 포함됐다. [해석] 모낭 주변에서 안드로겐 수용체를 차단하는 후보물질이다. 이번 공시는 심사 절차의 진전을 뜻하며, 출시 시점과 최종 허가 조건은 미정이다.",
+      "sources": [
+        {
+          "label": "홍콩거래소 킨토 공시",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf"
+        },
+        {
+          "label": "중국어 공시 전문",
+          "url": "https://cfi.net.cn/p20261227000531.html"
+        }
+      ],
+      "published_date": "2026-12-27",
+      "first_discovered_at": "2026-12-28T00:20:14.899Z",
+      "collected_at": "2026-12-28T00:22:33.602Z",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-28T00:23:27.167Z",
+        "job_id": 161401536391
+      }
+    },
+    {
       "id": "news-20261228-AM-inventisbio-d2570",
       "event_key": "license:inventisbio:simcere:d2570:202612",
       "content_hash": "fnv1a:f6593129",
@@ -1851,6 +1900,88 @@
       "status": "partial",
       "checked_at": "2026-12-28T00:10:56Z",
       "reason": "중국 발표 1건 원문 검증. 검색 결과만으로 타 지역 발표 유무를 단정하지 않음."
+    },
+    {
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "source": "www.hkexnews.hk",
+      "url": "https://www.hkexnews.hk/listedco/listconews/index/lci.html",
+      "query": "KX-826 / 09939 / 27/12/2026",
+      "section": "news",
+      "status": "ok",
+      "browser_job": 161400281267,
+      "checked_at": "2026-12-28T00:20:14.899Z",
+      "reason": "킨토 허가 신청 접수 관련 공시 대조. 접수일과 발표일 구분."
+    },
+    {
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "source": "asia.tools.euroland.com",
+      "url": "https://asia.tools.euroland.com/tools/pressreleases/?companycode=ky-9939&lang=zh-CN",
+      "query": "KX-826 / 2026 / 1.0%",
+      "section": "news",
+      "status": "unverified",
+      "browser_job": 161400281267,
+      "checked_at": "2026-12-28T00:20:24.251Z",
+      "reason": "필수 증거 미확보. 해당 경로는 기사 근거에서 제외."
+    },
+    {
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "source": "cfi.net.cn",
+      "url": "https://cfi.net.cn/p20261227000531.html",
+      "query": "KINTOR PHARMACEUTICAL LIMITED / KX-826 / 2026年12月24日 / 2026年12月27日 / 受理",
+      "section": "news",
+      "status": "ok",
+      "browser_job": 161400281267,
+      "checked_at": "2026-12-28T00:20:25.756Z",
+      "reason": "킨토 허가 신청 접수 관련 공시 대조. 접수일과 발표일 구분."
+    },
+    {
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "source": "www.kintor.com.cn",
+      "url": "https://www.kintor.com.cn/Announcements.html",
+      "query": "公告与通函 / 投资者关系",
+      "section": "news",
+      "status": "unverified",
+      "browser_job": 161400281267,
+      "checked_at": "2026-12-28T00:20:26.831Z",
+      "reason": "필수 증거 미확보. 해당 경로는 기사 근거에서 제외."
+    },
+    {
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "source": "www.hkexnews.hk",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf",
+      "query": "Kintor / KX-826 / 1.0% / NMPA / AGA / ACCEPTANCE / 2026",
+      "section": "news",
+      "status": "ok",
+      "browser_job": 161401210560,
+      "checked_at": "2026-12-28T00:22:33.602Z",
+      "reason": "킨토 허가 신청 접수 관련 공시 대조. 접수일과 발표일 구분."
+    },
+    {
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "source": "www.hkexnews.hk",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf",
+      "query": "KX-826 / 24 December 2026 / 27 December 2026 / CDE / 1.0% / AGA",
+      "section": "news",
+      "status": "ok",
+      "browser_job": 161401536391,
+      "checked_at": "2026-12-28T00:23:27.167Z",
+      "reason": "킨토 허가 신청 접수 관련 공시 대조. 접수일과 발표일 구분."
+    },
+    {
+      "source": "중국·홍콩 거래소 및 제약사 검색",
+      "section": "news",
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "checked_at": "2026-12-28T00:24:09Z",
+      "status": "partial",
+      "query": "\"2026年12月27日\" \"临床\" \"糖尿病\" 减重 肥胖 新药 公告 研发 先为达 | \"2026年12月27日\" \"临床试验\" \"获批\" 眼科 药品 肾病 药业 上市公司 周日 | \"2026年12月27日\" \"临床试验\" 取得 药品 进展 公告 688 新药 先声 -诺美昔替尼 | \"2026年12月27日\" \"临床\" MASH GSK 吉利德 艾伯维 辉瑞 合作 协议 | \"2026年12月27日\" \"辉瑞\" \"减重\" 药物 GLP-1 口服 益诺 埃诺格鲁肽 | \"2026年12月27日\" 公告 新药 香港 授权 制药 研发 药业 -先声 -益方 | Kintor KX-826 1% 2026 December 27 NMPA acceptance site:kintor.com.cn OR site:hkexnews.hk | \"KX-826\" \"December 27, 2026\" Kintor Pharmaceutical new drug acceptance alopecia | site:kintor.com.cn \"KX-826\" 受理 \"2026\" 开拓药业 12月 | site:hkexnews.hk \"KX-826\" \"1.0%\" 新药 受理 2026/1227 | \"富马酸仑博替尼胶囊\" \"2026年12月24日\" 科伦博泰 首个  发布时间  科伦药业 | \"Lunbotinib\" \"Dec 24, 2026\" Kelun-Biotech approval NSCLC NMPA date first site:prnewswire.com OR site:kelun-biotech.com | site:cninfo.com.cn \"富马酸仑博替尼\" 获批 2026-12-24 科伦 生产 药品注册证书",
+      "reason": "공시일·사건일·보도일 대조. 24일 이미 발표된 폐암 치료제 승인은 해당 회차에 보완."
     }
   ],
   "display_mode": "research",
@@ -1862,7 +1993,7 @@
   "status": "partial",
   "section_status": {
     "news": {
-      "message": "중화권 기술이전 계약 1건을 원문과 대조했습니다. 다른 기업 공시는 계속 확인 중입니다."
+      "message": "킨토의 탈모 치료제 허가 신청 접수와 인벤티스바이오의 기술이전 계약을 확인했습니다. 기업별 추가 공시는 대조 중입니다."
     },
     "clinical": {
       "message": "유한양행 YH25724의 임상 1상 승인은 5월 29일 사건으로 확인해 제외했습니다. 등록처 대조는 진행 중입니다."
@@ -1871,5 +2002,5 @@
       "message": "애브비와 애로우헤드의 모집 중인 직무 3건을 처음 확인했습니다. 최초 게시일이 확인되지 않아 신규 공고로 집계하지 않았습니다."
     }
   },
-  "updated_at": "2026-12-28T00:10:56Z"
+  "updated_at": "2026-12-28T00:24:09Z"
 }
