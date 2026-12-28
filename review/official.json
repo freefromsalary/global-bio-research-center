@@ -1,39 +1,34 @@
 [
   {
-    "id": "20261228-AM-KX-0",
-    "url": "https://www.hkexnews.hk/listedco/listconews/index/lci.html",
+    "id": "20261228-AM-hk-0",
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf",
     "terms": [
+      "Kintor",
       "KX-826",
-      "09939",
-      "27/12/2026"
+      "1.0%",
+      "December 24, 2026",
+      "NMPA",
+      "AGA"
     ]
   },
   {
-    "id": "20261228-AM-KX-1",
-    "url": "https://asia.tools.euroland.com/tools/pressreleases/?companycode=ky-9939&lang=zh-CN",
+    "id": "20261228-AM-hk-1",
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf",
     "terms": [
-      "KX-826",
-      "2026",
-      "1.0%"
+      "LUNBOTINIB",
+      "RET",
+      "NSCLC",
+      "APPROVED"
     ]
   },
   {
-    "id": "20261228-AM-KX-2",
-    "url": "https://cfi.net.cn/p20261227000531.html",
+    "id": "20261228-AM-hk-2",
+    "url": "https://en.kintor.com.cn/news_details/22.html",
     "terms": [
-      "KINTOR PHARMACEUTICAL LIMITED",
       "KX-826",
-      "2026年12月24日",
-      "2026年12月27日",
-      "受理"
-    ]
-  },
-  {
-    "id": "20261228-AM-KX-3",
-    "url": "https://www.kintor.com.cn/Announcements.html",
-    "terms": [
-      "公告与通函",
-      "投资者关系"
+      "1.0%",
+      "18 March, 2026",
+      "Kintor"
     ]
   }
 ]

@@ -14,9 +14,9 @@ jobs:
         with:
           persist-credentials: false
       - run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.56.1
-      - name: Read public CNINFO disclosures when included
+      - name: Read public exchange disclosures when included
         run: |
-          if grep -q 'https://static.cninfo.com.cn/finalpage/' review/official.json && ! command -v pdftotext >/dev/null; then
+          if grep -Eq 'https://(static.cninfo.com.cn/finalpage|www.hkexnews.hk/listedco)/' review/official.json && ! command -v pdftotext >/dev/null; then
             sudo apt-get update -qq && sudo apt-get install -y poppler-utils
           fi
       - run: node review/verify.mjs
