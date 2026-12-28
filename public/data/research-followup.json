@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T00:24:09Z",
+  "updated_at": "2026-12-28T23:43:17Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8707,6 +8707,1286 @@
       "evidence": "24일 접수·27일 공시. 홍콩거래소 문서와 중국어 공시 전문 일치.",
       "next_action": "허가 결정 시 후속 검토",
       "next_retry_at": null
+    },
+    {
+      "source": "BioSpace 바이오 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biospace.com/all-news.rss",
+      "query": "BioSpace 바이오 산업 뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-0",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.biospace.com/all-news.rss"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "BioPharma Dive 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "query": "BioPharma Dive 산업 뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-1",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.biopharmadive.com/feeds/news/"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "section": "social",
+      "url": "https://www.biospace.com/job-trends.rss",
+      "query": "BioSpace 채용·조직 동향",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-2",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.biospace.com/job-trends.rss"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "section": "news",
+      "url": "https://www.tga.gov.au/feeds/article/media-releases.xml",
+      "query": "호주 TGA 공식 발표",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-3",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.tga.gov.au/feeds/article/media-releases.xml"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "GlobeNewswire 바이오 전체 기업",
+      "section": "news",
+      "url": "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology",
+      "query": "GlobeNewswire 바이오 전체 기업",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-4",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "GlobeNewswire 제약 전체 기업",
+      "section": "news",
+      "url": "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals",
+      "query": "GlobeNewswire 제약 전체 기업",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-5",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50",
+      "query": "Adaptive 공식 실적·뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-6",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50",
+      "query": "Harmony 공식 실적·뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-7",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.cytokinetics.com/press-releases/",
+      "query": "Cytokinetics 공식 실적·뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-8",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://ir.cytokinetics.com/press-releases/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "section": "news",
+      "url": "https://investor.lilly.com/rss/news-releases.xml?items=50",
+      "query": "Eli Lilly 공식 뉴스·실적",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-9",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://investor.lilly.com/rss/news-releases.xml?items=50"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "section": "news",
+      "url": "https://investor.lilly.com/rss/events.xml",
+      "query": "Eli Lilly 공식 IR 행사·컨콜",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-10",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://investor.lilly.com/rss/events.xml"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "Arrowhead 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-11",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "url": "https://www.novonordisk.com/investors.html",
+      "query": "Novo 공식 IR·실적·발표자료",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-12",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.novonordisk.com/investors.html"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "section": "news",
+      "url": "https://www.boehringer-ingelheim.com/",
+      "query": "Boehringer 공식 뉴스룸",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-13",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.boehringer-ingelheim.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "SBP 공식 공시",
+      "section": "news",
+      "url": "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/",
+      "query": "SBP 공식 공시",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-14",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "section": "news",
+      "url": "https://ir.evommune.com/",
+      "query": "Evommune 공식 IR·공시",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-15",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://ir.evommune.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "section": "news",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/",
+      "query": "Reuters 독립 취재",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-16",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.reuters.com/business/healthcare-pharmaceuticals/"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "section": "news",
+      "url": "https://www.biospace.com/",
+      "query": "전문매체 BioSpace",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-17",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.biospace.com/"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "section": "news",
+      "url": "https://www.fiercebiotech.com/",
+      "query": "전문매체 Fierce Biotech",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-18",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.fiercebiotech.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "DART 국내 공시",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/",
+      "query": "DART 국내 공시",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-19",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "section": "news",
+      "url": "https://ddpharmatech.com/",
+      "query": "디앤디파마텍 공식",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-20",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://ddpharmatech.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://www.anzctr.org.au/",
+      "query": "ANZCTR",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-21",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.anzctr.org.au/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "EU CTIS",
+      "section": "clinical",
+      "url": "https://euclinicaltrials.eu/",
+      "query": "EU CTIS",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-22",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://euclinicaltrials.eu/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "WHO ICTRP",
+      "section": "clinical",
+      "url": "https://trialsearch.who.int/",
+      "query": "WHO ICTRP",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-23",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://trialsearch.who.int/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "한국 CRIS",
+      "section": "clinical",
+      "url": "https://cris.nih.go.kr/",
+      "query": "한국 CRIS",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-24",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://cris.nih.go.kr/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "중국 ChiCTR",
+      "section": "clinical",
+      "url": "https://www.chictr.org.cn/",
+      "query": "중국 ChiCTR",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-25",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.chictr.org.cn/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "일본 jRCT",
+      "section": "clinical",
+      "url": "https://jrct.mhlw.go.jp/",
+      "query": "일본 jRCT",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-26",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://jrct.mhlw.go.jp/"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Madrigal 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-27",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "section": "social",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "Novo 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-28",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.novonordisk.com/careers.html"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "section": "social",
+      "url": "https://www.linkedin.com/",
+      "query": "LinkedIn 공개 원문 검색",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-29",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.linkedin.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "X 공개 원문 검색",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-30",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://x.com/"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/",
+      "query": "Eli Lilly 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-31",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "section": "social",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "Pfizer 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-32",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/join-us"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "section": "social",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "Roche 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-33",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/search-results"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "section": "social",
+      "url": "https://careers.bms.com/",
+      "query": "Bristol Myers Squibb 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-34",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.bms.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "section": "social",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "GSK 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-35",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.gsk.com/en-gb/careers/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "section": "social",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "Genentech 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-36",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/search-results"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "Alnylam Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-37",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.alnylam.com/careers#jsblk-search"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://ionis.com/careers",
+      "query": "Ionis Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-38",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://ionis.com/careers"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "section": "social",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "Merck & Co. (MSD) 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-39",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://jobs.merck.com/us/en"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.com/careers/",
+      "query": "Altimmune 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-40",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://altimmune.com/careers/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "section": "social",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "Boehringer Ingelheim 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-41",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.boehringer-ingelheim.com/careers"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "section": "social",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "AstraZeneca 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-42",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.astrazeneca.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "section": "social",
+      "url": "https://www.novartis.com/careers",
+      "query": "Novartis 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-43",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.novartis.com/careers"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "section": "social",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "Sanofi 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-44",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://jobs.sanofi.com/en"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "section": "social",
+      "url": "https://careers.amgen.com/",
+      "query": "Amgen 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-45",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.amgen.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "section": "social",
+      "url": "https://www.gilead.com/careers",
+      "query": "Gilead Sciences 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-46",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.gilead.com/careers"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "section": "social",
+      "url": "https://careers.regeneron.com/",
+      "query": "Regeneron 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-47",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.regeneron.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.vrtx.com/careers/",
+      "query": "Vertex Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-48",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.vrtx.com/careers/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "section": "social",
+      "url": "https://www.careers.jnj.com/",
+      "query": "Johnson & Johnson 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-49",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.careers.jnj.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "section": "social",
+      "url": "https://careers.loreal.com/",
+      "query": "L’Oréal 공식 연구·혁신 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-50",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.loreal.com/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/",
+      "query": "KIND 관심 기업 공시·IR",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-51",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "query": "KIPRIS 관심 자산·출원인 특허",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-52",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.kipris.or.kr/khome/main.do"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "section": "news",
+      "url": "https://clinicaltrials.gov/",
+      "query": "ClinicalTrials.gov 관심 자산 검색",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-53",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "section": "news",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "query": "Pfizer 비만 파이프라인",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-54",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.pfizer.com/science/drug-product-pipeline"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "section": "social",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-55",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "section": "social",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-56",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "中国 CDE 의약품 임상등록",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "query": "中国 CDE 의약품 임상등록",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-57",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.chinadrugtrials.org.cn/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "EPO 공식 Espacenet 법적 이벤트",
+      "section": "news",
+      "url": "https://worldwide.espacenet.com/",
+      "query": "EPO 공식 Espacenet 법적 이벤트",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-58",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://worldwide.espacenet.com/"
+      ],
+      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "section": "social",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "CSIRO 공식 바이오 연구 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-59",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://jobs.csiro.au/go/Science/7829200/"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "query": "Manifold Bio 신경과학·대사 연구 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-60",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://job-boards.greenhouse.io/manifoldbio"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "올릭스 공식 LinkedIn",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix",
+      "query": "올릭스 공식 LinkedIn",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-61",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://www.linkedin.com/company/olix"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "url": "https://careers.abbvie.com/en/jobs",
+      "query": "AbbVie 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "pending",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-62",
+      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "attempted_routes": [
+        "https://careers.abbvie.com/en/jobs"
+      ],
+      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
+    },
+    {
+      "source": "careers.regeneron.com",
+      "url": "https://careers.regeneron.com/en/jobs/r53272/associate-scientist-ecep/",
+      "query": "Associate Scientist / ECEP / R53272 / Apply Now",
+      "browser_job": 162120842585,
+      "checked_at": "2026-12-28T23:41:52.350Z",
+      "status": "pending",
+      "reason": "20261229-r53272 HTTP 403 2026-12-28T23:41:52.350Z",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "id": "20261229-AM-check-63",
+      "last_attempt_at": "2026-12-28T23:41:52.350Z",
+      "attempted_routes": [
+        "https://careers.regeneron.com/en/jobs/r53272/associate-scientist-ecep/"
+      ],
+      "evidence": "20261229-r53272 HTTP 403 2026-12-28T23:41:52.350Z",
+      "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
+      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
+      "next_retry_at": "2026-12-28T23:53:17.000Z"
     }
   ],
   "completed_evidence": [

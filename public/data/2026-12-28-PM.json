@@ -1,6 +1,47 @@
 {
   "items": [
     {
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "section": "news",
+      "kind": "regulatory",
+      "company": "Santhera Pharmaceuticals · Nxera Pharma",
+      "drug": "Vamorolone",
+      "title": "일본, 뒤센 근이영양증 치료제 바모롤론 희귀의약품 지정",
+      "highlight": "일본 지정일은 12월 24일이다. 넥세라는 2027년 판매허가 신청을 준비하고 있다.",
+      "summary": "[사실] 산테라는 28일 일본 지정을 발표했다. 한국에서는 10월 식약처에 허가를 신청해 심사 중이라고 밝혔다. [해석] 일본의 2028년 출시는 회사 목표다. 한국과 일본의 심사 단계와 일정은 별개다. 12월 28일 오후분 지연 보완.",
+      "tags": [
+        "뒤센 근이영양증",
+        "Vamorolone",
+        "일본"
+      ],
+      "published_at": "2026-12-28T06:00:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-28T23:43:17Z",
+      "infographic": null,
+      "nct": null,
+      "sources": [
+        {
+          "label": "산테라 발표",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427574/0/en/santhera-s-licensing-partner-nxera-pharma-announces-agamree-vamorolone-has-received-orphan-drug-designation-in-japan-for-the-treatment-of-duchenne-muscular-dystrophy.html"
+        }
+      ],
+      "id": "news-2026-12-28-agamree",
+      "event_key": "news:Vamorolone:20261228:1",
+      "content_hash": "fnv1a:db21004f",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162119620532,
+        "reviewed_at": "2026-12-28T23:39:32.336Z"
+      }
+    },
+    {
       "section": "clinical",
       "kind": "trial",
       "title": "NCT06600412 · The Evaluation of the Drug R3R01 for the Excretion of Protein in the Urine in Patients With Diabetic Kidney Disease.",
@@ -237,12 +278,16 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08012680 · A Study to Evaluate the Effect of Orforglipron on a Combined Oral Contraceptive Drug in Postmenopausal Female Participants",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: NOT_YET_RECRUITING / 단계: PHASE1\n질환: Healthy Volunteers, Overweight\n등록 규모: 34 (ESTIMATED)\n주요 평가변수: Pharmacokinetics: Maximum Concentration (Cmax) of Ethinyl Estradiol and Drospirenone; Pharmacokinetics: Area Under the Concentration Versus Time Curve (AUC) of Ethinyl Estradiol and Drospirenone\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
+      "title": "릴리, 오르포글리프론과 경구피임약 병용 1상 등록",
+      "summary": "[사실] 34명을 대상으로 피임약 성분인 에티닐에스트라디올과 드로스피레논의 최고 혈중농도와 총 노출량을 평가한다. [해석] 약물 간 상호작용을 살피는 연구다. 피임 실패율을 직접 측정하지 않으며 병용 시 영향의 방향은 공개된 설계만으로 판단할 수 없다. [시점] 12월 28일 최초 공개. 정확한 시각은 미제공으로 기존 오후 수집분에 보완했다.",
       "company": "Eli Lilly and Company",
       "drug": "Orforglipron, Combined Oral Contraceptive (Ethinyl Estradiol and Drospirenone)",
       "nct": "NCT08012680",
-      "tags": "대사 · 레지스트리",
+      "tags": [
+        "약물 상호작용",
+        "신규 등록",
+        "NCT08012680"
+      ],
       "sources": [
         {
           "label": "ClinicalTrials.gov 원본",
@@ -299,7 +344,7 @@
           "대사"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 45
       },
       "clinical_event": {
         "type": "new_registration",
@@ -309,7 +354,14 @@
       },
       "report_date": "2026-12-28",
       "slot": "PM",
-      "id": "74fcfec726b96a1fcb9673ef1466ba28c2b931bc53ff53e842f1516b5a0a1857"
+      "id": "74fcfec726b96a1fcb9673ef1466ba28c2b931bc53ff53e842f1516b5a0a1857",
+      "highlight": "34명을 대상으로 피임약 성분인 에티닐에스트라디올과 드로스피레논의 최고 혈중농도와 총 노출량을 평가한다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162120215039,
+        "reviewed_at": "2026-12-28T23:40:39.631Z"
+      }
     },
     {
       "section": "clinical",
@@ -3787,12 +3839,16 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08010132 · A 2 Cohort Expansion Research Study to Evaluate BLX-7006 in Overweight/Obese Participants With or Without Type 2 Diabetes Mellitus",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: ENROLLING_BY_INVITATION / 단계: PHASE1\n질환: Overweight , Obesity, T2DM (Type 2 Diabetes Mellitus)\n등록 규모: 30 (ESTIMATED)\n주요 평가변수: Number of participants reporting Treatment Emergent Adverse Events of severity grade 3 or above according to CTCAE v5.0.; Number of participants who discontinued from treatment and/or the study due to a Treatment Emergent Adverse Event.; Incidence of post-first dose clinically significant abnormalities as assessed by standard physical examination; Incidence of post-first dose clinically significant abnormalities as assessed by clinical laboratory safety panels (hematology, clinical chemistry, and urinalysis); Incidence of post-first dose clinically significant abnormalities as assessed by serum cardiac biomarker assays (e.g., troponin, BNP); Incidence of post-first dose clinically significant abnormalities as assessed by vital sign measurements (systolic/diastolic blood pressure, pulse rate, respiratory rate, and body temperature); Incidence of post-first dose clinically significant abnormalities as assessed by 12-lead electrocardiogram (ECG); Percentage of participants who discontinued from treatment and/or the study due to a Treatment Emergent Adverse Event.; Percentage of participants reporting Treatment Emergent Adverse Events of severity grade 3 or above according to CTCAE v5.0.\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
+      "title": "바이오렉시스, 경구 BLX-7006 비만 1상 확장 연구 등록",
+      "summary": "[사실] 과체중·비만 참가자 30명을 대상으로 제2형 당뇨병 동반 여부를 포함해 두 코호트에서 평가한다. [해석] 103일까지 3등급 이상 치료 후 발생 이상사례를 겪은 참가자 수가 주요 지표다. 체중 감량 효과보다 안전성 해석이 우선이다. [시점] 12월 28일 최초 공개. 정확한 시각은 미제공으로 기존 오후 수집분에 보완했다.",
       "company": "Biolexis Therapeutics",
       "drug": "Drug: BLX-7006 administered as an oral capsule, Placebo",
       "nct": "NCT08010132",
-      "tags": "대사 · 레지스트리",
+      "tags": [
+        "비만",
+        "신규 등록",
+        "NCT08010132"
+      ],
       "sources": [
         {
           "label": "ClinicalTrials.gov 원본",
@@ -3874,11 +3930,10 @@
       "collected_at": "2026-12-28T17:24:41.610Z",
       "research": {
         "topics": [
-          "대사",
-          "심혈관"
+          "대사"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 45
       },
       "clinical_event": {
         "type": "new_registration",
@@ -3888,7 +3943,14 @@
       },
       "report_date": "2026-12-28",
       "slot": "PM",
-      "id": "e5b05d4e1d4275a0f8b46504efd25956b0a318412945cb43bbffbf50e5b9f1cf"
+      "id": "e5b05d4e1d4275a0f8b46504efd25956b0a318412945cb43bbffbf50e5b9f1cf",
+      "highlight": "과체중·비만 참가자 30명을 대상으로 제2형 당뇨병 동반 여부를 포함해 두 코호트에서 평가한다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162120215039,
+        "reviewed_at": "2026-12-28T23:40:39.055Z"
+      }
     },
     {
       "section": "clinical",
@@ -5438,12 +5500,16 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08013915 · A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ASC37 Injection in Healthy Participants With Obesity or Overweight",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: RECRUITING / 단계: PHASE1\n질환: Chronic Weight Management\n등록 규모: 72 (ESTIMATED)\n주요 평가변수: Adverse Events\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
+      "title": "어센티스, 체중 관리용 ASC37 주사제 1상 등록",
+      "summary": "[사실] 과체중·비만 참가자 72명을 목표로 안전성·내약성과 약동학·약력학을 평가한다. [해석] 주요 평가변수는 이상사례다. 장기 체중 관리가 개발 목표이며 감량 폭을 발표한 단계는 아니다. [시점] 12월 28일 최초 공개. 정확한 시각은 미제공으로 기존 오후 수집분에 보완했다.",
       "company": "Ascletis Pharma (China) Co., Limited",
       "drug": "Drug: ASC37 Injection B, for subcutaneous use Drug",
       "nct": "NCT08013915",
-      "tags": "대사 · 레지스트리",
+      "tags": [
+        "비만",
+        "신규 등록",
+        "NCT08013915"
+      ],
       "sources": [
         {
           "label": "ClinicalTrials.gov 원본",
@@ -5491,7 +5557,7 @@
           "대사"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 45
       },
       "clinical_event": {
         "type": "new_registration",
@@ -5501,7 +5567,14 @@
       },
       "report_date": "2026-12-28",
       "slot": "PM",
-      "id": "81201b848a73b7866b2fe07001729d423c6490ef98ffb214824fe6c57c803d49"
+      "id": "81201b848a73b7866b2fe07001729d423c6490ef98ffb214824fe6c57c803d49",
+      "highlight": "과체중·비만 참가자 72명을 목표로 안전성·내약성과 약동학·약력학을 평가한다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162120215039,
+        "reviewed_at": "2026-12-28T23:40:39.339Z"
+      }
     },
     {
       "section": "clinical",
@@ -6326,12 +6399,16 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08010028 · A Study of LY4086940 on Glycemic Control in Adult Participants With Type 2 Diabetes",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: NOT_YET_RECRUITING / 단계: PHASE2\n질환: Diabetes Mellitus, Type 2\n등록 규모: 240 (ESTIMATED)\n주요 평가변수: Change from Baseline in Hemoglobin A1c (HbA1c)\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
+      "title": "릴리, 제2형 당뇨병 환자에서 LY4086940 2상 등록",
+      "summary": "[사실] 성인 240명을 모집해 32주 뒤 당화혈색소(HbA1c) 변화를 평가할 계획이다. [해석] 핵심 질문은 혈당 조절 효과다. 이번 등록만으로 체중 감소나 심혈관 위험 감소 여부를 판단할 수 없다. [시점] 12월 28일 최초 공개. 정확한 시각은 미제공으로 기존 오후 수집분에 보완했다.",
       "company": "Eli Lilly and Company",
       "drug": "LY4086940, Placebo",
       "nct": "NCT08010028",
-      "tags": "대사 · 레지스트리",
+      "tags": [
+        "제2형 당뇨병",
+        "신규 등록",
+        "NCT08010028"
+      ],
       "sources": [
         {
           "label": "ClinicalTrials.gov 원본",
@@ -6383,7 +6460,7 @@
           "대사"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 45
       },
       "clinical_event": {
         "type": "new_registration",
@@ -6393,7 +6470,14 @@
       },
       "report_date": "2026-12-28",
       "slot": "PM",
-      "id": "ce948b55ba5e6f507dd5989ce71a1f33a6e1e09533fbb60191133aef9e34eecb"
+      "id": "ce948b55ba5e6f507dd5989ce71a1f33a6e1e09533fbb60191133aef9e34eecb",
+      "highlight": "성인 240명을 모집해 32주 뒤 당화혈색소(HbA1c) 변화를 평가할 계획이다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162120215039,
+        "reviewed_at": "2026-12-28T23:40:38.755Z"
+      }
     },
     {
       "section": "clinical",
@@ -7593,16 +7677,24 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08014435 · A Study to Evaluate the Efficacy and Safety of Efimosfermin Alfa in Adults With Chronic Kidney Disease (CKD)",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: NOT_YET_RECRUITING / 단계: PHASE2\n질환: Kidney Disease\n등록 규모: 720 (ESTIMATED)\n주요 평가변수: Parts A and B: Change from Baseline in UACR from First Morning Void Urine at Week 24\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
+      "title": "GSK, 에피모스퍼민 알파의 만성콩팥병 2상 등록",
+      "summary": "[사실] 성인 720명을 목표로 24주 뒤 첫 아침 소변의 알부민·크레아티닌 비율(UACR) 변화를 평가한다. [해석] GSK가 인수한 MASH 개발 자산을 신장질환에서도 평가한다. 단백뇨 지표가 개선되는지 살피는 단계로, 장기 신기능 보존 효과는 아직 알 수 없다. [시점] 12월 28일 최초 공개. 정확한 시각은 미제공으로 기존 오후 수집분에 보완했다.",
       "company": "GlaxoSmithKline",
       "drug": "Placebo, Efimosfermin Alfa",
       "nct": "NCT08014435",
-      "tags": "대사 · 레지스트리 · 심혈관",
+      "tags": [
+        "만성콩팥병",
+        "신규 등록",
+        "NCT08014435"
+      ],
       "sources": [
         {
           "label": "ClinicalTrials.gov 원본",
           "url": "https://clinicaltrials.gov/study/NCT08014435"
+        },
+        {
+          "label": "GSK 에피모스퍼민 인수 및 MASH 개발 배경",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/"
         }
       ],
       "published_at": null,
@@ -7647,10 +7739,11 @@
       "collected_at": "2026-12-28T17:24:41.612Z",
       "research": {
         "topics": [
-          "대사"
+          "심혈관",
+          "신장"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 75
       },
       "clinical_event": {
         "type": "new_registration",
@@ -7660,7 +7753,14 @@
       },
       "report_date": "2026-12-28",
       "slot": "PM",
-      "id": "302b459448f5dc0b303468bff47737841920f1ab0b3759819fcbbbb95ef747fd"
+      "id": "302b459448f5dc0b303468bff47737841920f1ab0b3759819fcbbbb95ef747fd",
+      "highlight": "성인 720명을 목표로 24주 뒤 첫 아침 소변의 알부민·크레아티닌 비율(UACR) 변화를 평가한다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162120215039,
+        "reviewed_at": "2026-12-28T23:40:38.053Z"
+      }
     },
     {
       "section": "clinical",
@@ -18664,12 +18764,16 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08010041 · A Study of LY3971297 in Participants With Chronic Kidney Disease",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: NOT_YET_RECRUITING / 단계: PHASE2\n질환: Renal Insufficiency, Chronic\n등록 규모: 312 (ESTIMATED)\n주요 평가변수: Percentage Change From Baseline in Urinary Albumin-to-Creatinine Ratio (UACR)\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
+      "title": "릴리, 만성콩팥병 환자 312명 대상 LY3971297 2상 등록",
+      "summary": "[사실] 14주 뒤 소변 알부민·크레아티닌 비율(UACR)이 기저치에서 얼마나 변하는지 백분율로 평가한다. [해석] 초기 단백뇨 반응을 보는 시험이다. GSK 시험과 측정 시점과 평가 방식이 달라 수치만으로 약효를 비교하기 어렵다. [시점] 12월 28일 최초 공개. 정확한 시각은 미제공으로 기존 오후 수집분에 보완했다.",
       "company": "Eli Lilly and Company",
       "drug": "LY3971297, Placebo",
       "nct": "NCT08010041",
-      "tags": "심혈관 · 레지스트리",
+      "tags": [
+        "만성콩팥병",
+        "신규 등록",
+        "NCT08010041"
+      ],
       "sources": [
         {
           "label": "ClinicalTrials.gov 원본",
@@ -18718,10 +18822,11 @@
       "collected_at": "2026-12-28T17:24:42.154Z",
       "research": {
         "topics": [
-          "심혈관"
+          "심혈관",
+          "신장"
         ],
         "category": "임상개발",
-        "priority": 30
+        "priority": 45
       },
       "clinical_event": {
         "type": "new_registration",
@@ -18731,7 +18836,14 @@
       },
       "report_date": "2026-12-28",
       "slot": "PM",
-      "id": "9110f5a80cc11a8db3fc1e787f6922a4b27e7eb8f52634cb95595188543e4b9b"
+      "id": "9110f5a80cc11a8db3fc1e787f6922a4b27e7eb8f52634cb95595188543e4b9b",
+      "highlight": "14주 뒤 소변 알부민·크레아티닌 비율(UACR)이 기저치에서 얼마나 변하는지 백분율로 평가한다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162120215039,
+        "reviewed_at": "2026-12-28T23:40:38.444Z"
+      }
     },
     {
       "section": "clinical",
@@ -25646,7 +25758,7 @@
   "report_date": "2026-12-28",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-28T17:24:43.150Z",
+  "updated_at": "2026-12-28T23:43:17Z",
   "window": {
     "start": "2026-12-27T23:00:00.000Z",
     "end": "2026-12-28T07:00:00.000Z"
@@ -26082,14 +26194,86 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 직무 상세와 공고번호를 브라우저에서 대조한다."
+    },
+    {
+      "source": "rss.globenewswire.com",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427574/0/en/santhera-s-licensing-partner-nxera-pharma-announces-agamree-vamorolone-has-received-orphan-drug-designation-in-japan-for-the-treatment-of-duchenne-muscular-dystrophy.html",
+      "query": "Santhera / AGAMREE / 24 December 2026 / Nxera / Japan",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:32.336Z",
+      "status": "verified",
+      "reason": "20261229-agamree matched 5 2026-12-28T23:39:32.336Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014435",
+      "query": "NCT08014435 / GlaxoSmithKline / PHASE2 / 720 / Parts A and B: Change from Baseline in UACR from First Morning Void Urine at Week 24 / 2026-12-28 / Efimosfermin Alfa",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:38.053Z",
+      "status": "verified",
+      "reason": "20261229-NCT08014435 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:38.053Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010041",
+      "query": "NCT08010041 / Eli Lilly and Company / PHASE2 / 312 / Percentage Change From Baseline in Urinary Albumin-to-Creatinine Ratio (UACR) / 2026-12-28 / LY3971297",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:38.444Z",
+      "status": "verified",
+      "reason": "20261229-NCT08010041 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:38.444Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010028",
+      "query": "NCT08010028 / Eli Lilly and Company / PHASE2 / 240 / Change from Baseline in Hemoglobin A1c (HbA1c) / 2026-12-28 / LY4086940",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:38.755Z",
+      "status": "verified",
+      "reason": "20261229-NCT08010028 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:38.755Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010132",
+      "query": "NCT08010132 / Biolexis Therapeutics / PHASE1 / 30 / Number of participants reporting Treatment Emergent Adverse Events of severity grade 3 or above according to CTCAE v5.0. / 2026-12-28 / Drug: BLX-7006 administered as an oral capsule",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:39.055Z",
+      "status": "verified",
+      "reason": "20261229-NCT08010132 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:39.055Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08013915",
+      "query": "NCT08013915 / Ascletis Pharma (China) Co., Limited / PHASE1 / 72 / Adverse Events / 2026-12-28 / Drug: ASC37 Injection B, for subcutaneous use Drug",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:39.339Z",
+      "status": "verified",
+      "reason": "20261229-NCT08013915 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:39.339Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08012680",
+      "query": "NCT08012680 / Eli Lilly and Company / PHASE1 / 34 / Pharmacokinetics: Maximum Concentration (Cmax) of Ethinyl Estradiol and Drospirenone / 2026-12-28 / Orforglipron",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:39.631Z",
+      "status": "verified",
+      "reason": "20261229-NCT08012680 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:39.631Z"
+    },
+    {
+      "source": "www.gsk.com",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+      "query": "GSK / efimosfermin / MASH / acquisition",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:40.965Z",
+      "status": "verified",
+      "reason": "20261229-gsk matched 4 2026-12-28T23:40:40.965Z"
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "산테라의 일본 희귀의약품 지정 발표를 지연 보완했습니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "message": "12월 28일 최초 공개된 임상 6건을 선별했습니다. 공개 시각은 제공되지 않아 기존 회차에 유지했습니다."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."

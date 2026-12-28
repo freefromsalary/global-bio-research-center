@@ -1,0 +1,988 @@
+{
+  "schema_version": 1,
+  "window": {
+    "start": "2026-12-28T07:00:00.000Z",
+    "end": "2026-12-28T23:00:00.000Z"
+  },
+  "report_date": "2026-12-29",
+  "slot": "AM",
+  "items": [
+    {
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory",
+      "company": "Rafael Holdings · Cyclo Therapeutics",
+      "drug": "Remibetadex",
+      "title": "FDA, 니만피크병 C형 치료 후보 레미베타덱스 우선심사 지정",
+      "highlight": "미국 FDA가 신약허가 신청을 접수했다. 심사 목표일은 2027년 6월 28일이다.",
+      "summary": "[사실] 라파엘 홀딩스에 따르면 자회사 사이클로가 신청한 적응증은 소아와 성인 니만피크병 C형 환자의 신경·내장 증상이다. [해석] 본심사에 필요한 자료가 갖춰졌다는 판단이다. 허가 여부나 추가 보완 요구는 아직 확정되지 않았다.",
+      "tags": [
+        "니만피크병 C형",
+        "Remibetadex",
+        "미국"
+      ],
+      "published_at": "2026-12-28T12:00:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-28T23:43:17Z",
+      "infographic": null,
+      "nct": null,
+      "sources": [
+        {
+          "label": "라파엘 홀딩스 공시",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html"
+        },
+        {
+          "label": "라파엘 홀딩스 원문 배포",
+          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html"
+        }
+      ],
+      "id": "news-2026-12-29-raf-rss",
+      "event_key": "news:Remibetadex:20261228:2",
+      "content_hash": "fnv1a:3a60ee1d",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 35
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162120842585,
+        "reviewed_at": "2026-12-28T23:41:52.023Z"
+      }
+    },
+    {
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "section": "news",
+      "kind": "regulatory",
+      "company": "Lundbeck",
+      "drug": "Bexicaserin",
+      "title": "룬드벡 벡시카세린, 일본서 발달성·뇌전증성 뇌병증 발작 희귀의약품 지정",
+      "highlight": "일본은 희귀의약품으로 지정했다. 드라베증후군 대상 별도 3상 결과는 2027년 1분기 공개 예정이다.",
+      "summary": "[사실] 룬드벡은 일본 후생노동성의 지정을 28일 발표했다. DEEp OCEAN의 주요 결과는 이달 1일 공개됐고 DEEp SEA는 별도 시험이다. [해석] 지정으로 향후 허가 신청 시 우선심사 가능성이 생겼다. 이번 발표에 새로운 3상 효능 수치는 없다.",
+      "tags": [
+        "뇌전증",
+        "Bexicaserin",
+        "일본"
+      ],
+      "published_at": "2026-12-28T08:34:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-28T23:43:17Z",
+      "infographic": null,
+      "nct": null,
+      "sources": [
+        {
+          "label": "룬드벡 발표",
+          "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html"
+        }
+      ],
+      "id": "news-2026-12-29-lundbeck",
+      "event_key": "news:Bexicaserin:20261228:3",
+      "content_hash": "fnv1a:6a7db94a",
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162119620532,
+        "reviewed_at": "2026-12-28T23:39:33.047Z"
+      }
+    },
+    {
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "section": "news",
+      "kind": "launch",
+      "company": "Eisai · BioArctic",
+      "drug": "Lecanemab",
+      "title": "에자이, 중국서 초기 알츠하이머병 치료 시작부터 레켐비 피하주사 출시",
+      "highlight": "기존 병원 정맥주사 외에 주 1회 집에서 자가주사하는 선택지가 생겼다.",
+      "summary": "[사실] 바이오아틱은 에자이가 중국에서 초기 알츠하이머병 환자의 치료 시작 단계에 쓸 수 있는 피하제형을 출시했다고 밝혔다. 치료 전과 치료 중 정해진 시점의 MRI 모니터링은 유지된다. [해석] 주사 때문에 병원을 찾는 부담은 줄어들 수 있다. 영상검사와 안전성 관리는 여전히 필요하다.",
+      "tags": [
+        "알츠하이머병",
+        "Lecanemab",
+        "중국"
+      ],
+      "published_at": "2026-12-28T07:00:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-28T23:43:17Z",
+      "infographic": null,
+      "nct": null,
+      "sources": [
+        {
+          "label": "바이오아틱 발표 · 본문 공시 08:00 CET, 배포 02:33 ET",
+          "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975205.html"
+        }
+      ],
+      "id": "news-2026-12-29-leqembi",
+      "event_key": "news:Lecanemab:20261228:0",
+      "content_hash": "fnv1a:39a48f4e",
+      "research": {
+        "topics": [],
+        "category": "산업 뉴스",
+        "priority": 15
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162119620532,
+        "reviewed_at": "2026-12-28T23:39:30.750Z"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "www.prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975205.html",
+      "query": "BioArctic / Eisai / China / initiation treatment / Dec 28, 2026",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:30.750Z",
+      "status": "verified",
+      "reason": "20261229-leqembi matched 5 2026-12-28T23:39:30.750Z"
+    },
+    {
+      "source": "rss.globenewswire.com",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427574/0/en/santhera-s-licensing-partner-nxera-pharma-announces-agamree-vamorolone-has-received-orphan-drug-designation-in-japan-for-the-treatment-of-duchenne-muscular-dystrophy.html",
+      "query": "Santhera / AGAMREE / 24 December 2026 / Nxera / Japan",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:32.336Z",
+      "status": "verified",
+      "reason": "20261229-agamree matched 5 2026-12-28T23:39:32.336Z"
+    },
+    {
+      "source": "www.sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026132785/ea031662901ex99-1.htm",
+      "query": "Rafael Holdings / remibetadex / Priority Review / June 28, 2027 / December 28, 2026",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:32.721Z",
+      "status": "unverified",
+      "reason": "20261229-rafael HTTP 403 2026-12-28T23:39:32.721Z"
+    },
+    {
+      "source": "www.prnewswire.com",
+      "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html",
+      "query": "Lundbeck / bexicaserin / orphan drug designation / Japan / Dec 28, 2026",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:33.047Z",
+      "status": "verified",
+      "reason": "20261229-lundbeck matched 5 2026-12-28T23:39:33.047Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+      "query": "NCT07985666 / OLX10212-02 / OliX / studyFirstPostDateStruct",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:33.304Z",
+      "status": "verified",
+      "reason": "20261229-NCT07985666 matched 4 studyFirstPostDateStruct=2026-12-10 lastUpdatePostDateStruct=2026-12-21 2026-12-28T23:39:33.304Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+      "query": "NCT05643118 / OLX10212-01 / OliX / studyFirstPostDateStruct",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:33.493Z",
+      "status": "verified",
+      "reason": "20261229-NCT05643118 matched 4 studyFirstPostDateStruct=2022-12-08 lastUpdatePostDateStruct=2025-12-11 2026-12-28T23:39:33.493Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+      "query": "NCT07327359 / OLX72021-02 / OliX / studyFirstPostDateStruct",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:33.702Z",
+      "status": "verified",
+      "reason": "20261229-NCT07327359 matched 4 studyFirstPostDateStruct=2026-01-08 lastUpdatePostDateStruct=2026-12-21 2026-12-28T23:39:33.702Z"
+    },
+    {
+      "source": "anzctr.org.au",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
+      "query": "ACTRN12623000117617 / OLX72021-01 / OliX / 3/02/2023",
+      "browser_job": 162119620532,
+      "checked_at": "2026-12-28T23:39:35.658Z",
+      "status": "verified",
+      "reason": "20261229-ANZ matched 4 2026-12-28T23:39:35.658Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014435",
+      "query": "NCT08014435 / GlaxoSmithKline / PHASE2 / 720 / Parts A and B: Change from Baseline in UACR from First Morning Void Urine at Week 24 / 2026-12-28 / Efimosfermin Alfa",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:38.053Z",
+      "status": "verified",
+      "reason": "20261229-NCT08014435 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:38.053Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010041",
+      "query": "NCT08010041 / Eli Lilly and Company / PHASE2 / 312 / Percentage Change From Baseline in Urinary Albumin-to-Creatinine Ratio (UACR) / 2026-12-28 / LY3971297",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:38.444Z",
+      "status": "verified",
+      "reason": "20261229-NCT08010041 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:38.444Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010028",
+      "query": "NCT08010028 / Eli Lilly and Company / PHASE2 / 240 / Change from Baseline in Hemoglobin A1c (HbA1c) / 2026-12-28 / LY4086940",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:38.755Z",
+      "status": "verified",
+      "reason": "20261229-NCT08010028 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:38.755Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08010132",
+      "query": "NCT08010132 / Biolexis Therapeutics / PHASE1 / 30 / Number of participants reporting Treatment Emergent Adverse Events of severity grade 3 or above according to CTCAE v5.0. / 2026-12-28 / Drug: BLX-7006 administered as an oral capsule",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:39.055Z",
+      "status": "verified",
+      "reason": "20261229-NCT08010132 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:39.055Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08013915",
+      "query": "NCT08013915 / Ascletis Pharma (China) Co., Limited / PHASE1 / 72 / Adverse Events / 2026-12-28 / Drug: ASC37 Injection B, for subcutaneous use Drug",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:39.339Z",
+      "status": "verified",
+      "reason": "20261229-NCT08013915 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:39.339Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08012680",
+      "query": "NCT08012680 / Eli Lilly and Company / PHASE1 / 34 / Pharmacokinetics: Maximum Concentration (Cmax) of Ethinyl Estradiol and Drospirenone / 2026-12-28 / Orforglipron",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:39.631Z",
+      "status": "verified",
+      "reason": "20261229-NCT08012680 matched 7 studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-28T23:40:39.631Z"
+    },
+    {
+      "source": "www.globenewswire.com",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
+      "query": "Rafael Holdings / remibetadex / Priority Review / June 28, 2027 / December 28, 2026",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:39.863Z",
+      "status": "unverified",
+      "reason": "20261229-raf HTTP 403 2026-12-28T23:40:39.863Z"
+    },
+    {
+      "source": "www.gsk.com",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+      "query": "GSK / efimosfermin / MASH / acquisition",
+      "browser_job": 162120215039,
+      "checked_at": "2026-12-28T23:40:40.965Z",
+      "status": "verified",
+      "reason": "20261229-gsk matched 4 2026-12-28T23:40:40.965Z"
+    },
+    {
+      "source": "rss.globenewswire.com",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
+      "query": "Rafael Holdings / remibetadex / Priority Review / June 28, 2027 / December 28, 2026",
+      "browser_job": 162120842585,
+      "checked_at": "2026-12-28T23:41:52.023Z",
+      "status": "verified",
+      "reason": "20261229-raf-rss matched 5 2026-12-28T23:41:52.023Z"
+    },
+    {
+      "source": "careers.regeneron.com",
+      "url": "https://careers.regeneron.com/en/jobs/r53272/associate-scientist-ecep/",
+      "query": "Associate Scientist / ECEP / R53272 / Apply Now",
+      "browser_job": 162120842585,
+      "checked_at": "2026-12-28T23:41:52.350Z",
+      "status": "unverified",
+      "reason": "20261229-r53272 HTTP 403 2026-12-28T23:41:52.350Z"
+    },
+    {
+      "source": "BioSpace 바이오 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biospace.com/all-news.rss",
+      "query": "BioSpace 바이오 산업 뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "BioPharma Dive 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "query": "BioPharma Dive 산업 뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "section": "social",
+      "url": "https://www.biospace.com/job-trends.rss",
+      "query": "BioSpace 채용·조직 동향",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "section": "news",
+      "url": "https://www.tga.gov.au/feeds/article/media-releases.xml",
+      "query": "호주 TGA 공식 발표",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "GlobeNewswire 바이오 전체 기업",
+      "section": "news",
+      "url": "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology",
+      "query": "GlobeNewswire 바이오 전체 기업",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "GlobeNewswire 제약 전체 기업",
+      "section": "news",
+      "url": "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals",
+      "query": "GlobeNewswire 제약 전체 기업",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50",
+      "query": "Adaptive 공식 실적·뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50",
+      "query": "Harmony 공식 실적·뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.cytokinetics.com/press-releases/",
+      "query": "Cytokinetics 공식 실적·뉴스",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "section": "news",
+      "url": "https://investor.lilly.com/rss/news-releases.xml?items=50",
+      "query": "Eli Lilly 공식 뉴스·실적",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "section": "news",
+      "url": "https://investor.lilly.com/rss/events.xml",
+      "query": "Eli Lilly 공식 IR 행사·컨콜",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "Arrowhead 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "url": "https://www.novonordisk.com/investors.html",
+      "query": "Novo 공식 IR·실적·발표자료",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "section": "news",
+      "url": "https://www.boehringer-ingelheim.com/",
+      "query": "Boehringer 공식 뉴스룸",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "SBP 공식 공시",
+      "section": "news",
+      "url": "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/",
+      "query": "SBP 공식 공시",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "section": "news",
+      "url": "https://ir.evommune.com/",
+      "query": "Evommune 공식 IR·공시",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "section": "news",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/",
+      "query": "Reuters 독립 취재",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "section": "news",
+      "url": "https://www.biospace.com/",
+      "query": "전문매체 BioSpace",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "section": "news",
+      "url": "https://www.fiercebiotech.com/",
+      "query": "전문매체 Fierce Biotech",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "DART 국내 공시",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/",
+      "query": "DART 국내 공시",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "section": "news",
+      "url": "https://ddpharmatech.com/",
+      "query": "디앤디파마텍 공식",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://www.anzctr.org.au/",
+      "query": "ANZCTR",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "EU CTIS",
+      "section": "clinical",
+      "url": "https://euclinicaltrials.eu/",
+      "query": "EU CTIS",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "WHO ICTRP",
+      "section": "clinical",
+      "url": "https://trialsearch.who.int/",
+      "query": "WHO ICTRP",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "한국 CRIS",
+      "section": "clinical",
+      "url": "https://cris.nih.go.kr/",
+      "query": "한국 CRIS",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "중국 ChiCTR",
+      "section": "clinical",
+      "url": "https://www.chictr.org.cn/",
+      "query": "중국 ChiCTR",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "일본 jRCT",
+      "section": "clinical",
+      "url": "https://jrct.mhlw.go.jp/",
+      "query": "일본 jRCT",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Madrigal 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Novo 공식 채용",
+      "section": "social",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "Novo 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "section": "social",
+      "url": "https://www.linkedin.com/",
+      "query": "LinkedIn 공개 원문 검색",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "X 공개 원문 검색",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/",
+      "query": "Eli Lilly 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "section": "social",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "Pfizer 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Roche 공식 채용",
+      "section": "social",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "Roche 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "section": "social",
+      "url": "https://careers.bms.com/",
+      "query": "Bristol Myers Squibb 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "GSK 공식 채용",
+      "section": "social",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "GSK 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "section": "social",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "Genentech 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "Alnylam Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://ionis.com/careers",
+      "query": "Ionis Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "section": "social",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "Merck & Co. (MSD) 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.com/careers/",
+      "query": "Altimmune 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "section": "social",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "Boehringer Ingelheim 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "section": "social",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "AstraZeneca 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "section": "social",
+      "url": "https://www.novartis.com/careers",
+      "query": "Novartis 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "section": "social",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "Sanofi 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "section": "social",
+      "url": "https://careers.amgen.com/",
+      "query": "Amgen 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "section": "social",
+      "url": "https://www.gilead.com/careers",
+      "query": "Gilead Sciences 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "section": "social",
+      "url": "https://careers.regeneron.com/",
+      "query": "Regeneron 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.vrtx.com/careers/",
+      "query": "Vertex Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "section": "social",
+      "url": "https://www.careers.jnj.com/",
+      "query": "Johnson & Johnson 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "section": "social",
+      "url": "https://careers.loreal.com/",
+      "query": "L’Oréal 공식 연구·혁신 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/",
+      "query": "KIND 관심 기업 공시·IR",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "query": "KIPRIS 관심 자산·출원인 특허",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "section": "news",
+      "url": "https://clinicaltrials.gov/",
+      "query": "ClinicalTrials.gov 관심 자산 검색",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "section": "news",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "query": "Pfizer 비만 파이프라인",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "section": "social",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "section": "social",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "中国 CDE 의약품 임상등록",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "query": "中国 CDE 의약품 임상등록",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "EPO 공식 Espacenet 법적 이벤트",
+      "section": "news",
+      "url": "https://worldwide.espacenet.com/",
+      "query": "EPO 공식 Espacenet 법적 이벤트",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요."
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "section": "social",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "CSIRO 공식 바이오 연구 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "query": "Manifold Bio 신경과학·대사 연구 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "올릭스 공식 LinkedIn",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix",
+      "query": "올릭스 공식 LinkedIn",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "url": "https://careers.abbvie.com/en/jobs",
+      "query": "AbbVie 공식 채용",
+      "checked_at": "2026-12-28T23:39:24Z",
+      "status": "unverified",
+      "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "biotech pharma \"December 28, 2026\" FDA approval licensing deal",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"Dec. 28, 2026\" biotechnology announces phase results site:globenewswire.com",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"Dec 28, 2026\" pharma site:prnewswire.com clinical trial",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "2026년 12월 28일 제약 바이오 기술이전 공시 계약 식약처",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"December 28, 2026\" obesity kidney heart retina clinical results PubMed",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"December 28, 2026\" biotech earnings conference call investor relations",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"December 28, 2026\" pharma Reuters Fiercebiotech drug licensing",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"2026年12月28日\" 药品 获批 临床 公告 港交所",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "\"December 28, 2026\" Pfizer obesity GSK Gilead AbbVie Madrigal MASH deal",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "올릭스 디앤디파마텍 DD18 UCN2 DD01 자보페그두타이드 OLX702A 2026년 12월 28일 공시",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "site:linkedin.com OR site:x.com \"December 28, 2026\" biotech jobs research",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "biologie follicule technicien recherche peau organoides emploi L’Oréal décembre 2026",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "site:careers.abbvie.com/en/job \"Dec\" \"2026\" scientist biology immunology",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "site:jobs.smartrecruiters.com/AbbVie \"Scientist\" \"2026\" ophthalmology retina December",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    },
+    {
+      "source": "공개 웹 검색",
+      "query": "site:careers.regeneron.com \"2026\" scientist metabolism obesity research December",
+      "status": "unverified",
+      "checked_at": "2026-12-28T23:43:17Z",
+      "reason": "후보 탐색. 원문 확인 결과 별도 기록."
+    }
+  ],
+  "section_status": {
+    "news": {
+      "message": "미국 우선심사, 중국 피하제형 출시, 일본 희귀의약품 지정 발표를 확인했습니다."
+    },
+    "clinical": {
+      "message": "12월 28일 등록된 6건은 전날 오후 자료에 보완했습니다. 추가 등록처 대조 중입니다."
+    },
+    "social": {
+      "message": "리제네론 R53272는 공식 상세 페이지를 확인하지 못해 제외했습니다. 나머지 공고는 대조 중입니다."
+    }
+  },
+  "display_mode": "research",
+  "updated_at": "2026-12-28T23:43:17Z",
+  "status": "partial"
+}
