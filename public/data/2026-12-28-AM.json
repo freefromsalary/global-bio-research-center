@@ -3,6 +3,60 @@
   "slot": "AM",
   "items": [
     {
+      "id": "news-20261228-AM-inventisbio-d2570",
+      "event_key": "license:inventisbio:simcere:d2570:202612",
+      "content_hash": "fnv1a:f6593129",
+      "report_date": "2026-12-28",
+      "slot": "AM",
+      "section": "news",
+      "kind": "licensing",
+      "title": "인벤티스바이오, 심시어와 건선 치료제 D-2570 중화권 계약 체결",
+      "highlight": "두 계약의 선급금은 총 3억 위안이다. 중국 본토에서 개발과 허가 신청은 인벤티스바이오가 맡고 심시어가 독점 판매한다.",
+      "summary": "[사실] 경구용 TYK2 억제제 노멜시티닙(D-2570)의 중국 본토 상업화 계약은 선급금 2억 5천만 위안에 개발·기술이전·매출 조건을 달성하면 최대 12억 4,500만 위안을 추가 지급하는 구조다. 홍콩·마카오·대만의 개발·제조·판매 권리는 선급금 5천만 위안과 순매출에 따른 단계별 로열티로 별도 계약했다. [해석] 본토에서는 인벤티스바이오가 임상·허가 책임을 유지한다. 조건부 금액은 확정 매출에 포함할 수 없다. [시점] 12월 27일 중국 현지 매체가 공시 내용을 게재했다. 회사 공시의 문서 날짜는 28일이며, 공시 원본의 최초 게시 시각은 미확인이다.",
+      "company": "InventisBio · Simcere Pharmaceutical Group",
+      "drug": "Nomelcitinib (D-2570)",
+      "nct": null,
+      "tags": [
+        "TYK2",
+        "건선",
+        "기술이전",
+        "중국",
+        "益方生物",
+        "先声药业",
+        "BD"
+      ],
+      "sources": [
+        {
+          "label": "인벤티스바이오 거래 공시 2026-055",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747912.PDF"
+        },
+        {
+          "label": "개발사 임상 3상 발표",
+          "url": "https://www.inventisbio.com/en/2026/11/02/inventisbio-announces-topline-results-of-a-phase-iii-study-of-nomelcitinib-tyk2-inhibitor-demonstrating-promising-efficacy-and-safety-in-patients-with-moderate-to-severe-plaque-psoriasis/"
+        },
+        {
+          "label": "중국 현지 27일 공시 보도",
+          "url": "https://stock.cfi.cn/p20261227000212.html"
+        }
+      ],
+      "published_at": null,
+      "published_date": "2026-12-27",
+      "collected_at": "2026-12-28T00:10:56Z",
+      "first_discovered_at": "2026-12-28T00:10:56Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "reviewed_at": "2026-12-28T00:10:23.677Z",
+        "job_id": 161396367301
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 65
+      }
+    },
+    {
       "id": "job-R00146221",
       "event_key": "job:abbvie:R00146221",
       "content_hash": "fnv1a:0d83294c",
@@ -1741,6 +1795,62 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 직무 상세와 공고번호를 브라우저에서 대조한다."
+    },
+    {
+      "section": "news",
+      "source": "static.cninfo.com.cn",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225747912.PDF",
+      "query": "2026-055 / D-2570 / 江苏先声 / 2.50亿元 / 12.45亿元 / 5,000万元 / 2026年12月28日",
+      "checked_at": "2026-12-28T00:10:20.474Z",
+      "browser_job": 161396367301,
+      "status": "ok",
+      "reason": "공시 PDF 본문에서 계약 당사자와 금액 및 문서 날짜 대조",
+      "report_date": "2026-12-28",
+      "slot": "AM"
+    },
+    {
+      "section": "news",
+      "source": "www.inventisbio.com",
+      "url": "https://www.inventisbio.com/en/2026/11/02/inventisbio-announces-topline-results-of-a-phase-iii-study-of-nomelcitinib-tyk2-inhibitor-demonstrating-promising-efficacy-and-safety-in-patients-with-moderate-to-severe-plaque-psoriasis/",
+      "query": "InventisBio / Nomelcitinib / D-2570 / TYK2 / Plaque Psoriasis",
+      "checked_at": "2026-12-28T00:10:22.519Z",
+      "browser_job": 161396367301,
+      "status": "ok",
+      "reason": "개발사의 원문에서 약물명·기전·적응증 대조",
+      "report_date": "2026-12-28",
+      "slot": "AM"
+    },
+    {
+      "section": "news",
+      "source": "stock.cfi.cn",
+      "url": "https://stock.cfi.cn/p20261227000212.html",
+      "query": "2026年12月27日 / D-2570 / 江苏先声 / 12.45亿元",
+      "checked_at": "2026-12-28T00:10:23.677Z",
+      "browser_job": 161396367301,
+      "status": "ok",
+      "reason": "공시 전문 게재일과 거래 조건 확인",
+      "report_date": "2026-12-28",
+      "slot": "AM"
+    },
+    {
+      "section": "news",
+      "source": "cn.investing.com",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3728712",
+      "query": "2026年12月27日 18:20 / 2026年12月25日 / 先声 / D-2570",
+      "checked_at": "2026-12-28T00:10:23.890Z",
+      "browser_job": 161396367301,
+      "status": "unverified",
+      "reason": "계약일을 25일로 보도한 기사 본문은 웹에서 조회했으나 격리 브라우저 403. 계약일 확정 표기 보류.",
+      "report_date": "2026-12-28",
+      "slot": "AM"
+    },
+    {
+      "section": "news",
+      "source": "중국·인도·중동 및 글로벌 발표 탐색",
+      "query": "\"2026年12月27日\" \"获批\" 制药 集团 新药 临床 公告 港股 肿瘤 | \"2026年12月27日\" 许可协议 创新药 生物医药 药业 公告 微信 合作 after:2026-12-26 | \"December 27, 2026\" pharma drug approval press release India Sun Pharma Lupin Zydus Dr Reddys after:2026-12-26 | \"27 December 2026\" biopharmaceuticals agreement clinical study announced December 27 biotech licensing after:2026-12-26 | \"December 27, 2026\" pharmaceutical biotech FDA site:globenewswire.com OR site:businesswire.com after:2026-12-26 | \"27 December 2026\" pharmaceutical saudi exchange announces drug company Tadawul | site:hkexnews.hk \"D-2570\" Simcere 2026 December 27 inventionbio sublicensing 02096 | site:sse.com.cn 益方生物 2026年12月27日 诺美昔替尼 先声 | site:inventsibiopharma.com 益方生物 诺美昔替尼 先声 12月 | site:simcere.com 益方 D-2570 2026 12月 合作 | \"D-2570\" \"Simcere\" 27 December 2026 InventisBio announcement cooperation  license agreement HKEX | \"先声药业\" \"许可协议\" 益方 联交所 2026年12月27日 pdf 02096 | site:inventisbio.com 先声 益方生物 D-2570 公告 | site:simcere.com investor relations announcements circulars Simcere stock exchange 2096 | \"益方生物关于签订诺美昔替尼\" pdf 688382 2026 12 28 | \"D-2570\" \"2026年12月27日\" 先声 益方 site:finance.sina.com.cn 许可 | site:simcere.com \"D-2570\" 合作 2026 先声药业集团 | site:inventisbio.com \"Simcere\" December D2570 2026 | \"先声药业\" \"D-2570\" 自愿性公告 许可协议 20261227 hkexnews.hk 02096 pdf 港交所",
+      "status": "partial",
+      "checked_at": "2026-12-28T00:10:56Z",
+      "reason": "중국 발표 1건 원문 검증. 검색 결과만으로 타 지역 발표 유무를 단정하지 않음."
     }
   ],
   "display_mode": "research",
@@ -1752,7 +1862,7 @@
   "status": "partial",
   "section_status": {
     "news": {
-      "message": "25일 준시의 기존 논문 소개는 제외했습니다. 기업 발표와 공시를 추가 확인 중입니다."
+      "message": "중화권 기술이전 계약 1건을 원문과 대조했습니다. 다른 기업 공시는 계속 확인 중입니다."
     },
     "clinical": {
       "message": "유한양행 YH25724의 임상 1상 승인은 5월 29일 사건으로 확인해 제외했습니다. 등록처 대조는 진행 중입니다."
@@ -1761,5 +1871,5 @@
       "message": "애브비와 애로우헤드의 모집 중인 직무 3건을 처음 확인했습니다. 최초 게시일이 확인되지 않아 신규 공고로 집계하지 않았습니다."
     }
   },
-  "updated_at": "2026-12-28T00:04:39.342Z"
+  "updated_at": "2026-12-28T00:10:56Z"
 }
