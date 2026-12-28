@@ -1,34 +1,25 @@
 [
   {
-    "id": "20261228-AM-hk-0",
+    "id": "20261228-AM-filings-KX",
     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700029.pdf",
     "terms": [
       "Kintor",
       "KX-826",
       "1.0%",
-      "December 24, 2026",
       "NMPA",
-      "AGA"
+      "AGA",
+      "ACCEPTANCE",
+      "2026"
     ]
   },
   {
-    "id": "20261228-AM-hk-1",
-    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf",
+    "id": "20261228-AM-filings-kelun",
+    "url": "https://www.kelun-biotech.com/newsCenter.aspx?page=11",
     "terms": [
-      "LUNBOTINIB",
+      "2026年12月24日",
+      "仑博替尼",
       "RET",
-      "NSCLC",
-      "APPROVED"
-    ]
-  },
-  {
-    "id": "20261228-AM-hk-2",
-    "url": "https://en.kintor.com.cn/news_details/22.html",
-    "terms": [
-      "KX-826",
-      "1.0%",
-      "18 March, 2026",
-      "Kintor"
+      "NSCLC"
     ]
   }
 ]
