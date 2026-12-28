@@ -1031,6 +1031,96 @@
       "checked_at": "2026-12-28T23:47:22.392Z",
       "status": "verified",
       "reason": "5318995007 직무와 지원 페이지 확인. 최초 게시일 미확인. 기존 신경계 약리 공고와 다른 직무."
+    },
+    {
+      "source": "www.ddpharmatech.com",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "디앤디파마텍 / 2026.11.12 / 지알파",
+      "section": "news",
+      "checked_at": "2026-12-28T23:57:15.611Z",
+      "status": "unverified",
+      "browser_job": 162128076052,
+      "reason": "격리 브라우저 응답 시간 초과. 공개 웹 조회와 구분."
+    },
+    {
+      "source": "www.olixpharma.com",
+      "url": "https://www.olixpharma.com/pr/news.php",
+      "query": "2026-12-15 / OLX301A / 2026-12-14",
+      "section": "news",
+      "checked_at": "2026-12-28T23:57:18.438Z",
+      "status": "ok",
+      "browser_job": 162128076052,
+      "reason": "올릭스 12월 14일 임상 및 15일 투자 발표는 이미 수록."
+    },
+    {
+      "source": "www.olixpharma.com",
+      "url": "https://www.olixpharma.com/ir/public_info.php",
+      "query": "2026/12/23 / 증권 발행결과 / 올릭스",
+      "section": "news",
+      "checked_at": "2026-12-28T23:57:21.184Z",
+      "status": "ok",
+      "browser_job": 162128076052,
+      "reason": "올릭스 23일 증권 발행결과는 기수록."
+    },
+    {
+      "source": "www.ddpharmatech.com",
+      "url": "https://www.ddpharmatech.com/m52.php",
+      "query": "디앤디파마텍 / 공시정보 / 2026",
+      "section": "news",
+      "checked_at": "2026-12-28T23:57:39.282Z",
+      "status": "unverified",
+      "browser_job": 162128076052,
+      "reason": "격리 브라우저 응답 시간 초과. 공개 웹 조회와 구분."
+    },
+    {
+      "source": "register.epo.org",
+      "url": "https://register.epo.org/application?number=EP25724216&lng=en&tab=event",
+      "query": "EP4849614 / Event history",
+      "section": "news",
+      "checked_at": "2026-12-28T23:57:39.861Z",
+      "status": "unverified",
+      "browser_job": 162128076052,
+      "reason": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인."
+    },
+    {
+      "source": "register.epo.org",
+      "url": "https://register.epo.org/application?number=EP25796325&lng=en&tab=event",
+      "query": "EP4849615 / Event history",
+      "section": "news",
+      "checked_at": "2026-12-28T23:57:40.648Z",
+      "status": "unverified",
+      "browser_job": 162128076052,
+      "reason": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인."
+    },
+    {
+      "source": "www.ddpharmatech.com",
+      "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+      "query": "디앤디파마텍 / 제12기 / 2026.03.03",
+      "section": "news",
+      "checked_at": "2026-12-28T23:57:58.756Z",
+      "status": "unverified",
+      "browser_job": 162128076052,
+      "reason": "격리 브라우저 응답 시간 초과. 공개 웹 조회와 구분."
+    },
+    {
+      "source": "ddpharmatech.com",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press",
+      "query": "디앤디파마텍 / 지알파 / 2026.11.12",
+      "section": "news",
+      "checked_at": "2026-12-28T23:58:59.660Z",
+      "status": "ok",
+      "browser_job": 162129023255,
+      "reason": "디앤디파마텍 11월 12일 지알파 투자 발표는 기간 밖."
+    },
+    {
+      "source": "www.epo.org",
+      "url": "https://www.epo.org/en/searching-for-patents/legal/bulletin/download",
+      "query": "European Patent Bulletin / Download Bulletin / 2026",
+      "section": "news",
+      "checked_at": "2026-12-28T23:59:07.729Z",
+      "status": "unverified",
+      "browser_job": 162129023255,
+      "reason": "목록에서 대상 문헌 대조 불충분."
     }
   ],
   "section_status": {
@@ -1045,6 +1135,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-28T23:47:57Z",
+  "updated_at": "2026-12-28T23:59:16Z",
   "status": "partial"
 }
