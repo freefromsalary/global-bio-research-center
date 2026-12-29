@@ -3034,6 +3034,50 @@
       "reason": "12월 8일 메디슨과의 아피캄텐 판매 협력 원문은 대상 기간 이전입니다. 격리 브라우저 HTTP 403. 해당 회차의 신규 발표 유무는 미확인입니다.",
       "browser_job": 162285007665,
       "browser_url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/"
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "section": "news",
+      "query": "Lilly / orforglipron / December 16, 2026",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
+      "checked_at": "2026-12-29T06:01:09.646Z",
+      "browser_job": 162289184386,
+      "browser_result": "HTTP 403",
+      "status": "partial",
+      "reason": "릴리 유럽 허가 발표는 12월 16일 자료입니다. 격리 브라우저 403."
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "section": "news",
+      "query": "Lilly Innovation Day 2026 / December 7, 2026 / More events are coming soon / Q3 2026 Earnings Call",
+      "url": "https://investor.lilly.com/webcasts-and-presentations",
+      "checked_at": "2026-12-29T06:01:09.817Z",
+      "browser_job": 162289184386,
+      "browser_result": "HTTP 403",
+      "status": "partial",
+      "reason": "릴리 공개 행사 목록의 최근 행사는 12월 7일이며 3분기 실적 발표는 10월 29일입니다. 격리 브라우저 403."
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "query": "Novo Nordisk / 3 December 2026 / Ozempic / 25 mg",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921440",
+      "checked_at": "2026-12-29T06:01:11.817Z",
+      "browser_job": 162289184386,
+      "browser_result": "matched 4",
+      "status": "partial",
+      "reason": "노보 경구 오젬픽 25mg 발표는 12월 3일 자료로 이번 회차에서 제외했습니다."
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "query": "Financial calendar / Quarterly financial results / 07:30 CET",
+      "url": "https://www.novonordisk.com/investors/financial-calendar.html",
+      "checked_at": "2026-12-29T06:01:12.666Z",
+      "browser_job": 162289184386,
+      "browser_result": "matched 3",
+      "status": "partial",
+      "reason": "노보 분기 실적 공지 예정 시각은 중부유럽시간 07시 30분입니다. 특정 회차의 실제 발표 일시는 미확인입니다."
     }
   ],
   "section_status": {
@@ -3048,6 +3092,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T05:51:46Z",
+  "updated_at": "2026-12-29T06:01:32Z",
   "status": "partial"
 }

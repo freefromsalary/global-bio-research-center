@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T05:51:46Z",
+  "updated_at": "2026-12-29T06:01:32Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8938,15 +8938,17 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-9",
-      "last_attempt_at": "2026-12-29T00:07:49Z",
+      "last_attempt_at": "2026-12-29T06:01:32Z",
       "attempted_routes": [
-        "https://investor.lilly.com/rss/news-releases.xml?items=50"
+        "https://investor.lilly.com/rss/news-releases.xml?items=50",
+        "https://investor.lilly.com/news-releases",
+        "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once"
       ],
-      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분. 릴리 유럽 허가 발표는 12월 16일 자료입니다. 격리 브라우저 403. 검증 162289184386 2026-12-29T06:01:09.646Z",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
-      "next_retry_at": "2026-12-29T01:07:49.000Z",
-      "last_query": "site:investor.lilly.com \"December 28, 2026\" news OR events"
+      "next_action": "릴리 기업 뉴스룸 및 실적자료실에서 28일 공시·컨콜 정정 대조",
+      "next_retry_at": "2026-12-29T07:01:32.000Z",
+      "last_query": "site:sec.gov/Archives/edgar/data/59478 \"December 28, 2026\" Lilly 8-K / site:prnewswire.com \"Dec. 28, 2026\" Eli Lilly NYSE LLY Indianapolis"
     },
     {
       "source": "Eli Lilly 공식 IR 행사·컨콜",
@@ -8959,15 +8961,16 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-10",
-      "last_attempt_at": "2026-12-29T00:07:49Z",
+      "last_attempt_at": "2026-12-29T06:01:32Z",
       "attempted_routes": [
-        "https://investor.lilly.com/rss/events.xml"
+        "https://investor.lilly.com/rss/events.xml",
+        "https://investor.lilly.com/webcasts-and-presentations"
       ],
-      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분. 릴리 공개 행사 목록의 최근 행사는 12월 7일이며 3분기 실적 발표는 10월 29일입니다. 격리 브라우저 403. 검증 162289184386 2026-12-29T06:01:09.817Z",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
-      "next_retry_at": "2026-12-29T01:07:49.000Z",
-      "last_query": "site:investor.lilly.com \"December 28, 2026\" news OR events"
+      "next_action": "릴리 기업 뉴스룸 및 실적자료실에서 28일 공시·컨콜 정정 대조",
+      "next_retry_at": "2026-12-29T07:01:32.000Z",
+      "last_query": "site:sec.gov/Archives/edgar/data/59478 \"December 28, 2026\" Lilly 8-K / site:prnewswire.com \"Dec. 28, 2026\" Eli Lilly NYSE LLY Indianapolis"
     },
     {
       "source": "Arrowhead 공식 채용",
@@ -9003,15 +9006,18 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-12",
-      "last_attempt_at": "2026-12-29T00:38:17Z",
+      "last_attempt_at": "2026-12-29T06:01:32Z",
       "attempted_routes": [
-        "https://www.novonordisk.com/investors.html"
+        "https://www.novonordisk.com/investors.html",
+        "https://www.novonordisk.com/news-and-media/news-and-ir-materials.html",
+        "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921440",
+        "https://www.novonordisk.com/investors/financial-calendar.html"
       ],
-      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분.",
+      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분. 노보 경구 오젬픽 25mg 발표는 12월 3일 자료로 이번 회차에서 제외했습니다. 검증 162289184386 2026-12-29T06:01:11.817Z 노보 분기 실적 공지 예정 시각은 중부유럽시간 07시 30분입니다. 특정 회차의 실제 발표 일시는 미확인입니다. 검증 162289184386 2026-12-29T06:01:12.666Z",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 보도자료·발행사 공시 본문 및 시각 비교",
-      "next_retry_at": "2026-12-29T01:38:17.000Z",
-      "last_query": "site:novonordisk.com \"28 December 2026\" Novo obesity IR Glemway"
+      "next_action": "나스닥 코펜하겐 발행인 공시에서 NOVO B의 대상 구간 발표 확인",
+      "next_retry_at": "2026-12-29T07:01:32.000Z",
+      "last_query": "site:sec.gov/Archives/edgar/data/353278 \"December 28, 2026\" Novo Nordisk 6-K / site:globenewswire.com \"Dec. 28, 2026\" \"Novo Nordisk\" Bagsværd company announcement"
     },
     {
       "source": "Boehringer 공식 뉴스룸",
