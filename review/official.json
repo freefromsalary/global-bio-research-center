@@ -1,82 +1,40 @@
 [
   {
-    "id": "20261229-reg-NCT07980375",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07980375",
+    "id": "20261229-ollin-0",
+    "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
     "terms": [
-      "NCT07980375",
-      "Novo Nordisk A/S",
-      "NNC1741-0001",
-      "PHASE1",
-      "\"overallStatus\":\"RECRUITING\"",
-      "\"count\":50",
-      "Number of Treatment-Emergent Adverse Events (TEAEs)",
-      "2026-12-08",
-      "2026-12-28"
+      "December 28, 2026",
+      "completion of its acquisition",
+      "OLN324",
+      "$2.2 billion",
+      "Ollin Biosciences"
     ]
   },
   {
-    "id": "20261229-reg-NCT07514260",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07514260",
+    "id": "20261229-ollin-1",
+    "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology",
     "terms": [
-      "NCT07514260",
-      "AbbVie",
-      "ABBV-295",
-      "PHASE1",
-      "\"overallStatus\":\"COMPLETED\"",
-      "\"count\":24",
-      "Number of Participants with Adverse Events (AEs)",
-      "2026-04-07",
-      "2026-12-28"
+      "November 16, 2026",
+      "definitive agreement",
+      "OLN324"
     ]
   },
   {
-    "id": "20261229-reg-NCT07311850",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+    "id": "20261229-ollin-2",
+    "url": "https://www.blackstone.com/news/press/blackstone-life-sciences-announces-750-million-rd-funding-agreement/",
     "terms": [
-      "NCT07311850",
-      "Pfizer",
-      "PF-08653944",
-      "PHASE3",
-      "\"overallStatus\":\"ACTIVE_NOT_RECRUITING\"",
-      "\"count\":3578",
-      "Percent change from baseline in body weight",
-      "2025-12-31",
-      "2026-12-28"
+      "November 16, 2026",
+      "OLN324",
+      "$750 million"
     ]
   },
   {
-    "id": "20261229-reg-NCT07400653",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+    "id": "20261229-ollin-3",
+    "url": "https://www.businesswire.com/news/home/20261228066856/en/",
     "terms": [
-      "NCT07400653",
-      "Pfizer",
-      "PF-08653944",
-      "PHASE3",
-      "\"overallStatus\":\"ACTIVE_NOT_RECRUITING\"",
-      "\"count\":1078",
-      "Percent Change from baseline in body weight",
-      "2026-02-10",
-      "2026-12-28"
-    ]
-  },
-  {
-    "id": "20261229-reg-abb",
-    "url": "https://www.abbvieclinicaltrials.com/study/M26-009",
-    "terms": [
-      "M26-009",
-      "NCT07514260",
-      "ABBV-295",
-      "Japanese"
-    ]
-  },
-  {
-    "id": "20261229-reg-eu",
-    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00",
-    "terms": [
-      "2026-525318-75-00",
-      "PF-08653944",
-      "Week 72",
-      "Phase III"
+      "Ollin Biosciences",
+      "OLN324",
+      "completion of its acquisition"
     ]
   }
 ]
