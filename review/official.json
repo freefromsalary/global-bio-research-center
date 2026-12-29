@@ -1,13 +1,29 @@
 [
   {
-    "id": "20261229-ddoral",
-    "url": "https://ddpharmatech.com/m22.php",
+    "id": "20261229-dden-0",
+    "url": "https://ddpharmatech.com/en/m22.php",
     "terms": [
       "MET-002o",
       "MET-224o",
       "MET-097o",
-      "ORALINK",
-      "경구용",
+      "MET-GGGo",
+      "MET-AMYo",
+      "MET-875o",
+      "MET-GGGi",
+      "GLP-1"
+    ]
+  },
+  {
+    "id": "20261229-dden-1",
+    "url": "https://www.ddpharmatech.com/en/m22.php",
+    "terms": [
+      "MET-002o",
+      "MET-224o",
+      "MET-097o",
+      "MET-GGGo",
+      "MET-AMYo",
+      "MET-875o",
+      "MET-GGGi",
       "GLP-1"
     ]
   }
