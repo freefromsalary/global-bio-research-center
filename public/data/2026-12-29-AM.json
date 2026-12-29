@@ -2958,6 +2958,38 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 직무 상세와 공고번호를 브라우저에서 대조한다."
+    },
+    {
+      "source": "EPO 공개공보",
+      "section": "news",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
+      "query": "25724216.4 WO2025222010",
+      "checked_at": "2026-12-29T05:41:00.690Z",
+      "browser_job": 162280661708,
+      "status": "partial",
+      "reason": "뉴로크린 EP4849614A1의 국제공개번호는 WO2025222010입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다.",
+      "details": "격리 브라우저 matched 4, 서지 대조 162281089072. 공개 웹의 EPO 본문·주간 공보 PDF 및 WIPO 직접 조회 제한."
+    },
+    {
+      "source": "EPO 공개공보",
+      "section": "news",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+      "query": "25796325.6 WO2026064486",
+      "checked_at": "2026-12-29T05:43:04.382Z",
+      "browser_job": 162281387358,
+      "status": "partial",
+      "reason": "뉴로크린 EP4849615A1의 국제공개번호는 WO2026064486입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다.",
+      "details": "격리 브라우저 matched 4, 서지 대조 162281089072. 공개 웹의 EPO 본문·주간 공보 PDF 및 WIPO 직접 조회 제한."
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/about/careers/job/4961920",
+      "section": "social",
+      "query": "4961920 Obesity Early Pipeline",
+      "checked_at": "2026-12-29T05:41:57.915Z",
+      "browser_job": 162281089072,
+      "status": "partial",
+      "reason": "공식 본문에서 비만 초기 자산의 보건경제·성과연구 책임자 직무와 12월 30일 지원 기한 확인. 격리 브라우저 403으로 발행 보류."
     }
   ],
   "section_status": {
@@ -2972,6 +3004,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T04:38:09.917Z",
+  "updated_at": "2026-12-29T05:43:34Z",
   "status": "partial"
 }

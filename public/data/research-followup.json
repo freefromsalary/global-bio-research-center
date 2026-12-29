@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:51:22Z",
+  "updated_at": "2026-12-29T05:43:34Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -7286,17 +7286,19 @@
       "slot": "PM",
       "status": "pending",
       "verification_goal": "출원 상태와 권리 변동 확인",
-      "last_attempt_at": "2026-12-28T23:59:07.729Z",
+      "last_attempt_at": "2026-12-29T05:43:34Z",
       "attempted_routes": [
         "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
         "https://register.epo.org/smartSearch?query=pn%3DEP4849614",
         "https://register.epo.org/application?number=EP25724216&lng=en",
         "https://register.epo.org/application?number=EP25724216&lng=en&tab=event",
-        "https://www.epo.org/en/searching-for-patents/legal/bulletin/download"
+        "https://www.epo.org/en/searching-for-patents/legal/bulletin/download",
+        "https://www.epo.org/bulletin/downloads/2026/bulletin2650.pdf",
+        "https://patentscope.wipo.int/search/en/WO2025222010"
       ],
-      "evidence": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 목록에서 대상 문헌 대조 불충분.",
-      "next_action": "EPO 공보의 출원번호 25724216.4 검색. 등록부 재요청 제한 준수",
-      "next_retry_at": "2026-12-29T00:59:16.000Z"
+      "evidence": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 목록에서 대상 문헌 대조 불충분. 뉴로크린 EP4849614A1의 국제공개번호는 WO2025222010입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다. 검증 162280661708",
+      "next_action": "EPO 51·52호의 등록·이전 공고를 출원번호로 조회하고 등록부 제한 해제 시 사건 이력과 대조",
+      "next_retry_at": "2026-12-29T06:43:34.000Z"
     },
     {
       "id": "20261227-PM-EPO-25796325.6",
@@ -7307,17 +7309,19 @@
       "slot": "PM",
       "status": "pending",
       "verification_goal": "출원 상태와 권리 변동 확인",
-      "last_attempt_at": "2026-12-28T23:59:07.729Z",
+      "last_attempt_at": "2026-12-29T05:43:34Z",
       "attempted_routes": [
         "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
         "https://register.epo.org/smartSearch?query=pn%3DEP4849615",
         "https://register.epo.org/application?number=EP25796325&lng=en",
         "https://register.epo.org/application?number=EP25796325&lng=en&tab=event",
-        "https://www.epo.org/en/searching-for-patents/legal/bulletin/download"
+        "https://www.epo.org/en/searching-for-patents/legal/bulletin/download",
+        "https://www.epo.org/bulletin/downloads/2026/bulletin2650.pdf",
+        "https://patentscope.wipo.int/search/en/WO2026064486"
       ],
-      "evidence": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 목록에서 대상 문헌 대조 불충분.",
-      "next_action": "EPO 공보의 출원번호 25796325.6 검색. 등록부 재요청 제한 준수",
-      "next_retry_at": "2026-12-29T00:59:16.000Z"
+      "evidence": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 목록에서 대상 문헌 대조 불충분. 뉴로크린 EP4849615A1의 국제공개번호는 WO2026064486입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다. 검증 162281387358",
+      "next_action": "EPO 51·52호의 등록·이전 공고를 출원번호로 조회하고 등록부 제한 해제 시 사건 이력과 대조",
+      "next_retry_at": "2026-12-29T06:43:34.000Z"
     },
     {
       "id": "20261228-AM-abbvie-R00146221",
@@ -9422,17 +9426,17 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-32",
-      "last_attempt_at": "2026-12-29T02:34:34Z",
+      "last_attempt_at": "2026-12-29T05:43:34Z",
       "attempted_routes": [
         "https://www.pfizer.com/about/careers/join-us",
         "https://www.pfizer.com/about/careers/job/4961920",
         "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
         "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1"
       ],
-      "evidence": "공개 웹에서 4961920 내용 확인, 격리 브라우저 403. 발행 보류. 회사 연결 채용처 요청 제한 429. 채용처 영문판 요청 제한 429.",
+      "evidence": "공개 웹에서 4961920 내용 확인, 격리 브라우저 403. 발행 보류. 회사 연결 채용처 요청 제한 429. 채용처 영문판 요청 제한 429. 화이자 공식 본문 4961920에서 12월 30일 마감 및 비만 초기자산 HEOR 업무 재확인. 격리 브라우저 162281089072 HTTP 403.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "요청 제한을 존중하고 공식 채용처 4961920의 접수 여부와 12월 30일 마감일을 재확인. 마감 후에는 현재 공고로 게시 금지.",
-      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "next_action": "회사 연결 채용 플랫폼의 지원 페이지에서 공고번호와 접수 상태 재확인. 기한 경과 시 신규 제외.",
+      "next_retry_at": "2026-12-29T06:43:34.000Z",
       "last_query": "site:pfizer.com/about/careers/job \"Obesity\" metabolism clinical scientist 2026"
     },
     {
@@ -9991,17 +9995,22 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-58",
-      "last_attempt_at": "2026-12-28T23:59:07.729Z",
+      "last_attempt_at": "2026-12-29T05:43:34Z",
       "attempted_routes": [
         "https://worldwide.espacenet.com/",
         "https://register.epo.org/application?number=EP25724216&lng=en&tab=event",
         "https://register.epo.org/application?number=EP25796325&lng=en&tab=event",
-        "https://www.epo.org/en/searching-for-patents/legal/bulletin/download"
+        "https://www.epo.org/en/searching-for-patents/legal/bulletin/download",
+        "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
+        "https://www.epo.org/bulletin/downloads/2026/bulletin2650.pdf",
+        "https://patentscope.wipo.int/search/en/WO2025222010",
+        "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+        "https://patentscope.wipo.int/search/en/WO2026064486"
       ],
-      "evidence": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 목록에서 대상 문헌 대조 불충분.",
+      "evidence": "유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 유럽특허청 등록부 요청 제한. 권리 상태 변경 여부 미확인. 목록에서 대상 문헌 대조 불충분. 뉴로크린 EP4849614A1의 국제공개번호는 WO2025222010입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다. 검증 162280661708 뉴로크린 EP4849615A1의 국제공개번호는 WO2026064486입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다. 검증 162281387358",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "국제출원번호 및 EPO 주간 공보 대조",
-      "next_retry_at": "2026-12-29T00:59:16.000Z"
+      "next_action": "EPO 51·52호의 등록·이전 공고를 출원번호로 조회하고 등록부 제한 해제 시 사건 이력과 대조",
+      "next_retry_at": "2026-12-29T06:43:34.000Z"
     },
     {
       "source": "CSIRO 공식 바이오 연구 채용",

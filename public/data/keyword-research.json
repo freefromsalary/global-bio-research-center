@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:51:22Z",
+  "updated_at": "2026-12-29T05:43:34Z",
   "status": "partial",
   "items": [
     {
@@ -11139,6 +11139,38 @@
       "browser_job": 162207673164,
       "status": "ok",
       "reason": "디앤디파마텍 영문 파이프라인 코드 대조. 기존 자료."
+    },
+    {
+      "source": "EPO 공개공보",
+      "section": "news",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
+      "query": "25724216.4 WO2025222010",
+      "checked_at": "2026-12-29T05:41:00.690Z",
+      "browser_job": 162280661708,
+      "status": "partial",
+      "reason": "뉴로크린 EP4849614A1의 국제공개번호는 WO2025222010입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다.",
+      "details": "격리 브라우저 matched 4, 서지 대조 162281089072. 공개 웹의 EPO 본문·주간 공보 PDF 및 WIPO 직접 조회 제한."
+    },
+    {
+      "source": "EPO 공개공보",
+      "section": "news",
+      "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+      "query": "25796325.6 WO2026064486",
+      "checked_at": "2026-12-29T05:43:04.382Z",
+      "browser_job": 162281387358,
+      "status": "partial",
+      "reason": "뉴로크린 EP4849615A1의 국제공개번호는 WO2026064486입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다.",
+      "details": "격리 브라우저 matched 4, 서지 대조 162281089072. 공개 웹의 EPO 본문·주간 공보 PDF 및 WIPO 직접 조회 제한."
+    },
+    {
+      "source": "Pfizer",
+      "url": "https://www.pfizer.com/about/careers/job/4961920",
+      "section": "social",
+      "query": "4961920 Obesity Early Pipeline",
+      "checked_at": "2026-12-29T05:41:57.915Z",
+      "browser_job": 162281089072,
+      "status": "partial",
+      "reason": "공식 본문에서 비만 초기 자산의 보건경제·성과연구 책임자 직무와 12월 30일 지원 기한 확인. 격리 브라우저 403으로 발행 보류."
     }
   ],
   "sessions": [
@@ -25644,11 +25676,43 @@
           "browser_job": 162207673164,
           "status": "ok",
           "reason": "디앤디파마텍 영문 파이프라인 코드 대조. 기존 자료."
+        },
+        {
+          "source": "EPO 공개공보",
+          "section": "news",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
+          "query": "25724216.4 WO2025222010",
+          "checked_at": "2026-12-29T05:41:00.690Z",
+          "browser_job": 162280661708,
+          "status": "partial",
+          "reason": "뉴로크린 EP4849614A1의 국제공개번호는 WO2025222010입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다.",
+          "details": "격리 브라우저 matched 4, 서지 대조 162281089072. 공개 웹의 EPO 본문·주간 공보 PDF 및 WIPO 직접 조회 제한."
+        },
+        {
+          "source": "EPO 공개공보",
+          "section": "news",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+          "query": "25796325.6 WO2026064486",
+          "checked_at": "2026-12-29T05:43:04.382Z",
+          "browser_job": 162281387358,
+          "status": "partial",
+          "reason": "뉴로크린 EP4849615A1의 국제공개번호는 WO2026064486입니다. 12월 9일 유럽 공개문헌이며 DD18과 구분합니다. 권리 변동은 미확인입니다.",
+          "details": "격리 브라우저 matched 4, 서지 대조 162281089072. 공개 웹의 EPO 본문·주간 공보 PDF 및 WIPO 직접 조회 제한."
+        },
+        {
+          "source": "Pfizer",
+          "url": "https://www.pfizer.com/about/careers/job/4961920",
+          "section": "social",
+          "query": "4961920 Obesity Early Pipeline",
+          "checked_at": "2026-12-29T05:41:57.915Z",
+          "browser_job": 162281089072,
+          "status": "partial",
+          "reason": "공식 본문에서 비만 초기 자산의 보건경제·성과연구 책임자 직무와 12월 30일 지원 기한 확인. 격리 브라우저 403으로 발행 보류."
         }
       ],
-      "updated_at": "2026-12-29T02:51:22Z",
+      "updated_at": "2026-12-29T05:43:34Z",
       "status": "partial",
-      "summary": "GSK 에피모스퍼민의 만성콩팥병 2상 등록을 확인했습니다. 올릭스 기존 연구 4건은 검색어만 보완했습니다. 공시·특허 등 추가 확인 중입니다. 올릭스 14·15·23일 자료는 중복 제외했습니다. 유럽특허청 등록부의 요청 제한으로 권리 변동 확인은 남아 있습니다. 화이자 PF-08653944의 미국 등록번호 2개와 유럽 연구번호 1개를 검색어에 반영했습니다. 신규 임상으로 집계하지 않았습니다. 일본 후생노동성에서 화이자의 수면무호흡증 연구 두 건과 일본 비만 연구 한 건을 구분해 검색어에 추가했습니다. 모두 9~11월 등록 자료입니다. 디앤디파마텍 영문 자료에서 MET 계열 코드 7개를 확인했습니다. 경구용 MET-097o와 주사제 MET-097i는 별도로 관리합니다."
+      "summary": "GSK 에피모스퍼민의 만성콩팥병 2상 등록을 확인했습니다. 올릭스 기존 연구 4건은 검색어만 보완했습니다. 공시·특허 등 추가 확인 중입니다. 올릭스 14·15·23일 자료는 중복 제외했습니다. 유럽특허청 등록부의 요청 제한으로 권리 변동 확인은 남아 있습니다. 화이자 PF-08653944의 미국 등록번호 2개와 유럽 연구번호 1개를 검색어에 반영했습니다. 신규 임상으로 집계하지 않았습니다. 일본 후생노동성에서 화이자의 수면무호흡증 연구 두 건과 일본 비만 연구 한 건을 구분해 검색어에 추가했습니다. 모두 9~11월 등록 자료입니다. 디앤디파마텍 영문 자료에서 MET 계열 코드 7개를 확인했습니다. 경구용 MET-097o와 주사제 MET-097i는 별도로 관리합니다. 뉴로크린 유럽 공개문헌 두 건의 국제공개번호를 검색어에 반영했습니다. 신규 권리 변동으로 집계하지 않았습니다."
     }
   ],
   "pending_after_cutoff": [
