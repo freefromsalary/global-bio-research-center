@@ -1,24 +1,53 @@
 [
   {
-    "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
-    "id": "20261229-PM-263748-0",
+    "id": "20261229-PM-mbio-1",
+    "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5267857007",
     "terms": [
-      "Research Engineer",
-      "263748",
-      "28 Dec 2026",
-      "matrice extracellulaire",
-      "ImageJ"
+      "Manifold Bio",
+      "Boston",
+      "Business Development",
+      "strategic partnerships"
     ]
   },
   {
-    "url": "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
-    "id": "20261229-PM-263748-1",
+    "id": "20261229-PM-mbio-6",
+    "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/4815948007",
     "terms": [
-      "Research Engineer",
-      "263748",
-      "28 Dec 2026",
-      "matrice extracellulaire",
-      "ImageJ"
+      "Manifold Bio",
+      "Boston",
+      "Oligo Team Lead",
+      "oligonucleotide therapeutics"
+    ]
+  },
+  {
+    "id": "20261229-PM-mbio-7",
+    "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007",
+    "terms": [
+      "Manifold Bio",
+      "Boston",
+      "Oligonucleotide Conjugates",
+      "chemical biology"
+    ]
+  },
+  {
+    "id": "20261229-PM-mbio-9",
+    "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+    "terms": [
+      "Manifold Bio",
+      "Boston",
+      "Neuroscience",
+      "metabolic programs",
+      "siRNA"
+    ]
+  },
+  {
+    "id": "20261229-PM-mbio-12",
+    "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5336167007",
+    "terms": [
+      "Manifold Bio",
+      "Boston",
+      "Target Engineering",
+      "target reagents"
     ]
   }
 ]
