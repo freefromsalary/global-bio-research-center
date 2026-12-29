@@ -1,13 +1,40 @@
 [
   {
-    "id": "20261229-PM-mbio-dates",
-    "url": "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+    "id": "20261229-PM-ir-3",
+    "url": "https://www.tga.gov.au/news/media-releases",
     "terms": [
-      "Manifold Bio",
-      "5336167007",
-      "Target Engineering",
-      "4815948007",
-      "5267857007"
+      "TGA",
+      "24 December 2026",
+      "Unlawful erectile dysfunction medicine imports",
+      "4 January 2027"
+    ]
+  },
+  {
+    "id": "20261229-PM-ir-10",
+    "url": "https://investor.lilly.com/webcasts-and-presentations",
+    "terms": [
+      "Lilly Innovation Day 2026",
+      "December 7, 2026",
+      "More events are coming soon"
+    ]
+  },
+  {
+    "id": "20261229-PM-ir-6",
+    "url": "https://investors.adaptivebiotech.com/",
+    "terms": [
+      "Adaptive Biotechnologies",
+      "clonoSEQ",
+      "12-11-2026",
+      "Nearly 100 Abstracts"
+    ]
+  },
+  {
+    "id": "20261229-PM-ir-7",
+    "url": "https://ir.harmonybiosciences.com/",
+    "terms": [
+      "Harmony Biosciences",
+      "Acquire Neurelis",
+      "Dec 16, 2026"
     ]
   }
 ]
