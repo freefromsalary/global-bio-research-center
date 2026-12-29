@@ -2990,6 +2990,50 @@
       "browser_job": 162281089072,
       "status": "partial",
       "reason": "공식 본문에서 비만 초기 자산의 보건경제·성과연구 책임자 직무와 12월 30일 지원 기한 확인. 격리 브라우저 403으로 발행 보류."
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "section": "news",
+      "status": "partial",
+      "url": "https://www.tga.gov.au/news/media-releases/unlawful-erectile-dysfunction-medicine-imports-lead-infringement-notices-individual",
+      "query": "TGA / 24 December 2026 / Unlawful erectile dysfunction medicine imports",
+      "checked_at": "2026-12-29T05:51:46Z",
+      "reason": "12월 24일 의약품 불법 수입 관련 제재 원문은 대상 기간 이전입니다. 격리 브라우저 접속 실패. 해당 회차의 신규 발표 유무는 미확인입니다.",
+      "browser_job": 162285007665,
+      "browser_url": "https://www.tga.gov.au/news/media-releases"
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "section": "news",
+      "status": "partial",
+      "url": "https://investors.adaptivebiotech.com/news-releases/news-release-details/nearly-100-abstracts-ash-2026-highlight-expanding-clinical",
+      "query": "ASH 2026 / clonoSEQ / 12-11-2026",
+      "checked_at": "2026-12-29T05:51:46Z",
+      "reason": "12월 11일 ASH 학회 clonoSEQ 자료 원문은 대상 기간 이전입니다. 격리 브라우저 HTTP 403. 해당 회차의 신규 발표 유무는 미확인입니다.",
+      "browser_job": 162285007665,
+      "browser_url": "https://investors.adaptivebiotech.com/news-events/news-releases"
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "section": "news",
+      "status": "partial",
+      "url": "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-acquire-neurelis-establishing-commercial",
+      "query": "Harmony Biosciences / Neurelis / Dec 16, 2026",
+      "checked_at": "2026-12-29T05:51:46Z",
+      "reason": "12월 16일 뉴렐리스 인수 발표 원문은 대상 기간 이전입니다. 격리 브라우저 HTTP 403. 해당 회차의 신규 발표 유무는 미확인입니다.",
+      "browser_job": 162285007665,
+      "browser_url": "https://ir.harmonybiosciences.com/news-events/news-releases"
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "section": "news",
+      "status": "partial",
+      "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/",
+      "query": "Cytokinetics / Medison / aficamten / December 8, 2026",
+      "checked_at": "2026-12-29T05:51:46Z",
+      "reason": "12월 8일 메디슨과의 아피캄텐 판매 협력 원문은 대상 기간 이전입니다. 격리 브라우저 HTTP 403. 해당 회차의 신규 발표 유무는 미확인입니다.",
+      "browser_job": 162285007665,
+      "browser_url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/"
     }
   ],
   "section_status": {
@@ -3004,6 +3048,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T05:43:34Z",
+  "updated_at": "2026-12-29T05:51:46Z",
   "status": "partial"
 }

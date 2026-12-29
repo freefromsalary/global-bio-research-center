@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T05:43:34Z",
+  "updated_at": "2026-12-29T05:51:46Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8795,15 +8795,17 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-3",
-      "last_attempt_at": "2026-12-29T00:07:49Z",
+      "last_attempt_at": "2026-12-29T05:51:46Z",
       "attempted_routes": [
-        "https://www.tga.gov.au/feeds/article/media-releases.xml"
+        "https://www.tga.gov.au/feeds/article/media-releases.xml",
+        "https://www.tga.gov.au/news/media-releases",
+        "https://www.tga.gov.au/news/media-releases/unlawful-erectile-dysfunction-medicine-imports-lead-infringement-notices-individual"
       ],
-      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분. 12월 24일 의약품 불법 수입 관련 제재 원문은 대상 기간 이전입니다. 격리 브라우저 접속 실패. 해당 회차의 신규 발표 유무는 미확인입니다.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
-      "next_retry_at": "2026-12-29T01:07:49.000Z",
-      "last_query": "site:tga.gov.au \"28 December 2026\" medicine Australia"
+      "next_action": "TGA 안전성 공지와 의약품 결정 목록에서 28~29일 자료 대조",
+      "next_retry_at": "2026-12-29T06:51:46.000Z",
+      "last_query": "TGA / 24 December 2026 / Unlawful erectile dysfunction medicine imports"
     },
     {
       "source": "GlobeNewswire 바이오 전체 기업",
@@ -8866,15 +8868,18 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-6",
-      "last_attempt_at": "2026-12-29T00:07:49Z",
+      "last_attempt_at": "2026-12-29T05:51:46Z",
       "attempted_routes": [
-        "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50"
+        "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50",
+        "https://investors.adaptivebiotech.com/news-releases",
+        "https://investors.adaptivebiotech.com/news-events/news-releases",
+        "https://investors.adaptivebiotech.com/news-releases/news-release-details/nearly-100-abstracts-ash-2026-highlight-expanding-clinical"
       ],
-      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분. 12월 11일 ASH 학회 clonoSEQ 자료 원문은 대상 기간 이전입니다. 격리 브라우저 HTTP 403. 해당 회차의 신규 발표 유무는 미확인입니다.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
-      "next_retry_at": "2026-12-29T01:07:49.000Z",
-      "last_query": "site:ir.cytokinetics.com OR site:investors.adaptivebiotech.com OR site:ir.harmonybiosciences.com \"December 28, 2026\""
+      "next_action": "발행사 GlobeNewswire 배포본 및 SEC 공시에서 12월 28일 공개 시각 대조",
+      "next_retry_at": "2026-12-29T06:51:46.000Z",
+      "last_query": "ASH 2026 / clonoSEQ / 12-11-2026"
     },
     {
       "source": "Harmony 공식 실적·뉴스",
@@ -8887,15 +8892,18 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-7",
-      "last_attempt_at": "2026-12-29T00:07:49Z",
+      "last_attempt_at": "2026-12-29T05:51:46Z",
       "attempted_routes": [
-        "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50"
+        "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50",
+        "https://ir.harmonybiosciences.com/news-releases",
+        "https://ir.harmonybiosciences.com/news-events/news-releases",
+        "https://ir.harmonybiosciences.com/news-releases/news-release-details/harmony-biosciences-acquire-neurelis-establishing-commercial"
       ],
-      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분. 12월 16일 뉴렐리스 인수 발표 원문은 대상 기간 이전입니다. 격리 브라우저 HTTP 403. 해당 회차의 신규 발표 유무는 미확인입니다.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
-      "next_retry_at": "2026-12-29T01:07:49.000Z",
-      "last_query": "site:ir.cytokinetics.com OR site:investors.adaptivebiotech.com OR site:ir.harmonybiosciences.com \"December 28, 2026\""
+      "next_action": "발행사 GlobeNewswire 배포본 및 SEC 공시에서 12월 28일 공개 시각 대조",
+      "next_retry_at": "2026-12-29T06:51:46.000Z",
+      "last_query": "Harmony Biosciences / Neurelis / Dec 16, 2026"
     },
     {
       "source": "Cytokinetics 공식 실적·뉴스",
@@ -8908,15 +8916,16 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-8",
-      "last_attempt_at": "2026-12-29T00:07:49Z",
+      "last_attempt_at": "2026-12-29T05:51:46Z",
       "attempted_routes": [
-        "https://ir.cytokinetics.com/press-releases/"
+        "https://ir.cytokinetics.com/press-releases/",
+        "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/"
       ],
-      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분. 12월 8일 메디슨과의 아피캄텐 판매 협력 원문은 대상 기간 이전입니다. 격리 브라우저 HTTP 403. 해당 회차의 신규 발표 유무는 미확인입니다.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
-      "next_retry_at": "2026-12-29T01:07:49.000Z",
-      "last_query": "site:ir.cytokinetics.com OR site:investors.adaptivebiotech.com OR site:ir.harmonybiosciences.com \"December 28, 2026\""
+      "next_action": "발행사 GlobeNewswire 배포본 및 SEC 공시에서 12월 28일 공개 시각 대조",
+      "next_retry_at": "2026-12-29T06:51:46.000Z",
+      "last_query": "Cytokinetics / Medison / aficamten / December 8, 2026"
     },
     {
       "source": "Eli Lilly 공식 뉴스·실적",
