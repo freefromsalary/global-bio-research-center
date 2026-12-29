@@ -1114,6 +1114,56 @@
       "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일 | 올릭스 OLX702A OLX 2026년 12월 29일 기술이전 | Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026 | GSK Gilead AbbVie Madrigal MASH licensing acquisition December 29 2026 | site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026 | site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026 | site:clinicaltrials.gov \"2026-12-29\" MASH Pfizer obesity cardiovascular kidney ophthalmology | site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29 | site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29 | site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18 | site:patents.google.com \"2026-12-29\" \"OliX\" OR \"D&D Pharmatech\" | site:pubmed.ncbi.nlm.nih.gov \"2026 Dec 29\" ophthalmology cardiovascular obesity trial | site:careers.loreal.com recherche cuir chevelu follicule pileux technicien biologie | hair follicle skin organoids scientist research biology site:job-boards.greenhouse.io stem cells research scientist | site:careers.abbvie.com research scientist ophthalmology discovery retina translational jobs | \"2026-12-29\" 제약 임상 식약처 승인 site:pharmnews.com OR site:dailypharm.com OR site:medipana.com | \"2026.12.29\" 바이오 제약 신약 기술이전 site:newsis.com OR site:edaily.co.kr OR site:news1.kr | \"2026년 12월 29일\" site:samsungbiologics.com OR site:skbioscience.com OR site:hanmi.co.kr OR site:yuhan.co.kr | site:clinicaltrials.gov \"2026-12-28\" \"First Posted\" \"NCT08\" study diabetic metabolic obesity | site:clinicaltrials.gov \"NCT08\" \"2026-12-28\" first posted macular retina ocular renal cardiovascular | site:olixpharma.com OLX702A December 2026 올릭스 12월 | site:ddpharmatech.com \"2026.12\" DD01 DD18 | site:pfizer.com obesity oral MET-097o pipeline December 2026 | site:gsk.com OR site:gilead.com OR site:abbvie.com OR site:madrigalpharma.com MASH license \"December 29, 2026\" | site:linkedin.com/posts \"December 29, 2026\" obesity trial pharma biotech | site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
       "status": "partial",
       "reason": "공개 웹 검색. 검색 결과만으로 발행하지 않음."
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+      "query": "OLX75016-01 / 11/01/2024 / 20/09/2025 / Healthy Volunteers",
+      "browser_job": 162323172998,
+      "checked_at": "2026-12-29T07:16:16.850Z",
+      "status": "ok",
+      "reason": "OLX75016-01 건강인 등록은 2024년 1월 11일, 마지막 갱신은 2025년 9월 20일입니다. 환자군과 구분했습니다."
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
+      "query": "OLX72021-01 / 3/02/2023 / 27/10/2024 / Androgenetic",
+      "browser_job": 162323172998,
+      "checked_at": "2026-12-29T07:16:19.580Z",
+      "status": "ok",
+      "reason": "OLX72021-01은 2023년 2월 3일 등록, 2024년 10월 27일 갱신된 남성형 탈모 연구입니다."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+      "query": "NCT07985666 / OLX10212-02 / 2026-12-21",
+      "browser_job": 162323172998,
+      "checked_at": "2026-12-29T07:16:19.893Z",
+      "status": "ok",
+      "reason": "NCT07985666의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+      "query": "NCT05643118 / OLX10212-01 / 2025-12-11",
+      "browser_job": 162323172998,
+      "checked_at": "2026-12-29T07:16:20.179Z",
+      "status": "ok",
+      "reason": "NCT05643118의 마지막 공개 갱신일은 2025-12-11로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+      "query": "NCT07327359 / OLX72021-02 / 2026-12-21",
+      "browser_job": 162323172998,
+      "checked_at": "2026-12-29T07:16:20.456Z",
+      "status": "ok",
+      "reason": "NCT07327359의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다."
     }
   ],
   "section_status": {
@@ -1128,6 +1178,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T07:12:54Z",
+  "updated_at": "2026-12-29T07:16:43Z",
   "status": "partial"
 }
