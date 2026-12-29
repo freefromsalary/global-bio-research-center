@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:34:34Z",
+  "updated_at": "2026-12-29T02:39:48Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -9547,19 +9547,21 @@
       "url": "https://ionis.com/careers",
       "query": "Ionis Pharmaceuticals 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-38",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://ionis.com/careers"
+        "https://ionis.com/careers",
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/OpportunityDetail?opportunityId=717251a6-7445-4dd1-a06c-9f77bd367310"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공고 본문 미확인",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:recruiting.ultipro.com Ionis scientist oligonucleotides 2026 cardiometabolic"
     },
     {
       "source": "Merck & Co. (MSD) 공식 채용",
@@ -9567,19 +9569,21 @@
       "url": "https://jobs.merck.com/us/en",
       "query": "Merck & Co. (MSD) 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-39",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://jobs.merck.com/us/en"
+        "https://jobs.merck.com/us/en",
+        "https://jobs.merck.com/us/en/c/clinical-jobs/?from=10&s=1111111111111"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "임상 채용 목록 응답. 직무별 공고일 확인 필요.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:jobs.merck.com obesity metabolic clinical research scientist job 2026"
     },
     {
       "source": "Altimmune 공식 채용",
@@ -9587,19 +9591,21 @@
       "url": "https://altimmune.com/careers/",
       "query": "Altimmune 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-40",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://altimmune.com/careers/"
+        "https://altimmune.com/careers/",
+        "https://altimmune.applicantpro.com/jobs/job_description_files.php?id=4026801&site_id=16465#page=1"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "직무 설명 파일의 현재 접수 여부 미확인",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:altimmune.applicantpro.com MASH clinical director pemvidutide medical"
     },
     {
       "source": "Boehringer Ingelheim 공식 채용",
@@ -9607,19 +9613,21 @@
       "url": "https://www.boehringer-ingelheim.com/careers",
       "query": "Boehringer Ingelheim 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-41",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://www.boehringer-ingelheim.com/careers"
+        "https://www.boehringer-ingelheim.com/careers",
+        "https://jobs.boehringer-ingelheim.com/job/Biberach-Research-Scientist-Frontier-Science-Germ/1461380333/"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "본문상 2026년 1월 마감과 2027년 1월 면접이 혼재해 게시 보류.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:jobs.boehringer-ingelheim.com cardiometabolic obesity research scientist \"2027\""
     },
     {
       "source": "AstraZeneca 공식 채용",
@@ -9627,19 +9635,21 @@
       "url": "https://careers.astrazeneca.com/",
       "query": "AstraZeneca 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-42",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://careers.astrazeneca.com/"
+        "https://careers.astrazeneca.com/",
+        "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "게시일이 12월 14일과 15일로 혼재. 1월 12일 마감 표기를 확인해 현재 공고로만 수록.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:careers.astrazeneca.com obesity metabolic research scientist \"2027\" closing date"
     },
     {
       "source": "Novartis 공식 채용",
@@ -9647,19 +9657,21 @@
       "url": "https://www.novartis.com/careers",
       "query": "Novartis 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-43",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://www.novartis.com/careers"
+        "https://www.novartis.com/careers",
+        "https://www.novartis.com/careers/career-search?field_job_posted_date=All&items_per_page=10&job_division%5B0%5D=DIV_RE&search_api_fulltext=Neuroscience"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "채용 목록 확인. 개별 안과 공고 미확인.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:novartis.com/careers retina ophthalmology research scientist \"Dec\" 2026"
     },
     {
       "source": "Sanofi 공식 채용",
@@ -9667,19 +9679,21 @@
       "url": "https://jobs.sanofi.com/en",
       "query": "Sanofi 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-44",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://jobs.sanofi.com/en"
+        "https://jobs.sanofi.com/en",
+        "https://jobs.sanofi.com/en/job/ghent/associate-scientist-lab-sciences-intern/2649/47792863680"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "2027년 3월 시작, 5개월 무급 인턴. 게시일 미상.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:jobs.sanofi.com diabetes research scientist \"2027\""
     },
     {
       "source": "Amgen 공식 채용",
@@ -9687,19 +9701,21 @@
       "url": "https://careers.amgen.com/",
       "query": "Amgen 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-45",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://careers.amgen.com/"
+        "https://careers.amgen.com/",
+        "https://careers.amgen.com/en/work-life-balance-benefits-resources"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "복리후생 안내로 개별 공고 미확인.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:careers.amgen.com obesity clinical research \"December\" 2026 application deadline"
     },
     {
       "source": "Gilead Sciences 공식 채용",
@@ -9707,19 +9723,21 @@
       "url": "https://www.gilead.com/careers",
       "query": "Gilead Sciences 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-46",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://www.gilead.com/careers"
+        "https://www.gilead.com/careers",
+        "https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/Director--US-Medical-Affairs--Liver-Strategy_R0052425-2"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공식 채용 시스템 상세 본문 미표시.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:gilead.wd1.myworkdayjobs.com liver MASH business development 2026"
     },
     {
       "source": "Regeneron 공식 채용",
@@ -9727,19 +9745,21 @@
       "url": "https://careers.regeneron.com/",
       "query": "Regeneron 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-47",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://careers.regeneron.com/"
+        "https://careers.regeneron.com/",
+        "https://careers.regeneron.com/en/jobs/?search=Rgc"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "유전학 채용 검색 목록에서 R53272를 확인하지 못함.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:careers.regeneron.com ophthalmology scientist research \"2027\""
     },
     {
       "source": "Vertex Pharmaceuticals 공식 채용",
@@ -9747,19 +9767,21 @@
       "url": "https://www.vrtx.com/careers/",
       "query": "Vertex Pharmaceuticals 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-48",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://www.vrtx.com/careers/"
+        "https://www.vrtx.com/careers/",
+        "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Stem-Cell-Research-Scientist_REQ-29934"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공식 채용 시스템 상세 본문 미표시.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:vrtx.wd501.myworkdayjobs.com diabetes islet cell research scientist 2026"
     },
     {
       "source": "Johnson & Johnson 공식 채용",
@@ -9767,19 +9789,21 @@
       "url": "https://www.careers.jnj.com/",
       "query": "Johnson & Johnson 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-49",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:39:48Z",
       "attempted_routes": [
-        "https://www.careers.jnj.com/"
+        "https://www.careers.jnj.com/",
+        "https://www.careers.jnj.com/en/jobs/r-115041/sr-director-compound-development-team-leader-cdtl-ophthalmology/"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "영어·일본어·캐나다 프랑스어판 상세 접근 실패.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "채용사 공고번호와 지원 가능 여부를 다른 공식 페이지에서 확인",
+      "next_retry_at": "2026-12-29T03:39:48.000Z",
+      "last_query": "site:careers.jnj.com ophthalmology retinal research scientist 2026 \"2027\""
     },
     {
       "source": "L’Oréal 공식 연구·혁신 채용",
