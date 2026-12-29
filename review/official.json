@@ -1,22 +1,30 @@
 [
   {
-    "id": "20261229-epo-family-0",
+    "id": "20261229-epo-family-0-bib",
     "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849614NWA1/document.html",
     "terms": [
       "Neurocrine",
       "25724216.4",
-      "WO 2025/222010",
       "09.12.2026"
     ]
   },
   {
-    "id": "20261229-epo-family-1",
+    "id": "20261229-epo-family-1-bib",
     "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
     "terms": [
       "Neurocrine",
       "25796325.6",
-      "WO 2026/064495",
       "09.12.2026"
+    ]
+  },
+  {
+    "id": "20261229-AM-pfizer-4961920-recheck",
+    "url": "https://www.pfizer.com/about/careers/job/4961920",
+    "terms": [
+      "Pfizer",
+      "4961920",
+      "Obesity Early Pipeline",
+      "December 30, 2026"
     ]
   }
 ]
