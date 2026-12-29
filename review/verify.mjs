@@ -45,6 +45,14 @@ try {
       result+=' dates='+[...new Set(dates.map(t=>t.replace(/\s+/g,' ')))].slice(0,6).join('|');
     }
     const studyPath=new URL(url).pathname;
+    if(new URL(url).hostname==='clinicaltrials.gov' && studyPath==='/api/v2/studies'){
+      const data=await res.json();
+      if(!Array.isArray(data.studies)||!Number.isInteger(data.totalCount))result='invalid registry response';
+      else {
+        const candidates=data.studies.map(s=>s.protocolSection).filter(p=>p?.designModule?.studyType==='INTERVENTIONAL' && p.armsInterventionsModule?.interventions?.some(t=>['DRUG','BIOLOGICAL','GENETIC'].includes(t.type))).map(p=>p.identificationModule?.nctId).filter(id=>/^NCT\d{8}$/.test(id));
+        result+=' total='+data.totalCount+' returned='+data.studies.length+' candidateIds='+candidates.slice(0,100).join(',');
+      }
+    }
     if(new URL(url).hostname==='clinicaltrials.gov' && /^\/api\/v2\/studies\/NCT\d{8}$/.test(studyPath)){
       const protocol=(await res.json())?.protocolSection;
       if(protocol?.identificationModule?.nctId!==studyPath.split('/').pop())result='study identifier mismatch';

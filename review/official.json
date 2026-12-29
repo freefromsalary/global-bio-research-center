@@ -1,49 +1,50 @@
 [
   {
-    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+    "id": "20261229-PM-registry-0-0",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
     "terms": [
-      "OLX75016-01",
-      "11/01/2024",
-      "20/09/2025",
-      "Healthy Volunteers"
-    ],
-    "id": "20261229-PM-olix-cross-0"
+      "studies",
+      "totalCount"
+    ]
   },
   {
-    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
+    "id": "20261229-PM-registry-0-1",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
     "terms": [
-      "OLX72021-01",
-      "3/02/2023",
-      "27/10/2024",
-      "Androgenetic"
-    ],
-    "id": "20261229-PM-olix-cross-1"
+      "studies",
+      "totalCount"
+    ]
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+    "id": "20261229-PM-registry-1-0",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
     "terms": [
-      "NCT07985666",
-      "OLX10212-02",
-      "2026-12-21"
-    ],
-    "id": "20261229-PM-olix-cross-2"
+      "studies",
+      "totalCount"
+    ]
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+    "id": "20261229-PM-registry-1-1",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
     "terms": [
-      "NCT05643118",
-      "OLX10212-01",
-      "2025-12-11"
-    ],
-    "id": "20261229-PM-olix-cross-3"
+      "studies",
+      "totalCount"
+    ]
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+    "id": "20261229-PM-registry-2-0",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
     "terms": [
-      "NCT07327359",
-      "OLX72021-02",
-      "2026-12-21"
-    ],
-    "id": "20261229-PM-olix-cross-4"
+      "studies",
+      "totalCount"
+    ]
+  },
+  {
+    "id": "20261229-PM-registry-2-1",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+    "terms": [
+      "studies",
+      "totalCount"
+    ]
   }
 ]
