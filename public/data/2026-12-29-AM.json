@@ -8,6 +8,58 @@
   "slot": "AM",
   "items": [
     {
+      "id": "news-20261229-jnj-ollin-close",
+      "event_key": "acquisition:jnj:ollin:closing:20261228",
+      "related_event_key": "9368e53f98fc98d26bd409f0f1b3d8d16f1d071200b5b71c2aea9c4796597554",
+      "content_hash": "fnv1a:22adb15b",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "section": "news",
+      "kind": "acquisition",
+      "title": "J&J, 올린바이오사이언시스 인수 종결…망막질환 3상 후보 OLN324 확보",
+      "highlight": "11월 계약에 이어 인수를 마쳤다. 선급금은 22억 달러이며 추가 지급액은 허가와 판매 성과에 달려 있다.",
+      "summary": "[사실] 존슨앤드존슨은 12월 28일 올린바이오사이언시스 인수 완료를 발표했다. OLN324는 VEGF와 Ang2를 동시에 표적으로 하는 이중특이 융합단백질로, 습성 연령관련 황반변성과 당뇨병성 황반부종을 대상으로 3상 개발 중이다. [해석] 이번 발표로 11월 16일 인수 계약 당시 계획했던 안과 자산 편입이 확정됐다. 투여 간격을 늘릴 수 있는지와 기존 치료제 대비 효과는 임상 결과로 판단해야 한다.",
+      "company": "Johnson & Johnson · Ollin Biosciences",
+      "drug": "OLN324",
+      "nct": null,
+      "tags": [
+        "안과",
+        "습성 황반변성",
+        "당뇨병성 황반부종",
+        "VEGF",
+        "Ang2",
+        "인수 종결"
+      ],
+      "published_date": "2026-12-28",
+      "published_at": null,
+      "collected_at": "2026-12-29T00:38:17Z",
+      "infographic": null,
+      "sources": [
+        {
+          "label": "J&J 12월 28일 인수 완료 발표",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline"
+        },
+        {
+          "label": "J&J 11월 16일 계약 발표",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology"
+        }
+      ],
+      "research": {
+        "topics": [
+          "대사",
+          "안과"
+        ],
+        "category": "계약·사업개발",
+        "priority": 95
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162147646725,
+        "reviewed_at": "2026-12-29T00:37:38.450Z"
+      }
+    },
+    {
       "company": "Ambros Therapeutics · Werewolf Therapeutics",
       "drug": "Neridronate",
       "kind": "merger",
@@ -1615,11 +1667,123 @@
       "checked_at": "2026-12-29T00:27:03.650Z",
       "status": "ok",
       "reason": "유럽 임상정보시스템에서 72주 평가 연구번호와 자산을 대조했다. 이번 회차의 신규 등록 근거는 없다."
+    },
+    {
+      "source": "www.jnj.com",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+      "query": "December 28, 2026 / completion of its acquisition / OLN324 / $2.2 billion / Ollin Biosciences",
+      "browser_job": 162147646725,
+      "section": "news",
+      "checked_at": "2026-12-29T00:37:38.450Z",
+      "status": "ok",
+      "reason": "인수 종결 확인. 회사 원문은 날짜만 기재. 배포본의 28일 08:00 ET 기준으로 회차 배정."
+    },
+    {
+      "source": "www.jnj.com",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology",
+      "query": "November 16, 2026 / definitive agreement / OLN324",
+      "browser_job": 162147646725,
+      "section": "news",
+      "checked_at": "2026-12-29T00:37:39.873Z",
+      "status": "ok",
+      "reason": "11월 계약과 종결 구분."
+    },
+    {
+      "source": "www.blackstone.com",
+      "url": "https://www.blackstone.com/news/press/blackstone-life-sciences-announces-750-million-rd-funding-agreement/",
+      "query": "November 16, 2026 / OLN324 / $750 million",
+      "browser_job": 162147646725,
+      "section": "news",
+      "checked_at": "2026-12-29T00:37:40.341Z",
+      "status": "unverified",
+      "reason": "별도 연구비 계약은 브라우저 403. 지급 여부 추정 제외."
+    },
+    {
+      "source": "www.businesswire.com",
+      "url": "https://www.businesswire.com/news/home/20261228066856/en/",
+      "query": "Ollin Biosciences / OLN324 / completion of its acquisition",
+      "browser_job": 162147646725,
+      "section": "news",
+      "checked_at": "2026-12-29T00:37:40.576Z",
+      "status": "unverified",
+      "reason": "배포처 브라우저 탐색 실패. 회사 원문에서 거래 확인."
+    },
+    {
+      "source": "Stockwatch 배포 시각",
+      "url": "https://www.stockwatch.com/News/Item/U-b20261228066856-U%21JNJ-20261228/U/JNJ",
+      "query": "Ollin 2026-12-28 08:00 ET",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 배포시각 대조. 회사 게시 시각은 미확인."
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "query": "site:novonordisk.com \"28 December 2026\" Novo obesity IR Glemway",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분."
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "section": "news",
+      "query": "site:boehringer-ingelheim.com \"December 28, 2026\" pharma press releases",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분."
+    },
+    {
+      "source": "SBP 공식 공시",
+      "section": "news",
+      "query": "site:sbpgroup.com \"2026-12-28\" pharmaceutical announcement OR 28 December 2026",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분."
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "section": "news",
+      "query": "site:ir.evommune.com \"December 28, 2026\" news press release",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분."
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "section": "news",
+      "query": "site:reuters.com \"Dec 28\" 2026 Novo Nordisk Glemway FDA biotech after:2026-12-27 before:2026-12-29",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분."
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "section": "news",
+      "query": "site:biospace.com after:2026-12-27 before:2026-12-29 pharmaceutical acquisition deal license",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분."
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "section": "news",
+      "query": "site:fiercebiotech.com OR site:fiercepharma.com after:2026-12-27 before:2026-12-29 Novo biotech pharma",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "노보 신장 3상 중단 관련 보도는 9월 7일 기사여서 제외."
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "section": "social",
+      "query": "site:biospace.com \"December 28, 2026\" pharmaceutical layoffs hiring",
+      "checked_at": "2026-12-29T00:38:17Z",
+      "status": "unverified",
+      "reason": "BioSpace 검색에서 올린 인수 종결 발견. J&J 공식 원문에서 확인. 채용 탐색은 별도 진행."
     }
   ],
   "section_status": {
     "news": {
-      "message": "미국 경동맥 스텐트 승인, 앰브로스 합병 종결, 미국 정부 공동연구와 약제급여 계약을 추가로 확인했습니다."
+      "message": "J&J의 올린 인수 종결을 11월 계약과 구분했습니다. 미국 의료기기 승인과 제약사 계약도 원문에서 확인했습니다."
     },
     "clinical": {
       "message": "전날 오후 자료에서 신규 등록 6건과 상태 변경 2건을 확인했습니다. 화이자 비만 3상 2건은 과거 등록으로 중복 게재하지 않았습니다."
@@ -1629,6 +1793,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T00:27:53Z",
+  "updated_at": "2026-12-29T00:38:17Z",
   "status": "partial"
 }
