@@ -83,6 +83,18 @@ try {
    const norm=t=>t.normalize('NFKC').replace(/\s/g,'').toLowerCase();
    result+=' terms='+terms.map(t=>norm(visible).includes(norm(t))?1:0).join('')+' state='+(!visible.trim()?'empty':/job is no longer available|job has been filled|job you are looking for does not exist/i.test(visible)?'unavailable':'unconfirmed');
   }
+  if(/^https:\/\/dart\.fss\.or\.kr\/dsaf001\/main\.do\?rcpNo=\d{14}$/.test(url)){
+    const receipt=new URL(url).searchParams.get('rcpNo');
+    const normalize=s=>s.normalize('NFKC').replace(/\s/g,'').toLowerCase();
+    for(const f of page.frames()){
+      if(!f.url().startsWith('https://dart.fss.or.kr/report/viewer.do?')||new URL(f.url()).searchParams.get('rcpNo')!==receipt)continue;
+      const body=await f.locator('body').innerText({timeout:2500}).catch(()=>'');
+      const main=await page.locator('body').innerText().catch(()=>'');
+      const bits=terms.map(t=>normalize(main+' '+body).includes(normalize(t))?1:0);
+      if(body.length>150&&bits.every(Boolean)) result='matched '+terms.length+' frame='+receipt;
+      result+=' doc='+new URL(f.url()).searchParams.get('dcmNo')?.match(/^\d+$/)?.[0]+' checks='+bits.join('')+' codes='+[...new Set(body.match(/OLX\d{3,6}[A-Z]?/g)||[])].slice(0,4).join(',');
+    }
+  }
   if(['kind.krx.co.kr','www.kipris.or.kr','dart.fss.or.kr','www.ddpharmatech.com'].includes(new URL(url).hostname)&&(result.startsWith('matched ')||result.startsWith('missing required evidence'))){
     await page.waitForTimeout(2200);
     const info=await page.evaluate(()=>{
