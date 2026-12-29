@@ -1,6 +1,195 @@
 {
   "items": [
     {
+      "section": "clinical",
+      "kind": "trial",
+      "title": "노보 노디스크, NNC1741-0001 1상 모집 시작으로 등록 상태 변경",
+      "summary": "[사실] 12월 9일 저장본의 모집 전 상태가 28일 공개된 등록 정보에서 모집 중으로 바뀌었다. 위약을 포함한 1상으로 주된 평가변수는 투여 후 발생한 이상사례 건수다. [해석] 참여자를 모집하는 단계다. 등록 상태만으로 첫 투약 시점이나 혈당 개선 여부를 알 수 없다.",
+      "company": "Novo Nordisk A/S",
+      "drug": "NNC1741-0001, Placebo",
+      "nct": "NCT07980375",
+      "tags": [
+        "제2형 당뇨병",
+        "대사",
+        "1상",
+        "NCT07980375"
+      ],
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov 원본",
+          "url": "https://clinicaltrials.gov/study/NCT07980375"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "clinical": {
+        "version": 1,
+        "conditions": [
+          "Healthy Participants",
+          "Diabetes Mellitus, Type 2"
+        ],
+        "first_posted_date": "2026-12-08",
+        "last_updated_date": "2026-12-28",
+        "results_first_posted_date": null,
+        "study_type": "INTERVENTIONAL",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1"
+        ],
+        "enrollment": {
+          "count": 50,
+          "type": "ESTIMATED"
+        },
+        "primary_outcomes": [
+          {
+            "measure": "Number of Treatment-Emergent Adverse Events (TEAEs)",
+            "timeFrame": "From dosing (day 1) to week 34"
+          }
+        ],
+        "interventions": [
+          {
+            "name": "NNC1741-0001",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor_class": "INDUSTRY"
+      },
+      "event_key": "741964fa9937da13e69ec14263eccfa038d9174616bec9e9f686f09c67077908",
+      "content_hash": "2c8d4b4ba5dc83efbf0e8f1fc78d816d6d29c3558e2cefe66e6b079276f5772e",
+      "collected_at": "2026-12-28T17:24:41.610Z",
+      "research": {
+        "category": "임상개발",
+        "topics": [
+          "대사"
+        ],
+        "priority": 70
+      },
+      "clinical_event": {
+        "type": "important_change",
+        "changed_fields": [
+          "status"
+        ],
+        "changes": [
+          {
+            "field": "status",
+            "before": "NOT_YET_RECRUITING",
+            "after": "RECRUITING"
+          }
+        ],
+        "note": "12월 9일 오후 저장본 대비 모집 전에서 모집 중으로 변경. 12월 28일은 변경 정보 공개일이며 시각 미제공."
+      },
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "id": "ceb39ee5db1628fb6740f730aa05d751e658a90d2ffd124c8f8fb4c3892e741f",
+      "highlight": "건강인과 제2형 당뇨병 환자 총 50명을 목표로 투여 후 34주까지 이상사례를 살핀다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162142640123,
+        "reviewed_at": "2026-12-29T00:27:01.245Z",
+        "previous_report": "2026-12-09-PM",
+        "previous_content_hash": "35bd3c72ba8d69fcc367a6a37ce77f872ff84ef8cf230f4ce16aaa4c9e23319a"
+      }
+    },
+    {
+      "section": "clinical",
+      "kind": "trial",
+      "title": "애브비, 일본인 과체중·비만 성인 대상 ABBV-295 1상 완료 등록",
+      "summary": "[사실] 11월 10일 저장본에서는 모집을 마치고 연구를 진행 중이었다. 12월 28일 공개된 등록 정보에서 완료로 바뀌었다. 안전성·내약성·약동학을 평가하며 주요 지표는 이상사례가 발생한 참가자 수다. [해석] 시험을 마쳤다는 기록만으로 체중 감량 효과나 안전성을 판단할 수 없다.",
+      "company": "AbbVie",
+      "drug": "ABBV-295, Placebo for ABBV-295",
+      "nct": "NCT07514260",
+      "tags": [
+        "비만",
+        "대사",
+        "1상",
+        "NCT07514260"
+      ],
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov 원본",
+          "url": "https://clinicaltrials.gov/study/NCT07514260"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "clinical": {
+        "version": 1,
+        "conditions": [
+          "Healthy Volunteer"
+        ],
+        "first_posted_date": "2026-04-07",
+        "last_updated_date": "2026-12-28",
+        "results_first_posted_date": null,
+        "study_type": "INTERVENTIONAL",
+        "status": "COMPLETED",
+        "phases": [
+          "PHASE1"
+        ],
+        "enrollment": {
+          "count": 24,
+          "type": "ACTUAL"
+        },
+        "primary_outcomes": [
+          {
+            "measure": "Number of Participants with Adverse Events (AEs)",
+            "timeFrame": "Up to approximately 145 days"
+          }
+        ],
+        "interventions": [
+          {
+            "name": "ABBV-295",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo for ABBV-295",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor_class": "INDUSTRY"
+      },
+      "event_key": "b63c77dac5ebaecff88b35855a962a21cf49d57971063a5f60faf8f2574c42dc",
+      "content_hash": "2a0c8f2a848b1d400b80d607554094c95533c2cd8ef40fca0b19e6b075a66943",
+      "collected_at": "2026-12-28T17:24:41.612Z",
+      "research": {
+        "category": "임상개발",
+        "topics": [
+          "대사"
+        ],
+        "priority": 70
+      },
+      "clinical_event": {
+        "type": "important_change",
+        "changed_fields": [
+          "status"
+        ],
+        "changes": [
+          {
+            "field": "status",
+            "before": "ACTIVE_NOT_RECRUITING",
+            "after": "COMPLETED"
+          }
+        ],
+        "note": "11월 10일 오전 저장본 대비 추적 중에서 시험 완료로 변경. 12월 28일은 변경 정보 공개일이며 시각 미제공."
+      },
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "id": "a07b200809795f68b0e90e3625a0c7c24ace19b0195023aa2fa698e7b740f44f",
+      "highlight": "일본인 성인 24명이 참여한 피하주사 연구가 완료됐다. 등록처에는 아직 결과가 게시되지 않았다.",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162142640123,
+        "reviewed_at": "2026-12-29T00:27:01.434Z",
+        "previous_report": "2026-11-10-AM",
+        "previous_content_hash": "7beac40858dab0e7d76c91bd8c565e22136d5a15a1c21af06e7597251ed62626"
+      }
+    },
+    {
       "report_date": "2026-12-28",
       "slot": "PM",
       "section": "news",
@@ -3686,87 +3875,6 @@
       "report_date": "2026-12-28",
       "slot": "PM",
       "id": "7f0c70b2be94ad56a5c36f5707f08cccbc8f96aa9aad9aa6ac27cb023e38e498"
-    },
-    {
-      "section": "clinical",
-      "kind": "trial",
-      "title": "NCT07980375 · A Research Study to Evaluate the Safety of a New Medicine NNC1741-0001 When Given to Healthy Participants and Participants With Type 2 Diabetes",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-08\n상태: RECRUITING / 단계: PHASE1\n질환: Healthy Participants, Diabetes Mellitus, Type 2\n등록 규모: 50 (ESTIMATED)\n주요 평가변수: Number of Treatment-Emergent Adverse Events (TEAEs)\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
-      "company": "Novo Nordisk A/S",
-      "drug": "NNC1741-0001, Placebo",
-      "nct": "NCT07980375",
-      "tags": "대사 · 레지스트리",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov 원본",
-          "url": "https://clinicaltrials.gov/study/NCT07980375"
-        }
-      ],
-      "published_at": null,
-      "infographic": null,
-      "clinical": {
-        "version": 1,
-        "conditions": [
-          "Healthy Participants",
-          "Diabetes Mellitus, Type 2"
-        ],
-        "first_posted_date": "2026-12-08",
-        "last_updated_date": "2026-12-28",
-        "results_first_posted_date": null,
-        "study_type": "INTERVENTIONAL",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE1"
-        ],
-        "enrollment": {
-          "count": 50,
-          "type": "ESTIMATED"
-        },
-        "primary_outcomes": [
-          {
-            "measure": "Number of Treatment-Emergent Adverse Events (TEAEs)",
-            "timeFrame": "From dosing (day 1) to week 34"
-          }
-        ],
-        "interventions": [
-          {
-            "name": "NNC1741-0001",
-            "type": "DRUG"
-          },
-          {
-            "name": "Placebo",
-            "type": "OTHER"
-          }
-        ],
-        "sponsor_class": "INDUSTRY"
-      },
-      "event_key": "741964fa9937da13e69ec14263eccfa038d9174616bec9e9f686f09c67077908",
-      "content_hash": "2c8d4b4ba5dc83efbf0e8f1fc78d816d6d29c3558e2cefe66e6b079276f5772e",
-      "collected_at": "2026-12-28T17:24:41.610Z",
-      "research": {
-        "topics": [
-          "대사"
-        ],
-        "category": "임상개발",
-        "priority": 30
-      },
-      "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "NOT_YET_RECRUITING",
-            "after": "RECRUITING"
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
-      },
-      "report_date": "2026-12-28",
-      "slot": "PM",
-      "id": "ceb39ee5db1628fb6740f730aa05d751e658a90d2ffd124c8f8fb4c3892e741f"
     },
     {
       "section": "clinical",
@@ -8747,86 +8855,6 @@
       "report_date": "2026-12-28",
       "slot": "PM",
       "id": "d0b9bc5b18088db3ca51426ec3c1c7571f429325bb7aa42ff3a7b766de39c251"
-    },
-    {
-      "section": "clinical",
-      "kind": "trial",
-      "title": "NCT07514260 · A Study to Assess Adverse Events, Tolerability, and Pharmacokinetics of Subcutaneous Injections of ABBV-295 in Healthy Adult Japanese Participants With Overweight or Obesity.",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-04-07\n상태: COMPLETED / 단계: PHASE1\n질환: Healthy Volunteer\n등록 규모: 24 (ACTUAL)\n주요 평가변수: Number of Participants with Adverse Events (AEs)\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
-      "company": "AbbVie",
-      "drug": "ABBV-295, Placebo for ABBV-295",
-      "nct": "NCT07514260",
-      "tags": "대사 · 레지스트리",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov 원본",
-          "url": "https://clinicaltrials.gov/study/NCT07514260"
-        }
-      ],
-      "published_at": null,
-      "infographic": null,
-      "clinical": {
-        "version": 1,
-        "conditions": [
-          "Healthy Volunteer"
-        ],
-        "first_posted_date": "2026-04-07",
-        "last_updated_date": "2026-12-28",
-        "results_first_posted_date": null,
-        "study_type": "INTERVENTIONAL",
-        "status": "COMPLETED",
-        "phases": [
-          "PHASE1"
-        ],
-        "enrollment": {
-          "count": 24,
-          "type": "ACTUAL"
-        },
-        "primary_outcomes": [
-          {
-            "measure": "Number of Participants with Adverse Events (AEs)",
-            "timeFrame": "Up to approximately 145 days"
-          }
-        ],
-        "interventions": [
-          {
-            "name": "ABBV-295",
-            "type": "DRUG"
-          },
-          {
-            "name": "Placebo for ABBV-295",
-            "type": "DRUG"
-          }
-        ],
-        "sponsor_class": "INDUSTRY"
-      },
-      "event_key": "b63c77dac5ebaecff88b35855a962a21cf49d57971063a5f60faf8f2574c42dc",
-      "content_hash": "2a0c8f2a848b1d400b80d607554094c95533c2cd8ef40fca0b19e6b075a66943",
-      "collected_at": "2026-12-28T17:24:41.612Z",
-      "research": {
-        "topics": [
-          "대사"
-        ],
-        "category": "임상개발",
-        "priority": 30
-      },
-      "clinical_event": {
-        "type": "important_change",
-        "changed_fields": [
-          "status"
-        ],
-        "changes": [
-          {
-            "field": "status",
-            "before": "ACTIVE_NOT_RECRUITING",
-            "after": "COMPLETED"
-          }
-        ],
-        "note": "주요 등록 필드 변경 후보. 원문 대조·분석 필요."
-      },
-      "report_date": "2026-12-28",
-      "slot": "PM",
-      "id": "a07b200809795f68b0e90e3625a0c7c24ace19b0195023aa2fa698e7b740f44f"
     },
     {
       "section": "clinical",
@@ -25758,7 +25786,7 @@
   "report_date": "2026-12-28",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-28T23:43:17Z",
+  "updated_at": "2026-12-29T00:27:53Z",
   "window": {
     "start": "2026-12-27T23:00:00.000Z",
     "end": "2026-12-28T07:00:00.000Z"
@@ -26266,6 +26294,56 @@
       "checked_at": "2026-12-28T23:40:40.965Z",
       "status": "verified",
       "reason": "20261229-gsk matched 4 2026-12-28T23:40:40.965Z"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07980375",
+      "query": "NCT07980375 / Novo Nordisk A/S / NNC1741-0001 / PHASE1 / \"overallStatus\":\"RECRUITING\" / \"count\":50 / Number of Treatment-Emergent Adverse Events (TEAEs) / 2026-12-08 / 2026-12-28",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:01.245Z",
+      "status": "ok",
+      "reason": "12월 9일 오후 저장본 대비 모집 전에서 모집 중으로 변경."
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07514260",
+      "query": "NCT07514260 / AbbVie / ABBV-295 / PHASE1 / \"overallStatus\":\"COMPLETED\" / \"count\":24 / Number of Participants with Adverse Events (AEs) / 2026-04-07 / 2026-12-28",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:01.434Z",
+      "status": "ok",
+      "reason": "11월 10일 오전 저장본 대비 추적 중에서 시험 완료로 변경."
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+      "query": "NCT07311850 / Pfizer / PF-08653944 / PHASE3 / \"overallStatus\":\"ACTIVE_NOT_RECRUITING\" / \"count\":3578 / Percent change from baseline in body weight / 2025-12-31 / 2026-12-28",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:01.641Z",
+      "status": "ok",
+      "reason": "화이자 68주 연구의 최초 공개일은 2025년 12월 31일이다. 기준자료로 유지했다."
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+      "query": "NCT07400653 / Pfizer / PF-08653944 / PHASE3 / \"overallStatus\":\"ACTIVE_NOT_RECRUITING\" / \"count\":1078 / Percent Change from baseline in body weight / 2026-02-10 / 2026-12-28",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:01.835Z",
+      "status": "ok",
+      "reason": "화이자 64주 연구의 최초 공개일은 2026년 2월 10일이다. 기준자료로 유지했다."
+    },
+    {
+      "source": "www.abbvieclinicaltrials.com",
+      "url": "https://www.abbvieclinicaltrials.com/study/M26-009",
+      "query": "M26-009 / NCT07514260 / ABBV-295 / Japanese",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:02.134Z",
+      "status": "unverified",
+      "reason": "애브비 기존 연구 안내는 공개 웹에서 확인했으나 격리 브라우저에서 403. 최신 상태는 미국 등록처에서 확인했다."
     }
   ],
   "section_status": {
@@ -26273,7 +26351,7 @@
       "message": "산테라의 일본 희귀의약품 지정 발표를 지연 보완했습니다."
     },
     "clinical": {
-      "message": "12월 28일 최초 공개된 임상 6건을 선별했습니다. 공개 시각은 제공되지 않아 기존 회차에 유지했습니다."
+      "message": "최초 공개 6건과 이전 저장본에서 모집·완료 상태가 달라진 2건을 구분했습니다. 28일 등록처 공개 시각은 제공되지 않았습니다."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."

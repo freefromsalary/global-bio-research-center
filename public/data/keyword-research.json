@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:59:16Z",
+  "updated_at": "2026-12-29T00:27:53Z",
   "status": "partial",
   "items": [
     {
@@ -11009,6 +11009,36 @@
       "status": "unverified",
       "browser_job": 162129023255,
       "reason": "목록에서 대상 문헌 대조 불충분."
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+      "query": "NCT07311850 / Pfizer / PF-08653944 / PHASE3 / \"overallStatus\":\"ACTIVE_NOT_RECRUITING\" / \"count\":3578 / Percent change from baseline in body weight / 2025-12-31 / 2026-12-28",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:01.641Z",
+      "status": "ok",
+      "reason": "화이자 68주 연구의 최초 공개일은 2025년 12월 31일이다. 기준자료로 유지했다."
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+      "query": "NCT07400653 / Pfizer / PF-08653944 / PHASE3 / \"overallStatus\":\"ACTIVE_NOT_RECRUITING\" / \"count\":1078 / Percent Change from baseline in body weight / 2026-02-10 / 2026-12-28",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:01.835Z",
+      "status": "ok",
+      "reason": "화이자 64주 연구의 최초 공개일은 2026년 2월 10일이다. 기준자료로 유지했다."
+    },
+    {
+      "source": "euclinicaltrials.eu",
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00",
+      "query": "2026-525318-75-00 / PF-08653944 / Week 72 / Phase III",
+      "section": "clinical",
+      "browser_job": 162142640123,
+      "checked_at": "2026-12-29T00:27:03.650Z",
+      "status": "ok",
+      "reason": "유럽 임상정보시스템에서 72주 평가 연구번호와 자산을 대조했다. 이번 회차의 신규 등록 근거는 없다."
     }
   ],
   "sessions": [
@@ -25290,11 +25320,41 @@
           "checked_at": "2026-12-28T23:59:16Z",
           "section": "news",
           "reason": "공개 검색 결과만으로 법적 상태를 판단하지 않음."
+        },
+        {
+          "source": "clinicaltrials.gov",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+          "query": "NCT07311850 / Pfizer / PF-08653944 / PHASE3 / \"overallStatus\":\"ACTIVE_NOT_RECRUITING\" / \"count\":3578 / Percent change from baseline in body weight / 2025-12-31 / 2026-12-28",
+          "section": "clinical",
+          "browser_job": 162142640123,
+          "checked_at": "2026-12-29T00:27:01.641Z",
+          "status": "ok",
+          "reason": "화이자 68주 연구의 최초 공개일은 2025년 12월 31일이다. 기준자료로 유지했다."
+        },
+        {
+          "source": "clinicaltrials.gov",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+          "query": "NCT07400653 / Pfizer / PF-08653944 / PHASE3 / \"overallStatus\":\"ACTIVE_NOT_RECRUITING\" / \"count\":1078 / Percent Change from baseline in body weight / 2026-02-10 / 2026-12-28",
+          "section": "clinical",
+          "browser_job": 162142640123,
+          "checked_at": "2026-12-29T00:27:01.835Z",
+          "status": "ok",
+          "reason": "화이자 64주 연구의 최초 공개일은 2026년 2월 10일이다. 기준자료로 유지했다."
+        },
+        {
+          "source": "euclinicaltrials.eu",
+          "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00",
+          "query": "2026-525318-75-00 / PF-08653944 / Week 72 / Phase III",
+          "section": "clinical",
+          "browser_job": 162142640123,
+          "checked_at": "2026-12-29T00:27:03.650Z",
+          "status": "ok",
+          "reason": "유럽 임상정보시스템에서 72주 평가 연구번호와 자산을 대조했다. 이번 회차의 신규 등록 근거는 없다."
         }
       ],
-      "updated_at": "2026-12-28T23:59:16Z",
+      "updated_at": "2026-12-29T00:27:53Z",
       "status": "partial",
-      "summary": "GSK 에피모스퍼민의 만성콩팥병 2상 등록을 확인했습니다. 올릭스 기존 연구 4건은 검색어만 보완했습니다. 공시·특허 등 추가 확인 중입니다. 올릭스 14·15·23일 자료는 중복 제외했습니다. 유럽특허청 등록부의 요청 제한으로 권리 변동 확인은 남아 있습니다."
+      "summary": "GSK 에피모스퍼민의 만성콩팥병 2상 등록을 확인했습니다. 올릭스 기존 연구 4건은 검색어만 보완했습니다. 공시·특허 등 추가 확인 중입니다. 올릭스 14·15·23일 자료는 중복 제외했습니다. 유럽특허청 등록부의 요청 제한으로 권리 변동 확인은 남아 있습니다. 화이자 PF-08653944의 미국 등록번호 2개와 유럽 연구번호 1개를 검색어에 반영했습니다. 신규 임상으로 집계하지 않았습니다."
     }
   ],
   "pending_after_cutoff": [

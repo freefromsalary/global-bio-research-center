@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:18:38Z",
+  "updated_at": "2026-12-29T00:27:53Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -9187,19 +9187,20 @@
       "url": "https://euclinicaltrials.eu/",
       "query": "EU CTIS",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-22",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:27:03.650Z",
       "attempted_routes": [
-        "https://euclinicaltrials.eu/"
+        "https://euclinicaltrials.eu/",
+        "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "유럽 임상정보시스템에서 72주 평가 연구번호와 자산을 대조했다. 이번 회차의 신규 등록 근거는 없다.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 자산의 신규 등록 및 구조화된 이전 기록 대조",
+      "next_retry_at": "2026-12-29T01:27:53.000Z"
     },
     {
       "source": "WHO ICTRP",
@@ -9811,19 +9812,21 @@
       "url": "https://clinicaltrials.gov/",
       "query": "ClinicalTrials.gov 관심 자산 검색",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-53",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:27:01.835Z",
       "attempted_routes": [
-        "https://clinicaltrials.gov/"
+        "https://clinicaltrials.gov/",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07400653"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "화이자 68주 연구의 최초 공개일은 2025년 12월 31일이다. 기준자료로 유지했다. 화이자 64주 연구의 최초 공개일은 2026년 2월 10일이다. 기준자료로 유지했다.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 자산의 신규 등록 및 구조화된 이전 기록 대조",
+      "next_retry_at": "2026-12-29T01:27:53.000Z"
     },
     {
       "source": "Pfizer 비만 파이프라인",
@@ -9831,19 +9834,22 @@
       "url": "https://www.pfizer.com/science/drug-product-pipeline",
       "query": "Pfizer 비만 파이프라인",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-54",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:27:03.650Z",
       "attempted_routes": [
-        "https://www.pfizer.com/science/drug-product-pipeline"
+        "https://www.pfizer.com/science/drug-product-pipeline",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+        "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "화이자 68주 연구의 최초 공개일은 2025년 12월 31일이다. 기준자료로 유지했다. 화이자 64주 연구의 최초 공개일은 2026년 2월 10일이다. 기준자료로 유지했다. 유럽 임상정보시스템에서 72주 평가 연구번호와 자산을 대조했다. 이번 회차의 신규 등록 근거는 없다.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 자산의 신규 등록 및 구조화된 이전 기록 대조",
+      "next_retry_at": "2026-12-29T01:27:53.000Z"
     },
     {
       "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",

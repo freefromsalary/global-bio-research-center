@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:43:17Z",
+  "updated_at": "2026-12-29T00:27:53Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -241,7 +241,10 @@
         "ecnoglutide injection",
         "에크노글루타이드 주사제",
         "埃诺格鲁肽注射液",
-        "NCT07089823"
+        "NCT07089823",
+        "NCT07311850",
+        "NCT07400653",
+        "2026-525318-75-00"
       ],
       "companies": [
         "Pfizer",
@@ -279,6 +282,18 @@
         {
           "label": "ClinicalTrials.gov YP05002",
           "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823"
+        },
+        {
+          "label": "PF-08653944 · NCT07311850",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850"
+        },
+        {
+          "label": "PF-08653944 · NCT07400653",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653"
+        },
+        {
+          "label": "PF-08653944 · 2026-525318-75-00",
+          "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00"
         }
       ]
     },
