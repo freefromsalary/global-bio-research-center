@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:11:49Z",
+  "updated_at": "2026-12-29T15:21:53Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -11248,12 +11248,19 @@
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://careers.loreal.com/en/research-innovation-careers"
+        "https://careers.loreal.com/en/research-innovation-careers",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/pt-pt/vaga/clark/senior-scientist-ii-hair-and-scalp-regeneration-l-oreal-research-and-innovation/3456/47068927552",
+        "https://careers.loreal.com/es/trabajo/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680"
       ],
-      "last_attempt_at": "2026-12-29T07:05:07Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-29T15:21:53Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 로레알 피부 연구 엔지니어 263748은 노화·섬유화 피부의 세포외기질 모델, 일차세포 배양 및 영상 분석 전문가를 찾는 계약직. 공식 두 언어판의 datePosted는 12월 10일, 표시일은 28일, 공개 웹 이전 본문은 22일. 수정 시각은 미확인. 111회차 공고번호 대조에서 미수록이지만 29일 신규에서 제외. 47427428608과 47068927552는 각각 12월 3일과 18일 오전 기수록. 두 링크 및 47800057280은 서버 404로 현재 모집 여부 미확인.",
+      "next_action": "프랑스 공식 연구혁신 채용 목록에서 피부생물학 직무 47800057280의 대체 공고 및 참조번호 확인",
+      "next_retry_at": "2026-12-29T16:21:53.000Z",
+      "last_query": "site:careers.loreal.com/fr/emploi \"biologie\" cheveux follicule décembre 2026 Aulnay Clichy | site:careers.loreal.com hair follicle scientist skin biology \"2026\" December research innovation | \"29 décembre 2026\" offre emploi biologie cutanée follicules recherche organoïdes | site:careers.loreal.com \"47427428608\" | site:careers.loreal.com \"47651911680\" | site:careers.loreal.com \"47800057280\" | site:careers.loreal.com \"47068927552\" | site:careers.loreal.com/fr/emploi \"Ingénieur(e) de Recherche - Biologie Peau\" 2026 | site:careers.loreal.com/en/job \"Hair & Scalp Regeneration\" Clark senior scientist | site:careers.loreal.com \"Research Technician\" Aulnay cheveux décembre 2026 | site:careers.loreal.com \"263748\" \"28 Dec 2026\" Aulnay"
     },
     {
       "source": "KIND 관심 기업 공시·IR",

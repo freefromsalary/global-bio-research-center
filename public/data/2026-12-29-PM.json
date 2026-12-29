@@ -1657,6 +1657,60 @@
       ],
       "status": "partial",
       "reason": "EPO 공개공보와 서버 대조. 올릭스 남성형 탈모 관련 EP3587577A1은 2020-01-01 공개. B1의 등록 공고일(45)은 서버에서 2025-09-03 확인, 공개 웹 B1 본문은 미확인. 디앤디파마텍 제형 관련 EP4400094A1은 2024-07-17 공개. 개별 자산 연결은 단정하지 않음. 유럽 등록부 두 건 모두 HTTP 429로 현재 권리·이전 여부 미확인. 과거 공보는 재발행 제외."
+    },
+    {
+      "source": "L’Oréal 연구직 공식 공고",
+      "section": "social",
+      "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+      "routes": [
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/pt-pt/vaga/clark/senior-scientist-ii-hair-and-scalp-regeneration-l-oreal-research-and-innovation/3456/47068927552",
+        "https://careers.loreal.com/es/trabajo/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+        "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680"
+      ],
+      "query": "site:careers.loreal.com/fr/emploi \"biologie\" cheveux follicule décembre 2026 Aulnay Clichy | site:careers.loreal.com hair follicle scientist skin biology \"2026\" December research innovation | \"29 décembre 2026\" offre emploi biologie cutanée follicules recherche organoïdes | site:careers.loreal.com \"47427428608\" | site:careers.loreal.com \"47651911680\" | site:careers.loreal.com \"47800057280\" | site:careers.loreal.com \"47068927552\" | site:careers.loreal.com/fr/emploi \"Ingénieur(e) de Recherche - Biologie Peau\" 2026 | site:careers.loreal.com/en/job \"Hair & Scalp Regeneration\" Clark senior scientist | site:careers.loreal.com \"Research Technician\" Aulnay cheveux décembre 2026 | site:careers.loreal.com \"263748\" \"28 Dec 2026\" Aulnay",
+      "checked_at": "2026-12-29T15:21:53Z",
+      "checks": [
+        {
+          "job": 162593003008,
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+          "evidence": "20261229-PM-loreal-0 HTTP 404 reports=111 first=2026-12-03-AM 2026-12-29T15:20:31.878Z"
+        },
+        {
+          "job": 162593003008,
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+          "evidence": "20261229-PM-loreal-1 missing required evidence terms=1101 state=unconfirmed date=28 Dec 2026 ref=263748 reports=111 first=none 2026-12-29T15:20:39.305Z"
+        },
+        {
+          "job": 162593003008,
+          "url": "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+          "evidence": "20261229-PM-loreal-2 HTTP 404 reports=111 first=none 2026-12-29T15:20:40.066Z"
+        },
+        {
+          "job": 162593003008,
+          "url": "https://careers.loreal.com/pt-pt/vaga/clark/senior-scientist-ii-hair-and-scalp-regeneration-l-oreal-research-and-innovation/3456/47068927552",
+          "evidence": "20261229-PM-loreal-3 HTTP 404 reports=111 first=2026-12-18-AM 2026-12-29T15:20:40.773Z"
+        },
+        {
+          "job": 162593849974,
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+          "evidence": "20261229-PM-263748-0 matched 5 date=28 Dec 2026 datePosted=2026-12-10 ref=263748 reports=111 first=none 2026-12-29T15:21:30.281Z"
+        },
+        {
+          "job": 162593849974,
+          "url": "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+          "evidence": "20261229-PM-263748-1 matched 5 date=28 Dec 2026 datePosted=2026-12-10 ref=263748 reports=111 first=none 2026-12-29T15:21:31.538Z"
+        }
+      ],
+      "status": "partial",
+      "reason": "로레알 피부 연구 엔지니어 263748은 노화·섬유화 피부의 세포외기질 모델, 일차세포 배양 및 영상 분석 전문가를 찾는 계약직. 공식 두 언어판의 datePosted는 12월 10일, 표시일은 28일, 공개 웹 이전 본문은 22일. 수정 시각은 미확인. 111회차 공고번호 대조에서 미수록이지만 29일 신규에서 제외. 47427428608과 47068927552는 각각 12월 3일과 18일 오전 기수록. 두 링크 및 47800057280은 서버 404로 현재 모집 여부 미확인.",
+      "job_id": "263748",
+      "date_posted": "2026-12-10",
+      "modified_at": null,
+      "display_date": "2026-12-28",
+      "first_seen_this_run": "2026-12-29T15:20:39.305Z"
     }
   ],
   "section_status": {
@@ -1671,6 +1725,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T15:11:49Z",
+  "updated_at": "2026-12-29T15:21:53Z",
   "status": "partial"
 }
