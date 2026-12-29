@@ -1,6 +1,353 @@
 {
   "items": [
     {
+      "section": "clinical",
+      "kind": "trial",
+      "title": "아르샤드 카나니 연구진, 당뇨망막병증 환자 대상 4D-150 유리체강 투여 2상 등록",
+      "summary": "[설계] 아르샤드 카나니가 의뢰자로 등록된 연구다. 중등도 이상에서 중증에 해당하는 비증식성 당뇨망막병증 환자 20명을 대상으로 4D-150을 유리체강에 투여하는 공개형 2상이다. [해석] 등록 당시 모집 전이며, 소규모 공개 연구라 비교 치료 대비 우열을 판단하기 어렵다. [시점] 12월 28일 최초 공개, 29일 지연 검토. 정확한 공개 시각은 미제공.",
+      "company": "Arshad Khanani",
+      "drug": "4D-150",
+      "nct": "NCT08011874",
+      "tags": [
+        "안과",
+        "대사",
+        "당뇨망막병증",
+        "2상"
+      ],
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov 원본",
+          "url": "https://clinicaltrials.gov/study/NCT08011874"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "clinical": {
+        "version": 1,
+        "conditions": [
+          "Non Proliferative Diabetic Retinopathy"
+        ],
+        "first_posted_date": "2026-12-28",
+        "last_updated_date": "2026-12-28",
+        "results_first_posted_date": null,
+        "study_type": "INTERVENTIONAL",
+        "status": "NOT_YET_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "enrollment": {
+          "count": 20,
+          "type": "ESTIMATED"
+        },
+        "primary_outcomes": [
+          {
+            "measure": "Primary Endpoint",
+            "timeFrame": "From enrollment to end of year 2"
+          }
+        ],
+        "interventions": [
+          {
+            "name": "4D-150 IVT",
+            "type": "GENETIC"
+          }
+        ],
+        "sponsor_class": "OTHER"
+      },
+      "event_key": "f5ff4b2da84200a36151a8b1370834fb4e7a5b27f938a9b6239b0d98a551862f",
+      "content_hash": "f974b7f342a895930451498c157dd5673413f87078956a1ec85f6e4302a55fb7",
+      "collected_at": "2026-12-28T17:24:42.233Z",
+      "research": {
+        "topics": [
+          "대사",
+          "안과"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      },
+      "clinical_event": {
+        "type": "new_registration",
+        "changed_fields": [],
+        "date_precision": "day",
+        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
+      },
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "id": "430e417f574b2adeb554b9ed0be3ab9a7c7f9542e8ba64f5fca5e07cab6ce179",
+      "highlight": "4D-150의 비증식성 당뇨망막병증 대상 공개형 연구다. 목표 인원은 20명이다.",
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162328314164,
+        "reviewed_at": "2026-12-29T07:27:00.841Z"
+      }
+    },
+    {
+      "section": "clinical",
+      "kind": "trial",
+      "title": "푸젠 하이시, 습성 황반변성에서 경구 HX9428과 애플리버셉트를 비교하는 2상 등록",
+      "summary": "[설계] 푸젠 하이시 제약이 습성 연령관련 황반변성 환자 60명을 목표로 모집 중이라고 등록했다. 경구 HX9428과 애플리버셉트를 비교하며 24주째 최대교정시력의 변화를 평가한다. [해석] 먹는 약으로 시력 개선 효과를 확보할 수 있는지 살피는 단계다. 주사제를 대체할 수 있는지는 결과가 나와야 알 수 있다. [시점] 12월 28일 최초 공개, 29일 지연 검토. 정확한 공개 시각은 미제공.",
+      "company": "Fujian Haixi Pharmaceuticals Co., Ltd.",
+      "drug": "HX9428 · aflibercept",
+      "nct": "NCT08014240",
+      "tags": [
+        "안과",
+        "습성 황반변성",
+        "2상"
+      ],
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov 원본",
+          "url": "https://clinicaltrials.gov/study/NCT08014240"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "clinical": {
+        "version": 1,
+        "conditions": [
+          "Neovascular Age-Related Macular Degeneration (nAMD) Wet AMD"
+        ],
+        "first_posted_date": "2026-12-28",
+        "last_updated_date": "2026-12-28",
+        "results_first_posted_date": null,
+        "study_type": "INTERVENTIONAL",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "enrollment": {
+          "count": 60,
+          "type": "ESTIMATED"
+        },
+        "primary_outcomes": [
+          {
+            "measure": "Change from Baseline in Best-Corrected Visual Acuity (BCVA) in the Study Eye at Week 24",
+            "timeFrame": "Baseline (Day 0) and Week 24"
+          }
+        ],
+        "interventions": [
+          {
+            "name": "HX9428 tablet",
+            "type": "DRUG"
+          },
+          {
+            "name": "Aflibercept (Eylea)",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor_class": "INDUSTRY"
+      },
+      "event_key": "cb2d4c661bd225dd985d306c81936a7d0064f831d61b51a691c480ab3d8dee6c",
+      "content_hash": "1c2442d7e045d73cc5dae6f70a0c6f3d2eb3bb161bd3d787f4c31a1f9dd0119c",
+      "collected_at": "2026-12-28T17:24:42.233Z",
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      },
+      "clinical_event": {
+        "type": "new_registration",
+        "changed_fields": [],
+        "date_precision": "day",
+        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
+      },
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "id": "73a38b0b41b11baf9484d16c7ad716204da3276d5a1164b63af871cb89ce5278",
+      "highlight": "경구 HX9428과 애플리버셉트의 시력 개선 효과를 24주 시점에서 비교한다.",
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162328314164,
+        "reviewed_at": "2026-12-29T07:27:01.062Z"
+      }
+    },
+    {
+      "section": "clinical",
+      "kind": "trial",
+      "title": "브레이브하트 바이오, 폐색성 비후성 심근병증 환자 대상 BHB-1893 고정용량 2상 등록",
+      "summary": "[설계] 브레이브하트 바이오는 증상이 있는 폐색성 비후성 심근병증 환자 50명을 대상으로 BHB-1893과 위약을 비교할 계획이다. 24주째 발살바 동작 시 좌심실 유출로 압력차가 얼마나 변하는지 평가한다. [해석] 심장에서 피가 빠져나갈 때의 장애가 완화되는지를 살핀다. 등록 당시 모집 전으로 치료 효과는 아직 미확인이다. [시점] 12월 28일 최초 공개, 29일 지연 검토. 정확한 공개 시각은 미제공.",
+      "company": "Braveheart Bio, Inc.",
+      "drug": "BHB-1893",
+      "nct": "NCT08014149",
+      "tags": [
+        "심혈관",
+        "비후성 심근병증",
+        "2상"
+      ],
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov 원본",
+          "url": "https://clinicaltrials.gov/study/NCT08014149"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "clinical": {
+        "version": 1,
+        "conditions": [
+          "Cardiomyopathy, Hypertrophic Obstructive"
+        ],
+        "first_posted_date": "2026-12-28",
+        "last_updated_date": "2026-12-28",
+        "results_first_posted_date": null,
+        "study_type": "INTERVENTIONAL",
+        "status": "NOT_YET_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "enrollment": {
+          "count": 50,
+          "type": "ESTIMATED"
+        },
+        "primary_outcomes": [
+          {
+            "measure": "Change from Baseline in Valsalva Left Ventricular Outflow Tract Gradient (LVOT-G)",
+            "timeFrame": "Baseline, Week 24"
+          }
+        ],
+        "interventions": [
+          {
+            "name": "BHB-1893",
+            "type": "DRUG"
+          },
+          {
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "sponsor_class": "INDUSTRY"
+      },
+      "event_key": "172df5346d5554c70b750345aca239279ecad42ab81df068718840f7de3cae62",
+      "content_hash": "a0fbc654bce5bb34f95e4164a29235b981f197a7efc8adf70fd3528f9e63f0bf",
+      "collected_at": "2026-12-28T17:24:42.155Z",
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "임상개발",
+        "priority": 45
+      },
+      "clinical_event": {
+        "type": "new_registration",
+        "changed_fields": [],
+        "date_precision": "day",
+        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
+      },
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "id": "c34ca931b084764441d8680556cdc476eb5a768ec1f870df6e9af3dda0e7dffb",
+      "highlight": "고정용량 BHB-1893이 심장의 혈류 장애를 줄이는지 위약과 비교하는 50명 규모 연구다.",
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162328314164,
+        "reviewed_at": "2026-12-29T07:27:01.266Z"
+      }
+    },
+    {
+      "section": "clinical",
+      "kind": "trial",
+      "title": "상하이 민웨이, 과체중·비만 환자 900명 목표로 경구 MWN109 3상 등록",
+      "summary": "[설계] 상하이 민웨이 바이오테크가 MWN109 정제와 위약을 비교하는 3상을 등록했다. 주요 평가변수는 36주간의 체중 변화율과 체중을 5% 이상 줄인 참가자의 비율이다. [해석] 평균 감량 폭과 일정 수준 이상 감량한 환자 비율을 함께 본다. 등록 당시 모집 전이며 900명은 목표 인원이다. [시점] 12월 28일 최초 공개, 29일 지연 검토. 정확한 공개 시각은 미제공.",
+      "company": "Shanghai Minwei Biotechnology Co., Ltd",
+      "drug": "MWN109",
+      "nct": "NCT08016073",
+      "tags": [
+        "대사",
+        "비만",
+        "경구제",
+        "3상"
+      ],
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov 원본",
+          "url": "https://clinicaltrials.gov/study/NCT08016073"
+        }
+      ],
+      "published_at": null,
+      "infographic": null,
+      "clinical": {
+        "version": 1,
+        "conditions": [
+          "Overweight , Obesity"
+        ],
+        "first_posted_date": "2026-12-28",
+        "last_updated_date": "2026-12-28",
+        "results_first_posted_date": null,
+        "study_type": "INTERVENTIONAL",
+        "status": "NOT_YET_RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "enrollment": {
+          "count": 900,
+          "type": "ESTIMATED"
+        },
+        "primary_outcomes": [
+          {
+            "measure": "Percentage change in body weight compared to baseline after 36 weeks of drug administration",
+            "timeFrame": "Baseline, week 36"
+          },
+          {
+            "measure": "Proportion of Participants Achieving ≥5% Body Weight Reduction from Baseline at week 36",
+            "timeFrame": "Baseline, week 36"
+          }
+        ],
+        "interventions": [
+          {
+            "name": "MWN109 1",
+            "type": "DRUG"
+          },
+          {
+            "name": "MWN109 2",
+            "type": "DRUG"
+          },
+          {
+            "name": "MWN109 3",
+            "type": "DRUG"
+          },
+          {
+            "name": "MWN109 4",
+            "type": "DRUG"
+          },
+          {
+            "name": "MWN109 Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "sponsor_class": "INDUSTRY"
+      },
+      "event_key": "ca3cbd8f8bdf1c52392e36598512e363c6b6f49827de30aa7f68e5a1aac77662",
+      "content_hash": "456af90e00153ab51a7783699ea769d1c5df84e1d04e3f406d42d5722a440b0c",
+      "collected_at": "2026-12-28T17:24:41.607Z",
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "임상개발",
+        "priority": 65
+      },
+      "clinical_event": {
+        "type": "new_registration",
+        "changed_fields": [],
+        "date_precision": "day",
+        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
+      },
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "id": "474e3e2e2448a69caf19ef3093a9a5bd435a6481da16f69fe3900e083ee5e8cc",
+      "highlight": "경구 비만 후보 MWN109의 36주 체중 변화와 5% 이상 감량한 환자 비율을 함께 평가한다.",
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162328314164,
+        "reviewed_at": "2026-12-29T07:27:01.471Z"
+      }
+    },
+    {
       "id": "innovent-ibi302-nda-20261228",
       "event_key": "innovent:IBI302:china-nda-accepted",
       "content_hash": "fnv1a:ba7e1859",
@@ -666,94 +1013,6 @@
         "job_id": 162120215039,
         "reviewed_at": "2026-12-28T23:40:39.631Z"
       }
-    },
-    {
-      "section": "clinical",
-      "kind": "trial",
-      "title": "NCT08016073 · Phase Ⅲ Study of MWN109 Tablet in Participants With Overweight or Obesity",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: NOT_YET_RECRUITING / 단계: PHASE3\n질환: Overweight , Obesity\n등록 규모: 900 (ESTIMATED)\n주요 평가변수: Percentage change in body weight compared to baseline after 36 weeks of drug administration; Proportion of Participants Achieving ≥5% Body Weight Reduction from Baseline at week 36\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
-      "company": "Shanghai Minwei Biotechnology Co., Ltd",
-      "drug": "MWN109 1, MWN109 2, MWN109 3, MWN109 4, MWN109 Placebo",
-      "nct": "NCT08016073",
-      "tags": "대사 · 레지스트리",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov 원본",
-          "url": "https://clinicaltrials.gov/study/NCT08016073"
-        }
-      ],
-      "published_at": null,
-      "infographic": null,
-      "clinical": {
-        "version": 1,
-        "conditions": [
-          "Overweight , Obesity"
-        ],
-        "first_posted_date": "2026-12-28",
-        "last_updated_date": "2026-12-28",
-        "results_first_posted_date": null,
-        "study_type": "INTERVENTIONAL",
-        "status": "NOT_YET_RECRUITING",
-        "phases": [
-          "PHASE3"
-        ],
-        "enrollment": {
-          "count": 900,
-          "type": "ESTIMATED"
-        },
-        "primary_outcomes": [
-          {
-            "measure": "Percentage change in body weight compared to baseline after 36 weeks of drug administration",
-            "timeFrame": "Baseline, week 36"
-          },
-          {
-            "measure": "Proportion of Participants Achieving ≥5% Body Weight Reduction from Baseline at week 36",
-            "timeFrame": "Baseline, week 36"
-          }
-        ],
-        "interventions": [
-          {
-            "name": "MWN109 1",
-            "type": "DRUG"
-          },
-          {
-            "name": "MWN109 2",
-            "type": "DRUG"
-          },
-          {
-            "name": "MWN109 3",
-            "type": "DRUG"
-          },
-          {
-            "name": "MWN109 4",
-            "type": "DRUG"
-          },
-          {
-            "name": "MWN109 Placebo",
-            "type": "DRUG"
-          }
-        ],
-        "sponsor_class": "INDUSTRY"
-      },
-      "event_key": "ca3cbd8f8bdf1c52392e36598512e363c6b6f49827de30aa7f68e5a1aac77662",
-      "content_hash": "456af90e00153ab51a7783699ea769d1c5df84e1d04e3f406d42d5722a440b0c",
-      "collected_at": "2026-12-28T17:24:41.607Z",
-      "research": {
-        "topics": [
-          "대사"
-        ],
-        "category": "임상개발",
-        "priority": 50
-      },
-      "clinical_event": {
-        "type": "new_registration",
-        "changed_fields": [],
-        "date_precision": "day",
-        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
-      },
-      "report_date": "2026-12-28",
-      "slot": "PM",
-      "id": "474e3e2e2448a69caf19ef3093a9a5bd435a6481da16f69fe3900e083ee5e8cc"
     },
     {
       "section": "clinical",
@@ -20374,78 +20633,6 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08014149 · Fixed-Dose BHB-1893 for Symptomatic Obstructive Hypertrophic Cardiomyopathy",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: NOT_YET_RECRUITING / 단계: PHASE2\n질환: Cardiomyopathy, Hypertrophic Obstructive\n등록 규모: 50 (ESTIMATED)\n주요 평가변수: Change from Baseline in Valsalva Left Ventricular Outflow Tract Gradient (LVOT-G)\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
-      "company": "Braveheart Bio, Inc.",
-      "drug": "BHB-1893, Placebo",
-      "nct": "NCT08014149",
-      "tags": "심혈관 · 레지스트리",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov 원본",
-          "url": "https://clinicaltrials.gov/study/NCT08014149"
-        }
-      ],
-      "published_at": null,
-      "infographic": null,
-      "clinical": {
-        "version": 1,
-        "conditions": [
-          "Cardiomyopathy, Hypertrophic Obstructive"
-        ],
-        "first_posted_date": "2026-12-28",
-        "last_updated_date": "2026-12-28",
-        "results_first_posted_date": null,
-        "study_type": "INTERVENTIONAL",
-        "status": "NOT_YET_RECRUITING",
-        "phases": [
-          "PHASE2"
-        ],
-        "enrollment": {
-          "count": 50,
-          "type": "ESTIMATED"
-        },
-        "primary_outcomes": [
-          {
-            "measure": "Change from Baseline in Valsalva Left Ventricular Outflow Tract Gradient (LVOT-G)",
-            "timeFrame": "Baseline, Week 24"
-          }
-        ],
-        "interventions": [
-          {
-            "name": "BHB-1893",
-            "type": "DRUG"
-          },
-          {
-            "name": "Placebo",
-            "type": "OTHER"
-          }
-        ],
-        "sponsor_class": "INDUSTRY"
-      },
-      "event_key": "172df5346d5554c70b750345aca239279ecad42ab81df068718840f7de3cae62",
-      "content_hash": "a0fbc654bce5bb34f95e4164a29235b981f197a7efc8adf70fd3528f9e63f0bf",
-      "collected_at": "2026-12-28T17:24:42.155Z",
-      "research": {
-        "topics": [
-          "심혈관"
-        ],
-        "category": "임상개발",
-        "priority": 30
-      },
-      "clinical_event": {
-        "type": "new_registration",
-        "changed_fields": [],
-        "date_precision": "day",
-        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
-      },
-      "report_date": "2026-12-28",
-      "slot": "PM",
-      "id": "c34ca931b084764441d8680556cdc476eb5a768ec1f870df6e9af3dda0e7dffb"
-    },
-    {
-      "section": "clinical",
-      "kind": "trial",
       "title": "NCT07686991 · Cardiovascular Risk in Patients With Takayasu Arteritis: A Nationwide Population-Based Cohort Study",
       "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-07-07\n상태: COMPLETED / 단계: 해당 없음\n질환: Takayasu Arteritis, Cardiovascular Diseases\n등록 규모: 8915 (ACTUAL)\n주요 평가변수: Cumulative incidence of major adverse cardiovascular events (MACE)\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
       "company": "Groupe français d'étude des Maladies Inflammatoires de loeil",
@@ -25632,147 +25819,6 @@
     {
       "section": "clinical",
       "kind": "trial",
-      "title": "NCT08011874 · A Phase 2, Open-Label Study in Adults With Moderately-Severe to Severe Non-Proliferative Diabetic Retinopathy (NPDR)",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: NOT_YET_RECRUITING / 단계: PHASE2\n질환: Non Proliferative Diabetic Retinopathy\n등록 규모: 20 (ESTIMATED)\n주요 평가변수: Primary Endpoint\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
-      "company": "Arshad Khanani",
-      "drug": "4D-150 IVT",
-      "nct": "NCT08011874",
-      "tags": "안과 · 레지스트리",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov 원본",
-          "url": "https://clinicaltrials.gov/study/NCT08011874"
-        }
-      ],
-      "published_at": null,
-      "infographic": null,
-      "clinical": {
-        "version": 1,
-        "conditions": [
-          "Non Proliferative Diabetic Retinopathy"
-        ],
-        "first_posted_date": "2026-12-28",
-        "last_updated_date": "2026-12-28",
-        "results_first_posted_date": null,
-        "study_type": "INTERVENTIONAL",
-        "status": "NOT_YET_RECRUITING",
-        "phases": [
-          "PHASE2"
-        ],
-        "enrollment": {
-          "count": 20,
-          "type": "ESTIMATED"
-        },
-        "primary_outcomes": [
-          {
-            "measure": "Primary Endpoint",
-            "timeFrame": "From enrollment to end of year 2"
-          }
-        ],
-        "interventions": [
-          {
-            "name": "4D-150 IVT",
-            "type": "GENETIC"
-          }
-        ],
-        "sponsor_class": "OTHER"
-      },
-      "event_key": "f5ff4b2da84200a36151a8b1370834fb4e7a5b27f938a9b6239b0d98a551862f",
-      "content_hash": "f974b7f342a895930451498c157dd5673413f87078956a1ec85f6e4302a55fb7",
-      "collected_at": "2026-12-28T17:24:42.233Z",
-      "research": {
-        "topics": [
-          "대사",
-          "안과"
-        ],
-        "category": "임상개발",
-        "priority": 30
-      },
-      "clinical_event": {
-        "type": "new_registration",
-        "changed_fields": [],
-        "date_precision": "day",
-        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
-      },
-      "report_date": "2026-12-28",
-      "slot": "PM",
-      "id": "430e417f574b2adeb554b9ed0be3ab9a7c7f9542e8ba64f5fca5e07cab6ce179"
-    },
-    {
-      "section": "clinical",
-      "kind": "trial",
-      "title": "NCT08014240 · Active-Controlled Safety and Efficacy Study of Oral HX9428 Tablets in Participants With Neovascular Age-Related Macular Degeneration (nAMD)",
-      "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2026-12-28\n상태: RECRUITING / 단계: PHASE2\n질환: Neovascular Age-Related Macular Degeneration (nAMD) Wet AMD\n등록 규모: 60 (ESTIMATED)\n주요 평가변수: Change from Baseline in Best-Corrected Visual Acuity (BCVA) in the Study Eye at Week 24\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
-      "company": "Fujian Haixi Pharmaceuticals Co., Ltd.",
-      "drug": "HX9428 tablet, Aflibercept (Eylea)",
-      "nct": "NCT08014240",
-      "tags": "안과 · 레지스트리",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov 원본",
-          "url": "https://clinicaltrials.gov/study/NCT08014240"
-        }
-      ],
-      "published_at": null,
-      "infographic": null,
-      "clinical": {
-        "version": 1,
-        "conditions": [
-          "Neovascular Age-Related Macular Degeneration (nAMD) Wet AMD"
-        ],
-        "first_posted_date": "2026-12-28",
-        "last_updated_date": "2026-12-28",
-        "results_first_posted_date": null,
-        "study_type": "INTERVENTIONAL",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE2"
-        ],
-        "enrollment": {
-          "count": 60,
-          "type": "ESTIMATED"
-        },
-        "primary_outcomes": [
-          {
-            "measure": "Change from Baseline in Best-Corrected Visual Acuity (BCVA) in the Study Eye at Week 24",
-            "timeFrame": "Baseline (Day 0) and Week 24"
-          }
-        ],
-        "interventions": [
-          {
-            "name": "HX9428 tablet",
-            "type": "DRUG"
-          },
-          {
-            "name": "Aflibercept (Eylea)",
-            "type": "DRUG"
-          }
-        ],
-        "sponsor_class": "INDUSTRY"
-      },
-      "event_key": "cb2d4c661bd225dd985d306c81936a7d0064f831d61b51a691c480ab3d8dee6c",
-      "content_hash": "1c2442d7e045d73cc5dae6f70a0c6f3d2eb3bb161bd3d787f4c31a1f9dd0119c",
-      "collected_at": "2026-12-28T17:24:42.233Z",
-      "research": {
-        "topics": [
-          "안과"
-        ],
-        "category": "임상개발",
-        "priority": 30
-      },
-      "clinical_event": {
-        "type": "new_registration",
-        "changed_fields": [],
-        "date_precision": "day",
-        "note": "등록처 최초 공개일 기준. 회차 내 정확한 시각은 미제공."
-      },
-      "report_date": "2026-12-28",
-      "slot": "PM",
-      "id": "73a38b0b41b11baf9484d16c7ad716204da3276d5a1164b63af871cb89ce5278"
-    },
-    {
-      "section": "clinical",
-      "kind": "trial",
       "title": "NCT05616793 · Safety, Tolerability, and Efficacy of Subretinally Injected OPGx-LCA5 for LCA5-Associated Inherited Retinal Degeneration (LCA5-IRD)",
       "summary": "레지스트리 스냅샷 (임상 성공 발표가 아닙니다)\n최초 공개일: 2022-11-15\n상태: RECRUITING / 단계: PHASE2, PHASE3\n질환: LCA5, Leber Congenital Amaurosis\n등록 규모: 32 (ESTIMATED)\n주요 평가변수: Incidence of Dose Limiting Toxicities; Number of adverse events related to OPGx-001; Incidence of adverse events related to OPGx-001; Severity of adverse events related to OPGx-001; Number of procedure-related adverse events; Incidence of procedure-related adverse events; Severity of procedure-related adverse events; Assessment of cross-sectional spectral domain optical coherence tomography images; Assessment of Natural course of LCA5-IRD; Assessment of Natural course of LCA5-IRD; Assessment of Natural course of LCA5-IRD; Assessment of Natural course of LCA5-IRD; Assessment of Natural course of LCA5-IRD; Assessment of Natural course of LCA5-IRD; Assessment of Natural course of LCA5-IRD\n등록처 갱신일: 2026-12-28 (정확한 게시 시각 미제공)",
       "company": "Opus Genetics, Inc",
@@ -25901,7 +25947,7 @@
   "report_date": "2026-12-28",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-29T07:09:41Z",
+  "updated_at": "2026-12-29T07:27:54Z",
   "window": {
     "start": "2026-12-27T23:00:00.000Z",
     "end": "2026-12-28T07:00:00.000Z"
@@ -26479,6 +26525,46 @@
       "status": "ok",
       "browser_job": 162319602183,
       "reason": "12월 28일 공시와 2023년 최초 등록 구분. 공개 웹은 www1 공시, 격리 브라우저는 www 공시 및 등록처 확인."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08011874",
+      "query": "NCT08011874",
+      "checked_at": "2026-12-29T07:27:00.841Z",
+      "browser_job": 162328314164,
+      "status": "ok",
+      "reason": "일반 웹에서 상세 본문 접근 실패. 격리 브라우저에서 등록처 공식 응답의 최초 공개일과 의뢰자·시험 설계·계획 인원을 기존 원자료와 대조."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014240",
+      "query": "NCT08014240",
+      "checked_at": "2026-12-29T07:27:01.062Z",
+      "browser_job": 162328314164,
+      "status": "ok",
+      "reason": "일반 웹에서 상세 본문 접근 실패. 격리 브라우저에서 등록처 공식 응답의 최초 공개일과 의뢰자·시험 설계·계획 인원을 기존 원자료와 대조."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014149",
+      "query": "NCT08014149",
+      "checked_at": "2026-12-29T07:27:01.266Z",
+      "browser_job": 162328314164,
+      "status": "ok",
+      "reason": "일반 웹에서 상세 본문 접근 실패. 격리 브라우저에서 등록처 공식 응답의 최초 공개일과 의뢰자·시험 설계·계획 인원을 기존 원자료와 대조."
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT08016073",
+      "query": "NCT08016073",
+      "checked_at": "2026-12-29T07:27:01.471Z",
+      "browser_job": 162328314164,
+      "status": "ok",
+      "reason": "일반 웹에서 상세 본문 접근 실패. 격리 브라우저에서 등록처 공식 응답의 최초 공개일과 의뢰자·시험 설계·계획 인원을 기존 원자료와 대조."
     }
   ],
   "section_status": {
@@ -26486,7 +26572,7 @@
       "message": "산테라의 일본 희귀의약품 지정 발표를 지연 보완했습니다. 시스톤의 1월 투자자 컨콜 예고를 추가했습니다."
     },
     "clinical": {
-      "message": "최초 공개 6건과 이전 저장본에서 모집·완료 상태가 달라진 2건을 구분했습니다. 28일 등록처 공개 시각은 제공되지 않았습니다. 이노벤트의 중국 허가 심사 접수는 별도 임상 후속 소식입니다."
+      "message": "최초 공개 10건과 이전 저장본에서 모집·완료 상태가 달라진 2건을 구분했습니다. 28일 등록처 공개 시각은 제공되지 않았습니다. 이노벤트의 중국 허가 심사 접수는 별도 임상 후속 소식입니다."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:16:43Z",
+  "updated_at": "2026-12-29T07:27:54Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10376,19 +10376,21 @@
       "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
       "query": "site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" obesity placebo incretin diabetes",
       "checked_at": "2026-12-29T07:12:54Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-11",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10"
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType"
       ],
-      "last_attempt_at": "2026-12-29T07:12:54Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T07:27:54Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 임상 최초 공개 12월 28~29일 검색 39건 중 약물·생물학적 제제·유전자 중재 후보 10건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재. 결과 최초 공개 12월 28~29일 검색 8건 중 약물·생물학적 제제·유전자 중재 후보 2건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재.",
+      "next_action": "결과 최초 공개 연구별 평가변수와 통계 결과, 실제 등록처 갱신 시각 대조. 기존 기초 자료는 재게시 금지.",
+      "next_retry_at": "2026-12-29T08:27:54.000Z"
     },
     {
       "source": "ClinicalTrials.gov 심혈관·신장",
@@ -10396,19 +10398,21 @@
       "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
       "query": "site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" chronic kidney heart failure hypertension phase",
       "checked_at": "2026-12-29T07:12:54Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-12",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10"
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType"
       ],
-      "last_attempt_at": "2026-12-29T07:12:54Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T07:27:54Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 임상 최초 공개 12월 28~29일 검색 67건 중 약물·생물학적 제제·유전자 중재 후보 10건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재. 결과 최초 공개 12월 28~29일 검색 8건 중 약물·생물학적 제제·유전자 중재 후보 4건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재.",
+      "next_action": "결과 최초 공개 연구별 평가변수와 통계 결과, 실제 등록처 갱신 시각 대조. 기존 기초 자료는 재게시 금지.",
+      "next_retry_at": "2026-12-29T08:27:54.000Z"
     },
     {
       "source": "ClinicalTrials.gov 안과",
@@ -10416,19 +10420,21 @@
       "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
       "query": "site:clinicaltrials.gov/study \"2026-12-28\" retina glaucoma phase randomized \"First Posted\"",
       "checked_at": "2026-12-29T07:12:54Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-13",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10"
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType"
       ],
-      "last_attempt_at": "2026-12-29T07:12:54Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T07:27:54Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 임상 최초 공개 12월 28~29일 검색 6건 중 약물·생물학적 제제·유전자 중재 후보 4건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재. 결과 최초 공개 12월 28~29일 검색 0건 중 약물·생물학적 제제·유전자 중재 후보 0건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재.",
+      "next_action": "결과 최초 공개 연구별 평가변수와 통계 결과, 실제 등록처 갱신 시각 대조. 기존 기초 자료는 재게시 금지.",
+      "next_retry_at": "2026-12-29T08:27:54.000Z"
     },
     {
       "source": "Arrowhead 공식 채용",

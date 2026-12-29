@@ -1164,6 +1164,66 @@
       "checked_at": "2026-12-29T07:16:20.456Z",
       "status": "ok",
       "reason": "NCT07327359의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다."
+    },
+    {
+      "source": "ClinicalTrials.gov 대사",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+      "query": "20261229-PM-registry-0-0",
+      "checked_at": "2026-12-29T07:25:57.350Z",
+      "browser_job": 162327621353,
+      "status": "partial",
+      "reason": "임상 최초 공개 12월 28~29일 검색 39건 중 약물·생물학적 제제·유전자 중재 후보 10건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재."
+    },
+    {
+      "source": "ClinicalTrials.gov 대사",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+      "query": "20261229-PM-registry-0-1",
+      "checked_at": "2026-12-29T07:25:57.544Z",
+      "browser_job": 162327621353,
+      "status": "partial",
+      "reason": "결과 최초 공개 12월 28~29일 검색 8건 중 약물·생물학적 제제·유전자 중재 후보 2건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재."
+    },
+    {
+      "source": "ClinicalTrials.gov 심혈관·신장",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+      "query": "20261229-PM-registry-1-0",
+      "checked_at": "2026-12-29T07:25:57.735Z",
+      "browser_job": 162327621353,
+      "status": "partial",
+      "reason": "임상 최초 공개 12월 28~29일 검색 67건 중 약물·생물학적 제제·유전자 중재 후보 10건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재."
+    },
+    {
+      "source": "ClinicalTrials.gov 심혈관·신장",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+      "query": "20261229-PM-registry-1-1",
+      "checked_at": "2026-12-29T07:25:57.895Z",
+      "browser_job": 162327621353,
+      "status": "partial",
+      "reason": "결과 최초 공개 12월 28~29일 검색 8건 중 약물·생물학적 제제·유전자 중재 후보 4건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재."
+    },
+    {
+      "source": "ClinicalTrials.gov 안과",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+      "query": "20261229-PM-registry-2-0",
+      "checked_at": "2026-12-29T07:25:58.046Z",
+      "browser_job": 162327621353,
+      "status": "partial",
+      "reason": "임상 최초 공개 12월 28~29일 검색 6건 중 약물·생물학적 제제·유전자 중재 후보 4건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재."
+    },
+    {
+      "source": "ClinicalTrials.gov 안과",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+      "query": "20261229-PM-registry-2-1",
+      "checked_at": "2026-12-29T07:25:58.198Z",
+      "browser_job": 162327621353,
+      "status": "partial",
+      "reason": "결과 최초 공개 12월 28~29일 검색 0건 중 약물·생물학적 제제·유전자 중재 후보 0건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재."
     }
   ],
   "section_status": {
@@ -1171,13 +1231,13 @@
       "message": "셀트리온의 한·미 1상 시험계획 제출을 확인했습니다. 승인과 첫 투약은 별도 단계입니다."
     },
     "clinical": {
-      "message": "오후 등록처 대조가 진행 중입니다. 이노벤트의 습성 황반변성 치료제 심사 접수는 발표일인 28일 오후에 보완했습니다."
+      "message": "등록처에서 찾은 약물 등 중재 연구 후보 27건은 전날 저장본에 이미 포함돼 있습니다. 결과 자료는 추가 검토 중입니다. 경구 비만약 MWN109 등 4건의 해설을 28일 오후에 보완했습니다."
     },
     "social": {
       "message": "뉴트라폴과 애브비의 현재 공고 4건입니다. 최초 게시일이 불분명해 신규로 집계하지 않았습니다."
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T07:16:43Z",
+  "updated_at": "2026-12-29T07:27:54Z",
   "status": "partial"
 }
