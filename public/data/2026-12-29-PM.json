@@ -1428,6 +1428,81 @@
       "browser_checks": [],
       "status": "partial",
       "reason": "KIPRIS 검색·홈 웹 접근 실패. WIPO 검색에서 해당 본문 미확보. Google Patents의 디앤디파마텍 KR20230039783A는 2023년 3월 21일 공개 자료. DD18 연계 및 권리 변동 미확인. 신규 제외."
+    },
+    {
+      "source": "ClinicalTrials.gov · SOLIS-1 · PF-08653945",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+      "query": "NCT07575932 Pfizer PF-08653945 SOLIS-1",
+      "checked_at": "2026-12-29T14:50:54.741Z",
+      "browser_job": 162573992140,
+      "evidence": "20261229-PM-NCT07575932 matched 4 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-08 lastUpdatePostDateStruct=2026-12-29 2026-12-29T14:50:54.741Z",
+      "status": "partial",
+      "reason": "최초 공개는 이전 회차. 변경 전 대조 미완료로 중요 변경 집계 제외."
+    },
+    {
+      "source": "ClinicalTrials.gov · VESPER-JM",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+      "query": "NCT07794774 Pfizer berobenatide VESPER-JM",
+      "checked_at": "2026-12-29T14:50:55.069Z",
+      "browser_job": 162573992140,
+      "evidence": "20261229-PM-NCT07794774 matched 4 planned=197 recruitment=RECRUITING studyFirstPostDateStruct=2026-08-31 lastUpdatePostDateStruct=2026-12-29 2026-12-29T14:50:55.069Z",
+      "status": "partial",
+      "reason": "최초 공개는 이전 회차. 변경 전 대조 미완료로 중요 변경 집계 제외."
+    },
+    {
+      "source": "ClinicalTrials.gov · 베로베나타이드 중국 주 1회",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+      "query": "NCT07792954 Pfizer berobenatide",
+      "checked_at": "2026-12-29T14:50:55.310Z",
+      "browser_job": 162573992140,
+      "evidence": "20261229-PM-NCT07792954 matched 3 planned=300 recruitment=RECRUITING studyFirstPostDateStruct=2026-08-28 lastUpdatePostDateStruct=2026-12-11 2026-12-29T14:50:55.310Z",
+      "status": "partial",
+      "reason": "최초 공개는 이전 회차. 변경 전 대조 미완료로 중요 변경 집계 제외."
+    },
+    {
+      "source": "ClinicalTrials.gov · 베로베나타이드 중국 월 1회",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+      "query": "NCT07874633 Pfizer berobenatide",
+      "checked_at": "2026-12-29T14:50:55.569Z",
+      "browser_job": 162573992140,
+      "evidence": "20261229-PM-NCT07874633 matched 3 planned=432 recruitment=RECRUITING studyFirstPostDateStruct=2026-10-15 lastUpdatePostDateStruct=2026-12-29 2026-12-29T14:50:55.569Z",
+      "status": "partial",
+      "reason": "최초 공개는 이전 회차. 변경 전 대조 미완료로 중요 변경 집계 제외."
+    },
+    {
+      "source": "ClinicalTrials.gov · VESPER-OSA 1",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
+      "query": "NCT07823608 Pfizer berobenatide VESPER-OSA",
+      "checked_at": "2026-12-29T14:50:55.816Z",
+      "browser_job": 162573992140,
+      "evidence": "20261229-PM-NCT07823608 matched 4 planned=258 recruitment=RECRUITING studyFirstPostDateStruct=2026-09-16 lastUpdatePostDateStruct=2026-12-29 2026-12-29T14:50:55.816Z",
+      "status": "partial",
+      "reason": "최초 공개는 이전 회차. 변경 전 대조 미완료로 중요 변경 집계 제외."
+    },
+    {
+      "source": "ClinicalTrials.gov · VESPER-OSA 2",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
+      "query": "NCT07881757 Pfizer berobenatide VESPER-OSA",
+      "checked_at": "2026-12-29T14:50:56.070Z",
+      "browser_job": 162573992140,
+      "evidence": "20261229-PM-NCT07881757 matched 4 planned=258 recruitment=RECRUITING studyFirstPostDateStruct=2026-10-19 lastUpdatePostDateStruct=2026-12-29 2026-12-29T14:50:56.070Z",
+      "status": "partial",
+      "reason": "최초 공개는 이전 회차. 변경 전 대조 미완료로 중요 변경 집계 제외."
+    },
+    {
+      "source": "Pfizer 임상 자료",
+      "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf",
+      "query": "site:pfizer.com \"December 29, 2026\" obesity GLP-1 Metsera | site:pfizer.com 2026 obesity PF oral amylin phase 3 Pfizer news December 2026 obesity MET | site:clinicaltrials.gov Pfizer obesity \"2026-12-29\" study first posted obesity PF-08653944",
+      "checked_at": "2026-12-29T14:50:03.409Z",
+      "browser_job": 162573386377,
+      "status": "partial",
+      "reason": "11월 3일 자료 12~14쪽 공개 웹 확인. 격리 브라우저 PDF 탐색 실패. 웹 등록처 인증 화면 및 API 접근 오류. 서버 162573992140에서 등록처 6건 일치. NCT07792954 외 5건은 12/29 갱신. 기준 파일 조회 실패로 실질 변경 미판정."
     }
   ],
   "section_status": {
@@ -1442,6 +1517,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T14:41:56Z",
+  "updated_at": "2026-12-29T14:52:20Z",
   "status": "partial"
 }

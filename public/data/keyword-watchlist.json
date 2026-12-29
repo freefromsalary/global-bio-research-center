@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T14:20:45Z",
+  "updated_at": "2026-12-29T14:52:20Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -271,7 +271,14 @@
         "NCT07595549",
         "C6491013",
         "VESPER-6",
-        "jRCT2051260113"
+        "jRCT2051260113",
+        "NCT07575932",
+        "NCT07794774",
+        "NCT07792954",
+        "NCT07874633",
+        "NCT07823608",
+        "NCT07881757",
+        "SOLIS-1"
       ],
       "companies": [
         "Pfizer",
@@ -341,6 +348,30 @@
         {
           "label": "ClinicalTrials.gov · VESPER-6 · C6491013",
           "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+          "label": "ClinicalTrials.gov · SOLIS-1 · PF-08653945 · NCT07575932"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+          "label": "ClinicalTrials.gov · VESPER-JM · NCT07794774"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+          "label": "ClinicalTrials.gov · 베로베나타이드 중국 주 1회 · NCT07792954"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+          "label": "ClinicalTrials.gov · 베로베나타이드 중국 월 1회 · NCT07874633"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
+          "label": "ClinicalTrials.gov · VESPER-OSA 1 · NCT07823608"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
+          "label": "ClinicalTrials.gov · VESPER-OSA 2 · NCT07881757"
         }
       ]
     },

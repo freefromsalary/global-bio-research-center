@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T14:41:56Z",
+  "updated_at": "2026-12-29T14:52:20Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -11319,13 +11319,21 @@
         "https://clinicaltrials.gov/",
         "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
         "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
-        "https://clinicaltrials.gov/api/v2/studies/NCT07327359"
+        "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf",
+        "https://clinicaltrials.gov/study/NCT07575932"
       ],
-      "last_attempt_at": "2026-12-29T07:16:43Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. NCT07985666의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다. NCT05643118의 마지막 공개 갱신일은 2025-12-11로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다. NCT07327359의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다. 검증 162323172998",
-      "next_action": "화이자 대사 자산과 MASH 등록번호별 변경일 대조",
-      "next_retry_at": "2026-12-29T08:16:43.000Z",
-      "last_query": "site:clinicaltrials.gov/study/NCT07985666 OliX OLX10212-02 / site:clinicaltrials.gov/study/NCT05643118 OLX10212-01 / site:clinicaltrials.gov/study/NCT07327359 OLX72021-02"
+      "last_attempt_at": "2026-12-29T14:52:20Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. NCT07985666의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다. NCT05643118의 마지막 공개 갱신일은 2025-12-11로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다. NCT07327359의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다. 검증 162323172998 11월 3일 자료 12~14쪽 공개 웹 확인. 격리 브라우저 PDF 탐색 실패. 웹 등록처 인증 화면 및 API 접근 오류. 서버 162573992140에서 등록처 6건 일치. NCT07792954 외 5건은 12/29 갱신. 기준 파일 조회 실패로 실질 변경 미판정.",
+      "next_action": "등록처 이력 또는 서버 기준 자료에서 5개 시험 직전 모집·설계 정보 비교. 당일 발표는 별도 IR 확인.",
+      "next_retry_at": "2026-12-29T15:22:20.000Z",
+      "last_query": "site:pfizer.com \"December 29, 2026\" obesity GLP-1 Metsera | site:pfizer.com 2026 obesity PF oral amylin phase 3 Pfizer news December 2026 obesity MET | site:clinicaltrials.gov Pfizer obesity \"2026-12-29\" study first posted obesity PF-08653944"
     },
     {
       "source": "Pfizer 비만 파이프라인",
@@ -11340,12 +11348,21 @@
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://www.pfizer.com/science/drug-product-pipeline"
+        "https://www.pfizer.com/science/drug-product-pipeline",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
+        "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf",
+        "https://clinicaltrials.gov/study/NCT07575932"
       ],
-      "last_attempt_at": "2026-12-29T07:05:09Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-29T14:52:20Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 11월 3일 자료 12~14쪽 공개 웹 확인. 격리 브라우저 PDF 탐색 실패. 웹 등록처 인증 화면 및 API 접근 오류. 서버 162573992140에서 등록처 6건 일치. NCT07792954 외 5건은 12/29 갱신. 기준 파일 조회 실패로 실질 변경 미판정.",
+      "next_action": "등록처 이력 또는 서버 기준 자료에서 5개 시험 직전 모집·설계 정보 비교. 당일 발표는 별도 IR 확인.",
+      "next_retry_at": "2026-12-29T15:22:20.000Z",
+      "last_query": "site:pfizer.com \"December 29, 2026\" obesity GLP-1 Metsera | site:pfizer.com 2026 obesity PF oral amylin phase 3 Pfizer news December 2026 obesity MET | site:clinicaltrials.gov Pfizer obesity \"2026-12-29\" study first posted obesity PF-08653944"
     },
     {
       "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
