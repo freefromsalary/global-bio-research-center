@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T05:43:34Z",
+  "updated_at": "2026-12-29T07:12:54Z",
   "status": "partial",
   "items": [
     {
@@ -11171,6 +11171,297 @@
       "browser_job": 162281089072,
       "status": "partial",
       "reason": "공식 본문에서 비만 초기 자산의 보건경제·성과연구 책임자 직무와 12월 30일 지원 기한 확인. 격리 브라우저 403으로 발행 보류."
+    },
+    {
+      "source": "DART 국내 공시",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/",
+      "query": "site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "section": "news",
+      "url": "https://ddpharmatech.com/",
+      "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://www.anzctr.org.au/",
+      "query": "ANZCTR",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "EU CTIS",
+      "section": "clinical",
+      "url": "https://euclinicaltrials.eu/",
+      "query": "EU CTIS",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "WHO ICTRP",
+      "section": "clinical",
+      "url": "https://trialsearch.who.int/",
+      "query": "WHO ICTRP",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "한국 CRIS",
+      "section": "clinical",
+      "url": "https://cris.nih.go.kr/",
+      "query": "한국 CRIS",
+      "checked_at": "2026-12-29T07:04:54Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "중국 ChiCTR",
+      "section": "clinical",
+      "url": "https://www.chictr.org.cn/",
+      "query": "중국 ChiCTR",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "일본 jRCT",
+      "section": "clinical",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "query": "일본 jRCT",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "section": "social",
+      "url": "https://www.linkedin.com/",
+      "query": "site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+      "query": "site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29",
+      "checked_at": "2026-12-29T07:05:08Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "query": "site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18",
+      "checked_at": "2026-12-29T07:05:08Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "section": "news",
+      "url": "https://clinicaltrials.gov/",
+      "query": "site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "section": "news",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "query": "Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "中国 CDE 의약품 임상등록",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "query": "中国 CDE 의약품 임상등록",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "EPO 공식 Espacenet 법적 이벤트",
+      "section": "news",
+      "url": "https://worldwide.espacenet.com/",
+      "query": "EPO 공식 Espacenet 법적 이벤트",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "올릭스 공식 LinkedIn",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix",
+      "query": "올릭스 OLX702A OLX 2026년 12월 29일 기술이전",
+      "checked_at": "2026-12-29T07:05:12Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "www.pfizer.com",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "section": "news",
+      "query": "Pfizer / November 3, 2026 / Pipeline",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:20.535Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:07:20.535Z"
+    },
+    {
+      "source": "ddpharmatech.com",
+      "url": "https://ddpharmatech.com/",
+      "section": "news",
+      "query": "디앤디파마텍 / 자보페그두타이드 / AASLD 2026",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:22.844Z",
+      "status": "ok",
+      "reason": "기존 자보페그두타이드 학회 자료"
+    },
+    {
+      "source": "www.anzctr.org.au",
+      "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "section": "clinical",
+      "query": "OLX75016 / 16/09/2024 / 22/09/2026",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:42.239Z",
+      "status": "ok",
+      "reason": "올릭스 2024년 등록, 2026년 9월 갱신"
+    },
+    {
+      "source": "www.linkedin.com",
+      "url": "https://www.linkedin.com/company/olix",
+      "section": "news",
+      "query": "OLX702A / CSR / OliX",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:43.041Z",
+      "status": "ok",
+      "reason": "기존 CSR 중복 제외"
+    },
+    {
+      "source": "kind.krx.co.kr",
+      "url": "https://kind.krx.co.kr/",
+      "section": "news",
+      "query": "회사별검색 / 통합검색",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:45.353Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:08:45.353Z"
+    },
+    {
+      "source": "www.kipris.or.kr",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "section": "news",
+      "query": "지식재산정보 검색 / 특허",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:09:02.295Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 missing required evidence terms=01 state"
+    },
+    {
+      "source": "kind.krx.co.kr",
+      "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+      "section": "news",
+      "query": "회사별검색 / 통합검색",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:10.270Z",
+      "status": "partial",
+      "reason": "KIND 검색 화면만 확인"
+    },
+    {
+      "source": "www.kipris.or.kr",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "section": "news",
+      "query": "특허 / 지식재산정보",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:27.909Z",
+      "status": "partial",
+      "reason": "KIPRIS 검색 화면만 확인"
+    },
+    {
+      "source": "dart.fss.or.kr",
+      "url": "https://dart.fss.or.kr/dsab002/main.do",
+      "section": "news",
+      "query": "공시 / 회사명",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:29.950Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:11:29.950Z"
+    },
+    {
+      "source": "www.gsk.com",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "section": "news",
+      "query": "GSK / press releases",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:30.668Z",
+      "status": "partial",
+      "reason": "GSK 자료실 화면만 확인"
+    },
+    {
+      "source": "www.gilead.com",
+      "url": "https://www.gilead.com/news/news-details",
+      "section": "news",
+      "query": "Gilead / Press Releases",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:37.799Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 missing required evidence terms=10 state"
+    },
+    {
+      "source": "news.abbvie.com",
+      "url": "https://news.abbvie.com/",
+      "section": "news",
+      "query": "AbbVie / December 22, 2026 / trenibotE",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:38.103Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:11:38.103Z"
+    },
+    {
+      "source": "ir.madrigalpharma.com",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "section": "news",
+      "query": "Madrigal / December 21, 2026 / Rezdiffra / MASH",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:38.536Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:11:38.536Z"
+    },
+    {
+      "source": "키워드·채용·공시",
+      "section": "news",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일 | 올릭스 OLX702A OLX 2026년 12월 29일 기술이전 | Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026 | GSK Gilead AbbVie Madrigal MASH licensing acquisition December 29 2026 | site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026 | site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026 | site:clinicaltrials.gov \"2026-12-29\" MASH Pfizer obesity cardiovascular kidney ophthalmology | site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29 | site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29 | site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18 | site:patents.google.com \"2026-12-29\" \"OliX\" OR \"D&D Pharmatech\" | site:pubmed.ncbi.nlm.nih.gov \"2026 Dec 29\" ophthalmology cardiovascular obesity trial | site:careers.loreal.com recherche cuir chevelu follicule pileux technicien biologie | hair follicle skin organoids scientist research biology site:job-boards.greenhouse.io stem cells research scientist | site:careers.abbvie.com research scientist ophthalmology discovery retina translational jobs | \"2026-12-29\" 제약 임상 식약처 승인 site:pharmnews.com OR site:dailypharm.com OR site:medipana.com | \"2026.12.29\" 바이오 제약 신약 기술이전 site:newsis.com OR site:edaily.co.kr OR site:news1.kr | \"2026년 12월 29일\" site:samsungbiologics.com OR site:skbioscience.com OR site:hanmi.co.kr OR site:yuhan.co.kr | site:clinicaltrials.gov \"2026-12-28\" \"First Posted\" \"NCT08\" study diabetic metabolic obesity | site:clinicaltrials.gov \"NCT08\" \"2026-12-28\" first posted macular retina ocular renal cardiovascular | site:olixpharma.com OLX702A December 2026 올릭스 12월 | site:ddpharmatech.com \"2026.12\" DD01 DD18 | site:pfizer.com obesity oral MET-097o pipeline December 2026 | site:gsk.com OR site:gilead.com OR site:abbvie.com OR site:madrigalpharma.com MASH license \"December 29, 2026\" | site:linkedin.com/posts \"December 29, 2026\" obesity trial pharma biotech | site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
+      "status": "partial",
+      "reason": "공개 웹 검색. 검색 결과만으로 발행하지 않음."
     }
   ],
   "sessions": [
@@ -25713,6 +26004,306 @@
       "updated_at": "2026-12-29T05:43:34Z",
       "status": "partial",
       "summary": "GSK 에피모스퍼민의 만성콩팥병 2상 등록을 확인했습니다. 올릭스 기존 연구 4건은 검색어만 보완했습니다. 공시·특허 등 추가 확인 중입니다. 올릭스 14·15·23일 자료는 중복 제외했습니다. 유럽특허청 등록부의 요청 제한으로 권리 변동 확인은 남아 있습니다. 화이자 PF-08653944의 미국 등록번호 2개와 유럽 연구번호 1개를 검색어에 반영했습니다. 신규 임상으로 집계하지 않았습니다. 일본 후생노동성에서 화이자의 수면무호흡증 연구 두 건과 일본 비만 연구 한 건을 구분해 검색어에 추가했습니다. 모두 9~11월 등록 자료입니다. 디앤디파마텍 영문 자료에서 MET 계열 코드 7개를 확인했습니다. 경구용 MET-097o와 주사제 MET-097i는 별도로 관리합니다. 뉴로크린 유럽 공개문헌 두 건의 국제공개번호를 검색어에 반영했습니다. 신규 권리 변동으로 집계하지 않았습니다."
+    },
+    {
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "coverage": [
+        {
+          "source": "DART 국내 공시",
+          "section": "news",
+          "url": "https://dart.fss.or.kr/",
+          "query": "site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29",
+          "checked_at": "2026-12-29T07:04:52Z",
+          "status": "unverified",
+          "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+        },
+        {
+          "source": "디앤디파마텍 공식",
+          "section": "news",
+          "url": "https://ddpharmatech.com/",
+          "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일",
+          "checked_at": "2026-12-29T07:04:52Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "ANZCTR",
+          "section": "clinical",
+          "url": "https://www.anzctr.org.au/",
+          "query": "ANZCTR",
+          "checked_at": "2026-12-29T07:04:53Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "EU CTIS",
+          "section": "clinical",
+          "url": "https://euclinicaltrials.eu/",
+          "query": "EU CTIS",
+          "checked_at": "2026-12-29T07:04:53Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "WHO ICTRP",
+          "section": "clinical",
+          "url": "https://trialsearch.who.int/",
+          "query": "WHO ICTRP",
+          "checked_at": "2026-12-29T07:04:53Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "한국 CRIS",
+          "section": "clinical",
+          "url": "https://cris.nih.go.kr/",
+          "query": "한국 CRIS",
+          "checked_at": "2026-12-29T07:04:54Z",
+          "status": "unverified",
+          "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+        },
+        {
+          "source": "중국 ChiCTR",
+          "section": "clinical",
+          "url": "https://www.chictr.org.cn/",
+          "query": "중국 ChiCTR",
+          "checked_at": "2026-12-29T07:04:55Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "일본 jRCT",
+          "section": "clinical",
+          "url": "https://rctportal.mhlw.go.jp/",
+          "query": "일본 jRCT",
+          "checked_at": "2026-12-29T07:04:55Z",
+          "status": "unverified",
+          "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+        },
+        {
+          "source": "LinkedIn 공개 원문 검색",
+          "section": "social",
+          "url": "https://www.linkedin.com/",
+          "query": "site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026",
+          "checked_at": "2026-12-29T07:04:56Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "X 공개 원문 검색",
+          "section": "social",
+          "url": "https://x.com/",
+          "query": "site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026",
+          "checked_at": "2026-12-29T07:04:56Z",
+          "status": "unverified",
+          "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+        },
+        {
+          "source": "KIND 관심 기업 공시·IR",
+          "section": "news",
+          "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+          "query": "site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29",
+          "checked_at": "2026-12-29T07:05:08Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "KIPRIS 관심 자산·출원인 특허",
+          "section": "news",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+          "query": "site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18",
+          "checked_at": "2026-12-29T07:05:08Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "ClinicalTrials.gov 관심 자산 검색",
+          "section": "news",
+          "url": "https://clinicaltrials.gov/",
+          "query": "site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
+          "checked_at": "2026-12-29T07:05:09Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "Pfizer 비만 파이프라인",
+          "section": "news",
+          "url": "https://www.pfizer.com/science/drug-product-pipeline",
+          "query": "Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026",
+          "checked_at": "2026-12-29T07:05:09Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "中国 CDE 의약품 임상등록",
+          "section": "clinical",
+          "url": "https://www.chinadrugtrials.org.cn/",
+          "query": "中国 CDE 의약품 임상등록",
+          "checked_at": "2026-12-29T07:05:11Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "EPO 공식 Espacenet 법적 이벤트",
+          "section": "news",
+          "url": "https://worldwide.espacenet.com/",
+          "query": "EPO 공식 Espacenet 법적 이벤트",
+          "checked_at": "2026-12-29T07:05:11Z",
+          "status": "unverified",
+          "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+        },
+        {
+          "source": "올릭스 공식 LinkedIn",
+          "section": "social",
+          "url": "https://www.linkedin.com/company/olix",
+          "query": "올릭스 OLX702A OLX 2026년 12월 29일 기술이전",
+          "checked_at": "2026-12-29T07:05:12Z",
+          "status": "partial",
+          "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+        },
+        {
+          "source": "www.pfizer.com",
+          "url": "https://www.pfizer.com/science/drug-product-pipeline",
+          "section": "news",
+          "query": "Pfizer / November 3, 2026 / Pipeline",
+          "browser_job": 162318986270,
+          "checked_at": "2026-12-29T07:07:20.535Z",
+          "status": "unverified",
+          "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:07:20.535Z"
+        },
+        {
+          "source": "ddpharmatech.com",
+          "url": "https://ddpharmatech.com/",
+          "section": "news",
+          "query": "디앤디파마텍 / 자보페그두타이드 / AASLD 2026",
+          "browser_job": 162318986270,
+          "checked_at": "2026-12-29T07:07:22.844Z",
+          "status": "ok",
+          "reason": "기존 자보페그두타이드 학회 자료"
+        },
+        {
+          "source": "www.anzctr.org.au",
+          "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "section": "clinical",
+          "query": "OLX75016 / 16/09/2024 / 22/09/2026",
+          "browser_job": 162319602183,
+          "checked_at": "2026-12-29T07:08:42.239Z",
+          "status": "ok",
+          "reason": "올릭스 2024년 등록, 2026년 9월 갱신"
+        },
+        {
+          "source": "www.linkedin.com",
+          "url": "https://www.linkedin.com/company/olix",
+          "section": "news",
+          "query": "OLX702A / CSR / OliX",
+          "browser_job": 162319602183,
+          "checked_at": "2026-12-29T07:08:43.041Z",
+          "status": "ok",
+          "reason": "기존 CSR 중복 제외"
+        },
+        {
+          "source": "kind.krx.co.kr",
+          "url": "https://kind.krx.co.kr/",
+          "section": "news",
+          "query": "회사별검색 / 통합검색",
+          "browser_job": 162319602183,
+          "checked_at": "2026-12-29T07:08:45.353Z",
+          "status": "unverified",
+          "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:08:45.353Z"
+        },
+        {
+          "source": "www.kipris.or.kr",
+          "url": "https://www.kipris.or.kr/khome/main.do",
+          "section": "news",
+          "query": "지식재산정보 검색 / 특허",
+          "browser_job": 162319602183,
+          "checked_at": "2026-12-29T07:09:02.295Z",
+          "status": "unverified",
+          "reason": "격리 브라우저 개별 확인 실패 missing required evidence terms=01 state"
+        },
+        {
+          "source": "kind.krx.co.kr",
+          "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+          "section": "news",
+          "query": "회사별검색 / 통합검색",
+          "browser_job": 162320730787,
+          "checked_at": "2026-12-29T07:11:10.270Z",
+          "status": "partial",
+          "reason": "KIND 검색 화면만 확인"
+        },
+        {
+          "source": "www.kipris.or.kr",
+          "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+          "section": "news",
+          "query": "특허 / 지식재산정보",
+          "browser_job": 162320730787,
+          "checked_at": "2026-12-29T07:11:27.909Z",
+          "status": "partial",
+          "reason": "KIPRIS 검색 화면만 확인"
+        },
+        {
+          "source": "dart.fss.or.kr",
+          "url": "https://dart.fss.or.kr/dsab002/main.do",
+          "section": "news",
+          "query": "공시 / 회사명",
+          "browser_job": 162320730787,
+          "checked_at": "2026-12-29T07:11:29.950Z",
+          "status": "unverified",
+          "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:11:29.950Z"
+        },
+        {
+          "source": "www.gsk.com",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/",
+          "section": "news",
+          "query": "GSK / press releases",
+          "browser_job": 162320730787,
+          "checked_at": "2026-12-29T07:11:30.668Z",
+          "status": "partial",
+          "reason": "GSK 자료실 화면만 확인"
+        },
+        {
+          "source": "www.gilead.com",
+          "url": "https://www.gilead.com/news/news-details",
+          "section": "news",
+          "query": "Gilead / Press Releases",
+          "browser_job": 162320730787,
+          "checked_at": "2026-12-29T07:11:37.799Z",
+          "status": "unverified",
+          "reason": "격리 브라우저 개별 확인 실패 missing required evidence terms=10 state"
+        },
+        {
+          "source": "news.abbvie.com",
+          "url": "https://news.abbvie.com/",
+          "section": "news",
+          "query": "AbbVie / December 22, 2026 / trenibotE",
+          "browser_job": 162320730787,
+          "checked_at": "2026-12-29T07:11:38.103Z",
+          "status": "unverified",
+          "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:11:38.103Z"
+        },
+        {
+          "source": "ir.madrigalpharma.com",
+          "url": "https://ir.madrigalpharma.com/news-releases",
+          "section": "news",
+          "query": "Madrigal / December 21, 2026 / Rezdiffra / MASH",
+          "browser_job": 162320730787,
+          "checked_at": "2026-12-29T07:11:38.536Z",
+          "status": "unverified",
+          "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:11:38.536Z"
+        },
+        {
+          "source": "키워드·채용·공시",
+          "section": "news",
+          "checked_at": "2026-12-29T07:12:54Z",
+          "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일 | 올릭스 OLX702A OLX 2026년 12월 29일 기술이전 | Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026 | GSK Gilead AbbVie Madrigal MASH licensing acquisition December 29 2026 | site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026 | site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026 | site:clinicaltrials.gov \"2026-12-29\" MASH Pfizer obesity cardiovascular kidney ophthalmology | site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29 | site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29 | site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18 | site:patents.google.com \"2026-12-29\" \"OliX\" OR \"D&D Pharmatech\" | site:pubmed.ncbi.nlm.nih.gov \"2026 Dec 29\" ophthalmology cardiovascular obesity trial | site:careers.loreal.com recherche cuir chevelu follicule pileux technicien biologie | hair follicle skin organoids scientist research biology site:job-boards.greenhouse.io stem cells research scientist | site:careers.abbvie.com research scientist ophthalmology discovery retina translational jobs | \"2026-12-29\" 제약 임상 식약처 승인 site:pharmnews.com OR site:dailypharm.com OR site:medipana.com | \"2026.12.29\" 바이오 제약 신약 기술이전 site:newsis.com OR site:edaily.co.kr OR site:news1.kr | \"2026년 12월 29일\" site:samsungbiologics.com OR site:skbioscience.com OR site:hanmi.co.kr OR site:yuhan.co.kr | site:clinicaltrials.gov \"2026-12-28\" \"First Posted\" \"NCT08\" study diabetic metabolic obesity | site:clinicaltrials.gov \"NCT08\" \"2026-12-28\" first posted macular retina ocular renal cardiovascular | site:olixpharma.com OLX702A December 2026 올릭스 12월 | site:ddpharmatech.com \"2026.12\" DD01 DD18 | site:pfizer.com obesity oral MET-097o pipeline December 2026 | site:gsk.com OR site:gilead.com OR site:abbvie.com OR site:madrigalpharma.com MASH license \"December 29, 2026\" | site:linkedin.com/posts \"December 29, 2026\" obesity trial pharma biotech | site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
+          "status": "partial",
+          "reason": "공개 웹 검색. 검색 결과만으로 발행하지 않음."
+        }
+      ],
+      "updated_at": "2026-12-29T07:12:54Z",
+      "status": "partial",
+      "summary": "올릭스 OLX702A 임상보고서 수령 소식과 호주 등록 기록은 기존 자료로 확인했습니다. 디앤디파마텍의 학회 자료도 중복 제외했습니다. 화이자와 MASH 제휴, 국내 공시·특허 상세는 추가 확인 중입니다."
     }
   ],
   "pending_after_cutoff": [

@@ -1,0 +1,1133 @@
+{
+  "schema_version": 1,
+  "window": {
+    "start": "2026-12-28T23:00:00.000Z",
+    "end": "2026-12-29T07:00:00.000Z"
+  },
+  "report_date": "2026-12-29",
+  "slot": "PM",
+  "items": [
+    {
+      "id": "celltrion-ct-p77-ind-20261229",
+      "event_key": "celltrion:ct-p77:ind:20261229",
+      "content_hash": "fnv1a:98c70065",
+      "section": "news",
+      "kind": "regulatory",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "company": "셀트리온",
+      "drug": "CT-P77",
+      "nct": null,
+      "title": "셀트리온, 중증근무력증 후보 CT-P77의 한·미 1상 시험계획 제출",
+      "summary": "[사실] 셀트리온은 미국 FDA와 한국 식약처에 피하주사형 FcRn 억제제 CT-P77의 1상 시험계획을 제출했다고 29일 밝혔다. 미국 카이진에서 도입한 후보로, 건강한 성인에서 이상사례와 혈중 IgG 변화 등을 살필 계획이다. [해석] 자가항체의 재순환을 줄이는 기전을 사람에서 평가하기 위한 절차다. 임상 승인이나 첫 투약, 환자 대상 효능이 확인된 단계는 아니다. [시점] 공식 발표일은 12월 29일이며 원문의 정확한 게시 시각은 미확인이다.",
+      "highlight": "한국과 미국에 시험계획을 제출했다. 첫 단계에서는 건강한 성인을 대상으로 안전성과 혈중 IgG 변화를 평가할 계획이다.",
+      "sources": [
+        {
+          "label": "셀트리온 12월 29일 보도자료",
+          "url": "https://www.celltrion.com/ko-kr/company/media-center/press-release"
+        }
+      ],
+      "tags": [
+        "전신성 중증근무력증",
+        "FcRn",
+        "IND 제출",
+        "Celltrion",
+        "Kaigene"
+      ],
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162318986270,
+        "reviewed_at": "2026-12-29T07:07:15.936Z"
+      },
+      "published_at": null,
+      "first_discovered_at": null,
+      "collected_at": "2026-12-29T07:12:54Z",
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "규제",
+        "priority": 15
+      },
+      "discovery_date": "2026-12-29"
+    },
+    {
+      "id": "job-4731228005",
+      "event_key": "job:nutrafol:4731228005",
+      "content_hash": "fnv1a:d583e8b9",
+      "section": "social",
+      "kind": "job",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "company": "Nutrafol",
+      "drug": null,
+      "nct": null,
+      "title": "뉴트라폴, 모발 성장과 두피 건강을 연구할 세포·분자생물학 전문가 모집",
+      "summary": "[직무] 미국 원격 근무로 모발 성장에 관여하는 생물학적 표적을 발굴하고 외부 연구진과 세포·조직 및 오믹스 연구를 설계한다. [자격] 산업계 경험 3년 이상과 세포·분자생물학 전문성을 선호한다. 피부과학이나 모발 생물학 지식도 우대한다. [해석] 초기 표적 발굴과 연구 설계를 담당하며 특정 탈모 치료제의 임상 진입을 뜻하지 않는다. [시점] 최초 게시일과 수정일을 확인할 수 없어 현재 공고로만 소개한다.",
+      "highlight": "모발 성장과 두피 건강의 초기 연구 표적을 찾는 미국 원격 직무다. 세포·분자생물학과 오믹스 연구 경험이 관련된다.",
+      "sources": [
+        {
+          "label": "Nutrafol 공식 채용 4731228005",
+          "url": "https://job-boards.greenhouse.io/nutrafol/jobs/4731228005"
+        }
+      ],
+      "tags": [
+        "모발",
+        "두피",
+        "오믹스",
+        "미국 원격",
+        "현재 공고"
+      ],
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162318986270,
+        "reviewed_at": "2026-12-29T07:07:16.289Z"
+      },
+      "published_at": null,
+      "first_discovered_at": null,
+      "collected_at": "2026-12-29T07:12:54Z",
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "discovery_date": "2026-12-29",
+      "job": {
+        "id": "4731228005",
+        "field": "모발·두피 연구개발",
+        "expertise": "세포·분자생물학, 산업계 3년 이상 선호",
+        "status": "current_opening",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      }
+    },
+    {
+      "id": "job-R00155538",
+      "event_key": "job:abbvie:R00155538",
+      "content_hash": "fnv1a:91293026",
+      "section": "social",
+      "kind": "job",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "company": "AbbVie",
+      "drug": null,
+      "nct": null,
+      "title": "애브비, 영국 옥스퍼드 항체 발굴팀을 이끌 연구책임자 모집",
+      "summary": "[직무] 초기 표적 평가부터 항체 선별·최적화, 후보 선정까지 연구 전략과 인력 운영을 맡는다. [자격] 박사 학위 또는 이에 상응하는 항체 발굴 경험, 여러 바이오의약품 프로젝트를 이끈 전문성이 필요하다. [해석] 개별 실험 수행보다 항체 발굴 기술과 연구팀 운영에 책임을 두는 자리다. [시점] 최초 게시일과 수정일을 확인할 수 없어 현재 공고로만 소개한다.",
+      "highlight": "옥스퍼드에서 항체 후보 발굴 전략을 세우고 연구팀과 여러 프로젝트를 관리할 책임자를 찾는다.",
+      "sources": [
+        {
+          "label": "AbbVie 공식 채용 R00155538",
+          "url": "https://careers.abbvie.com/en/job/discovery-technologies-lead-in-oxford-england-jid-37057"
+        }
+      ],
+      "tags": [
+        "항체 발굴",
+        "옥스퍼드",
+        "연구 리더십",
+        "현재 공고"
+      ],
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162318986270,
+        "reviewed_at": "2026-12-29T07:07:17.073Z"
+      },
+      "published_at": null,
+      "first_discovered_at": null,
+      "collected_at": "2026-12-29T07:12:54Z",
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "discovery_date": "2026-12-29",
+      "job": {
+        "id": "R00155538",
+        "field": "항체 발굴 기술 총괄",
+        "expertise": "항체 발굴 및 대형 분자 연구 경험, 연구 조직 리더십",
+        "status": "current_opening",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      }
+    },
+    {
+      "id": "job-R00154844",
+      "event_key": "job:abbvie:R00154844",
+      "content_hash": "fnv1a:72e06ebd",
+      "section": "social",
+      "kind": "job",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "company": "AbbVie",
+      "drug": null,
+      "nct": null,
+      "title": "애브비, 미국 어바인에서 안과 임상개발을 총괄할 의사 모집",
+      "summary": "[직무] 안과 개발 프로그램의 임상 전략을 수립하고 여러 부서가 참여하는 연구를 이끈다. [자격] 의사 자격에 해당하는 학위와 제약업계·학계 등에서 임상시험 경험 5년 이상이 필요하다. 7년 이상을 우대한다. [해석] 안과 임상개발 책임자 공고로, 특정 약물의 임상 개시를 입증하지 않는다. [시점] 최초 게시일과 수정일을 확인할 수 없어 현재 공고로만 소개한다.",
+      "highlight": "캘리포니아 어바인에서 안과 임상 전략과 연구를 이끌 의사를 찾는다. 임상시험 경력은 최소 5년이다.",
+      "sources": [
+        {
+          "label": "AbbVie 공식 채용 R00154844",
+          "url": "https://careers.abbvie.com/en/job/senior-medical-director-eye-care-clinical-development-in-irvine-ca-jid-37052"
+        }
+      ],
+      "tags": [
+        "안과",
+        "임상개발",
+        "어바인",
+        "현재 공고"
+      ],
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162319602183,
+        "reviewed_at": "2026-12-29T07:08:39.218Z"
+      },
+      "published_at": null,
+      "first_discovered_at": null,
+      "collected_at": "2026-12-29T07:12:54Z",
+      "infographic": null,
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "채용·업계",
+        "priority": 45
+      },
+      "discovery_date": "2026-12-29",
+      "job": {
+        "id": "R00154844",
+        "field": "안과 임상개발 의학 총괄",
+        "expertise": "의학 학위와 임상시험 경험 5년 이상",
+        "status": "current_opening",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      }
+    },
+    {
+      "id": "job-R00154085",
+      "event_key": "job:abbvie:R00154085",
+      "content_hash": "fnv1a:a363e5e2",
+      "section": "social",
+      "kind": "job",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "company": "AbbVie",
+      "drug": null,
+      "nct": null,
+      "title": "애브비, 옥스퍼드에서 항체 선별과 단백질 공학을 담당할 선임연구원 모집",
+      "summary": "[직무] 항체 디스플레이와 B세포 기반 기술을 활용해 면역질환 치료 후보를 선별하고 분석법을 개선한다. [자격] 박사 학위 또는 동등한 실험 경험과 항체 발굴·단백질 공학·분자생물학 실무 역량이 필요하다. [해석] 같은 연구소의 팀 총괄 채용과 별도로 실험과 분석을 맡는 공고다. [시점] 최초 게시일과 수정일을 확인할 수 없어 현재 공고로만 소개한다.",
+      "highlight": "면역질환 항체 후보를 직접 선별하고 분석법을 개선하는 실험 중심 직무다.",
+      "sources": [
+        {
+          "label": "AbbVie 공식 채용 R00154085",
+          "url": "https://careers.abbvie.com/en/job/senior-scientist-antibody-discovery-discovery-technologies-in-oxford-england-jid-36379"
+        }
+      ],
+      "tags": [
+        "면역질환",
+        "항체 발굴",
+        "단백질 공학",
+        "옥스퍼드",
+        "현재 공고"
+      ],
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162319602183,
+        "reviewed_at": "2026-12-29T07:08:40.009Z"
+      },
+      "published_at": null,
+      "first_discovered_at": null,
+      "collected_at": "2026-12-29T07:12:54Z",
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "discovery_date": "2026-12-29",
+      "job": {
+        "id": "R00154085",
+        "field": "항체 발굴 선임연구원",
+        "expertise": "단백질 공학·분자생물학, 박사 또는 동등한 연구 경험",
+        "status": "current_opening",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "source": "BioSpace 바이오 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biospace.com/all-news.rss",
+      "query": "BioSpace 바이오 산업 뉴스",
+      "checked_at": "2026-12-29T07:04:43Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "BioPharma Dive 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "query": "BioPharma Dive 산업 뉴스",
+      "checked_at": "2026-12-29T07:04:43Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "section": "social",
+      "url": "https://www.biospace.com/job-trends.rss",
+      "query": "BioSpace 채용·조직 동향",
+      "checked_at": "2026-12-29T07:04:44Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "section": "news",
+      "url": "https://www.tga.gov.au/news/media-releases",
+      "query": "호주 TGA 공식 발표",
+      "checked_at": "2026-12-29T07:04:43Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "GlobeNewswire 바이오 전체 기업",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
+      "query": "GlobeNewswire 바이오 전체 기업",
+      "checked_at": "2026-12-29T07:04:45Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "GlobeNewswire 제약 전체 기업",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
+      "query": "GlobeNewswire 제약 전체 기업",
+      "checked_at": "2026-12-29T07:04:46Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/news-events/news-releases",
+      "query": "Adaptive 공식 실적·뉴스",
+      "checked_at": "2026-12-29T07:04:45Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/news-events/news-releases",
+      "query": "Harmony 공식 실적·뉴스",
+      "checked_at": "2026-12-29T07:04:45Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.cytokinetics.com/press-releases/",
+      "query": "Cytokinetics 공식 실적·뉴스",
+      "checked_at": "2026-12-29T07:04:47Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "section": "news",
+      "url": "https://www.lilly.com/news/press-releases",
+      "query": "Eli Lilly 공식 뉴스·실적",
+      "checked_at": "2026-12-29T07:04:47Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "section": "news",
+      "url": "https://investor.lilly.com/webcasts-and-presentations",
+      "query": "Eli Lilly 공식 IR 행사·컨콜",
+      "checked_at": "2026-12-29T07:04:48Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "ClinicalTrials.gov 대사",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+      "query": "site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" obesity placebo incretin diabetes",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "ClinicalTrials.gov 심혈관·신장",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+      "query": "site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" chronic kidney heart failure hypertension phase",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "ClinicalTrials.gov 안과",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+      "query": "site:clinicaltrials.gov/study \"2026-12-28\" retina glaucoma phase randomized \"First Posted\"",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "Arrowhead 공식 채용",
+      "checked_at": "2026-12-29T07:04:49Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "url": "https://www.novonordisk.com/investors.html",
+      "query": "Novo 공식 IR·실적·발표자료",
+      "checked_at": "2026-12-29T07:04:49Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "section": "news",
+      "url": "https://www.boehringer-ingelheim.com/",
+      "query": "Boehringer 공식 뉴스룸",
+      "checked_at": "2026-12-29T07:04:50Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "SBP 공식 공시",
+      "section": "news",
+      "url": "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/",
+      "query": "SBP 공식 공시",
+      "checked_at": "2026-12-29T07:04:50Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "section": "news",
+      "url": "https://ir.evommune.com/",
+      "query": "Evommune 공식 IR·공시",
+      "checked_at": "2026-12-29T07:04:50Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "section": "news",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/",
+      "query": "Reuters 독립 취재",
+      "checked_at": "2026-12-29T07:04:51Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "section": "news",
+      "url": "https://www.biospace.com/",
+      "query": "전문매체 BioSpace",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "section": "news",
+      "url": "https://www.fiercebiotech.com/",
+      "query": "전문매체 Fierce Biotech",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "DART 국내 공시",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/",
+      "query": "site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "section": "news",
+      "url": "https://ddpharmatech.com/",
+      "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://www.anzctr.org.au/",
+      "query": "ANZCTR",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "EU CTIS",
+      "section": "clinical",
+      "url": "https://euclinicaltrials.eu/",
+      "query": "EU CTIS",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "WHO ICTRP",
+      "section": "clinical",
+      "url": "https://trialsearch.who.int/",
+      "query": "WHO ICTRP",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "한국 CRIS",
+      "section": "clinical",
+      "url": "https://cris.nih.go.kr/",
+      "query": "한국 CRIS",
+      "checked_at": "2026-12-29T07:04:54Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "중국 ChiCTR",
+      "section": "clinical",
+      "url": "https://www.chictr.org.cn/",
+      "query": "중국 ChiCTR",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "일본 jRCT",
+      "section": "clinical",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "query": "일본 jRCT",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Madrigal 공식 채용",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "Novo 공식 채용",
+      "section": "social",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "Novo 공식 채용",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "section": "social",
+      "url": "https://www.linkedin.com/",
+      "query": "site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/",
+      "query": "Eli Lilly 공식 채용",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "section": "social",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "Pfizer 공식 채용",
+      "checked_at": "2026-12-29T07:04:57Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Roche 공식 채용",
+      "section": "social",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "Roche 공식 채용",
+      "checked_at": "2026-12-29T07:04:58Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "section": "social",
+      "url": "https://careers.bms.com/",
+      "query": "Bristol Myers Squibb 공식 채용",
+      "checked_at": "2026-12-29T07:04:58Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "GSK 공식 채용",
+      "section": "social",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "GSK 공식 채용",
+      "checked_at": "2026-12-29T07:04:59Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "section": "social",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "Genentech 공식 채용",
+      "checked_at": "2026-12-29T07:04:58Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "Alnylam Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-29T07:05:02Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+      "query": "Ionis Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-29T07:05:00Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "section": "social",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "Merck & Co. (MSD) 공식 채용",
+      "checked_at": "2026-12-29T07:05:01Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "Altimmune 공식 채용",
+      "checked_at": "2026-12-29T07:05:00Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "section": "social",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "Boehringer Ingelheim 공식 채용",
+      "checked_at": "2026-12-29T07:05:03Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "section": "social",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "AstraZeneca 공식 채용",
+      "checked_at": "2026-12-29T07:05:04Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "section": "social",
+      "url": "https://www.novartis.com/careers",
+      "query": "Novartis 공식 채용",
+      "checked_at": "2026-12-29T07:05:03Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "section": "social",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "Sanofi 공식 채용",
+      "checked_at": "2026-12-29T07:05:03Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "section": "social",
+      "url": "https://careers.amgen.com/",
+      "query": "Amgen 공식 채용",
+      "checked_at": "2026-12-29T07:05:05Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "section": "social",
+      "url": "https://www.gilead.com/careers",
+      "query": "Gilead Sciences 공식 채용",
+      "checked_at": "2026-12-29T07:05:05Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "section": "social",
+      "url": "https://careers.regeneron.com/",
+      "query": "Regeneron 공식 채용",
+      "checked_at": "2026-12-29T07:05:06Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.vrtx.com/careers/",
+      "query": "Vertex Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-29T07:05:05Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "section": "social",
+      "url": "https://www.careers.jnj.com/",
+      "query": "Johnson & Johnson 공식 채용",
+      "checked_at": "2026-12-29T07:05:07Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "section": "social",
+      "url": "https://careers.loreal.com/en/research-innovation-careers",
+      "query": "site:careers.loreal.com recherche cuir chevelu follicule pileux technicien biologie",
+      "checked_at": "2026-12-29T07:05:07Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+      "query": "site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29",
+      "checked_at": "2026-12-29T07:05:08Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "query": "site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18",
+      "checked_at": "2026-12-29T07:05:08Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "section": "news",
+      "url": "https://clinicaltrials.gov/",
+      "query": "site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "section": "news",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "query": "Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "section": "social",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "section": "social",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "checked_at": "2026-12-29T07:05:10Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "中国 CDE 의약품 임상등록",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "query": "中国 CDE 의약품 임상등록",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "EPO 공식 Espacenet 법적 이벤트",
+      "section": "news",
+      "url": "https://worldwide.espacenet.com/",
+      "query": "EPO 공식 Espacenet 법적 이벤트",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "unverified",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인."
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "section": "social",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "CSIRO 공식 바이오 연구 채용",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "query": "Manifold Bio 신경과학·대사 연구 채용",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "올릭스 공식 LinkedIn",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix",
+      "query": "올릭스 OLX702A OLX 2026년 12월 29일 기술이전",
+      "checked_at": "2026-12-29T07:05:12Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "url": "https://careers.abbvie.com/en/jobs",
+      "query": "site:careers.abbvie.com research scientist ophthalmology discovery retina translational jobs",
+      "checked_at": "2026-12-29T07:05:12Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료."
+    },
+    {
+      "source": "www.celltrion.com",
+      "url": "https://www.celltrion.com/ko-kr/company/media-center/press-release",
+      "section": "news",
+      "query": "셀트리온 / CT-P77 / 2026.12.29 / IND / 자가면역질환",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:15.936Z",
+      "status": "ok",
+      "reason": "셀트리온 IND 제출. 09시 31분 국내 보도와 날짜 대조."
+    },
+    {
+      "source": "job-boards.greenhouse.io",
+      "url": "https://job-boards.greenhouse.io/nutrafol/jobs/4731228005",
+      "section": "social",
+      "query": "Nutrafol / Research and Innovation Scientist / hair biology / 3+ years",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:16.289Z",
+      "status": "ok",
+      "reason": "직무와 자격 확인. 게시일 미상."
+    },
+    {
+      "source": "careers.abbvie.com",
+      "url": "https://careers.abbvie.com/en/job/discovery-technologies-lead-in-oxford-england-jid-37057",
+      "section": "social",
+      "query": "AbbVie / R00155538 / Discovery Technologies Lead / antibody discovery / Apply",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:17.073Z",
+      "status": "ok",
+      "reason": "직무와 자격 확인. 게시일 미상."
+    },
+    {
+      "source": "careers.abbvie.com",
+      "url": "https://careers.abbvie.com/job/senior-medical-director-eye-care-clinical-development-in-irvine-ca-jid-37052",
+      "section": "social",
+      "query": "AbbVie / R00154844 / Eye Care Clinical Development / 5 years / Apply",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:18.287Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:07:18.287Z"
+    },
+    {
+      "source": "careers.abbvie.com",
+      "url": "https://careers.abbvie.com/job/senior-scientist-antibody-discovery-discovery-technologies-in-oxford-england-jid-36379",
+      "section": "social",
+      "query": "AbbVie / R00154085 / Antibody Discovery / protein engineering / Apply",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:19.484Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:07:19.484Z"
+    },
+    {
+      "source": "www1.hkexnews.hk",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800035.pdf",
+      "section": "clinical",
+      "query": "IBI302 / December 28, 2026 / accepted for review / 72.8% / non-inferior",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:20.300Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 navigation failed 2026-12-29T07:07:20.30"
+    },
+    {
+      "source": "www.pfizer.com",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "section": "news",
+      "query": "Pfizer / November 3, 2026 / Pipeline",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:20.535Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:07:20.535Z"
+    },
+    {
+      "source": "ddpharmatech.com",
+      "url": "https://ddpharmatech.com/",
+      "section": "news",
+      "query": "디앤디파마텍 / 자보페그두타이드 / AASLD 2026",
+      "browser_job": 162318986270,
+      "checked_at": "2026-12-29T07:07:22.844Z",
+      "status": "ok",
+      "reason": "기존 자보페그두타이드 학회 자료"
+    },
+    {
+      "source": "careers.abbvie.com",
+      "url": "https://careers.abbvie.com/en/job/senior-medical-director-eye-care-clinical-development-in-irvine-ca-jid-37052",
+      "section": "social",
+      "query": "AbbVie / R00154844 / Eye Care Clinical Development / 5 years / Apply",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:39.218Z",
+      "status": "ok",
+      "reason": "직무와 자격 확인. 게시일 미상."
+    },
+    {
+      "source": "careers.abbvie.com",
+      "url": "https://careers.abbvie.com/en/job/senior-scientist-antibody-discovery-discovery-technologies-in-oxford-england-jid-36379",
+      "section": "social",
+      "query": "AbbVie / R00154085 / Antibody Discovery / protein engineering / Apply",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:40.009Z",
+      "status": "ok",
+      "reason": "직무와 자격 확인. 게시일 미상."
+    },
+    {
+      "source": "www.hkexnews.hk",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800035.pdf",
+      "section": "clinical",
+      "query": "IBI302 / December 28, 2026 / accepted for review / 72.8% / non-inferior",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:40.729Z",
+      "status": "ok",
+      "reason": "전일 이노벤트 공시에 지연 반영"
+    },
+    {
+      "source": "www.anzctr.org.au",
+      "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "section": "clinical",
+      "query": "OLX75016 / 16/09/2024 / 22/09/2026",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:42.239Z",
+      "status": "ok",
+      "reason": "올릭스 2024년 등록, 2026년 9월 갱신"
+    },
+    {
+      "source": "www.linkedin.com",
+      "url": "https://www.linkedin.com/company/olix",
+      "section": "news",
+      "query": "OLX702A / CSR / OliX",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:43.041Z",
+      "status": "ok",
+      "reason": "기존 CSR 중복 제외"
+    },
+    {
+      "source": "kind.krx.co.kr",
+      "url": "https://kind.krx.co.kr/",
+      "section": "news",
+      "query": "회사별검색 / 통합검색",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:08:45.353Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:08:45.353Z"
+    },
+    {
+      "source": "www.kipris.or.kr",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "section": "news",
+      "query": "지식재산정보 검색 / 특허",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:09:02.295Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 missing required evidence terms=01 state"
+    },
+    {
+      "source": "clinicaltrials.gov",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05972473",
+      "section": "clinical",
+      "query": "NCT05972473 / IBI302 / Innovent",
+      "browser_job": 162319602183,
+      "checked_at": "2026-12-29T07:09:02.526Z",
+      "status": "ok",
+      "reason": "STAR 연구 최초 공개 2023년"
+    },
+    {
+      "source": "job-boards.greenhouse.io",
+      "url": "https://job-boards.greenhouse.io/nutrafol",
+      "section": "social",
+      "query": "Nutrafol / Research and Innovation Scientist / Remote",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:06.083Z",
+      "status": "ok",
+      "reason": "뉴트라폴 공고 목록"
+    },
+    {
+      "source": "kind.krx.co.kr",
+      "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+      "section": "news",
+      "query": "회사별검색 / 통합검색",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:10.270Z",
+      "status": "partial",
+      "reason": "KIND 검색 화면만 확인"
+    },
+    {
+      "source": "www.kipris.or.kr",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "section": "news",
+      "query": "특허 / 지식재산정보",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:27.909Z",
+      "status": "partial",
+      "reason": "KIPRIS 검색 화면만 확인"
+    },
+    {
+      "source": "dart.fss.or.kr",
+      "url": "https://dart.fss.or.kr/dsab002/main.do",
+      "section": "news",
+      "query": "공시 / 회사명",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:29.950Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 200 2026-12-29T07:11:29.950Z"
+    },
+    {
+      "source": "www.gsk.com",
+      "url": "https://www.gsk.com/en-gb/media/press-releases/",
+      "section": "news",
+      "query": "GSK / press releases",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:30.668Z",
+      "status": "partial",
+      "reason": "GSK 자료실 화면만 확인"
+    },
+    {
+      "source": "www.gilead.com",
+      "url": "https://www.gilead.com/news/news-details",
+      "section": "news",
+      "query": "Gilead / Press Releases",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:37.799Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 missing required evidence terms=10 state"
+    },
+    {
+      "source": "news.abbvie.com",
+      "url": "https://news.abbvie.com/",
+      "section": "news",
+      "query": "AbbVie / December 22, 2026 / trenibotE",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:38.103Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:11:38.103Z"
+    },
+    {
+      "source": "ir.madrigalpharma.com",
+      "url": "https://ir.madrigalpharma.com/news-releases",
+      "section": "news",
+      "query": "Madrigal / December 21, 2026 / Rezdiffra / MASH",
+      "browser_job": 162320730787,
+      "checked_at": "2026-12-29T07:11:38.536Z",
+      "status": "unverified",
+      "reason": "격리 브라우저 개별 확인 실패 HTTP 403 2026-12-29T07:11:38.536Z"
+    },
+    {
+      "source": "글로벌 뉴스·임상·전문지",
+      "section": "news",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "query": "biotech pharmaceuticals licensing deal trial results approval \"December 29, 2026\" Asia Europe pharma | \"Dec. 29, 2026\" pharma biotech announces clinical trial results GlobeNewswire China Japan | 2026年12月29日 新薬 製薬 承認 臨床試験 提携 発表 | 2026年12月29日 创新药 获批 临床 交易 授权 生物医药 公告 | 2026.12.29 제약 바이오 기술이전 임상 허가 공시 오늘 | \"December 29, 2026\" biotechnology earnings call financial results pharma license businesswire | \"29 December 2026\" clinical trial kidney cardiovascular obesity ophthalmology phase 3 results | site:hkexnews.hk 2026/1229 pharmaceutical voluntary announcement clinical drug December 29 2026 | site:reuters.com OR site:fiercebiotech.com OR site:biopharmadive.com pharma drug after:2026-12-28 | \"December 29, 2026\" Lilly Novo Nordisk Roche AstraZeneca Novartis drug approval China | site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" obesity placebo incretin diabetes | site:clinicaltrials.gov/study \"2026-12-28\" retina glaucoma phase randomized \"First Posted\" | site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" chronic kidney heart failure hypertension phase | site:clinicaltrials.gov/study \"2026-12-28\" \"Pfizer\" obesity OR MASH OR \"GSK\" | site:hkexnews.hk \"29 December 2026\" \"PHARMACEUTICAL\" \"voluntary announcement\" clinical study 29 December | \"29 December 2026\" drug approval license China pharmaceutical agreement Hong Kong new drug news | \"2026年12月29日\" 获批 临床试验 新药 药品 中国生物制药 石药 恒瑞 翰森 | \"2026년 12월 29일\" 바이오 임상 승인 식약처 신약 제약 | site:prtimes.jp \"2026年12月29日\" 製薬 医薬品 治験 新薬 | site:asx.com.au \"29 December 2026\" biotech trial phase results | site:celltrion.com CT-P77 2026.12.29 셀트리온 1상 신청 | site:celltrion.com CT-P77 FDA IND December 29 2026 | site:hkexnews.hk 2026/1229 \"DRUG\" 29 December 2026 pharmaceutical clinical trial | site:cninfo.com.cn \"2026-12-29\" 药品 临床试验批准通知书 | \"2026年12月29日\" \"临床\" 医药 生物 交易 12月29日上午 港股 早间公告 新药 | \"2026-12-29\" 港股 早间公告 12月29日午间公告 药业 新药 | \"2026년 12월 29일\" \"임상\" 셀트리온 외 국내 바이오 신약 29일 발표 기술이전 | \"Dec 29, 2026\" Korea biotech drug partnership Korea Biomedical Review Celltrion pharmaceutical South Korea | site:clinicaltrials.gov/study \"2026-12-29\" \"NCT08\" phase 3 study | site:hkexnews.hk \"December 28, 2026\" Innovent efdamrofusp IBI302 28 December 08:00",
+      "status": "partial",
+      "reason": "공개 웹 검색. 검색 결과만으로 발행하지 않음."
+    },
+    {
+      "source": "키워드·채용·공시",
+      "section": "news",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일 | 올릭스 OLX702A OLX 2026년 12월 29일 기술이전 | Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026 | GSK Gilead AbbVie Madrigal MASH licensing acquisition December 29 2026 | site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026 | site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026 | site:clinicaltrials.gov \"2026-12-29\" MASH Pfizer obesity cardiovascular kidney ophthalmology | site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29 | site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29 | site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18 | site:patents.google.com \"2026-12-29\" \"OliX\" OR \"D&D Pharmatech\" | site:pubmed.ncbi.nlm.nih.gov \"2026 Dec 29\" ophthalmology cardiovascular obesity trial | site:careers.loreal.com recherche cuir chevelu follicule pileux technicien biologie | hair follicle skin organoids scientist research biology site:job-boards.greenhouse.io stem cells research scientist | site:careers.abbvie.com research scientist ophthalmology discovery retina translational jobs | \"2026-12-29\" 제약 임상 식약처 승인 site:pharmnews.com OR site:dailypharm.com OR site:medipana.com | \"2026.12.29\" 바이오 제약 신약 기술이전 site:newsis.com OR site:edaily.co.kr OR site:news1.kr | \"2026년 12월 29일\" site:samsungbiologics.com OR site:skbioscience.com OR site:hanmi.co.kr OR site:yuhan.co.kr | site:clinicaltrials.gov \"2026-12-28\" \"First Posted\" \"NCT08\" study diabetic metabolic obesity | site:clinicaltrials.gov \"NCT08\" \"2026-12-28\" first posted macular retina ocular renal cardiovascular | site:olixpharma.com OLX702A December 2026 올릭스 12월 | site:ddpharmatech.com \"2026.12\" DD01 DD18 | site:pfizer.com obesity oral MET-097o pipeline December 2026 | site:gsk.com OR site:gilead.com OR site:abbvie.com OR site:madrigalpharma.com MASH license \"December 29, 2026\" | site:linkedin.com/posts \"December 29, 2026\" obesity trial pharma biotech | site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
+      "status": "partial",
+      "reason": "공개 웹 검색. 검색 결과만으로 발행하지 않음."
+    }
+  ],
+  "section_status": {
+    "news": {
+      "message": "셀트리온의 한·미 1상 시험계획 제출을 확인했습니다. 승인과 첫 투약은 별도 단계입니다."
+    },
+    "clinical": {
+      "message": "오후 등록처 대조가 진행 중입니다. 이노벤트의 습성 황반변성 치료제 심사 접수는 발표일인 28일 오후에 보완했습니다."
+    },
+    "social": {
+      "message": "뉴트라폴과 애브비의 현재 공고 4건입니다. 최초 게시일이 불분명해 신규로 집계하지 않았습니다."
+    }
+  },
+  "display_mode": "research",
+  "updated_at": "2026-12-29T07:12:54Z",
+  "status": "partial"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T06:57:06Z",
+  "updated_at": "2026-12-29T07:12:54Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10147,6 +10147,1326 @@
       "next_action": "다른 직무번호 및 공식 채용 목록 대조",
       "next_retry_at": "2026-12-29T03:51:22.000Z",
       "last_query": "site:regeneron.wd1.myworkdayjobs.com OR site:careers.regeneron.com R53272 ECEP associate scientist"
+    },
+    {
+      "source": "BioSpace 바이오 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biospace.com/all-news.rss",
+      "query": "BioSpace 바이오 산업 뉴스",
+      "checked_at": "2026-12-29T07:04:43Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-0",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.biospace.com/all-news.rss"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:43Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "BioPharma Dive 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "query": "BioPharma Dive 산업 뉴스",
+      "checked_at": "2026-12-29T07:04:43Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-1",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.biopharmadive.com/feeds/news/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:43Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "section": "social",
+      "url": "https://www.biospace.com/job-trends.rss",
+      "query": "BioSpace 채용·조직 동향",
+      "checked_at": "2026-12-29T07:04:44Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-2",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.biospace.com/job-trends.rss"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:44Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "section": "news",
+      "url": "https://www.tga.gov.au/news/media-releases",
+      "query": "호주 TGA 공식 발표",
+      "checked_at": "2026-12-29T07:04:43Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-3",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.tga.gov.au/news/media-releases"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:43Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "GlobeNewswire 바이오 전체 기업",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
+      "query": "GlobeNewswire 바이오 전체 기업",
+      "checked_at": "2026-12-29T07:04:45Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-4",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://rss.globenewswire.com/en/news/healthcare/biotechnology"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:45Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "GlobeNewswire 제약 전체 기업",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
+      "query": "GlobeNewswire 제약 전체 기업",
+      "checked_at": "2026-12-29T07:04:46Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-5",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:46Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/news-events/news-releases",
+      "query": "Adaptive 공식 실적·뉴스",
+      "checked_at": "2026-12-29T07:04:45Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-6",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://investors.adaptivebiotech.com/news-events/news-releases"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:45Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/news-events/news-releases",
+      "query": "Harmony 공식 실적·뉴스",
+      "checked_at": "2026-12-29T07:04:45Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-7",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://ir.harmonybiosciences.com/news-events/news-releases"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:45Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.cytokinetics.com/press-releases/",
+      "query": "Cytokinetics 공식 실적·뉴스",
+      "checked_at": "2026-12-29T07:04:47Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-8",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://ir.cytokinetics.com/press-releases/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:47Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "section": "news",
+      "url": "https://www.lilly.com/news/press-releases",
+      "query": "Eli Lilly 공식 뉴스·실적",
+      "checked_at": "2026-12-29T07:04:47Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-9",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.lilly.com/news/press-releases"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:47Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "section": "news",
+      "url": "https://investor.lilly.com/webcasts-and-presentations",
+      "query": "Eli Lilly 공식 IR 행사·컨콜",
+      "checked_at": "2026-12-29T07:04:48Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-10",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://investor.lilly.com/webcasts-and-presentations"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:48Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 대사",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+      "query": "site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" obesity placebo incretin diabetes",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-11",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10"
+      ],
+      "last_attempt_at": "2026-12-29T07:12:54Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 심혈관·신장",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+      "query": "site:clinicaltrials.gov/study \"2026-12-28\" \"First Posted\" chronic kidney heart failure hypertension phase",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-12",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10"
+      ],
+      "last_attempt_at": "2026-12-29T07:12:54Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 안과",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10",
+      "query": "site:clinicaltrials.gov/study \"2026-12-28\" retina glaucoma phase randomized \"First Posted\"",
+      "checked_at": "2026-12-29T07:12:54Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-13",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=10"
+      ],
+      "last_attempt_at": "2026-12-29T07:12:54Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "Arrowhead 공식 채용",
+      "checked_at": "2026-12-29T07:04:49Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-14",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:49Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "url": "https://www.novonordisk.com/investors.html",
+      "query": "Novo 공식 IR·실적·발표자료",
+      "checked_at": "2026-12-29T07:04:49Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-15",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.novonordisk.com/investors.html"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:49Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "section": "news",
+      "url": "https://www.boehringer-ingelheim.com/",
+      "query": "Boehringer 공식 뉴스룸",
+      "checked_at": "2026-12-29T07:04:50Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-16",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.boehringer-ingelheim.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:50Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "SBP 공식 공시",
+      "section": "news",
+      "url": "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/",
+      "query": "SBP 공식 공시",
+      "checked_at": "2026-12-29T07:04:50Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-17",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:50Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "section": "news",
+      "url": "https://ir.evommune.com/",
+      "query": "Evommune 공식 IR·공시",
+      "checked_at": "2026-12-29T07:04:50Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-18",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://ir.evommune.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:50Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "section": "news",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/",
+      "query": "Reuters 독립 취재",
+      "checked_at": "2026-12-29T07:04:51Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-19",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.reuters.com/business/healthcare-pharmaceuticals/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:51Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "section": "news",
+      "url": "https://www.biospace.com/",
+      "query": "전문매체 BioSpace",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-20",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.biospace.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:52Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "section": "news",
+      "url": "https://www.fiercebiotech.com/",
+      "query": "전문매체 Fierce Biotech",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-21",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.fiercebiotech.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:52Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "DART 국내 공시",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/",
+      "query": "site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-22",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://dart.fss.or.kr/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:52Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "section": "news",
+      "url": "https://ddpharmatech.com/",
+      "query": "디앤디파마텍 DD01 자보페그두타이드 DD18 UCN2 2026년 12월 29일",
+      "checked_at": "2026-12-29T07:04:52Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-23",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://ddpharmatech.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:52Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://www.anzctr.org.au/",
+      "query": "ANZCTR",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-24",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.anzctr.org.au/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:53Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "EU CTIS",
+      "section": "clinical",
+      "url": "https://euclinicaltrials.eu/",
+      "query": "EU CTIS",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-25",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://euclinicaltrials.eu/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:53Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "WHO ICTRP",
+      "section": "clinical",
+      "url": "https://trialsearch.who.int/",
+      "query": "WHO ICTRP",
+      "checked_at": "2026-12-29T07:04:53Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-26",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://trialsearch.who.int/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:53Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "한국 CRIS",
+      "section": "clinical",
+      "url": "https://cris.nih.go.kr/",
+      "query": "한국 CRIS",
+      "checked_at": "2026-12-29T07:04:54Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-27",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://cris.nih.go.kr/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:54Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "중국 ChiCTR",
+      "section": "clinical",
+      "url": "https://www.chictr.org.cn/",
+      "query": "중국 ChiCTR",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-28",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.chictr.org.cn/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:55Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "일본 jRCT",
+      "section": "clinical",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "query": "일본 jRCT",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-29",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://rctportal.mhlw.go.jp/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:55Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Madrigal 공식 채용",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-30",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:55Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "section": "social",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "Novo 공식 채용",
+      "checked_at": "2026-12-29T07:04:55Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-31",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.novonordisk.com/careers.html"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:55Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "section": "social",
+      "url": "https://www.linkedin.com/",
+      "query": "site:linkedin.com/posts \"OliX\" OR \"D&D Pharmatech\" UCN2 December 2026",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-32",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.linkedin.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:56Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "site:x.com \"OLX702A\" OR \"zabopegdutide\" December 2026",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-33",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://x.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:56Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/",
+      "query": "Eli Lilly 공식 채용",
+      "checked_at": "2026-12-29T07:04:56Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-34",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.lilly.com/us/en/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:56Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "section": "social",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "Pfizer 공식 채용",
+      "checked_at": "2026-12-29T07:04:57Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-35",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.pfizer.com/about/careers/join-us"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:57Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "section": "social",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "Roche 공식 채용",
+      "checked_at": "2026-12-29T07:04:58Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-36",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.roche.com/global/en/search-results"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:58Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "section": "social",
+      "url": "https://careers.bms.com/",
+      "query": "Bristol Myers Squibb 공식 채용",
+      "checked_at": "2026-12-29T07:04:58Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-37",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.bms.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:58Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "section": "social",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "GSK 공식 채용",
+      "checked_at": "2026-12-29T07:04:59Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-38",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.gsk.com/en-gb/careers/"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:59Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "section": "social",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "Genentech 공식 채용",
+      "checked_at": "2026-12-29T07:04:58Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-39",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.gene.com/us/en/search-results"
+      ],
+      "last_attempt_at": "2026-12-29T07:04:58Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "Alnylam Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-29T07:05:02Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-40",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.alnylam.com/careers#jsblk-search"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:02Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+      "query": "Ionis Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-29T07:05:00Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-41",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q="
+      ],
+      "last_attempt_at": "2026-12-29T07:05:00Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "section": "social",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "Merck & Co. (MSD) 공식 채용",
+      "checked_at": "2026-12-29T07:05:01Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-42",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://jobs.merck.com/us/en"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:01Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "Altimmune 공식 채용",
+      "checked_at": "2026-12-29T07:05:00Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-43",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://altimmune.applicantpro.com/jobs/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:00Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "section": "social",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "Boehringer Ingelheim 공식 채용",
+      "checked_at": "2026-12-29T07:05:03Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-44",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.boehringer-ingelheim.com/careers"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:03Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "section": "social",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "AstraZeneca 공식 채용",
+      "checked_at": "2026-12-29T07:05:04Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-45",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.astrazeneca.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:04Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "section": "social",
+      "url": "https://www.novartis.com/careers",
+      "query": "Novartis 공식 채용",
+      "checked_at": "2026-12-29T07:05:03Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-46",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.novartis.com/careers"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:03Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "section": "social",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "Sanofi 공식 채용",
+      "checked_at": "2026-12-29T07:05:03Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-47",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://jobs.sanofi.com/en"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:03Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "section": "social",
+      "url": "https://careers.amgen.com/",
+      "query": "Amgen 공식 채용",
+      "checked_at": "2026-12-29T07:05:05Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-48",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.amgen.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:05Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "section": "social",
+      "url": "https://www.gilead.com/careers",
+      "query": "Gilead Sciences 공식 채용",
+      "checked_at": "2026-12-29T07:05:05Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-49",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.gilead.com/careers"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:05Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "section": "social",
+      "url": "https://careers.regeneron.com/",
+      "query": "Regeneron 공식 채용",
+      "checked_at": "2026-12-29T07:05:06Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-50",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.regeneron.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:06Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.vrtx.com/careers/",
+      "query": "Vertex Pharmaceuticals 공식 채용",
+      "checked_at": "2026-12-29T07:05:05Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-51",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.vrtx.com/careers/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:05Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "section": "social",
+      "url": "https://www.careers.jnj.com/",
+      "query": "Johnson & Johnson 공식 채용",
+      "checked_at": "2026-12-29T07:05:07Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-52",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.careers.jnj.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:07Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "section": "social",
+      "url": "https://careers.loreal.com/en/research-innovation-careers",
+      "query": "site:careers.loreal.com recherche cuir chevelu follicule pileux technicien biologie",
+      "checked_at": "2026-12-29T07:05:07Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-53",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.loreal.com/en/research-innovation-careers"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:07Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+      "query": "site:kind.krx.co.kr 올릭스 디앤디파마텍 2026-12-29",
+      "checked_at": "2026-12-29T07:05:08Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-54",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:08Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "query": "site:kipris.or.kr 올릭스 디앤디파마텍 UCN2 DD18",
+      "checked_at": "2026-12-29T07:05:08Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-55",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:08Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "section": "news",
+      "url": "https://clinicaltrials.gov/",
+      "query": "site:clinicaltrials.gov/study \"December 2026\" OLX702A OR zabopegdutide OR DD01 OR MET-097o",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-56",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:09Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "section": "news",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "query": "Pfizer obesity oral MET-097i MET-097o PF-08653944 acquisition December 29 2026",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-57",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.pfizer.com/science/drug-product-pipeline"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:09Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "section": "social",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "checked_at": "2026-12-29T07:05:09Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-58",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:09Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "section": "social",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "checked_at": "2026-12-29T07:05:10Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-59",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:10Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "中国 CDE 의약품 임상등록",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "query": "中国 CDE 의약품 임상등록",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-60",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.chinadrugtrials.org.cn/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:11Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "EPO 공식 Espacenet 법적 이벤트",
+      "section": "news",
+      "url": "https://worldwide.espacenet.com/",
+      "query": "EPO 공식 Espacenet 법적 이벤트",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "pending",
+      "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "id": "20261229-PM-check-61",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://worldwide.espacenet.com/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:11Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
+      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
+      "next_retry_at": "2026-12-29T07:22:54.000Z"
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "section": "social",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "CSIRO 공식 바이오 연구 채용",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-62",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://jobs.csiro.au/go/Science/7829200/"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:11Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "query": "Manifold Bio 신경과학·대사 연구 채용",
+      "checked_at": "2026-12-29T07:05:11Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-63",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://job-boards.greenhouse.io/manifoldbio"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:11Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "올릭스 공식 LinkedIn",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix",
+      "query": "올릭스 OLX702A OLX 2026년 12월 29일 기술이전",
+      "checked_at": "2026-12-29T07:05:12Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-64",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://www.linkedin.com/company/olix"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:12Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "url": "https://careers.abbvie.com/en/jobs",
+      "query": "site:careers.abbvie.com research scientist ophthalmology discovery retina translational jobs",
+      "checked_at": "2026-12-29T07:05:12Z",
+      "status": "partial",
+      "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "id": "20261229-PM-check-65",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
+      "attempted_routes": [
+        "https://careers.abbvie.com/en/jobs"
+      ],
+      "last_attempt_at": "2026-12-29T07:05:12Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
+      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
+      "next_retry_at": "2026-12-29T08:12:54.000Z"
     }
   ],
   "completed_evidence": [

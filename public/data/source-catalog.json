@@ -449,6 +449,15 @@
       "company": "AbbVie",
       "url": "https://careers.abbvie.com/en/jobs",
       "mode": "web_review"
+    },
+    {
+      "name": "Nutrafol 모발·두피 과학 연구 채용",
+      "company": "Nutrafol",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/nutrafol",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 채용 목록과 개별 공고를 격리 브라우저로 확인. 웹 조사 대상."
     }
   ]
 }
