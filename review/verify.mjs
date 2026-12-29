@@ -2,7 +2,7 @@ import {spawnSync} from 'node:child_process';
 import { chromium } from 'playwright';
 import {readFileSync} from 'node:fs';
 const checks=JSON.parse(readFileSync('review/official.json'));
-const hosts=new Set(["www.madrigalpharma.com","www.celltrion.com","www1.hkexnews.hk","ddpharmatech.com","www.en.sbpgroup.com","www.boehringer-ingelheim.com","ir.cytokinetics.com","careers.astrazeneca.com","jobs.sanofi.com","pfizer.wd1.myworkdayjobs.com","rctportal.mhlw.go.jp","www.jnj.com","www.blackstone.com","www.businesswire.com","www.abbvieclinicaltrials.com","euclinicaltrials.eu","careers.lilly.com","www.epo.org","job-boards.greenhouse.io","www.sec.gov","www.kelun-biotech.com","en.kintor.com.cn","www.hkexnews.hk","asia.tools.euroland.com","cfi.net.cn","www.kintor.com.cn","static.cninfo.com.cn","www.inventisbio.com","stock.cfi.cn","cn.investing.com","www.yuhan.co.kr","arrowheadpharma.com","altimmune.com","altimmune.applicantpro.com","www.uu.nl","jobs.csiro.au","werkenbij.amsterdamumc.org","www.prnewswire.com","www.gilead.com","ascopubs.org","rss.globenewswire.com","investors.adaptivebiotech.com","ir.harmonybiosciences.com","careers.abbvie.com","jobs.smartrecruiters.com","opportunities.alnylam.com","recruiting.ultipro.com","gilead.wd1.myworkdayjobs.com","vrtx.wd501.myworkdayjobs.com","www.careers.jnj.com","t.me","dart.fss.or.kr","www.olixpharma.com","www.linkedin.com","www.gsk-studyregister.com","en.yaopharma.com","www.gsk.com","www.pfizer.com","madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
+const hosts=new Set(["www.pfizerclinicaltrials.com","www.madrigalpharma.com","www.celltrion.com","www1.hkexnews.hk","ddpharmatech.com","www.en.sbpgroup.com","www.boehringer-ingelheim.com","ir.cytokinetics.com","careers.astrazeneca.com","jobs.sanofi.com","pfizer.wd1.myworkdayjobs.com","rctportal.mhlw.go.jp","www.jnj.com","www.blackstone.com","www.businesswire.com","www.abbvieclinicaltrials.com","euclinicaltrials.eu","careers.lilly.com","www.epo.org","job-boards.greenhouse.io","www.sec.gov","www.kelun-biotech.com","en.kintor.com.cn","www.hkexnews.hk","asia.tools.euroland.com","cfi.net.cn","www.kintor.com.cn","static.cninfo.com.cn","www.inventisbio.com","stock.cfi.cn","cn.investing.com","www.yuhan.co.kr","arrowheadpharma.com","altimmune.com","altimmune.applicantpro.com","www.uu.nl","jobs.csiro.au","werkenbij.amsterdamumc.org","www.prnewswire.com","www.gilead.com","ascopubs.org","rss.globenewswire.com","investors.adaptivebiotech.com","ir.harmonybiosciences.com","careers.abbvie.com","jobs.smartrecruiters.com","opportunities.alnylam.com","recruiting.ultipro.com","gilead.wd1.myworkdayjobs.com","vrtx.wd501.myworkdayjobs.com","www.careers.jnj.com","t.me","dart.fss.or.kr","www.olixpharma.com","www.linkedin.com","www.gsk-studyregister.com","en.yaopharma.com","www.gsk.com","www.pfizer.com","madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
@@ -56,6 +56,29 @@ try {
     if(new URL(url).hostname==='clinicaltrials.gov' && /^\/api\/v2\/studies\/NCT\d{8}$/.test(studyPath)){
       const protocol=(await res.json())?.protocolSection;
       if(protocol?.identificationModule?.nctId===studyPath.split('/').pop()){
+        const org=protocol.identificationModule.orgStudyIdInfo?.id;
+        if(/^C649[0-9]{4}$/.test(org)) result+=' sponsorID='+org;
+        try {
+          const baseline=JSON.parse(await readFileSync('public/data/clinical-baseline.json','utf8'));
+          const target=protocol.identificationModule.nctId;
+          let found=false;
+          function inspect(row,key){
+            if(!row||typeof row!=='object'||found)return;
+            if(row.nct===target||key===target){
+              const b=row.clinical||row;
+              if(b.last_updated_date&&/^\d{4}-\d{2}-\d{2}$/.test(b.last_updated_date)){
+                result+=' archived='+b.last_updated_date;
+                if(/^[A-Z_]{2,40}$/.test(b.status)) result+=' priorState='+b.status;
+                const count=b.enrollment?.count??b.enrollment;
+                if(Number.isInteger(count))result+=' priorCount='+count;
+                found=true;return;
+              }
+            }
+            for(const [k,x] of Object.entries(row))inspect(x,k);
+          }
+          inspect(baseline,'');
+          if(!found) result+=' archived=noDatedMatch';
+        }catch{result+=' archived=readError'}
         const n=protocol.designModule?.enrollmentInfo;
         if(Number.isInteger(n?.count)&&n.type==='ESTIMATED') result+=' planned='+n.count;
         const state=protocol.statusModule?.overallStatus;

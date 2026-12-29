@@ -1,5 +1,27 @@
 [
   {
+    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+    "id": "20261229-PM-cn-pf-0",
+    "terms": [
+      "Pfizer",
+      "berobenatide",
+      "China",
+      "placebo",
+      "Zhenjiang"
+    ]
+  },
+  {
+    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+    "id": "20261229-PM-cn-pf-1",
+    "terms": [
+      "Pfizer",
+      "berobenatide",
+      "China",
+      "placebo",
+      "59 weeks"
+    ]
+  },
+  {
     "id": "20261229-PM-NCT07575932",
     "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
     "terms": [
