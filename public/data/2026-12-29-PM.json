@@ -1385,6 +1385,49 @@
       "checked_at": "2026-12-29T14:32:34.274Z",
       "status": "ok",
       "reason": "일반 웹에서 DART 직접 판독 실패. 격리 브라우저로 접수번호와 공시 본문 대조. 국내 신청. 15시 45분 공시 색인 기준. 정확한 원문 시각 미확인."
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/external/dst/irReference/18772/%5B%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%5D%20DD01%20%EC%9E%84%EC%83%81%202%EC%83%81%20%EA%B2%B0%EA%B3%BC%20%EB%B0%9C%ED%91%9C_48week_%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C_20260611.pdf",
+      "routes": [
+        "https://kind.krx.co.kr/external/dst/irReference/18772/%5B%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%5D%20DD01%20%EC%9E%84%EC%83%81%202%EC%83%81%20%EA%B2%B0%EA%B3%BC%20%EB%B0%9C%ED%91%9C_48week_%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C_20260611.pdf",
+        "https://kind.krx.co.kr/external/dst/irReference/17985/%5B%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%5D%20IR%20%EC%9E%90%EB%A3%8C_202602_NH%20%ED%95%B4%EC%99%B8IR.pdf",
+        "https://kind.krx.co.kr/external/dst/irReference/18699/%5B%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%5D%20IR%20%EC%9E%90%EB%A3%8C_20260604_DD01%2048week.pdf"
+      ],
+      "query": "site:kind.krx.co.kr/external/dst/irReference/ 디앤디파마텍 DD01 DD18 2026 | site:kind.krx.co.kr \"디앤디파마텍\" \"2026.12.29\"",
+      "checked_at": "2026-12-29T14:41:56Z",
+      "browser_checks": [
+        {
+          "job": 162567655639,
+          "id": "20261229-PM-kind-dd01-history",
+          "result": "navigation failed",
+          "at": "2026-12-29T14:40:44.959Z"
+        },
+        {
+          "job": 162568103013,
+          "id": "20261229-PM-kind-dd01-feb",
+          "result": "navigation failed",
+          "at": "2026-12-29T14:41:28.493Z"
+        }
+      ],
+      "status": "partial",
+      "reason": "KIND 디앤디파마텍 DD01 자료는 6월 11일 48주 결과 및 2월 IR로 과거 자료임을 공개 웹 본문에서 확인. 두 PDF의 서버 브라우저 탐색 실패. 6월 4일 대체본 웹 접근 실패. 12월 29일 공시 여부 미확인."
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
+      "routes": [
+        "https://www.kipris.or.kr/khome/search/searchResult.do",
+        "https://kipris.or.kr/khome/main.do",
+        "https://patents.google.com/patent/KR20230039783A/ko"
+      ],
+      "query": "site:kipris.or.kr 디앤디파마텍 유로코르틴 2 또는 올릭스 2026.12.29 | site:patentscope.wipo.int \"D&D PHARMATECH\" \"UCN2\" urocortin | site:patents.google.com \"디앤디파마텍\" 유로코르틴 UCN2 DD18 | site:patentscope.wipo.int \"OLIX\" 2026 hair siRNA 2026 December",
+      "checked_at": "2026-12-29T14:41:56Z",
+      "browser_checks": [],
+      "status": "partial",
+      "reason": "KIPRIS 검색·홈 웹 접근 실패. WIPO 검색에서 해당 본문 미확보. Google Patents의 디앤디파마텍 KR20230039783A는 2023년 3월 21일 공개 자료. DD18 연계 및 권리 변동 미확인. 신규 제외."
     }
   ],
   "section_status": {
@@ -1399,6 +1442,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T14:33:13Z",
+  "updated_at": "2026-12-29T14:41:56Z",
   "status": "partial"
 }
