@@ -1,6 +1,49 @@
 {
   "items": [
     {
+      "id": "cstone-CS2009-20261228-call",
+      "event_key": "cstone:cs2009:20261228:investor-call-announcement",
+      "content_hash": "fnv1a:12b97f22",
+      "section": "news",
+      "kind": "investor_event",
+      "title": "시스톤, 1월 JP모건 행사 후 CS2009 임상 데이터와 제휴 논의 현황 공개 예정",
+      "summary": "[사실] 시스톤은 2027년 1월 11~14일 JP모건 헬스케어 콘퍼런스에서 PD-1·VEGF·CTLA-4를 표적으로 하는 삼중특이항체 CS2009의 잠재 파트너들과 협의할 계획이다. 행사 종료 다음 주에 임상 데이터와 향후 개발 계획, 글로벌 사업개발 진행 상황을 설명하는 투자자 컨콜을 예고했다. [해석] 후속 발표에서 확인할 핵심은 임상 결과와 협상 진척도다. 계약 체결이나 데이터 공개는 아직 이번 공시로 확인되지 않았다. [시점] 12월 28일 홍콩 공시와 현지 점심시간 보도를 기준으로 오후 회차에 지연 반영했다. 정확한 공시 시각은 미확인이다.",
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "company": "CStone Pharmaceuticals",
+      "drug": "CS2009",
+      "nct": null,
+      "highlight": "JP모건 행사 다음 주에 삼중특이항체의 임상 데이터와 제휴 논의 진행 상황을 공개할 예정이다.",
+      "sources": [
+        {
+          "label": "홍콩거래소 시스톤 공시 12월 28일",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800204_c.pdf"
+        }
+      ],
+      "tags": [
+        "CS2009",
+        "삼중특이항체",
+        "컨콜 예고",
+        "사업개발",
+        "지연 보완"
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-29T06:57:06Z",
+      "first_discovered_at": "2026-12-29T06:55:25Z",
+      "infographic": null,
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162313968591,
+        "reviewed_at": "2026-12-29T06:56:22.439Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "임상개발",
+        "priority": 35
+      }
+    },
+    {
       "section": "clinical",
       "kind": "trial",
       "title": "노보 노디스크, NNC1741-0001 1상 모집 시작으로 등록 상태 변경",
@@ -25786,7 +25829,7 @@
   "report_date": "2026-12-28",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-29T00:27:53Z",
+  "updated_at": "2026-12-29T06:57:06Z",
   "window": {
     "start": "2026-12-27T23:00:00.000Z",
     "end": "2026-12-28T07:00:00.000Z"
@@ -26344,11 +26387,21 @@
       "checked_at": "2026-12-29T00:27:02.134Z",
       "status": "unverified",
       "reason": "애브비 기존 연구 안내는 공개 웹에서 확인했으나 격리 브라우저에서 403. 최신 상태는 미국 등록처에서 확인했다."
+    },
+    {
+      "source": "HKEX 02616",
+      "section": "news",
+      "status": "ok",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800204_c.pdf",
+      "checked_at": "2026-12-29T06:57:06Z",
+      "query": "CS2009 2026-12-28 基石藥業",
+      "browser_job": 162313968591,
+      "reason": "공시 본문 5개 항목 일치. 컨콜 예정으로 분류. 원문 시각 미상."
     }
   ],
   "section_status": {
     "news": {
-      "message": "산테라의 일본 희귀의약품 지정 발표를 지연 보완했습니다."
+      "message": "산테라의 일본 희귀의약품 지정 발표를 지연 보완했습니다. 시스톤의 1월 투자자 컨콜 예고를 추가했습니다."
     },
     "clinical": {
       "message": "최초 공개 6건과 이전 저장본에서 모집·완료 상태가 달라진 2건을 구분했습니다. 28일 등록처 공개 시각은 제공되지 않았습니다."

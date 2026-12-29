@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T06:12:45Z",
+  "updated_at": "2026-12-29T06:57:06Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -9039,15 +9039,17 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-13",
-      "last_attempt_at": "2026-12-29T00:38:17Z",
+      "last_attempt_at": "2026-12-29T06:57:06Z",
       "attempted_routes": [
-        "https://www.boehringer-ingelheim.com/"
+        "https://www.boehringer-ingelheim.com/",
+        "https://www.boehringer-ingelheim.com/media-stories/press-releases",
+        "https://www.boehringer-ingelheim.com/us/media/press-releases"
       ],
-      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분.",
+      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분. 베링거의 바이오의약품 위탁개발 관련 발표는 12월 9일입니다. 격리 브라우저 403. 대상 구간 추가 공시는 미확인입니다. 162313530738",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 보도자료·발행사 공시 본문 및 시각 비교",
-      "next_retry_at": "2026-12-29T01:38:17.000Z",
-      "last_query": "site:boehringer-ingelheim.com \"December 28, 2026\" pharma press releases"
+      "next_action": "베링거 독일어판 공식 보도자료의 공개일 확인",
+      "next_retry_at": "2026-12-29T07:57:06.000Z",
+      "last_query": "\"Boehringer Ingelheim\" after:2026-12-27 before:2026-12-30 announcement trial partnership"
     },
     {
       "source": "SBP 공식 공시",
@@ -9060,15 +9062,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-14",
-      "last_attempt_at": "2026-12-29T00:38:17Z",
+      "last_attempt_at": "2026-12-29T06:57:06Z",
       "attempted_routes": [
         "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/"
       ],
-      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분.",
+      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분. 시노바이오팜의 CLDN18.2 ADC 발표는 12월 16일입니다. 격리 브라우저에서 목록 대조. 대상 구간 추가 공시는 미확인입니다. 162313530738",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 보도자료·발행사 공시 본문 및 시각 비교",
-      "next_retry_at": "2026-12-29T01:38:17.000Z",
-      "last_query": "site:sbpgroup.com \"2026-12-28\" pharmaceutical announcement OR 28 December 2026"
+      "next_action": "홍콩 거래소 01177 발행인별 공시 시각 대조",
+      "next_retry_at": "2026-12-29T07:57:06.000Z",
+      "last_query": "\"中國生物製藥\" \"2026年12月28日\" 1177 公告 site:hkexnews.hk"
     },
     {
       "source": "Evommune 공식 IR·공시",
@@ -9081,15 +9083,16 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-15",
-      "last_attempt_at": "2026-12-29T00:38:17Z",
+      "last_attempt_at": "2026-12-29T06:57:06Z",
       "attempted_routes": [
-        "https://ir.evommune.com/"
+        "https://ir.evommune.com/",
+        "https://www.sec.gov/Archives/edgar/data/2044725/000119312526493176/evmn-20261210.htm"
       ],
-      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분.",
+      "evidence": "도메인 검색으로 해당 구간의 발표 시점 및 사건 확인 불충분. 에보뮨의 최고 의학책임자 교체 공시상 사건일은 12월 10일입니다. 격리 브라우저 403. 대상 구간 추가 공시는 미확인입니다. 162313530738",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 보도자료·발행사 공시 본문 및 시각 비교",
-      "next_retry_at": "2026-12-29T01:38:17.000Z",
-      "last_query": "site:ir.evommune.com \"December 28, 2026\" news press release"
+      "next_action": "에보뮨 IR 보도자료와 EDGAR 등록번호 2044725 대조",
+      "next_retry_at": "2026-12-29T07:57:06.000Z",
+      "last_query": "\"Evommune\" \"Dec. 28, 2026\" EVMN investor relations after:2026-12-27 before:2026-12-30"
     },
     {
       "source": "Reuters 독립 취재",

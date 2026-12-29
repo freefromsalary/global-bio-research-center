@@ -3139,6 +3139,36 @@
       "checked_at": "2026-12-29T06:12:08.685Z",
       "status": "partial",
       "reason": "공식 목록과 상세에서 직무 및 경력을 확인했습니다. 최초 게시일은 미확인입니다."
+    },
+    {
+      "source": "SBP 공식 공시",
+      "section": "news",
+      "url": "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/",
+      "query": "\"中國生物製藥\" \"2026年12月28日\" 1177 公告 site:hkexnews.hk",
+      "checked_at": "2026-12-29T06:57:06Z",
+      "browser_job": 162313530738,
+      "status": "partial",
+      "reason": "시노바이오팜의 CLDN18.2 ADC 발표는 12월 16일입니다. 격리 브라우저에서 목록 대조. 대상 구간 추가 공시는 미확인입니다."
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "section": "news",
+      "url": "https://www.sec.gov/Archives/edgar/data/2044725/000119312526493176/evmn-20261210.htm",
+      "query": "\"Evommune\" \"Dec. 28, 2026\" EVMN investor relations after:2026-12-27 before:2026-12-30",
+      "checked_at": "2026-12-29T06:57:06Z",
+      "browser_job": 162313530738,
+      "status": "partial",
+      "reason": "에보뮨의 최고 의학책임자 교체 공시상 사건일은 12월 10일입니다. 격리 브라우저 403. 대상 구간 추가 공시는 미확인입니다."
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "section": "news",
+      "url": "https://www.boehringer-ingelheim.com/media-stories/press-releases",
+      "query": "\"Boehringer Ingelheim\" after:2026-12-27 before:2026-12-30 announcement trial partnership",
+      "checked_at": "2026-12-29T06:57:06Z",
+      "browser_job": 162313530738,
+      "status": "partial",
+      "reason": "베링거의 바이오의약품 위탁개발 관련 발표는 12월 9일입니다. 격리 브라우저 403. 대상 구간 추가 공시는 미확인입니다."
     }
   ],
   "section_status": {
@@ -3153,6 +3183,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T06:12:45Z",
+  "updated_at": "2026-12-29T06:57:05.000Z",
   "status": "partial"
 }
