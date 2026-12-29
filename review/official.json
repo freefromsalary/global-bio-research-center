@@ -1,82 +1,40 @@
 [
   {
-    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
-    "id": "20261229-PM-cn-pf-0",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3587577NWA1/document.html",
+    "id": "20261229-PM-epo-0",
     "terms": [
-      "Pfizer",
-      "berobenatide",
-      "China",
-      "placebo",
-      "Zhenjiang"
+      "OliX Pharmaceuticals",
+      "18758086.5",
+      "01.01.2020",
+      "hair loss"
     ]
   },
   {
-    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
-    "id": "20261229-PM-cn-pf-1",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4400094NWA1/document.html",
+    "id": "20261229-PM-epo-1",
     "terms": [
-      "Pfizer",
-      "berobenatide",
-      "China",
-      "placebo",
-      "59 weeks"
+      "D&D Pharmatech",
+      "22867718.3",
+      "17.07.2024",
+      "excipient"
     ]
   },
   {
-    "id": "20261229-PM-NCT07575932",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+    "url": "https://register.epo.org/application?number=EP18758086&lng=en&tab=main",
+    "id": "20261229-PM-epo-2",
     "terms": [
-      "NCT07575932",
-      "Pfizer",
-      "PF-08653945",
-      "SOLIS-1"
+      "OliX",
+      "EP3587577",
+      "Status"
     ]
   },
   {
-    "id": "20261229-PM-NCT07794774",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+    "url": "https://register.epo.org/application?number=EP22867718&lng=en&tab=main",
+    "id": "20261229-PM-epo-3",
     "terms": [
-      "NCT07794774",
-      "Pfizer",
-      "berobenatide",
-      "VESPER-JM"
-    ]
-  },
-  {
-    "id": "20261229-PM-NCT07792954",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
-    "terms": [
-      "NCT07792954",
-      "Pfizer",
-      "berobenatide"
-    ]
-  },
-  {
-    "id": "20261229-PM-NCT07874633",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
-    "terms": [
-      "NCT07874633",
-      "Pfizer",
-      "berobenatide"
-    ]
-  },
-  {
-    "id": "20261229-PM-NCT07823608",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
-    "terms": [
-      "NCT07823608",
-      "Pfizer",
-      "berobenatide",
-      "VESPER-OSA"
-    ]
-  },
-  {
-    "id": "20261229-PM-NCT07881757",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
-    "terms": [
-      "NCT07881757",
-      "Pfizer",
-      "berobenatide",
-      "VESPER-OSA"
+      "Pharmatech",
+      "EP4400094",
+      "Status"
     ]
   }
 ]
