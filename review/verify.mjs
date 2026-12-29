@@ -95,6 +95,8 @@ try {
       const filing=text.match(/(?:\(21\)|Application number)\D{0,60}((?:\d[ ]*){8}\.\d)/i);
       const publication=text.match(/(?:\(43\)|Date of publication)\D{0,80}(\d{2}\.\d{2}\.\d{4})/i);
       const wo=text.match(/(?:\(87\)|International publication number)[\s\S]{0,140}?WO\s*(\d{4})\s*\/\s*(\d{6})/i);
+      const grant=text.match(/\(45\)[^\d]{0,170}(\d{2}\.\d{2}\.\d{4})/i);
+      if(grant) result+=' grantMention='+grant[1];
       if(wo) result+=' family=WO'+wo[1]+wo[2];
       if(filing) result+=' filing='+filing[1].replace(/ /g,'');
       if(publication) result+=' published='+publication[1];
