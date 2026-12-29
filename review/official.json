@@ -1,37 +1,16 @@
 [
   {
-    "url": "https://altimmune.com/careers/",
+    "id": "20261229-PM-vesper6-jp",
+    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260113",
     "terms": [
-      "Altimmune",
-      "VIEW JOB LISTINGS"
-    ],
-    "id": "20261229-PM-jobboard-0"
-  },
-  {
-    "url": "https://altimmune.applicantpro.com/jobs/",
-    "terms": [
-      "Altimmune",
-      "Jobs"
-    ],
-    "id": "20261229-PM-jobboard-1"
-  },
-  {
-    "url": "https://www.madrigalpharma.com/careers-culture/",
-    "terms": [
-      "Madrigal",
-      "Explore Job Opportunities",
-      "MASH"
-    ],
-    "id": "20261229-PM-jobboard-2"
-  },
-  {
-    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Director-Global-Clinical-Safety-Scientist_JR_000777",
-    "terms": [
-      "Madrigal",
-      "JR_000777",
-      "Clinical Safety Scientist",
-      "Apply"
-    ],
-    "id": "20261229-PM-jobboard-3"
+      "jRCT2051260113",
+      "C6491013",
+      "VESPER-6",
+      "PF-08653944",
+      "ファイザー",
+      "2026年7月17日",
+      "2026年11月18日",
+      "韓国"
+    ]
   }
 ]
