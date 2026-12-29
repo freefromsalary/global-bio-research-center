@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:27:53Z",
+  "updated_at": "2026-12-29T00:47:36Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -244,7 +244,17 @@
         "NCT07089823",
         "NCT07311850",
         "NCT07400653",
-        "2026-525318-75-00"
+        "2026-525318-75-00",
+        "jRCT2031260628",
+        "C6491020",
+        "VESPER-OSA 1",
+        "jRCT2051260176",
+        "C6491033",
+        "VESPER-JM",
+        "MET097",
+        "jRCT2031260655",
+        "C6491021",
+        "VESPER-OSA 2"
       ],
       "companies": [
         "Pfizer",
@@ -294,6 +304,18 @@
         {
           "label": "PF-08653944 · 2026-525318-75-00",
           "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00"
+        },
+        {
+          "label": "일본 후생노동성 · VESPER-OSA 1 · C6491020",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628"
+        },
+        {
+          "label": "일본 후생노동성 · VESPER-JM · C6491033",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176"
+        },
+        {
+          "label": "일본 후생노동성 · VESPER-OSA 2 · C6491021",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655"
         }
       ]
     },

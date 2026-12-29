@@ -1779,6 +1779,100 @@
       "checked_at": "2026-12-29T00:38:17Z",
       "status": "unverified",
       "reason": "BioSpace 검색에서 올린 인수 종결 발견. J&J 공식 원문에서 확인. 채용 탐색은 별도 진행."
+    },
+    {
+      "section": "clinical",
+      "source": "일본 후생노동성 임상연구정보포털",
+      "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+      "query": "jRCT2031260628 / C6491020 / 2026年10月27日 / VESPER-OSA 1 / PF-08653944 / Berobenatide / ファイザー / MET-097i",
+      "status": "ok",
+      "checked_at": "2026-12-29T00:47:08.149Z",
+      "browser_job": 162152120309,
+      "reason": "VESPER-OSA 1의 등록일 2026年10月27日 및 PF-08653944 별칭 대조. 과거 연구로 검색어에만 반영."
+    },
+    {
+      "section": "clinical",
+      "source": "일본 후생노동성 임상연구정보포털",
+      "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+      "query": "jRCT2051260176 / C6491033 / 2026年9月17日 / VESPER-JM / PF-08653944 / Berobenatide / ファイザー / MET097",
+      "status": "ok",
+      "checked_at": "2026-12-29T00:47:08.928Z",
+      "browser_job": 162152120309,
+      "reason": "VESPER-JM의 등록일 2026年9月17日 및 PF-08653944 별칭 대조. 과거 연구로 검색어에만 반영."
+    },
+    {
+      "section": "clinical",
+      "source": "일본 후생노동성 임상연구정보포털",
+      "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
+      "query": "jRCT2031260655 / C6491021 / 2026年11月6日 / VESPER-OSA 2 / PF-08653944 / Berobenatide / ファイザー / MET-097i",
+      "status": "ok",
+      "checked_at": "2026-12-29T00:47:09.761Z",
+      "browser_job": 162152120309,
+      "reason": "VESPER-OSA 2의 등록일 2026年11月6日 및 PF-08653944 별칭 대조. 과거 연구로 검색어에만 반영."
+    },
+    {
+      "source": "ANZCTR",
+      "query": "site:anzctr.org.au \"OLX\" \"OLX75016\" obesity OLX72021 trial",
+      "reason": "호주 OLX75016-01 환자군 등록 원문의 마지막 갱신은 9월 22일이다. 추가 등록은 미확인.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "clinical"
+    },
+    {
+      "source": "WHO ICTRP",
+      "query": "site:trialsearch.who.int \"PF-08653944\" OR \"OLX10212\" OR \"DD01\" obesity",
+      "reason": "도메인 검색에서 대상 회차 개별 원문 확인 불충분.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "clinical"
+    },
+    {
+      "source": "한국 CRIS",
+      "query": "site:cris.nih.go.kr \"디앤디파마텍\" OR \"올릭스\" OR \"DD01\" 임상",
+      "reason": "도메인 검색에서 대상 회차 개별 원문 확인 불충분.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "clinical"
+    },
+    {
+      "source": "중국 ChiCTR",
+      "query": "site:chictr.org.cn \"PF-08653944\" OR \"MET-097i\" OR \"OLX702A\"",
+      "reason": "도메인 검색에서 대상 회차 개별 원문 확인 불충분.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "clinical"
+    },
+    {
+      "source": "일본 jRCT",
+      "query": "site:jrct.mhlw.go.jp \"PF-08653944\" obesity Japan study",
+      "reason": "일본 등록처의 상세 조회 실패 후 후생노동성에서 기존 시험 3건을 대조했다. 추가 변동 여부는 미확인.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "clinical"
+    },
+    {
+      "source": "일본 jRCT",
+      "query": "site:jrct.mhlw.go.jp \"ABBV-295\" study Japan",
+      "reason": "일본 등록처의 상세 조회 실패 후 후생노동성에서 기존 시험 3건을 대조했다. 추가 변동 여부는 미확인.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "clinical"
+    },
+    {
+      "source": "中国 CDE 의약품 임상등록",
+      "query": "site:chinadrugtrials.org.cn \"PF-08653944\" OR \"MET-097i\" 肥胖",
+      "reason": "도메인 검색에서 대상 회차 개별 원문 확인 불충분.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "clinical"
+    },
+    {
+      "source": "DART 국내 공시",
+      "query": "site:dart.fss.or.kr 226950 올릭스 12월 2026 28일 유상증자",
+      "reason": "도메인 검색에서 대상 회차 개별 원문 확인 불충분.",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:47:36Z",
+      "section": "news"
     }
   ],
   "section_status": {
@@ -1793,6 +1887,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T00:38:17Z",
+  "updated_at": "2026-12-29T00:47:36Z",
   "status": "partial"
 }
