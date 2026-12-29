@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:21:53Z",
+  "updated_at": "2026-12-29T17:38:32Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -11503,19 +11503,26 @@
       "url": "https://job-boards.greenhouse.io/manifoldbio",
       "query": "Manifold Bio 신경과학·대사 연구 채용",
       "checked_at": "2026-12-29T07:05:11Z",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
       "id": "20261229-PM-check-63",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://job-boards.greenhouse.io/manifoldbio"
+        "https://job-boards.greenhouse.io/manifoldbio",
+        "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5267857007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/4815948007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5336167007"
       ],
-      "last_attempt_at": "2026-12-29T07:05:11Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-29T15:30:50.897Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. Manifold Bio 공식 채용 목록 15건의 최초 게시일과 수정일을 구분했습니다. 가장 최근 최초 게시는 한국시간 12월 24일 05시 44분으로 29일 오후 구간에 신규 게시된 현행 공고는 없습니다. 5건의 상세 본문과 111개 보고서를 대조했습니다. 신경·대사 약리학 5295048007과 올리고 접합체 분석 5318995007은 각각 27일과 29일 오전에 이미 수록돼 제외했습니다.",
+      "next_action": "다음 회차에 최초 게시 시각과 공고번호 비교",
+      "next_retry_at": null,
+      "last_query": "site:job-boards.greenhouse.io/manifoldbio metabolism neuroscience scientist | site:manifold.bio careers scientist metabolic research December 2026"
     },
     {
       "source": "올릭스 공식 LinkedIn",

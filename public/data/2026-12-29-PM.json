@@ -8894,6 +8894,118 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 채용 목록과 개별 공고를 격리 브라우저로 확인. 웹 조사 대상."
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "routes": [
+        "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5267857007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/4815948007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5336167007"
+      ],
+      "query": "site:job-boards.greenhouse.io/manifoldbio metabolism neuroscience scientist | site:manifold.bio careers scientist metabolic research December 2026",
+      "checked_at": "2026-12-29T15:30:50.897Z",
+      "status": "ok",
+      "reason": "Manifold Bio 공식 채용 목록 15건의 최초 게시일과 수정일을 구분했습니다. 가장 최근 최초 게시는 한국시간 12월 24일 05시 44분으로 29일 오후 구간에 신규 게시된 현행 공고는 없습니다. 5건의 상세 본문과 111개 보고서를 대조했습니다. 신경·대사 약리학 5295048007과 올리고 접합체 분석 5318995007은 각각 27일과 29일 오전에 이미 수록돼 제외했습니다.",
+      "jobs": [
+        {
+          "id": "5106191007",
+          "first_published": "2026-04-13T11:11:37-04:00",
+          "updated_at": "2026-04-30T15:57:00-04:00"
+        },
+        {
+          "id": "5295039007",
+          "first_published": "2026-11-13T15:39:29-05:00",
+          "updated_at": "2026-11-13T15:41:17-05:00"
+        },
+        {
+          "id": "5127570007",
+          "first_published": "2026-05-04T11:08:11-04:00",
+          "updated_at": "2026-11-16T15:04:35-05:00"
+        },
+        {
+          "id": "4815948007",
+          "first_published": "2025-08-04T14:10:34-04:00",
+          "updated_at": "2026-05-19T10:50:34-04:00"
+        },
+        {
+          "id": "5294572007",
+          "first_published": "2026-11-13T11:25:59-05:00",
+          "updated_at": "2026-11-27T17:51:44-05:00"
+        },
+        {
+          "id": "5127283007",
+          "first_published": "2026-05-03T17:34:36-04:00",
+          "updated_at": "2026-05-12T16:27:31-04:00"
+        },
+        {
+          "id": "5318995007",
+          "first_published": "2026-12-07T15:56:09-05:00",
+          "updated_at": "2026-12-17T15:47:23-05:00"
+        },
+        {
+          "id": "5069336007",
+          "first_published": "2026-03-04T13:47:57-05:00",
+          "updated_at": "2026-08-11T15:06:26-04:00"
+        },
+        {
+          "id": "5295048007",
+          "first_published": "2026-11-13T15:53:41-05:00",
+          "updated_at": "2026-11-13T15:53:56-05:00"
+        },
+        {
+          "id": "5318856007",
+          "first_published": "2026-12-07T14:02:41-05:00",
+          "updated_at": "2026-12-17T15:48:37-05:00"
+        },
+        {
+          "id": "5318817007",
+          "first_published": "2026-12-07T13:47:00-05:00",
+          "updated_at": "2026-12-17T15:49:47-05:00"
+        },
+        {
+          "id": "5336167007",
+          "first_published": "2026-12-23T15:44:37-05:00",
+          "updated_at": "2026-12-23T15:44:37-05:00"
+        },
+        {
+          "id": "5301235007",
+          "first_published": "2026-11-18T18:13:18-05:00",
+          "updated_at": "2026-11-18T18:13:18-05:00"
+        },
+        {
+          "id": "5267857007",
+          "first_published": "2026-10-19T10:07:34-04:00",
+          "updated_at": "2026-10-23T11:33:22-04:00"
+        },
+        {
+          "id": "5323549007",
+          "first_published": "2026-12-10T14:44:29-05:00",
+          "updated_at": "2026-12-10T14:44:29-05:00"
+        }
+      ],
+      "browser_checks": [
+        {
+          "job": 162599340477,
+          "results": [
+            "20261229-PM-mbio-1 matched 4 reports=111 first=none 2026-12-29T15:30:03.167Z",
+            "20261229-PM-mbio-6 matched 4 reports=111 first=none 2026-12-29T15:30:03.835Z",
+            "20261229-PM-mbio-7 matched 4 reports=111 first=2026-12-29-AM 2026-12-29T15:30:04.323Z",
+            "20261229-PM-mbio-9 matched 5 reports=111 first=2026-12-27-AM 2026-12-29T15:30:04.814Z",
+            "20261229-PM-mbio-12 matched 4 reports=111 first=none 2026-12-29T15:30:05.308Z"
+          ]
+        },
+        {
+          "job": 162599968688,
+          "results": [
+            "20261229-PM-mbio-dates matched 5 2026-12-29T15:30:50.897Z"
+          ]
+        }
+      ]
     }
   ],
   "section_status": {
@@ -8908,6 +9020,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T15:32:59.862Z",
+  "updated_at": "2026-12-29T17:38:32Z",
   "status": "partial"
 }
