@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T06:01:32Z",
+  "updated_at": "2026-12-29T06:12:45Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8983,17 +8983,26 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-11",
-      "last_attempt_at": "2026-12-29T00:17:48.249Z",
+      "last_attempt_at": "2026-12-29T06:12:45Z",
       "attempted_routes": [
         "https://arrowheadpharma.com/en-us/careers/job-openings",
         "https://arrowheadpharma.com/en-us/careers/job-openings/5308773007",
         "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
-        "https://arrowheadpharma.com/en-us/careers/job-openings/5279189007?gh_jid=5279189007"
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5279189007?gh_jid=5279189007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5266183007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5133490007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301367007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5279189007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5189599007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5323277007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5188281007"
       ],
-      "evidence": "공고 5308773007 직무 및 경력 확인. 게시일 미상. 과거 공고번호와 일치해 재게시 제외. 과거 공고번호와 일치해 재게시 제외.",
+      "evidence": "공고 5308773007 직무 및 경력 확인. 게시일 미상. 과거 공고번호와 일치해 재게시 제외. 과거 공고번호와 일치해 재게시 제외. 공식 목록과 상세 대조 162293723170 matched 3·8. 110개 회차 대조 후 5188281007은 현재 공고로만 반영. 5308773007은 29일 오전 한 번만 수록. 5301367007 등 기존 7건 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 목록에서 다른 직무번호와 게시일 확인. 동일 공고 제외.",
-      "next_retry_at": "2026-12-29T01:18:38.000Z"
+      "next_action": "공식 채용 플랫폼에서 5188281007 최초 게시일과 수정일 구분. 확인 전 현재 공고 유지.",
+      "next_retry_at": "2026-12-29T07:12:45.000Z",
+      "last_query": "Arrowhead Senior Scientist II Discovery Analytical Chemistry 5188281007"
     },
     {
       "source": "Novo 공식 IR·실적·발표자료",

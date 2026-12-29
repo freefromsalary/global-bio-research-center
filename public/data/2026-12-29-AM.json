@@ -460,6 +460,57 @@
       }
     },
     {
+      "id": "job-5188281007",
+      "event_key": "job:arrowhead:5188281007",
+      "content_hash": "fnv1a:16080bc4",
+      "section": "social",
+      "kind": "job",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": null,
+      "nct": null,
+      "title": "애로우헤드, 항체·올리고뉴클레오타이드 접합체 분석을 맡을 선임연구원 모집",
+      "summary": "[직무] 미국 위스콘신주 매디슨에서 항체·올리고뉴클레오타이드 접합체(AOC)의 순도·활성·안정성을 평가할 분석법을 개발하고 외부 위탁개발생산기관으로 기술을 이전한다. [자격] 분석화학 등 관련 전공 박사 5년, 석사 8년, 학사 10년 이상의 업계 경력과 HPLC·UHPLC 및 GMP 시험 경험이 필요하다. [해석] 의약품 자체의 품질을 평가하는 자리로, 임상 시료에서 약물 농도를 측정하는 별도 공고와 구분된다. [시점] 12월 29일 오후 보완 조사에서 확인한 현재 공고다. 최초 게시일과 수정일은 미확인으로 신규 집계에서 제외했다.",
+      "highlight": "매디슨 연구팀이 AOC 분석법 개발과 위탁생산기관 기술이전을 이끌 분석화학 전문가를 찾는다. 박사 기준 업계 경력 5년 이상이 필요하다.",
+      "sources": [
+        {
+          "label": "애로우헤드 공식 공고 5188281007",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5188281007"
+        }
+      ],
+      "tags": [
+        "AOC",
+        "분석화학",
+        "매디슨",
+        "현재 공고"
+      ],
+      "job": {
+        "id": "5188281007",
+        "field": "신약 탐색·접합체 분석화학",
+        "expertise": "HPLC·UHPLC, GMP 시험 및 분석법 이전, 박사 5년·석사 8년·학사 10년 이상",
+        "status": "current_opening",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162293723170,
+        "reviewed_at": "2026-12-29T06:12:08.685Z"
+      },
+      "published_at": null,
+      "first_discovered_at": "2026-12-29T06:11:06Z",
+      "collected_at": "2026-12-29T06:12:45Z",
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      }
+    },
+    {
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "job-novo-349770",
@@ -3078,6 +3129,16 @@
       "browser_result": "matched 3",
       "status": "partial",
       "reason": "노보 분기 실적 공지 예정 시각은 중부유럽시간 07시 30분입니다. 특정 회차의 실제 발표 일시는 미확인입니다."
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "query": "Arrowhead Senior Scientist II Discovery Analytical Chemistry 5188281007",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5188281007",
+      "browser_job": 162293723170,
+      "checked_at": "2026-12-29T06:12:08.685Z",
+      "status": "partial",
+      "reason": "공식 목록과 상세에서 직무 및 경력을 확인했습니다. 최초 게시일은 미확인입니다."
     }
   ],
   "section_status": {
@@ -3088,10 +3149,10 @@
       "message": "전날 오후 자료에서 신규 등록 6건과 상태 변경 2건을 확인했습니다. 화이자 비만 3상 2건은 과거 등록으로 중복 게재하지 않았습니다."
     },
     "social": {
-      "message": "현재 공고 6건을 선별했습니다. 매니폴드바이오의 두 공고는 분석법 개발과 계산생물학으로 직무가 다릅니다. 최초 게시일이 불분명해 신규로 집계하지 않았습니다."
+      "message": "현재 공고 7건입니다. 애로우헤드의 임상 시료 분석과 접합체 품질 분석은 서로 다른 직무입니다. 최초 게시일 미확인 공고는 신규로 집계하지 않았습니다."
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T06:01:32Z",
+  "updated_at": "2026-12-29T06:12:45Z",
   "status": "partial"
 }
