@@ -1224,6 +1224,46 @@
       "browser_job": 162327621353,
       "status": "partial",
       "reason": "결과 최초 공개 12월 28~29일 검색 0건 중 약물·생물학적 제제·유전자 중재 후보 0건. 분야 간 중복 포함. 후보 모두 전일 저장본에 존재."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.com/careers/",
+      "query": "Altimmune / VIEW JOB LISTINGS",
+      "checked_at": "2026-12-29T07:36:55.856Z",
+      "browser_job": 162332702497,
+      "status": "partial",
+      "reason": "회사 본문에서 ApplicantPro로 연결을 확인했으나 격리 브라우저는 307 응답."
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "Altimmune / Jobs",
+      "checked_at": "2026-12-29T07:37:00.107Z",
+      "browser_job": 162332702497,
+      "status": "partial",
+      "reason": "채용 목록 503 응답. 검색 색인만으로 현재 모집 여부를 판단하지 않음."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://www.madrigalpharma.com/careers-culture/",
+      "query": "Madrigal / Explore Job Opportunities / MASH",
+      "checked_at": "2026-12-29T07:37:00.472Z",
+      "browser_job": 162332702497,
+      "status": "partial",
+      "reason": "회사 채용 페이지와 MASH 연구 분야를 확인. 개별 공고의 게시일은 미확인."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Director-Global-Clinical-Safety-Scientist_JR_000777",
+      "query": "Madrigal / JR_000777 / Clinical Safety Scientist / Apply",
+      "checked_at": "2026-12-29T07:37:07.339Z",
+      "browser_job": 162332702497,
+      "status": "partial",
+      "reason": "JR_000777 본문이 표시되지 않아 현재 모집 및 마감 여부 미확인."
     }
   ],
   "section_status": {
@@ -1238,6 +1278,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T07:27:54Z",
+  "updated_at": "2026-12-29T07:37:32Z",
   "status": "partial"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:27:54Z",
+  "updated_at": "2026-12-29T07:37:32Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10765,19 +10765,22 @@
       "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
       "query": "Madrigal 공식 채용",
       "checked_at": "2026-12-29T07:04:55Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-30",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Director-Global-Clinical-Safety-Scientist_JR_000777"
       ],
-      "last_attempt_at": "2026-12-29T07:04:55Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T07:37:07.339Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 회사 채용 페이지와 MASH 연구 분야를 확인. 개별 공고의 게시일은 미확인. JR_000777 본문이 표시되지 않아 현재 모집 및 마감 여부 미확인.",
+      "next_action": "공식 목록에서 임상 안전성 직무의 현재 상세 링크 및 접수 상태 대조",
+      "next_retry_at": "2026-12-29T08:37:32.000Z",
+      "last_query": "site:madrigalpharma.wd501.myworkdayjobs.com \"JR_000777\" Clinical Safety Scientist PA"
     },
     {
       "source": "Novo 공식 채용",
@@ -11025,19 +11028,22 @@
       "url": "https://altimmune.applicantpro.com/jobs/",
       "query": "Altimmune 공식 채용",
       "checked_at": "2026-12-29T07:05:00Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-43",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://altimmune.applicantpro.com/jobs/"
+        "https://altimmune.applicantpro.com/jobs/",
+        "https://altimmune.com/careers/",
+        "https://altimmune.applicantpro.com/jobs/4026931-825965"
       ],
-      "last_attempt_at": "2026-12-29T07:05:00Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T07:37:00.107Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 회사 본문에서 ApplicantPro로 연결을 확인했으나 격리 브라우저는 307 응답. 채용 목록 503 응답. 검색 색인만으로 현재 모집 여부를 판단하지 않음.",
+      "next_action": "공식 목록 복구 후 임상 데이터 관리 직무의 공고번호와 게시일 확인",
+      "next_retry_at": "2026-12-29T08:37:32.000Z",
+      "last_query": "site:altimmune.applicantpro.com/jobs/ Altimmune MASH clinical job Maryland 2026"
     },
     {
       "source": "Boehringer Ingelheim 공식 채용",

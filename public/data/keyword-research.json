@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:16:43Z",
+  "updated_at": "2026-12-29T07:37:32Z",
   "status": "partial",
   "items": [
     {
@@ -11512,6 +11512,26 @@
       "checked_at": "2026-12-29T07:16:20.456Z",
       "status": "ok",
       "reason": "NCT07327359의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://www.madrigalpharma.com/careers-culture/",
+      "query": "Madrigal / Explore Job Opportunities / MASH",
+      "checked_at": "2026-12-29T07:37:00.472Z",
+      "browser_job": 162332702497,
+      "status": "partial",
+      "reason": "회사 채용 페이지와 MASH 연구 분야를 확인. 개별 공고의 게시일은 미확인."
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Director-Global-Clinical-Safety-Scientist_JR_000777",
+      "query": "Madrigal / JR_000777 / Clinical Safety Scientist / Apply",
+      "checked_at": "2026-12-29T07:37:07.339Z",
+      "browser_job": 162332702497,
+      "status": "partial",
+      "reason": "JR_000777 본문이 표시되지 않아 현재 모집 및 마감 여부 미확인."
     }
   ],
   "sessions": [
@@ -26399,9 +26419,29 @@
           "checked_at": "2026-12-29T07:16:20.456Z",
           "status": "ok",
           "reason": "NCT07327359의 마지막 공개 갱신일은 2026-12-21로 오전 기록과 같습니다. 공개 웹 본문 판독이 어려워 격리 브라우저에서 공식 등록처 응답을 대조했습니다."
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "section": "social",
+          "url": "https://www.madrigalpharma.com/careers-culture/",
+          "query": "Madrigal / Explore Job Opportunities / MASH",
+          "checked_at": "2026-12-29T07:37:00.472Z",
+          "browser_job": 162332702497,
+          "status": "partial",
+          "reason": "회사 채용 페이지와 MASH 연구 분야를 확인. 개별 공고의 게시일은 미확인."
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "section": "social",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Director-Global-Clinical-Safety-Scientist_JR_000777",
+          "query": "Madrigal / JR_000777 / Clinical Safety Scientist / Apply",
+          "checked_at": "2026-12-29T07:37:07.339Z",
+          "browser_job": 162332702497,
+          "status": "partial",
+          "reason": "JR_000777 본문이 표시되지 않아 현재 모집 및 마감 여부 미확인."
         }
       ],
-      "updated_at": "2026-12-29T07:16:43Z",
+      "updated_at": "2026-12-29T07:37:32Z",
       "status": "partial",
       "summary": "올릭스 OLX702A 임상보고서 수령 소식과 호주 등록 기록은 기존 자료로 확인했습니다. 디앤디파마텍의 학회 자료도 중복 제외했습니다. 화이자와 MASH 제휴, 국내 공시·특허 상세는 추가 확인 중입니다. 올릭스 호주 등록 2건과 미국 등록처 3건의 마지막 갱신일은 모두 12월 29일 이전으로 확인했습니다."
     }
