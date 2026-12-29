@@ -1,39 +1,40 @@
 [
   {
-    "id": "20261229-AM-ir-3",
-    "url": "https://www.tga.gov.au/news/media-releases",
+    "id": "20261229-AM-issuer-0",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once",
     "terms": [
-      "TGA",
-      "24 December 2026",
-      "Unlawful erectile dysfunction medicine imports"
+      "Lilly",
+      "orforglipron",
+      "December 16, 2026"
     ]
   },
   {
-    "id": "20261229-AM-ir-6",
-    "url": "https://investors.adaptivebiotech.com/news-events/news-releases",
+    "id": "20261229-AM-issuer-1",
+    "url": "https://investor.lilly.com/webcasts-and-presentations",
     "terms": [
-      "ASH 2026",
-      "clonoSEQ",
-      "12-11-2026"
+      "Lilly Innovation Day 2026",
+      "December 7, 2026",
+      "More events are coming soon",
+      "Q3 2026 Earnings Call"
     ]
   },
   {
-    "id": "20261229-AM-ir-7",
-    "url": "https://ir.harmonybiosciences.com/news-events/news-releases",
+    "id": "20261229-AM-issuer-2",
+    "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=921440",
     "terms": [
-      "Harmony Biosciences",
-      "Neurelis",
-      "Dec 16, 2026"
+      "Novo Nordisk",
+      "3 December 2026",
+      "Ozempic",
+      "25 mg"
     ]
   },
   {
-    "id": "20261229-AM-ir-8",
-    "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/",
+    "id": "20261229-AM-issuer-3",
+    "url": "https://www.novonordisk.com/investors/financial-calendar.html",
     "terms": [
-      "Cytokinetics",
-      "Medison",
-      "aficamten",
-      "December 8, 2026"
+      "Financial calendar",
+      "Quarterly financial results",
+      "07:30 CET"
     ]
   }
 ]
