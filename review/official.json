@@ -1,57 +1,37 @@
 [
   {
-    "id": "20261229-PM-review-NCT08011874",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08011874",
+    "url": "https://altimmune.com/careers/",
     "terms": [
-      "NCT08011874",
-      "2026-12-28",
-      "4D-150 IVT",
-      "Arshad Khanani",
-      "PHASE2",
-      "Non Proliferative Diabetic Retinopathy",
-      "Open-Label"
-    ]
+      "Altimmune",
+      "VIEW JOB LISTINGS"
+    ],
+    "id": "20261229-PM-jobboard-0"
   },
   {
-    "id": "20261229-PM-review-NCT08014240",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014240",
+    "url": "https://altimmune.applicantpro.com/jobs/",
     "terms": [
-      "NCT08014240",
-      "2026-12-28",
-      "HX9428",
-      "Fujian Haixi",
-      "PHASE2",
-      "Aflibercept",
-      "Best-Corrected Visual Acuity",
-      "Week 24"
-    ]
+      "Altimmune",
+      "Jobs"
+    ],
+    "id": "20261229-PM-jobboard-1"
   },
   {
-    "id": "20261229-PM-review-NCT08014149",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014149",
+    "url": "https://www.madrigalpharma.com/careers-culture/",
     "terms": [
-      "NCT08014149",
-      "2026-12-28",
-      "BHB-1893",
-      "Braveheart Bio",
-      "PHASE2",
-      "Placebo",
-      "Valsalva",
-      "Week 24"
-    ]
+      "Madrigal",
+      "Explore Job Opportunities",
+      "MASH"
+    ],
+    "id": "20261229-PM-jobboard-2"
   },
   {
-    "id": "20261229-PM-review-NCT08016073",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08016073",
+    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Director-Global-Clinical-Safety-Scientist_JR_000777",
     "terms": [
-      "NCT08016073",
-      "2026-12-28",
-      "MWN109",
-      "Shanghai Minwei",
-      "PHASE3",
-      "900",
-      "36 weeks",
-      "body weight"
-    ]
+      "Madrigal",
+      "JR_000777",
+      "Clinical Safety Scientist",
+      "Apply"
+    ],
+    "id": "20261229-PM-jobboard-3"
   }
 ]
