@@ -139,6 +139,10 @@ try {
     const ref=body.match(/(?:reference number|job id|numéro de référence|número de referência|número de referencia)\s*:?\s*(\d{5,9})/i)?.[1];
     const date=body.match(/\b\d{1,2} [A-Za-zÀ-ÿ]{3,10} 2026\b/)?.[0];
     if(date)result+=' date='+date;
+    const posting=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(node=>{
+      try {const d=JSON.parse(node.textContent);return [d].flat().flatMap(o=>o['@graph']||[o]).filter(o=>o?.['@type']==='JobPosting').map(o=>o.datePosted)}catch{return []}
+    })).catch(()=>[]);
+    for(const s of posting)if(typeof s==='string'&&/^20\d\d-\d\d-\d\d(?:T[0-9:+.Z-]+)?$/.test(s))result+=' datePosted='+s;
     if(ref)result+=' ref='+ref;
     if(job)try{
       const reports=JSON.parse(readFileSync('public/data/index.json','utf8')).reports;
