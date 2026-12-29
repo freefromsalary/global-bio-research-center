@@ -1,38 +1,6 @@
 [
   {
-    "url": "https://www.celltrion.com/ko-kr/company/media-center/press-release",
-    "terms": [
-      "셀트리온",
-      "CT-P77",
-      "2026.12.29",
-      "IND",
-      "자가면역질환"
-    ],
-    "id": "20261229-PM-web-0"
-  },
-  {
-    "url": "https://job-boards.greenhouse.io/nutrafol/jobs/4731228005",
-    "terms": [
-      "Nutrafol",
-      "Research and Innovation Scientist",
-      "hair biology",
-      "3+ years"
-    ],
-    "id": "20261229-PM-web-1"
-  },
-  {
-    "url": "https://careers.abbvie.com/en/job/discovery-technologies-lead-in-oxford-england-jid-37057",
-    "terms": [
-      "AbbVie",
-      "R00155538",
-      "Discovery Technologies Lead",
-      "antibody discovery",
-      "Apply"
-    ],
-    "id": "20261229-PM-web-2"
-  },
-  {
-    "url": "https://careers.abbvie.com/job/senior-medical-director-eye-care-clinical-development-in-irvine-ca-jid-37052",
+    "url": "https://careers.abbvie.com/en/job/senior-medical-director-eye-care-clinical-development-in-irvine-ca-jid-37052",
     "terms": [
       "AbbVie",
       "R00154844",
@@ -40,10 +8,10 @@
       "5 years",
       "Apply"
     ],
-    "id": "20261229-PM-web-3"
+    "id": "20261229-PM-alt-0"
   },
   {
-    "url": "https://careers.abbvie.com/job/senior-scientist-antibody-discovery-discovery-technologies-in-oxford-england-jid-36379",
+    "url": "https://careers.abbvie.com/en/job/senior-scientist-antibody-discovery-discovery-technologies-in-oxford-england-jid-36379",
     "terms": [
       "AbbVie",
       "R00154085",
@@ -51,10 +19,10 @@
       "protein engineering",
       "Apply"
     ],
-    "id": "20261229-PM-web-4"
+    "id": "20261229-PM-alt-1"
   },
   {
-    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800035.pdf",
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800035.pdf",
     "terms": [
       "IBI302",
       "December 28, 2026",
@@ -62,24 +30,49 @@
       "72.8%",
       "non-inferior"
     ],
-    "id": "20261229-PM-web-5"
+    "id": "20261229-PM-alt-2"
   },
   {
-    "url": "https://www.pfizer.com/science/drug-product-pipeline",
+    "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
     "terms": [
-      "Pfizer",
-      "November 3, 2026",
-      "Pipeline"
+      "OLX75016",
+      "16/09/2024",
+      "22/09/2026"
     ],
-    "id": "20261229-PM-web-6"
+    "id": "20261229-PM-alt-3"
   },
   {
-    "url": "https://ddpharmatech.com/",
+    "url": "https://www.linkedin.com/company/olix",
     "terms": [
-      "디앤디파마텍",
-      "자보페그두타이드",
-      "AASLD 2026"
+      "OLX702A",
+      "CSR",
+      "OliX"
     ],
-    "id": "20261229-PM-web-7"
+    "id": "20261229-PM-alt-4"
+  },
+  {
+    "url": "https://kind.krx.co.kr/",
+    "terms": [
+      "회사별검색",
+      "통합검색"
+    ],
+    "id": "20261229-PM-alt-5"
+  },
+  {
+    "url": "https://www.kipris.or.kr/khome/main.do",
+    "terms": [
+      "지식재산정보 검색",
+      "특허"
+    ],
+    "id": "20261229-PM-alt-6"
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05972473",
+    "terms": [
+      "NCT05972473",
+      "IBI302",
+      "Innovent"
+    ],
+    "id": "20261229-PM-alt-7"
   }
 ]
