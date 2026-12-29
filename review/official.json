@@ -1,18 +1,60 @@
 [
   {
-    "id": "20261229-PM-pfizer-solis",
-    "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf",
+    "id": "20261229-PM-NCT07575932",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
     "terms": [
-      "Pfizer",
-      "November 3, 2026",
-      "SOLIS-1",
       "NCT07575932",
+      "Pfizer",
       "PF-08653945",
-      "berobenatide",
-      "VESPER-JM",
+      "SOLIS-1"
+    ]
+  },
+  {
+    "id": "20261229-PM-NCT07794774",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+    "terms": [
       "NCT07794774",
+      "Pfizer",
+      "berobenatide",
+      "VESPER-JM"
+    ]
+  },
+  {
+    "id": "20261229-PM-NCT07792954",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+    "terms": [
       "NCT07792954",
-      "NCT07874633"
+      "Pfizer",
+      "berobenatide"
+    ]
+  },
+  {
+    "id": "20261229-PM-NCT07874633",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+    "terms": [
+      "NCT07874633",
+      "Pfizer",
+      "berobenatide"
+    ]
+  },
+  {
+    "id": "20261229-PM-NCT07823608",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
+    "terms": [
+      "NCT07823608",
+      "Pfizer",
+      "berobenatide",
+      "VESPER-OSA"
+    ]
+  },
+  {
+    "id": "20261229-PM-NCT07881757",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
+    "terms": [
+      "NCT07881757",
+      "Pfizer",
+      "berobenatide",
+      "VESPER-OSA"
     ]
   }
 ]
