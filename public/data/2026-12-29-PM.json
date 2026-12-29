@@ -1503,6 +1503,114 @@
       "browser_job": 162573386377,
       "status": "partial",
       "reason": "11월 3일 자료 12~14쪽 공개 웹 확인. 격리 브라우저 PDF 탐색 실패. 웹 등록처 인증 화면 및 API 접근 오류. 서버 162573992140에서 등록처 6건 일치. NCT07792954 외 5건은 12/29 갱신. 기준 파일 조회 실패로 실질 변경 미판정."
+    },
+    {
+      "source": "화이자 중국 임상 · CDE 및 ClinicalTrials.gov 대조",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=79d642f4d5fb42b692c0c22dbca5bf4e",
+      "query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 减重 试验 中国 Ⅲ期 | \"PF-08653944\" 肥胖 中国 CTR 辉瑞 每月 432 每周 | site:pfizerclinicaltrials.com NCT07874633 NCT07792954 China berobenatide | site:pfizer.com \"NCT07874633\" China study | \"C6491018\" \"CTR\" 肥胖 中国 辉瑞 | \"C6491029\" 辉瑞 CTR 临床试验 药物 中国 | site:chinadrugtrials.org.cn \"C6491029\" OR \"C6491018\"",
+      "checked_at": "2026-12-29T15:01:04Z",
+      "browser_job": 162579855190,
+      "status": "partial",
+      "reason": "화이자 중국 베로베나타이드 주 1회 C6491018(NCT07792954)과 월 1회 C6491029(NCT07874633)를 별도 시험으로 확인. 12월 11일 기준과 비교해 화이자 6건 모두 모집 상태 동일. 계획 인원이 확인되는 5건도 동일. 중국 등록처 상세 페이지 본문과 CTR 번호는 미확인. 등록처 갱신만으로 신규 집계하지 않음.",
+      "checks": [
+        {
+          "id": "20261229-PM-cn-pf-0",
+          "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+          "terms": [
+            "Pfizer",
+            "berobenatide",
+            "China",
+            "placebo",
+            "Zhenjiang"
+          ],
+          "evidence": "20261229-PM-cn-pf-0 matched 5 2026-12-29T15:00:31.836Z",
+          "checked_at": "2026-12-29T15:00:31.836Z"
+        },
+        {
+          "id": "20261229-PM-cn-pf-1",
+          "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+          "terms": [
+            "Pfizer",
+            "berobenatide",
+            "China",
+            "placebo",
+            "59 weeks"
+          ],
+          "evidence": "20261229-PM-cn-pf-1 matched 5 2026-12-29T15:00:32.322Z",
+          "checked_at": "2026-12-29T15:00:32.322Z"
+        },
+        {
+          "id": "20261229-PM-NCT07575932",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+          "terms": [
+            "NCT07575932",
+            "Pfizer",
+            "PF-08653945",
+            "SOLIS-1"
+          ],
+          "evidence": "20261229-PM-NCT07575932 matched 4 archived=2026-12-11 priorState=ACTIVE_NOT_RECRUITING priorCount=940 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-08 lastUpdatePostDateStruct=2026-12-29 2026-12-29T15:00:32.662Z",
+          "checked_at": "2026-12-29T15:00:32.662Z"
+        },
+        {
+          "id": "20261229-PM-NCT07794774",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+          "terms": [
+            "NCT07794774",
+            "Pfizer",
+            "berobenatide",
+            "VESPER-JM"
+          ],
+          "evidence": "20261229-PM-NCT07794774 matched 4 sponsorID=C6491033 archived=2026-12-11 priorState=RECRUITING priorCount=197 planned=197 recruitment=RECRUITING studyFirstPostDateStruct=2026-08-31 lastUpdatePostDateStruct=2026-12-29 2026-12-29T15:00:33.003Z",
+          "checked_at": "2026-12-29T15:00:33.003Z"
+        },
+        {
+          "id": "20261229-PM-NCT07792954",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+          "terms": [
+            "NCT07792954",
+            "Pfizer",
+            "berobenatide"
+          ],
+          "evidence": "20261229-PM-NCT07792954 matched 3 sponsorID=C6491018 archived=2026-12-11 priorState=RECRUITING priorCount=300 planned=300 recruitment=RECRUITING studyFirstPostDateStruct=2026-08-28 lastUpdatePostDateStruct=2026-12-11 2026-12-29T15:00:33.307Z",
+          "checked_at": "2026-12-29T15:00:33.307Z"
+        },
+        {
+          "id": "20261229-PM-NCT07874633",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+          "terms": [
+            "NCT07874633",
+            "Pfizer",
+            "berobenatide"
+          ],
+          "evidence": "20261229-PM-NCT07874633 matched 3 sponsorID=C6491029 archived=2026-12-11 priorState=RECRUITING priorCount=432 planned=432 recruitment=RECRUITING studyFirstPostDateStruct=2026-10-15 lastUpdatePostDateStruct=2026-12-29 2026-12-29T15:00:33.646Z",
+          "checked_at": "2026-12-29T15:00:33.646Z"
+        },
+        {
+          "id": "20261229-PM-NCT07823608",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
+          "terms": [
+            "NCT07823608",
+            "Pfizer",
+            "berobenatide",
+            "VESPER-OSA"
+          ],
+          "evidence": "20261229-PM-NCT07823608 matched 4 sponsorID=C6491020 archived=2026-12-11 priorState=RECRUITING priorCount=258 planned=258 recruitment=RECRUITING studyFirstPostDateStruct=2026-09-16 lastUpdatePostDateStruct=2026-12-29 2026-12-29T15:00:33.967Z",
+          "checked_at": "2026-12-29T15:00:33.967Z"
+        },
+        {
+          "id": "20261229-PM-NCT07881757",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
+          "terms": [
+            "NCT07881757",
+            "Pfizer",
+            "berobenatide",
+            "VESPER-OSA"
+          ],
+          "evidence": "20261229-PM-NCT07881757 matched 4 sponsorID=C6491021 archived=2026-12-11 priorState=RECRUITING priorCount=258 planned=258 recruitment=RECRUITING studyFirstPostDateStruct=2026-10-19 lastUpdatePostDateStruct=2026-12-29 2026-12-29T15:00:34.290Z",
+          "checked_at": "2026-12-29T15:00:34.290Z"
+        }
+      ]
     }
   ],
   "section_status": {
@@ -1517,6 +1625,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T14:52:20Z",
+  "updated_at": "2026-12-29T15:01:04Z",
   "status": "partial"
 }

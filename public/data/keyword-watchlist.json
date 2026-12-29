@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T14:52:20Z",
+  "updated_at": "2026-12-29T15:01:04Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -278,7 +278,9 @@
         "NCT07874633",
         "NCT07823608",
         "NCT07881757",
-        "SOLIS-1"
+        "SOLIS-1",
+        "C6491018",
+        "C6491029"
       ],
       "companies": [
         "Pfizer",
@@ -372,6 +374,14 @@
         {
           "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
           "label": "ClinicalTrials.gov · VESPER-OSA 2 · NCT07881757"
+        },
+        {
+          "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+          "label": "화이자 중국 베로베나타이드 · C6491018 · NCT07792954"
+        },
+        {
+          "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+          "label": "화이자 중국 베로베나타이드 · C6491029 · NCT07874633"
         }
       ]
     },
