@@ -1,70 +1,49 @@
 [
   {
-    "url": "https://job-boards.greenhouse.io/nutrafol",
-    "id": "20261229-PM-scope-0",
+    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
     "terms": [
-      "Nutrafol",
-      "Research and Innovation Scientist",
-      "Remote"
-    ]
+      "OLX75016-01",
+      "11/01/2024",
+      "20/09/2025",
+      "Healthy Volunteers"
+    ],
+    "id": "20261229-PM-olix-cross-0"
   },
   {
-    "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
-    "id": "20261229-PM-scope-1",
+    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
     "terms": [
-      "회사별검색",
-      "통합검색"
-    ]
+      "OLX72021-01",
+      "3/02/2023",
+      "27/10/2024",
+      "Androgenetic"
+    ],
+    "id": "20261229-PM-olix-cross-1"
   },
   {
-    "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
-    "id": "20261229-PM-scope-2",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
     "terms": [
-      "특허",
-      "지식재산정보"
-    ]
+      "NCT07985666",
+      "OLX10212-02",
+      "2026-12-21"
+    ],
+    "id": "20261229-PM-olix-cross-2"
   },
   {
-    "url": "https://dart.fss.or.kr/dsab002/main.do",
-    "id": "20261229-PM-scope-3",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
     "terms": [
-      "공시",
-      "회사명"
-    ]
+      "NCT05643118",
+      "OLX10212-01",
+      "2025-12-11"
+    ],
+    "id": "20261229-PM-olix-cross-3"
   },
   {
-    "url": "https://www.gsk.com/en-gb/media/press-releases/",
-    "id": "20261229-PM-scope-4",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
     "terms": [
-      "GSK",
-      "press releases"
-    ]
-  },
-  {
-    "url": "https://www.gilead.com/news/news-details",
-    "id": "20261229-PM-scope-5",
-    "terms": [
-      "Gilead",
-      "Press Releases"
-    ]
-  },
-  {
-    "url": "https://news.abbvie.com/",
-    "id": "20261229-PM-scope-6",
-    "terms": [
-      "AbbVie",
-      "December 22, 2026",
-      "trenibotE"
-    ]
-  },
-  {
-    "url": "https://ir.madrigalpharma.com/news-releases",
-    "id": "20261229-PM-scope-7",
-    "terms": [
-      "Madrigal",
-      "December 21, 2026",
-      "Rezdiffra",
-      "MASH"
-    ]
+      "NCT07327359",
+      "OLX72021-02",
+      "2026-12-21"
+    ],
+    "id": "20261229-PM-olix-cross-4"
   }
 ]
