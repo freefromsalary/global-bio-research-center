@@ -8,6 +8,78 @@
   "slot": "PM",
   "items": [
     {
+      "id": "olix-olx10212-20261229-us-kr",
+      "event_key": "olix:olx10212:20261229:us-kr-amendments",
+      "content_hash": "fnv1a:e2b12268",
+      "report_date": "2026-12-29",
+      "slot": "PM",
+      "section": "clinical",
+      "kind": "clinical_milestone",
+      "title": "올릭스, 황반변성 후보 OLX10212 미국 2a상 계획 승인 공시·한국 승인 신청",
+      "summary": "[미국] 올릭스는 FDA의 별도 승인 통지 없이 심사 기간 60일이 지나 12월 29일을 임상시험계획 승인일로 공시했다. [한국] 같은 날 식약처에 기존 계획과 같은 내용으로 임상시험계획 승인을 신청했다. [설계] 양쪽 눈에 지도모양위축이 있는 연령관련 황반변성 환자에게 OLX10212를 유리체강에 반복 투여하고, 24주 동안 망막 타원체 구역의 손상 진행을 모의 시술군과 비교한다. [해석] 미국과 한국의 규제 절차가 서로 다른 단계에 있다. 이번 공시로 국내 승인이나 첫 투약, 치료 효과가 확인된 것은 아니다. [시점] 12월 29일 오후 정정공시 2건을 당일 밤에 지연 반영했다.",
+      "highlight": "미국은 심사 기간 경과에 따른 2a상 계획 승인으로 공시했고, 한국은 식약처에 신청한 단계다.",
+      "company": "올릭스 (OliX Pharmaceuticals)",
+      "drug": "OLX10212",
+      "nct": null,
+      "tags": [
+        "올릭스",
+        "안과",
+        "황반변성",
+        "지도모양위축",
+        "2a상",
+        "FDA",
+        "식약처",
+        "정정공시"
+      ],
+      "sources": [
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900348",
+          "label": "DART · 미국 임상계획 승인 경위"
+        },
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900512",
+          "label": "DART · 국내 임상계획 신청"
+        }
+      ],
+      "clinical": {
+        "sponsor": "올릭스",
+        "conditions": [
+          "연령관련 황반변성에 따른 양측성 지도모양위축"
+        ],
+        "phases": [
+          "PHASE2"
+        ],
+        "interventions": [
+          {
+            "type": "DRUG",
+            "name": "OLX10212"
+          }
+        ]
+      },
+      "clinical_event": {
+        "type": "milestone",
+        "note": "회사 정정공시 2건을 통합. 등록처 신규 등록과 구분."
+      },
+      "published_at": null,
+      "collected_at": "2026-12-29T14:33:13Z",
+      "infographic": null,
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162562101690,
+        "reviewed_at": "2026-12-29T14:32:34.274Z"
+      },
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "규제",
+        "priority": 95
+      },
+      "first_discovered_at": "2026-12-29T14:32:22.440Z",
+      "discovery_note": "공식 원문에서 미국 정정 사유와 국내 정정 사유를 구분해 검증한 시각 기준"
+    },
+    {
       "id": "celltrion-ct-p77-ind-20261229",
       "event_key": "celltrion:ct-p77:ind:20261229",
       "content_hash": "fnv1a:98c70065",
@@ -1293,6 +1365,26 @@
       "checked_at": "2026-12-29T14:20:45Z",
       "status": "partial",
       "reason": "공식 홈페이지 확인. 해당 시험의 국내 개별 등록·모집 여부 미확인."
+    },
+    {
+      "source": "DART 올릭스 정정공시",
+      "section": "clinical",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900348",
+      "query": "올릭스 / 2026-12-29 / OLX10212 / 제2a상 / 지도 모양 위축 / 24주 / 모의 시술 / 미국 FDA 임상시험 계획 승인 / 별도의 승인 통지 / 60일 / 2026년 12월 29일",
+      "browser_job": 162562101690,
+      "checked_at": "2026-12-29T14:32:22.440Z",
+      "status": "ok",
+      "reason": "일반 웹에서 DART 직접 판독 실패. 격리 브라우저로 접수번호와 공시 본문 대조. 미국 심사 기간 경과. 14시 39분 공시 색인 기준. 정확한 원문 시각 미확인."
+    },
+    {
+      "source": "DART 올릭스 정정공시",
+      "section": "clinical",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900512",
+      "query": "올릭스 / 2026-12-29 / OLX10212 / 제2a상 / 지도 모양 위축 / 24주 / 모의 시술 / 한국 식약처에 임상시험 계획 승인신청 / 2026년 12월 29일 / 기공시한 임상시험계획과 동일",
+      "browser_job": 162562101690,
+      "checked_at": "2026-12-29T14:32:34.274Z",
+      "status": "ok",
+      "reason": "일반 웹에서 DART 직접 판독 실패. 격리 브라우저로 접수번호와 공시 본문 대조. 국내 신청. 15시 45분 공시 색인 기준. 정확한 원문 시각 미확인."
     }
   ],
   "section_status": {
@@ -1300,13 +1392,13 @@
       "message": "셀트리온의 한·미 1상 시험계획 제출을 확인했습니다. 승인과 첫 투약은 별도 단계입니다."
     },
     "clinical": {
-      "message": "등록처에서 찾은 약물 등 중재 연구 후보 27건은 전날 저장본에 이미 포함돼 있습니다. 결과 자료는 추가 검토 중입니다. 경구 비만약 MWN109 등 4건의 해설을 28일 오후에 보완했습니다."
+      "message": "올릭스의 미국·한국 정정공시를 한 건으로 묶었습니다. 등록처에서 찾은 약물 등 중재 연구 후보 27건은 전날 저장본에 이미 포함돼 있습니다. 결과 자료는 추가 검토 중입니다. 경구 비만약 MWN109 등 4건의 해설을 28일 오후에 보완했습니다."
     },
     "social": {
       "message": "뉴트라폴과 애브비의 현재 공고 4건입니다. 최초 게시일이 불분명해 신규로 집계하지 않았습니다."
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T14:20:45Z",
+  "updated_at": "2026-12-29T14:33:13Z",
   "status": "partial"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T14:20:45Z",
+  "updated_at": "2026-12-29T14:33:13Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10602,19 +10602,24 @@
       "url": "https://dart.fss.or.kr/",
       "query": "site:dart.fss.or.kr 올릭스 디앤디파마텍 2026.12.29",
       "checked_at": "2026-12-29T07:04:52Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-22",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://dart.fss.or.kr/"
+        "https://dart.fss.or.kr/",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900348",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900512",
+        "https://www.ddpharmatech.com/m52.php",
+        "https://www.olixpharma.com/ir/public_info.php"
       ],
-      "last_attempt_at": "2026-12-29T07:04:52Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T14:33:13Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 올릭스 20261229900348 및 20261229900512 본문 대조 완료. 검증 162562101690",
+      "next_action": "디앤디파마텍 발행인별 공시와 거래소 자료 대조",
+      "next_retry_at": "2026-12-29T15:33:13.000Z",
+      "last_query": "\"20261229900512\" \"정정사유\" 올릭스 OLX FDA / site:kind.krx.co.kr \"OLX10212\" \"2026년 12월 29일\" / \"올릭스\" \"12월 29일\" \"OLX10212\" \"2a\" 8개 미국 FDA 2026"
     },
     {
       "source": "디앤디파마텍 공식",
