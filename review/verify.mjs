@@ -133,6 +133,26 @@ try {
     const links=await page.locator('a[href]').evaluateAll(as=>as.filter(a=>/KX-826|LUNBOTINIB|D-2570|INVENTISBIO/i.test(a.innerText)).map(a=>a.href).filter(h=>/^https:\/\/(?:www1?\.hkexnews\.hk|asia\.tools\.euroland\.com)\/[a-z0-9_./-]+\.pdf$/i.test(h)).slice(0,5)).catch(()=>[]);
     result+=' links='+links.join(',');
   }
+  if(new URL(url).hostname==='careers.loreal.com'){
+    const job=new URL(url).pathname.match(/\/(\d{10,13})\/?$/)?.[1];
+    const body=await page.locator('body').innerText({timeout:2000}).catch(()=>'');
+    const ref=body.match(/(?:reference number|job id|numéro de référence|número de referência|número de referencia)\s*:?\s*(\d{5,9})/i)?.[1];
+    const date=body.match(/\b\d{1,2} [A-Za-zÀ-ÿ]{3,10} 2026\b/)?.[0];
+    if(date)result+=' date='+date;
+    if(ref)result+=' ref='+ref;
+    if(job)try{
+      const reports=JSON.parse(readFileSync('public/data/index.json','utf8')).reports;
+      let checked=0, matches=[];
+      for(const {file} of reports){
+        if(!/^\d{4}-\d\d-\d\d-(AM|PM)\.json$/.test(file))continue;
+        const data=JSON.parse(readFileSync('public/data/'+file,'utf8'));
+        checked++;
+        if(data.items.some(t=>t.section==='social'&&(
+          JSON.stringify(t).includes(job)||(ref&&/loreal\.com/i.test(JSON.stringify(t))&&JSON.stringify(t).split(/\D+/).includes(ref)))))matches.push(file.slice(0,-5));
+      }
+      result+=' reports='+checked+' first='+(matches.sort()[0]||'none');
+    }catch{result+=' archive=incomplete'}
+  }
   console.log('::notice::'+id+' '+result+' '+new Date().toISOString());
   await page.close();
  }

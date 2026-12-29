@@ -1,12 +1,38 @@
 [
   {
-    "id": "20261229-PM-epo-olix-B1-45",
-    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3587577NWB1/document.html",
+    "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+    "id": "20261229-PM-loreal-0",
     "terms": [
-      "OliX Pharmaceuticals",
-      "18758086.5",
-      "hair loss",
-      "European patent specification"
+      "Research Technician",
+      "Aulnay",
+      "cheveu"
+    ]
+  },
+  {
+    "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+    "id": "20261229-PM-loreal-1",
+    "terms": [
+      "Research Engineer",
+      "263748",
+      "22 Dec 2026",
+      "matrice extracellulaire"
+    ]
+  },
+  {
+    "url": "https://careers.loreal.com/pt-pt/vaga/aulnay-sous-bois/ingenieur-e-de-recherche-biologie-peau/3456/47800057280",
+    "id": "20261229-PM-loreal-2",
+    "terms": [
+      "Biologie Peau",
+      "Aulnay"
+    ]
+  },
+  {
+    "url": "https://careers.loreal.com/pt-pt/vaga/clark/senior-scientist-ii-hair-and-scalp-regeneration-l-oreal-research-and-innovation/3456/47068927552",
+    "id": "20261229-PM-loreal-3",
+    "terms": [
+      "Senior Scientist II",
+      "Clark",
+      "Regeneration"
     ]
   }
 ]
