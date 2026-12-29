@@ -1,12 +1,39 @@
 [
   {
-    "id": "20261229-epo-family-1-corrected",
-    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4849615NWA1/document.html",
+    "id": "20261229-AM-ir-3",
+    "url": "https://www.tga.gov.au/news/media-releases",
     "terms": [
-      "Neurocrine",
-      "25796325.6",
-      "WO 2026/064486",
-      "09.12.2026"
+      "TGA",
+      "24 December 2026",
+      "Unlawful erectile dysfunction medicine imports"
+    ]
+  },
+  {
+    "id": "20261229-AM-ir-6",
+    "url": "https://investors.adaptivebiotech.com/news-events/news-releases",
+    "terms": [
+      "ASH 2026",
+      "clonoSEQ",
+      "12-11-2026"
+    ]
+  },
+  {
+    "id": "20261229-AM-ir-7",
+    "url": "https://ir.harmonybiosciences.com/news-events/news-releases",
+    "terms": [
+      "Harmony Biosciences",
+      "Neurelis",
+      "Dec 16, 2026"
+    ]
+  },
+  {
+    "id": "20261229-AM-ir-8",
+    "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/",
+    "terms": [
+      "Cytokinetics",
+      "Medison",
+      "aficamten",
+      "December 8, 2026"
     ]
   }
 ]
