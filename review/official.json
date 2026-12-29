@@ -1,40 +1,44 @@
 [
   {
-    "id": "20261229-ollin-0",
-    "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+    "id": "20261229-jp-0",
+    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
     "terms": [
-      "December 28, 2026",
-      "completion of its acquisition",
-      "OLN324",
-      "$2.2 billion",
-      "Ollin Biosciences"
+      "jRCT2031260628",
+      "C6491020",
+      "2026年10月27日",
+      "VESPER-OSA 1",
+      "PF-08653944",
+      "Berobenatide",
+      "ファイザー",
+      "MET-097i"
     ]
   },
   {
-    "id": "20261229-ollin-1",
-    "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology",
+    "id": "20261229-jp-1",
+    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
     "terms": [
-      "November 16, 2026",
-      "definitive agreement",
-      "OLN324"
+      "jRCT2051260176",
+      "C6491033",
+      "2026年9月17日",
+      "VESPER-JM",
+      "PF-08653944",
+      "Berobenatide",
+      "ファイザー",
+      "MET097"
     ]
   },
   {
-    "id": "20261229-ollin-2",
-    "url": "https://www.blackstone.com/news/press/blackstone-life-sciences-announces-750-million-rd-funding-agreement/",
+    "id": "20261229-jp-4",
+    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
     "terms": [
-      "November 16, 2026",
-      "OLN324",
-      "$750 million"
-    ]
-  },
-  {
-    "id": "20261229-ollin-3",
-    "url": "https://www.businesswire.com/news/home/20261228066856/en/",
-    "terms": [
-      "Ollin Biosciences",
-      "OLN324",
-      "completion of its acquisition"
+      "jRCT2031260655",
+      "C6491021",
+      "2026年11月6日",
+      "VESPER-OSA 2",
+      "PF-08653944",
+      "Berobenatide",
+      "ファイザー",
+      "MET-097i"
     ]
   }
 ]
