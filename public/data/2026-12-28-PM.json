@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "innovent-ibi302-nda-20261228",
+      "event_key": "innovent:IBI302:china-nda-accepted",
+      "content_hash": "fnv1a:ba7e1859",
+      "report_date": "2026-12-28",
+      "slot": "PM",
+      "section": "clinical",
+      "kind": "regulatory",
+      "title": "이노벤트의 습성 황반변성 치료제 IBI302, 중국 허가 심사 접수",
+      "summary": "[사실] 중국 약품심사평가센터가 이노벤트의 습성 연령관련 황반변성 치료제 에프담로푸스프 알파(IBI302) 허가 신청을 접수했다. 중국 환자 대상 STAR 3상에서 44·48·52주 최대교정시력 개선은 애플리버셉트 2mg 대비 비열등했다. 회사는 IBI302 투여군의 72.8%가 16주 투여 간격에 도달했다고 밝혔다. [해석] 주사 부담을 줄일 가능성이 있지만 시력 개선의 우월성이 입증된 것은 아니다. [시점] 12월 28일 홍콩 공시를 29일 지연 반영했다. 심사 접수 단계이며 임상 신규 등록이나 판매 승인은 아니다.",
+      "highlight": "중국이 IBI302 허가 심사를 시작했다. STAR 3상에서 투여군의 72.8%가 주사 간격을 16주까지 늘릴 수 있었다.",
+      "company": "Innovent Biologics",
+      "drug": "efdamrofusp alfa (IBI302)",
+      "nct": "NCT05972473",
+      "clinical": {
+        "sponsor": "Innovent Biologics",
+        "conditions": [
+          "습성 연령관련 황반변성"
+        ],
+        "phases": [
+          "PHASE3"
+        ],
+        "interventions": [
+          {
+            "type": "BIOLOGICAL",
+            "name": "IBI302"
+          },
+          {
+            "type": "BIOLOGICAL",
+            "name": "aflibercept"
+          }
+        ]
+      },
+      "clinical_event": {
+        "type": "milestone"
+      },
+      "tags": [
+        "안과",
+        "황반변성",
+        "STAR",
+        "3상",
+        "중국 허가 심사",
+        "지연 보완"
+      ],
+      "sources": [
+        {
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800035.pdf",
+          "label": "이노벤트 홍콩거래소 공시"
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT05972473",
+          "label": "STAR 임상 등록"
+        }
+      ],
+      "published_at": null,
+      "collected_at": "2026-12-29T07:09:41Z",
+      "first_discovered_at": "2026-12-29T07:06:33Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162319602183,
+        "reviewed_at": "2026-12-29T07:09:02.526Z"
+      },
+      "research": {
+        "topics": [
+          "안과"
+        ],
+        "category": "규제",
+        "priority": 65
+      }
+    },
+    {
       "id": "cstone-CS2009-20261228-call",
       "event_key": "cstone:cs2009:20261228:investor-call-announcement",
       "content_hash": "fnv1a:12b97f22",
@@ -25829,7 +25901,7 @@
   "report_date": "2026-12-28",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2026-12-29T06:57:06Z",
+  "updated_at": "2026-12-29T07:09:41Z",
   "window": {
     "start": "2026-12-27T23:00:00.000Z",
     "end": "2026-12-28T07:00:00.000Z"
@@ -26397,6 +26469,16 @@
       "query": "CS2009 2026-12-28 基石藥業",
       "browser_job": 162313968591,
       "reason": "공시 본문 5개 항목 일치. 컨콜 예정으로 분류. 원문 시각 미상."
+    },
+    {
+      "source": "HKEX · ClinicalTrials.gov",
+      "section": "clinical",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800035.pdf",
+      "query": "IBI302 NCT05972473",
+      "checked_at": "2026-12-29T07:09:41Z",
+      "status": "ok",
+      "browser_job": 162319602183,
+      "reason": "12월 28일 공시와 2023년 최초 등록 구분. 공개 웹은 www1 공시, 격리 브라우저는 www 공시 및 등록처 확인."
     }
   ],
   "section_status": {
@@ -26404,7 +26486,7 @@
       "message": "산테라의 일본 희귀의약품 지정 발표를 지연 보완했습니다. 시스톤의 1월 투자자 컨콜 예고를 추가했습니다."
     },
     "clinical": {
-      "message": "최초 공개 6건과 이전 저장본에서 모집·완료 상태가 달라진 2건을 구분했습니다. 28일 등록처 공개 시각은 제공되지 않았습니다."
+      "message": "최초 공개 6건과 이전 저장본에서 모집·완료 상태가 달라진 2건을 구분했습니다. 28일 등록처 공개 시각은 제공되지 않았습니다. 이노벤트의 중국 허가 심사 접수는 별도 임상 후속 소식입니다."
     },
     "social": {
       "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
