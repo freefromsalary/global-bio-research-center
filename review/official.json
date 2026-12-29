@@ -1,44 +1,52 @@
 [
   {
-    "id": "20261229-jp-0",
-    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+    "id": "20261229-career-0",
+    "url": "https://www.pfizer.com/about/careers/job/4961920",
     "terms": [
-      "jRCT2031260628",
-      "C6491020",
-      "2026年10月27日",
-      "VESPER-OSA 1",
-      "PF-08653944",
-      "Berobenatide",
-      "ファイザー",
-      "MET-097i"
+      "4961920",
+      "Obesity Early Pipeline",
+      "December 30, 2026",
+      "Apply Now",
+      "HEOR"
     ]
   },
   {
-    "id": "20261229-jp-1",
-    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+    "id": "20261229-career-1",
+    "url": "https://www.novonordisk.com/careers/find-a-job/job-ad.349770.en_GB.html",
     "terms": [
-      "jRCT2051260176",
-      "C6491033",
-      "2026年9月17日",
-      "VESPER-JM",
-      "PF-08653944",
-      "Berobenatide",
-      "ファイザー",
-      "MET097"
+      "Lead Data Scientist, Cardiovascular and Renal Genetics",
+      "4 January 2027",
+      "Apply now",
+      "Novo Nordisk"
     ]
   },
   {
-    "id": "20261229-jp-4",
-    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
+    "id": "20261229-career-2",
+    "url": "https://careers.roche.com/global/en/job/ROCHGLOBAL202512131842EXTERNALENGLOBAL/Medical-Director-CVM",
     "terms": [
-      "jRCT2031260655",
-      "C6491021",
-      "2026年11月6日",
-      "VESPER-OSA 2",
-      "PF-08653944",
-      "Berobenatide",
-      "ファイザー",
-      "MET-097i"
+      "Roche",
+      "not available anymore"
+    ]
+  },
+  {
+    "id": "20261229-career-3",
+    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+    "terms": [
+      "Madrigal",
+      "Executive Director, Clinical Scientist",
+      "Apply",
+      "000749"
+    ]
+  },
+  {
+    "id": "20261229-career-4",
+    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Vice-President--Global-Medical-Lead---MASH_JR_000905",
+    "terms": [
+      "Madrigal",
+      "Global Medical Lead",
+      "MASH",
+      "Apply",
+      "000905"
     ]
   }
 ]
