@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T07:37:32Z",
+  "updated_at": "2026-12-29T14:20:45Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10705,19 +10705,21 @@
       "url": "https://cris.nih.go.kr/",
       "query": "한국 CRIS",
       "checked_at": "2026-12-29T07:04:54Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-27",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://cris.nih.go.kr/"
+        "https://cris.nih.go.kr/",
+        "https://cris.nih.go.kr/cris/index/index.do"
       ],
-      "last_attempt_at": "2026-12-29T07:04:54Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T14:20:45Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 공식 홈페이지 확인. 해당 시험의 국내 개별 등록·모집 여부 미확인.",
+      "next_action": "식약처 임상 승인 정보에서 C6491013 및 시험 의뢰자 대조",
+      "next_retry_at": "2026-12-29T15:20:45.000Z",
+      "last_query": "site:cris.nih.go.kr \"C6491013\" OR \"PF-08653944\""
     },
     {
       "source": "중국 ChiCTR",
@@ -10745,19 +10747,22 @@
       "url": "https://rctportal.mhlw.go.jp/",
       "query": "일본 jRCT",
       "checked_at": "2026-12-29T07:04:55Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-29",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://rctportal.mhlw.go.jp/"
+        "https://rctportal.mhlw.go.jp/",
+        "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260113",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07595549"
       ],
-      "last_attempt_at": "2026-12-29T07:04:55Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "등록처 결과 및 최초 공개일과 이전 스냅샷 대조",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T14:20:45Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. 일본 7월 17일 등록, 11월 18일 갱신본은 화이자 VESPER-6의 이전 계획. 한국은 실시국에 포함되나 국내 모집 상황은 별도 확인 필요. 공개 웹 본문 확인 제한. 격리 브라우저 공식 응답에서 12월 11일 갱신본의 모집 종료 상태와 991명, C6491013 대조. 기존 이력 유지.",
+      "next_action": "다른 화이자 비만 자산의 일본 등록·갱신일 대조",
+      "next_retry_at": "2026-12-29T15:20:45.000Z",
+      "last_query": "jRCT2051260113 / C6491013 / VESPER-6 / PF-08653944 / ファイザー / 2026年7月17日 / 2026年11月18日 / 韓国"
     },
     {
       "source": "Madrigal 공식 채용",
