@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:47:36Z",
+  "updated_at": "2026-12-29T02:34:34Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -9308,19 +9308,22 @@
       "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
       "query": "Madrigal 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-27",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
-        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Vice-President--Global-Medical-Lead---MASH_JR_000905"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "임상과학 책임자 공고 본문 미표시. MASH 의학 책임자 공고 본문 미표시.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:madrigalpharma.wd501.myworkdayjobs.com MASH medical director clinical scientist pipeline"
     },
     {
       "source": "Novo 공식 채용",
@@ -9328,19 +9331,21 @@
       "url": "https://www.novonordisk.com/careers.html",
       "query": "Novo 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-28",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
-        "https://www.novonordisk.com/careers.html"
+        "https://www.novonordisk.com/careers.html",
+        "https://www.novonordisk.com/careers/find-a-job/job-ad.349770.en_GB.html"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "349770 공식 직무·지원 마감일 대조. 최초 게시일 미상.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:novonordisk.com \"obesity\" scientist \"January 2027\" job Denmark"
     },
     {
       "source": "LinkedIn 공개 원문 검색",
@@ -9353,14 +9358,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-29",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
         "https://www.linkedin.com/"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공개 검색 및 목록으로 유효 모집 여부와 최초 게시일 확정 불가.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:linkedin.com/jobs/view \"Madrigal Pharmaceuticals\" MASH December 2026"
     },
     {
       "source": "X 공개 원문 검색",
@@ -9373,14 +9379,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-30",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
         "https://x.com/"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "공개 검색 및 목록으로 유효 모집 여부와 최초 게시일 확정 불가.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:x.com obesity \"DD18\" OR \"OLX702A\" after:2026-12-27 before:2026-12-29"
     },
     {
       "source": "Eli Lilly 공식 채용",
@@ -9410,19 +9417,23 @@
       "url": "https://www.pfizer.com/about/careers/join-us",
       "query": "Pfizer 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-32",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
-        "https://www.pfizer.com/about/careers/join-us"
+        "https://www.pfizer.com/about/careers/join-us",
+        "https://www.pfizer.com/about/careers/job/4961920",
+        "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공개 웹에서 4961920 내용 확인, 격리 브라우저 403. 발행 보류. 회사 연결 채용처 요청 제한 429. 채용처 영문판 요청 제한 429.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "요청 제한을 존중하고 공식 채용처 4961920의 접수 여부와 12월 30일 마감일을 재확인. 마감 후에는 현재 공고로 게시 금지.",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:pfizer.com/about/careers/job \"Obesity\" metabolism clinical scientist 2026"
     },
     {
       "source": "Roche 공식 채용",
@@ -9430,19 +9441,21 @@
       "url": "https://careers.roche.com/global/en/search-results",
       "query": "Roche 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-33",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
-        "https://careers.roche.com/global/en/search-results"
+        "https://careers.roche.com/global/en/search-results",
+        "https://careers.roche.com/global/en/job/ROCHGLOBAL202512131842EXTERNALENGLOBAL/Medical-Director-CVM"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공개 웹에서 접수 불가 안내. 격리 브라우저에서 본문 미표시.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:careers.roche.com \"obesity\" metabolism scientist job 2026"
     },
     {
       "source": "Bristol Myers Squibb 공식 채용",
@@ -9455,14 +9468,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-34",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
         "https://careers.bms.com/"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공개 검색 및 목록으로 유효 모집 여부와 최초 게시일 확정 불가.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:careers.bms.com \"cardiovascular\" senior clinical scientist 2026"
     },
     {
       "source": "GSK 공식 채용",
@@ -9475,14 +9489,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-35",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
         "https://www.gsk.com/en-gb/careers/"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공개 검색 및 목록으로 유효 모집 여부와 최초 게시일 확정 불가.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:jobs.gsk.com MASH hepatology \"efimosfermin\" director job"
     },
     {
       "source": "Genentech 공식 채용",
@@ -9495,14 +9510,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-36",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:34:34Z",
       "attempted_routes": [
         "https://careers.gene.com/us/en/search-results"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공개 검색 및 목록으로 유효 모집 여부와 최초 게시일 확정 불가.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 공식 직무 상세 및 게시일 확인",
+      "next_retry_at": "2026-12-29T03:34:34.000Z",
+      "last_query": "site:careers.gene.com retinal ophthalmology scientist research 2026"
     },
     {
       "source": "Alnylam Pharmaceuticals 공식 채용",

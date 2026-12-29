@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:47:36Z",
+  "updated_at": "2026-12-29T02:34:34Z",
   "status": "partial",
   "items": [
     {
@@ -11069,6 +11069,26 @@
       "checked_at": "2026-12-29T00:47:09.761Z",
       "browser_job": 162152120309,
       "reason": "VESPER-OSA 2의 등록일 2026年11月6日 및 PF-08653944 별칭 대조. 과거 연구로 검색어에만 반영."
+    },
+    {
+      "section": "social",
+      "source": "www.pfizer.com",
+      "url": "https://www.pfizer.com/about/careers/job/4961920",
+      "query": "4961920 / Obesity Early Pipeline / December 30, 2026 / Apply Now / HEOR",
+      "checked_at": "2026-12-29T02:32:32.837Z",
+      "browser_job": 162199718224,
+      "status": "unverified",
+      "reason": "공개 웹에서 4961920 내용 확인, 격리 브라우저 403. 발행 보류."
+    },
+    {
+      "section": "social",
+      "source": "pfizer.wd1.myworkdayjobs.com",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+      "query": "4961920 / Obesity Early Pipeline / HEOR / December 30, 2026 / Pfizer",
+      "checked_at": "2026-12-29T02:33:59.096Z",
+      "browser_job": 162200347991,
+      "status": "unverified",
+      "reason": "회사 연결 채용처 요청 제한 429."
     }
   ],
   "sessions": [
@@ -25474,9 +25494,59 @@
           "status": "unverified",
           "checked_at": "2026-12-29T00:47:36Z",
           "section": "news"
+        },
+        {
+          "section": "social",
+          "source": "www.pfizer.com",
+          "url": "https://www.pfizer.com/about/careers/job/4961920",
+          "query": "4961920 / Obesity Early Pipeline / December 30, 2026 / Apply Now / HEOR",
+          "checked_at": "2026-12-29T02:32:32.837Z",
+          "browser_job": 162199718224,
+          "status": "unverified",
+          "reason": "공개 웹에서 4961920 내용 확인, 격리 브라우저 403. 발행 보류."
+        },
+        {
+          "section": "social",
+          "source": "madrigalpharma.wd501.myworkdayjobs.com",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+          "query": "Madrigal / Executive Director, Clinical Scientist / Apply / 000749",
+          "checked_at": "2026-12-29T02:32:49.545Z",
+          "browser_job": 162199718224,
+          "status": "unverified",
+          "reason": "임상과학 책임자 공고 본문 미표시."
+        },
+        {
+          "section": "social",
+          "source": "madrigalpharma.wd501.myworkdayjobs.com",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/PA---Conshohocken---Office/Vice-President--Global-Medical-Lead---MASH_JR_000905",
+          "query": "Madrigal / Global Medical Lead / MASH / Apply / 000905",
+          "checked_at": "2026-12-29T02:32:56.633Z",
+          "browser_job": 162199718224,
+          "status": "unverified",
+          "reason": "MASH 의학 책임자 공고 본문 미표시."
+        },
+        {
+          "section": "social",
+          "source": "pfizer.wd1.myworkdayjobs.com",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---New-York---New-York-City/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+          "query": "4961920 / Obesity Early Pipeline / HEOR / December 30, 2026 / Pfizer",
+          "checked_at": "2026-12-29T02:33:59.096Z",
+          "browser_job": 162200347991,
+          "status": "unverified",
+          "reason": "회사 연결 채용처 요청 제한 429."
+        },
+        {
+          "section": "social",
+          "source": "pfizer.wd1.myworkdayjobs.com",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+          "query": "4961920 / Obesity Early Pipeline / HEOR / December 30, 2026 / Pfizer",
+          "checked_at": "2026-12-29T02:33:59.368Z",
+          "browser_job": 162200347991,
+          "status": "unverified",
+          "reason": "채용처 영문판 요청 제한 429."
         }
       ],
-      "updated_at": "2026-12-29T00:47:36Z",
+      "updated_at": "2026-12-29T02:34:34Z",
       "status": "partial",
       "summary": "GSK 에피모스퍼민의 만성콩팥병 2상 등록을 확인했습니다. 올릭스 기존 연구 4건은 검색어만 보완했습니다. 공시·특허 등 추가 확인 중입니다. 올릭스 14·15·23일 자료는 중복 제외했습니다. 유럽특허청 등록부의 요청 제한으로 권리 변동 확인은 남아 있습니다. 화이자 PF-08653944의 미국 등록번호 2개와 유럽 연구번호 1개를 검색어에 반영했습니다. 신규 임상으로 집계하지 않았습니다. 일본 후생노동성에서 화이자의 수면무호흡증 연구 두 건과 일본 비만 연구 한 건을 구분해 검색어에 추가했습니다. 모두 9~11월 등록 자료입니다."
     }
