@@ -8,6 +8,176 @@
   "slot": "AM",
   "items": [
     {
+      "company": "Ambros Therapeutics · Werewolf Therapeutics",
+      "drug": "Neridronate",
+      "kind": "merger",
+      "title": "앰브로스, 웨어울프와 합병 완료…1억 5천만 달러 사모조달 마무리",
+      "highlight": "합병 직전 투자금 조달을 마쳤다. 핵심 개발 과제는 제1형 복합부위통증증후군 치료제 네리드로네이트 3상이다.",
+      "summary": "[사실] 양사는 합병을 완료했다. 합병 후 회사명은 앰브로스 테라퓨틱스다. 사모조달 총액은 비용 차감 전 1억 5천만 달러이며 회사는 2029년 하반기까지 운영 자금이 충분할 것으로 전망했다. [해석] 자금 확보로 CRPS-RISE 3상과 허가 신청 준비를 이어갈 여력이 커졌다. 시험 중간분석과 허가 신청은 향후 일정이다.",
+      "tags": [
+        "합병",
+        "자금조달",
+        "CRPS-1"
+      ],
+      "section": "news",
+      "slot": "AM",
+      "report_date": "2026-12-29",
+      "nct": null,
+      "infographic": null,
+      "sources": [
+        {
+          "label": "Ambros Therapeutics 공식 발표",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html"
+        }
+      ],
+      "content_hash": "fnv1a:c02a174b",
+      "id": "news-20261229-wire-3",
+      "event_key": "merger:Neridronate:20261228",
+      "published_at": "2026-12-28T21:05:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T00:07:49Z",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162133060769,
+        "reviewed_at": "2026-12-29T00:07:15.947Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "company": "NRx Pharmaceuticals",
+      "drug": "NRX-101",
+      "kind": "partnership",
+      "title": "NRx, 미국 정부와 현역 군인 우울증 치료 공동연구 계약",
+      "highlight": "3년간 로봇 경두개자기자극과 경구 후보약 NRX-101을 결합한 하루 치료법을 평가한다.",
+      "summary": "[사실] 자회사 NRx 디펜스 시스템스가 미국 정부와 공동연구개발 협정을 체결했다. STRENGTHEN-TRIAD 연구는 병용 치료와 군의 통상적인 우울증 치료를 무작위로 비교할 계획이다. [해석] 이번 협정으로 군 의료시설에서 연구를 진행할 근거가 마련됐다. 치료 효과나 의약품 구매를 확정한 단계는 아니다.",
+      "tags": [
+        "우울증",
+        "TMS",
+        "공동연구"
+      ],
+      "section": "news",
+      "slot": "AM",
+      "report_date": "2026-12-29",
+      "nct": null,
+      "infographic": null,
+      "sources": [
+        {
+          "label": "NRx Pharmaceuticals 공식 발표",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427655/0/en/nrx-pharmaceuticals-announces-cooperative-research-and-development-agreement-to-advance-rapid-depression-trial-for-active-duty-military.html"
+        },
+        {
+          "label": "NRx 투자자 공지",
+          "url": "https://ir.nrxpharma.com/news-releases/news-release-details/nrx-pharmaceuticals-announces-cooperative-research-and"
+        }
+      ],
+      "content_hash": "fnv1a:4367a484",
+      "id": "news-20261229-wire-2",
+      "event_key": "partnership:NRX-101:20261228",
+      "published_at": "2026-12-28T12:00:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T00:07:49Z",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162133060769,
+        "reviewed_at": "2026-12-29T00:07:14.969Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "company": "Tonix Pharmaceuticals",
+      "drug": "TONMYA",
+      "kind": "commercial",
+      "title": "토닉스, 미국 약제급여관리업체와 섬유근육통 치료제 톤미아 보장 계약",
+      "highlight": "회사는 이번 계약으로 미국 민간·공공보험 가입자 약 1,600만 명이 보장 대상에 추가된다고 밝혔다.",
+      "summary": "[사실] 성인 섬유근육통 치료용 시클로벤자프린 설하정 톤미아의 보장 계약이 즉시 발효됐다. 토닉스는 기존 계약을 포함한 적용 범위를 미국 전체 보험 가입자의 약 71%로 추산했다. [해석] 가입자 수는 약을 처방받은 환자 수와 다르다. 실제 처방 증가와 할인 후 순매출은 별도로 확인해야 한다.",
+      "tags": [
+        "섬유근육통",
+        "PBM",
+        "약제급여"
+      ],
+      "section": "news",
+      "slot": "AM",
+      "report_date": "2026-12-29",
+      "nct": null,
+      "infographic": null,
+      "sources": [
+        {
+          "label": "Tonix Pharmaceuticals 공식 발표",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427652/28908/en/tonix-pharmaceuticals-announces-another-major-payer-coverage-agreement-with-a-leading-pharmacy-benefit-manager-pbm-for-tonmya.html"
+        }
+      ],
+      "content_hash": "fnv1a:293c8eaa",
+      "id": "news-20261229-wire-1",
+      "event_key": "commercial:TONMYA:20261228",
+      "published_at": "2026-12-28T12:00:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T00:07:49Z",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162133060769,
+        "reviewed_at": "2026-12-29T00:07:13.724Z"
+      },
+      "research": {
+        "topics": [],
+        "category": "계약·사업개발",
+        "priority": 45
+      }
+    },
+    {
+      "company": "InspireMD",
+      "drug": "CGuard",
+      "kind": "regulatory",
+      "title": "FDA, 인스파이어엠디 기존형 CGuard 경동맥 스텐트 승인",
+      "highlight": "회사가 미국 대퇴동맥 경유 경동맥 스텐트 시장에 다시 진입할 수 있게 됐다.",
+      "summary": "[사실] 인스파이어엠디는 기존형 CGuard가 경동맥 스텐트 시술용으로 FDA 승인을 받았다고 28일 발표했다. 자가팽창형 스텐트 표면을 미세망으로 덮은 제품이다. [해석] 최근 목 부위 경동맥을 통해 직접 접근하는 혈관재개통술(TCAR)용으로 승인된 CGuard Prime과 이번 승인 제품은 다르다. 실제 병원 도입 속도가 미국 매출 회복의 관건이다.",
+      "tags": [
+        "심혈관",
+        "의료기기",
+        "경동맥 협착"
+      ],
+      "section": "news",
+      "slot": "AM",
+      "report_date": "2026-12-29",
+      "nct": null,
+      "infographic": null,
+      "sources": [
+        {
+          "label": "InspireMD 공식 발표",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427677/0/en/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-system-for-carotid-artery-stenting-cas-procedures.html"
+        }
+      ],
+      "content_hash": "fnv1a:30219c19",
+      "id": "news-20261229-wire-0",
+      "event_key": "regulatory:CGuard:20261228",
+      "published_at": "2026-12-28T13:00:00Z",
+      "published_date": "2026-12-28",
+      "collected_at": "2026-12-29T00:07:49Z",
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162133060769,
+        "reviewed_at": "2026-12-29T00:07:12.567Z"
+      },
+      "research": {
+        "topics": [
+          "심혈관"
+        ],
+        "category": "규제",
+        "priority": 65
+      }
+    },
+    {
       "report_date": "2026-12-29",
       "slot": "AM",
       "section": "news",
@@ -1121,11 +1291,155 @@
       "status": "unverified",
       "browser_job": 162129023255,
       "reason": "목록에서 대상 문헌 대조 불충분."
+    },
+    {
+      "source": "InspireMD",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427677/0/en/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-system-for-carotid-artery-stenting-cas-procedures.html",
+      "query": "December 28, 2026 / InspireMD / FDA / original CGuard / 08:00 ET",
+      "checked_at": "2026-12-29T00:07:12.567Z",
+      "browser_job": 162133060769,
+      "status": "ok",
+      "reason": "회사가 미국 대퇴동맥 경유 경동맥 스텐트 시장에 다시 진입할 수 있게 됐다."
+    },
+    {
+      "source": "Tonix Pharmaceuticals",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427652/28908/en/tonix-pharmaceuticals-announces-another-major-payer-coverage-agreement-with-a-leading-pharmacy-benefit-manager-pbm-for-tonmya.html",
+      "query": "December 28, 2026 / Tonix / TONMYA / 16 million / 07:00 ET",
+      "checked_at": "2026-12-29T00:07:13.724Z",
+      "browser_job": 162133060769,
+      "status": "ok",
+      "reason": "회사는 이번 계약으로 미국 민간·공공보험 가입자 약 1,600만 명이 보장 대상에 추가된다고 밝혔다."
+    },
+    {
+      "source": "NRx Pharmaceuticals",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427655/0/en/nrx-pharmaceuticals-announces-cooperative-research-and-development-agreement-to-advance-rapid-depression-trial-for-active-duty-military.html",
+      "query": "December 28, 2026 / NRx Pharmaceuticals / STRENGTHEN-TRIAD / NRX-101 / 07:00 ET",
+      "checked_at": "2026-12-29T00:07:14.969Z",
+      "browser_job": 162133060769,
+      "status": "ok",
+      "reason": "3년간 로봇 경두개자기자극과 경구 후보약 NRX-101을 결합한 하루 치료법을 평가한다."
+    },
+    {
+      "source": "Ambros Therapeutics · Werewolf Therapeutics",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html",
+      "query": "December 28, 2026 / Ambros Therapeutics / Werewolf / 16:05 ET / neridronate",
+      "checked_at": "2026-12-29T00:07:15.947Z",
+      "browser_job": 162133060769,
+      "status": "ok",
+      "reason": "합병 직전 투자금 조달을 마쳤다. 핵심 개발 과제는 제1형 복합부위통증증후군 치료제 네리드로네이트 3상이다."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:rss.globenewswire.com/news-release/2026/12/28/ biotech clinical \"December 28, 2026\" phase trial results",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:prnewswire.com \"Dec 28, 2026\" licensing biotech FDA treatment phase results oncology",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:biospace.com \"December 28, 2026\" biotech FDA deals",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:biopharmadive.com \"Dec. 28, 2026\" pharma biotech",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:tga.gov.au \"28 December 2026\" medicine Australia",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:investor.lilly.com \"December 28, 2026\" news OR events",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:ir.cytokinetics.com OR site:investors.adaptivebiotech.com OR site:ir.harmonybiosciences.com \"December 28, 2026\"",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "\"InspireMD\" \"December 28, 2026\" FDA Original CGuard site:globenewswire.com OR site:inspiremd.com",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "Tonix \"December 28, 2026\" site:ir.tonixpharma.com OR site:globenewswire.com TONMYA PBM",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "NRx \"December 28, 2026\" depression research site:ir.nrxpharma.com OR site:prnewswire.com",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "\"December 28, 2026\" clinical trial results cardiovascular renal phase 3 retinal approval site:businesswire.com OR site:globenewswire.com",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "site:globenewswire.com \"STRENGTHEN-TRIAD\" December 28 2026 07:00",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "분야별 웹 검색",
+      "section": "news",
+      "query": "\"Ambros Therapeutics\" closing merger Dec. 28 2026 \"ET\" site:globenewswire.com",
+      "checked_at": "2026-12-29T00:07:49Z",
+      "status": "unverified",
+      "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
     }
   ],
   "section_status": {
     "news": {
-      "message": "미국 우선심사, 중국 피하제형 출시, 일본 희귀의약품 지정 발표를 확인했습니다."
+      "message": "미국 경동맥 스텐트 승인, 앰브로스 합병 종결, 미국 정부 공동연구와 약제급여 계약을 추가로 확인했습니다."
     },
     "clinical": {
       "message": "12월 28일 등록된 6건은 전날 오후 자료에 보완했습니다. 추가 등록처 대조 중입니다."
@@ -1135,6 +1449,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-28T23:59:16Z",
+  "updated_at": "2026-12-29T00:07:49Z",
   "status": "partial"
 }

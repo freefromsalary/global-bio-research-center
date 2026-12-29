@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:59:16Z",
+  "updated_at": "2026-12-29T00:07:49Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8719,19 +8719,23 @@
       "url": "https://www.biospace.com/all-news.rss",
       "query": "BioSpace 바이오 산업 뉴스",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-0",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
-        "https://www.biospace.com/all-news.rss"
+        "https://www.biospace.com/all-news.rss",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427677/0/en/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-system-for-carotid-artery-stenting-cas-procedures.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427652/28908/en/tonix-pharmaceuticals-announces-another-major-payer-coverage-agreement-with-a-leading-pharmacy-benefit-manager-pbm-for-tonmya.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427655/0/en/nrx-pharmaceuticals-announces-cooperative-research-and-development-agreement-to-advance-rapid-depression-trial-for-active-duty-military.html"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "대체 검색으로 회사 발표를 찾아 원문 및 시각 확인. 피드 전체 복구 여부는 미확인.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "분야별 목록에서 추가 사건과 정정 공지 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:biospace.com \"December 28, 2026\" biotech FDA deals"
     },
     {
       "source": "BioPharma Dive 산업 뉴스",
@@ -8744,14 +8748,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-1",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
         "https://www.biopharmadive.com/feeds/news/"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:biopharmadive.com \"Dec. 28, 2026\" pharma biotech"
     },
     {
       "source": "BioSpace 채용·조직 동향",
@@ -8784,14 +8789,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-3",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
         "https://www.tga.gov.au/feeds/article/media-releases.xml"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:tga.gov.au \"28 December 2026\" medicine Australia"
     },
     {
       "source": "GlobeNewswire 바이오 전체 기업",
@@ -8799,19 +8805,24 @@
       "url": "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology",
       "query": "GlobeNewswire 바이오 전체 기업",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-4",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
-        "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology"
+        "https://www.globenewswire.com/RssFeed/industry/4573-Biotechnology/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Biotechnology",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427677/0/en/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-system-for-carotid-artery-stenting-cas-procedures.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427652/28908/en/tonix-pharmaceuticals-announces-another-major-payer-coverage-agreement-with-a-leading-pharmacy-benefit-manager-pbm-for-tonmya.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427655/0/en/nrx-pharmaceuticals-announces-cooperative-research-and-development-agreement-to-advance-rapid-depression-trial-for-active-duty-military.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "대체 검색으로 회사 발표를 찾아 원문 및 시각 확인. 피드 전체 복구 여부는 미확인.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "분야별 목록에서 추가 사건과 정정 공지 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:rss.globenewswire.com/news-release/2026/12/28/ biotech clinical \"December 28, 2026\" phase trial results"
     },
     {
       "source": "GlobeNewswire 제약 전체 기업",
@@ -8819,19 +8830,24 @@
       "url": "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals",
       "query": "GlobeNewswire 제약 전체 기업",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-5",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
-        "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals"
+        "https://www.globenewswire.com/RssFeed/industry/4577-Pharmaceuticals/feedTitle/GlobeNewswire%20-%20Industry%20News%20on%20Pharmaceuticals",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427677/0/en/inspiremd-announces-fda-approval-of-original-cguard-carotid-stent-system-for-carotid-artery-stenting-cas-procedures.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427652/28908/en/tonix-pharmaceuticals-announces-another-major-payer-coverage-agreement-with-a-leading-pharmacy-benefit-manager-pbm-for-tonmya.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427655/0/en/nrx-pharmaceuticals-announces-cooperative-research-and-development-agreement-to-advance-rapid-depression-trial-for-active-duty-military.html",
+        "https://rss.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "대체 검색으로 회사 발표를 찾아 원문 및 시각 확인. 피드 전체 복구 여부는 미확인.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "분야별 목록에서 추가 사건과 정정 공지 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:rss.globenewswire.com/news-release/2026/12/28/ biotech clinical \"December 28, 2026\" phase trial results"
     },
     {
       "source": "Adaptive 공식 실적·뉴스",
@@ -8844,14 +8860,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-6",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
         "https://investors.adaptivebiotech.com/rss/news-releases.xml?items=50"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:ir.cytokinetics.com OR site:investors.adaptivebiotech.com OR site:ir.harmonybiosciences.com \"December 28, 2026\""
     },
     {
       "source": "Harmony 공식 실적·뉴스",
@@ -8864,14 +8881,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-7",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
         "https://ir.harmonybiosciences.com/rss/news-releases.xml?items=50"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:ir.cytokinetics.com OR site:investors.adaptivebiotech.com OR site:ir.harmonybiosciences.com \"December 28, 2026\""
     },
     {
       "source": "Cytokinetics 공식 실적·뉴스",
@@ -8884,14 +8902,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-8",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
         "https://ir.cytokinetics.com/press-releases/"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:ir.cytokinetics.com OR site:investors.adaptivebiotech.com OR site:ir.harmonybiosciences.com \"December 28, 2026\""
     },
     {
       "source": "Eli Lilly 공식 뉴스·실적",
@@ -8904,14 +8923,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-9",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
         "https://investor.lilly.com/rss/news-releases.xml?items=50"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:investor.lilly.com \"December 28, 2026\" news OR events"
     },
     {
       "source": "Eli Lilly 공식 IR 행사·컨콜",
@@ -8924,14 +8944,15 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-10",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:07:49Z",
       "attempted_routes": [
         "https://investor.lilly.com/rss/events.xml"
       ],
-      "evidence": "공개 웹 경로에서 본문 미확인. 공식 대체 경로 확인 필요.",
+      "evidence": "도메인 검색으로 대상일 공시·발표 확인 불충분.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 뉴스 목록 및 행사 달력에서 개별 문서 대조",
+      "next_retry_at": "2026-12-29T01:07:49.000Z",
+      "last_query": "site:investor.lilly.com \"December 28, 2026\" news OR events"
     },
     {
       "source": "Arrowhead 공식 채용",
