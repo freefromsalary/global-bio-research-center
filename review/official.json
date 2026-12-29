@@ -1,12 +1,18 @@
 [
   {
-    "id": "20261229-PM-kind-dd01-feb",
-    "url": "https://kind.krx.co.kr/external/dst/irReference/17985/%5B%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%5D%20IR%20%EC%9E%90%EB%A3%8C_202602_NH%20%ED%95%B4%EC%99%B8IR.pdf",
+    "id": "20261229-PM-pfizer-solis",
+    "url": "https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf",
     "terms": [
-      "D&D Pharmatech",
-      "2026.02",
-      "DD01",
-      "Placebo"
+      "Pfizer",
+      "November 3, 2026",
+      "SOLIS-1",
+      "NCT07575932",
+      "PF-08653945",
+      "berobenatide",
+      "VESPER-JM",
+      "NCT07794774",
+      "NCT07792954",
+      "NCT07874633"
     ]
   }
 ]

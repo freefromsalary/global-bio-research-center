@@ -6,7 +6,7 @@ const hosts=new Set(["www.madrigalpharma.com","www.celltrion.com","www1.hkexnews
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
-  if(!/^[a-zA-Z0-9-]+$/.test(id)||!hosts.has(new URL(url).host)||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
+  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!hosts.has(new URL(url).host)&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
   const page=await browser.newPage({serviceWorkers:'block'});
   await page.route('**/*',route=>{
    const req=route.request(),u=new URL(req.url());
@@ -18,7 +18,7 @@ try {
   let result='unavailable';
   try{
    // Display the official PDF's text layer as plain text in the isolated browser.
-   if((new URL(url).host==='kind.krx.co.kr' && /^\/external\/dst\/irReference\/\d+\/[^/]+\.pdf$/i.test(new URL(url).pathname)) || (['www.hkexnews.hk','www1.hkexnews.hk'].includes(new URL(url).host) && /^\/listedco\/listconews\/sehk\/\d{4}\/\d{4}\/\d+(?:_c)?\.pdf$/i.test(new URL(url).pathname)) || new URL(url).host==='static.cninfo.com.cn' && /^\/finalpage\/\d{4}-\d\d-\d\d\/\d+\.PDF$/i.test(new URL(url).pathname)){
+   if(url==='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf' || (new URL(url).host==='kind.krx.co.kr' && /^\/external\/dst\/irReference\/\d+\/[^/]+\.pdf$/i.test(new URL(url).pathname)) || (['www.hkexnews.hk','www1.hkexnews.hk'].includes(new URL(url).host) && /^\/listedco\/listconews\/sehk\/\d{4}\/\d{4}\/\d+(?:_c)?\.pdf$/i.test(new URL(url).pathname)) || new URL(url).host==='static.cninfo.com.cn' && /^\/finalpage\/\d{4}-\d\d-\d\d\/\d+\.PDF$/i.test(new URL(url).pathname)){
      await page.route(url,async route=>{
        const pdf=await route.fetch({maxRedirects:0,timeout:16000});
        if(!pdf.ok())return route.fulfill({response:pdf});
