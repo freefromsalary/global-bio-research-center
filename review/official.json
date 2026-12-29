@@ -1,40 +1,12 @@
 [
   {
-    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3587577NWA1/document.html",
-    "id": "20261229-PM-epo-0",
+    "id": "20261229-PM-epo-olix-B1",
+    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP3587577NWB1/document.html",
     "terms": [
       "OliX Pharmaceuticals",
       "18758086.5",
-      "01.01.2020",
-      "hair loss"
-    ]
-  },
-  {
-    "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4400094NWA1/document.html",
-    "id": "20261229-PM-epo-1",
-    "terms": [
-      "D&D Pharmatech",
-      "22867718.3",
-      "17.07.2024",
-      "excipient"
-    ]
-  },
-  {
-    "url": "https://register.epo.org/application?number=EP18758086&lng=en&tab=main",
-    "id": "20261229-PM-epo-2",
-    "terms": [
-      "OliX",
-      "EP3587577",
-      "Status"
-    ]
-  },
-  {
-    "url": "https://register.epo.org/application?number=EP22867718&lng=en&tab=main",
-    "id": "20261229-PM-epo-3",
-    "terms": [
-      "Pharmatech",
-      "EP4400094",
-      "Status"
+      "hair loss",
+      "European patent specification"
     ]
   }
 ]
