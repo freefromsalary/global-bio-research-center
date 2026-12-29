@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:01:04Z",
+  "updated_at": "2026-12-29T15:11:49Z",
   "reports": [
     {
       "date": "2026-12-29",
@@ -9,7 +9,7 @@
       "count": 6,
       "briefing_count": 6,
       "status": "partial",
-      "updated_at": "2026-12-29T15:01:04Z"
+      "updated_at": "2026-12-29T15:11:49Z"
     },
     {
       "date": "2026-12-29",
