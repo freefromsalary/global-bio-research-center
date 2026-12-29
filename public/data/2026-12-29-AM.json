@@ -355,6 +355,57 @@
         "job_id": 162123272070,
         "reviewed_at": "2026-12-28T23:47:22.392Z"
       }
+    },
+    {
+      "id": "job-5308773007",
+      "event_key": "job:arrowhead:5308773007",
+      "content_hash": "fnv1a:8b46fe68",
+      "section": "social",
+      "kind": "job",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "company": "Arrowhead Pharmaceuticals",
+      "drug": null,
+      "nct": null,
+      "title": "애로우헤드, 임상 약동학 시료 분석법을 개발할 선임연구원 모집",
+      "summary": "[직무] 미국 위스콘신주 매디슨 임상약리팀에서 생체시료 분석법을 개발하고, 초기부터 후기 개발까지 외부 기관의 분석법 검증과 약동학 시료 분석을 감독한다. [자격] 화학 또는 관련 분야 학사는 20년, 석사는 15년, 박사는 9년 이상의 GxP 실무 경험을 요구한다. 액체크로마토그래피·탠덤 질량분석(LC-MS/MS)과 면역분석 전문성이 필요하다. [해석] 개발 단계별 분석 품질을 책임지는 자리다. 특정 신약의 임상 진입을 뜻하지 않는다. [시점] 최초 게시일과 수정일은 확인되지 않았다.",
+      "highlight": "매디슨 임상약리팀이 LC-MS/MS와 면역분석에 모두 능숙한 연구원을 찾는다. 관련 박사 기준 실무 경력 9년 이상이 필요하다.",
+      "sources": [
+        {
+          "label": "애로우헤드 공식 공고 5308773007",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5308773007"
+        }
+      ],
+      "tags": [
+        "임상약리",
+        "생체시료 분석",
+        "매디슨",
+        "현재 공고"
+      ],
+      "job": {
+        "id": "5308773007",
+        "field": "임상약리·생체시료 분석법 개발",
+        "expertise": "LC-MS/MS·면역분석, GxP 경력 학사 20년·석사 15년·박사 9년 이상",
+        "status": "current_opening",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false
+      },
+      "editorial_review": {
+        "method": "browser",
+        "status": "reviewed",
+        "job_id": 162138232111,
+        "reviewed_at": "2026-12-29T00:17:47.547Z"
+      },
+      "published_at": null,
+      "first_discovered_at": "2026-12-29T00:17:47.547Z",
+      "collected_at": "2026-12-29T00:18:38Z",
+      "infographic": null,
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      }
     }
   ],
   "coverage": [
@@ -1435,6 +1486,75 @@
       "checked_at": "2026-12-29T00:07:49Z",
       "status": "unverified",
       "reason": "개별 발표의 검증 결과는 원문별 기록 참조."
+    },
+    {
+      "source": "Arrowhead",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5308773007",
+      "query": "Senior Scientist, Bioanalytical Method Development / Madison / Arrowhead / LC-MS/MS / 9+ years of relevant GxP experience",
+      "checked_at": "2026-12-29T00:17:47.547Z",
+      "browser_job": 162138232111,
+      "status": "ok",
+      "reason": "공고 5308773007 직무 및 경력 확인. 게시일 미상."
+    },
+    {
+      "source": "Arrowhead",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+      "query": "Arrowhead / Associate Scientist I, Mechanistic Pharmacology",
+      "checked_at": "2026-12-29T00:17:47.842Z",
+      "browser_job": 162138232111,
+      "status": "ok",
+      "reason": "과거 공고번호와 일치해 재게시 제외."
+    },
+    {
+      "source": "Arrowhead",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5279189007?gh_jid=5279189007",
+      "query": "Arrowhead / Director, Pharmacometrics",
+      "checked_at": "2026-12-29T00:17:48.249Z",
+      "browser_job": 162138232111,
+      "status": "ok",
+      "reason": "과거 공고번호와 일치해 재게시 제외."
+    },
+    {
+      "source": "Alnylam",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4458089009",
+      "query": "Alnylam / Principal Scientist, Biotransformation / Apply",
+      "checked_at": "2026-12-29T00:17:48.626Z",
+      "browser_job": 162138232111,
+      "status": "ok",
+      "reason": "과거 공고번호와 일치해 재게시 제외."
+    },
+    {
+      "source": "Lilly",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+      "query": "Lilly / not currently accepting applications",
+      "checked_at": "2026-12-29T00:17:55.638Z",
+      "browser_job": 162138232111,
+      "status": "unverified",
+      "reason": "공개 웹에는 접수 중단 안내. 격리 브라우저에서는 본문 미표시로 발행 제외."
+    },
+    {
+      "source": "Lilly",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/job/R-117415",
+      "query": "Lilly / not currently accepting applications",
+      "checked_at": "2026-12-29T00:18:02.593Z",
+      "browser_job": 162138232111,
+      "status": "unverified",
+      "reason": "공개 웹에는 접수 중단 안내. 격리 브라우저에서는 본문 미표시로 발행 제외."
+    },
+    {
+      "source": "L’Oréal",
+      "section": "social",
+      "url": "https://careers.loreal.com/pt-pt/vaga/clark/senior-scientist-ii-hair-and-scalp-regeneration-l-oreal-research-and-innovation/3456/47068927552",
+      "query": "Hair & Scalp Regeneration 47068927552",
+      "status": "unverified",
+      "checked_at": "2026-12-29T00:18:38Z",
+      "reason": "포르투갈어 상세 본문 접근 실패. 기존 영어판 공고와 주소의 직무번호가 같아 중복 제외."
     }
   ],
   "section_status": {
@@ -1445,10 +1565,10 @@
       "message": "12월 28일 등록된 6건은 전날 오후 자료에 보완했습니다. 추가 등록처 대조 중입니다."
     },
     "social": {
-      "message": "매니폴드바이오의 현재 공고 1건을 확인했습니다. 최초 게시일이 없어 신규로 집계하지 않았습니다. 리제네론 R53272는 상세 확인이 필요합니다."
+      "message": "애로우헤드와 매니폴드바이오의 서로 다른 연구직 2건을 확인했습니다. 최초 게시일이 없어 현재 공고로 표시합니다. 리제네론 R53272는 확인 중입니다."
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T00:07:49Z",
+  "updated_at": "2026-12-29T00:18:38Z",
   "status": "partial"
 }

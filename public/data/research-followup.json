@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:07:49Z",
+  "updated_at": "2026-12-29T00:18:38Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -8960,19 +8960,22 @@
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
       "query": "Arrowhead 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-11",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:17:48.249Z",
       "attempted_routes": [
-        "https://arrowheadpharma.com/en-us/careers/job-openings"
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5308773007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5279189007?gh_jid=5279189007"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공고 5308773007 직무 및 경력 확인. 게시일 미상. 과거 공고번호와 일치해 재게시 제외. 과거 공고번호와 일치해 재게시 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 목록에서 다른 직무번호와 게시일 확인. 동일 공고 제외.",
+      "next_retry_at": "2026-12-29T01:18:38.000Z"
     },
     {
       "source": "Novo 공식 IR·실적·발표자료",
@@ -9364,19 +9367,21 @@
       "url": "https://careers.lilly.com/us/en/",
       "query": "Eli Lilly 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-31",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:18:02.593Z",
       "attempted_routes": [
-        "https://careers.lilly.com/us/en/"
+        "https://careers.lilly.com/us/en/",
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+        "https://careers.lilly.com/us/en/job/R-117415"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "공개 웹에는 접수 중단 안내. 격리 브라우저에서는 본문 미표시로 발행 제외. 공개 웹에는 접수 중단 안내. 격리 브라우저에서는 본문 미표시로 발행 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 목록에서 다른 직무번호와 게시일 확인. 동일 공고 제외.",
+      "next_retry_at": "2026-12-29T01:18:38.000Z"
     },
     {
       "source": "Pfizer 공식 채용",
@@ -9484,19 +9489,20 @@
       "url": "https://www.alnylam.com/careers#jsblk-search",
       "query": "Alnylam Pharmaceuticals 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-37",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:17:48.626Z",
       "attempted_routes": [
-        "https://www.alnylam.com/careers#jsblk-search"
+        "https://www.alnylam.com/careers#jsblk-search",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4458089009"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "과거 공고번호와 일치해 재게시 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 목록에서 다른 직무번호와 게시일 확인. 동일 공고 제외.",
+      "next_retry_at": "2026-12-29T01:18:38.000Z"
     },
     {
       "source": "Ionis Pharmaceuticals 공식 채용",
@@ -9744,19 +9750,20 @@
       "url": "https://careers.loreal.com/",
       "query": "L’Oréal 공식 연구·혁신 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-50",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T00:18:38Z",
       "attempted_routes": [
-        "https://careers.loreal.com/"
+        "https://careers.loreal.com/",
+        "https://careers.loreal.com/pt-pt/vaga/clark/senior-scientist-ii-hair-and-scalp-regeneration-l-oreal-research-and-innovation/3456/47068927552"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "포르투갈어 상세 본문 접근 실패. 기존 영어판 공고와 주소의 직무번호가 같아 중복 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "공식 목록에서 다른 직무번호와 게시일 확인. 동일 공고 제외.",
+      "next_retry_at": "2026-12-29T01:18:38.000Z"
     },
     {
       "source": "KIND 관심 기업 공시·IR",
