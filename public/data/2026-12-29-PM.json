@@ -9006,6 +9006,93 @@
           ]
         }
       ]
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "section": "news",
+      "url": "https://www.tga.gov.au/news/media-releases",
+      "routes": [
+        "https://www.tga.gov.au/news/media-releases"
+      ],
+      "query": "site:tga.gov.au \"29 December 2026\" medicines media releases Australia",
+      "checked_at": "2026-12-29T17:43:34Z",
+      "checks": [
+        {
+          "job": 162685008998,
+          "evidence": "20261229-PM-ir-3 navigation failed 2026-12-29T17:41:33.892Z"
+        }
+      ],
+      "status": "partial",
+      "reason": "TGA 보도자료 목록에서 확인한 상단 게시물은 12월 24일자. 연말 휴무 안내 확인. 서버 탐색 실패로 29일 전체 발표 여부 미확인."
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/",
+      "routes": [
+        "https://investors.adaptivebiotech.com/",
+        "https://www.globenewswire.com/news-release/2026/12/11/3419851/0/en/nearly-100-abstracts-at-ash-2026-highlight-the-expanding-clinical-utility-of-clonoseq-mrd-testing-across-hematologic-malignancies.html"
+      ],
+      "query": "site:investors.adaptivebiotech.com \"December 29, 2026\" press releases | site:globenewswire.com \"Nearly 100 Abstracts\" Adaptive 2026",
+      "checked_at": "2026-12-29T17:43:34Z",
+      "checks": [
+        {
+          "job": 162685008998,
+          "evidence": "20261229-PM-ir-6 HTTP 403 2026-12-29T17:41:34.745Z"
+        },
+        {
+          "job": 162685659662,
+          "evidence": "20261229-PM-release-6 matched 3 2026-12-29T17:43:09.376Z"
+        }
+      ],
+      "status": "partial",
+      "reason": "Adaptive의 12월 11일 ASH 관련 발표를 공식 IR 목록 및 회사 배포문과 대조. 서버 IR 페이지 403. 당일 공시 전수 확인은 보류."
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/",
+      "routes": [
+        "https://ir.harmonybiosciences.com/",
+        "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html"
+      ],
+      "query": "site:ir.harmonybiosciences.com \"December 29, 2026\" release | site:globenewswire.com \"Harmony Biosciences To Acquire Neurelis\"",
+      "checked_at": "2026-12-29T17:43:34Z",
+      "checks": [
+        {
+          "job": 162685008998,
+          "evidence": "20261229-PM-ir-7 HTTP 403 2026-12-29T17:41:35.208Z"
+        },
+        {
+          "job": 162685659662,
+          "evidence": "20261229-PM-release-7 matched 3 2026-12-29T17:43:10.684Z"
+        }
+      ],
+      "status": "partial",
+      "reason": "Harmony의 12월 16일 Neurelis 인수 계획 발표를 IR 및 회사 배포문과 대조. 거래 종결로 분류하지 않음. 서버 IR 페이지 403. 당일 공시 전수 확인은 보류."
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "section": "news",
+      "url": "https://investor.lilly.com/webcasts-and-presentations",
+      "routes": [
+        "https://investor.lilly.com/webcasts-and-presentations",
+        "https://www.prnewswire.com/news-releases/lilly-to-showcase-depth-and-breadth-of-clinical-stage-pipeline-at-innovation-day-2026-302958757.html"
+      ],
+      "query": "site:investor.lilly.com \"Dec 29, 2026\" press releases webcast Eli Lilly | site:prnewswire.com Lilly Innovation Day 2026 December 7 2026",
+      "checked_at": "2026-12-29T17:43:34Z",
+      "checks": [
+        {
+          "job": 162685008998,
+          "evidence": "20261229-PM-ir-10 HTTP 403 2026-12-29T17:41:34.339Z"
+        },
+        {
+          "job": 162685659662,
+          "evidence": "20261229-PM-release-10 HTTP 403 2026-12-29T17:43:10.912Z"
+        }
+      ],
+      "status": "partial",
+      "reason": "릴리 행사 목록에 차기 일정 미표시. 12월 7일 혁신의 날 자료는 과거 발표. 대체 배포문도 서버 403. 서버 IR 페이지 403. 당일 공시 전수 확인은 보류."
     }
   ],
   "section_status": {
@@ -9020,6 +9107,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T17:38:32Z",
+  "updated_at": "2026-12-29T17:43:34Z",
   "status": "partial"
 }

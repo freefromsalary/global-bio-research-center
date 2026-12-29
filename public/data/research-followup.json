@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T17:38:32Z",
+  "updated_at": "2026-12-29T17:43:34Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10225,10 +10225,11 @@
       "attempted_routes": [
         "https://www.tga.gov.au/news/media-releases"
       ],
-      "last_attempt_at": "2026-12-29T07:04:43Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-29T17:43:34Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. TGA 보도자료 목록에서 확인한 상단 게시물은 12월 24일자. 연말 휴무 안내 확인. 서버 탐색 실패로 29일 전체 발표 여부 미확인.",
+      "next_action": "TGA 별도 안전성 경보와 의약품 승인 목록 대조",
+      "next_retry_at": "2026-12-29T18:43:34.000Z",
+      "last_query": "site:tga.gov.au \"29 December 2026\" medicines media releases Australia"
     },
     {
       "source": "GlobeNewswire 바이오 전체 기업",
@@ -10276,19 +10277,22 @@
       "url": "https://investors.adaptivebiotech.com/news-events/news-releases",
       "query": "Adaptive 공식 실적·뉴스",
       "checked_at": "2026-12-29T07:04:45Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
       "id": "20261229-PM-check-6",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://investors.adaptivebiotech.com/news-events/news-releases"
+        "https://investors.adaptivebiotech.com/news-events/news-releases",
+        "https://investors.adaptivebiotech.com/",
+        "https://www.globenewswire.com/news-release/2026/12/11/3419851/0/en/nearly-100-abstracts-at-ash-2026-highlight-the-expanding-clinical-utility-of-clonoseq-mrd-testing-across-hematologic-malignancies.html"
       ],
-      "last_attempt_at": "2026-12-29T07:04:45Z",
-      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인.",
-      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
-      "next_retry_at": "2026-12-29T07:22:54.000Z"
+      "last_attempt_at": "2026-12-29T17:43:34Z",
+      "evidence": "공개 웹에서 본문 판독 실패. 해당 구간 자료 유무 미확인. Adaptive의 12월 11일 ASH 관련 발표를 공식 IR 목록 및 회사 배포문과 대조. 서버 IR 페이지 403. 당일 공시 전수 확인은 보류.",
+      "next_action": "SEC 공시 및 회사 개별 행사 자료로 회차 내 후속 공시 점검",
+      "next_retry_at": "2026-12-29T18:43:34.000Z",
+      "last_query": "site:investors.adaptivebiotech.com \"December 29, 2026\" press releases | site:globenewswire.com \"Nearly 100 Abstracts\" Adaptive 2026"
     },
     {
       "source": "Harmony 공식 실적·뉴스",
@@ -10303,12 +10307,15 @@
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://ir.harmonybiosciences.com/news-events/news-releases"
+        "https://ir.harmonybiosciences.com/news-events/news-releases",
+        "https://ir.harmonybiosciences.com/",
+        "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html"
       ],
-      "last_attempt_at": "2026-12-29T07:04:45Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-29T17:43:34Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. Harmony의 12월 16일 Neurelis 인수 계획 발표를 IR 및 회사 배포문과 대조. 거래 종결로 분류하지 않음. 서버 IR 페이지 403. 당일 공시 전수 확인은 보류.",
+      "next_action": "SEC 공시 및 회사 개별 행사 자료로 회차 내 후속 공시 점검",
+      "next_retry_at": "2026-12-29T18:43:34.000Z",
+      "last_query": "site:ir.harmonybiosciences.com \"December 29, 2026\" release | site:globenewswire.com \"Harmony Biosciences To Acquire Neurelis\""
     },
     {
       "source": "Cytokinetics 공식 실적·뉴스",
@@ -10363,12 +10370,14 @@
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://investor.lilly.com/webcasts-and-presentations"
+        "https://investor.lilly.com/webcasts-and-presentations",
+        "https://www.prnewswire.com/news-releases/lilly-to-showcase-depth-and-breadth-of-clinical-stage-pipeline-at-innovation-day-2026-302958757.html"
       ],
-      "last_attempt_at": "2026-12-29T07:04:48Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "발행사 공시·공식 자료실의 개별 문서와 시각 비교",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-29T17:43:34Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 릴리 행사 목록에 차기 일정 미표시. 12월 7일 혁신의 날 자료는 과거 발표. 대체 배포문도 서버 403. 서버 IR 페이지 403. 당일 공시 전수 확인은 보류.",
+      "next_action": "SEC 공시 및 회사 개별 행사 자료로 회차 내 후속 공시 점검",
+      "next_retry_at": "2026-12-29T18:43:34.000Z",
+      "last_query": "site:investor.lilly.com \"Dec 29, 2026\" press releases webcast Eli Lilly | site:prnewswire.com Lilly Innovation Day 2026 December 7 2026"
     },
     {
       "source": "ClinicalTrials.gov 대사",
