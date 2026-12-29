@@ -6,7 +6,7 @@ const hosts=new Set(["www.pfizerclinicaltrials.com","www.madrigalpharma.com","ww
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
-  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!hosts.has(new URL(url).host)&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
+  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!hosts.has(new URL(url).host)&&url!=='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
   const page=await browser.newPage({serviceWorkers:'block'});
   await page.route('**/*',route=>{
    const req=route.request(),u=new URL(req.url());
@@ -43,6 +43,14 @@ try {
       const text=await page.locator('body').innerText();
       const dates=text.match(/(?:\d{1,2}\s+December\s+2026|December\s+\d{1,2},?\s+2026)/gi)||[];
       result+=' dates='+[...new Set(dates.map(t=>t.replace(/\s+/g,' ')))].slice(0,6).join('|');
+    }
+    if(url==='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'){
+      const {jobs}=await res.json();
+      for(const job of jobs){
+        if(!/^\d{8,13}$/.test(String(job.id)))continue;
+        const dates=[job.first_published,job.updated_at].map(d=>typeof d==='string'&&/^20\d\d-\d\d-\d\dT[0-9:+.Z-]+$/.test(d)?d:'unknown');
+        console.log('::notice::'+id+' listing='+job.id+' first_published='+dates[0]+' updated_at='+dates[1]+' '+new Date().toISOString());
+      }
     }
     const studyPath=new URL(url).pathname;
     if(new URL(url).hostname==='clinicaltrials.gov' && studyPath==='/api/v2/studies'){
