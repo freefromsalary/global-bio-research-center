@@ -1,78 +1,70 @@
 [
   {
-    "url": "https://careers.abbvie.com/en/job/senior-medical-director-eye-care-clinical-development-in-irvine-ca-jid-37052",
+    "url": "https://job-boards.greenhouse.io/nutrafol",
+    "id": "20261229-PM-scope-0",
     "terms": [
-      "AbbVie",
-      "R00154844",
-      "Eye Care Clinical Development",
-      "5 years",
-      "Apply"
-    ],
-    "id": "20261229-PM-alt-0"
+      "Nutrafol",
+      "Research and Innovation Scientist",
+      "Remote"
+    ]
   },
   {
-    "url": "https://careers.abbvie.com/en/job/senior-scientist-antibody-discovery-discovery-technologies-in-oxford-england-jid-36379",
-    "terms": [
-      "AbbVie",
-      "R00154085",
-      "Antibody Discovery",
-      "protein engineering",
-      "Apply"
-    ],
-    "id": "20261229-PM-alt-1"
-  },
-  {
-    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800035.pdf",
-    "terms": [
-      "IBI302",
-      "December 28, 2026",
-      "accepted for review",
-      "72.8%",
-      "non-inferior"
-    ],
-    "id": "20261229-PM-alt-2"
-  },
-  {
-    "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
-    "terms": [
-      "OLX75016",
-      "16/09/2024",
-      "22/09/2026"
-    ],
-    "id": "20261229-PM-alt-3"
-  },
-  {
-    "url": "https://www.linkedin.com/company/olix",
-    "terms": [
-      "OLX702A",
-      "CSR",
-      "OliX"
-    ],
-    "id": "20261229-PM-alt-4"
-  },
-  {
-    "url": "https://kind.krx.co.kr/",
+    "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+    "id": "20261229-PM-scope-1",
     "terms": [
       "회사별검색",
       "통합검색"
-    ],
-    "id": "20261229-PM-alt-5"
+    ]
   },
   {
-    "url": "https://www.kipris.or.kr/khome/main.do",
+    "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+    "id": "20261229-PM-scope-2",
     "terms": [
-      "지식재산정보 검색",
-      "특허"
-    ],
-    "id": "20261229-PM-alt-6"
+      "특허",
+      "지식재산정보"
+    ]
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05972473",
+    "url": "https://dart.fss.or.kr/dsab002/main.do",
+    "id": "20261229-PM-scope-3",
     "terms": [
-      "NCT05972473",
-      "IBI302",
-      "Innovent"
-    ],
-    "id": "20261229-PM-alt-7"
+      "공시",
+      "회사명"
+    ]
+  },
+  {
+    "url": "https://www.gsk.com/en-gb/media/press-releases/",
+    "id": "20261229-PM-scope-4",
+    "terms": [
+      "GSK",
+      "press releases"
+    ]
+  },
+  {
+    "url": "https://www.gilead.com/news/news-details",
+    "id": "20261229-PM-scope-5",
+    "terms": [
+      "Gilead",
+      "Press Releases"
+    ]
+  },
+  {
+    "url": "https://news.abbvie.com/",
+    "id": "20261229-PM-scope-6",
+    "terms": [
+      "AbbVie",
+      "December 22, 2026",
+      "trenibotE"
+    ]
+  },
+  {
+    "url": "https://ir.madrigalpharma.com/news-releases",
+    "id": "20261229-PM-scope-7",
+    "terms": [
+      "Madrigal",
+      "December 21, 2026",
+      "Rezdiffra",
+      "MASH"
+    ]
   }
 ]
