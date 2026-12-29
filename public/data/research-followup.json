@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:39:48Z",
+  "updated_at": "2026-12-29T02:51:22Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -9832,19 +9832,21 @@
       "url": "https://kind.krx.co.kr/",
       "query": "KIND 관심 기업 공시·IR",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-51",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
-        "https://kind.krx.co.kr/"
+        "https://kind.krx.co.kr/",
+        "https://kind.krx.co.kr/external/dst/irReference/17985/%5B%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%5D%20IR%20%EC%9E%90%EB%A3%8C_202602_NH%20%ED%95%B4%EC%99%B8IR.pdf"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "KIND 2월 자료. 공개 웹에서 확인, 브라우저 탐색 실패.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "기업별 당일 거래소 공시 원문 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:kind.krx.co.kr/external/2026/12/28 올릭스 디앤디파마텍 226950 347850"
     },
     {
       "source": "KIPRIS 관심 자산·출원인 특허",
@@ -9852,19 +9854,21 @@
       "url": "https://www.kipris.or.kr/khome/main.do",
       "query": "KIPRIS 관심 자산·출원인 특허",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-52",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
-        "https://www.kipris.or.kr/khome/main.do"
+        "https://www.kipris.or.kr/khome/main.do",
+        "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "특허 검색 양식 확인. 개별 출원 결과는 미확인.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "개별 특허 공개번호로 공보 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:kipris.or.kr \"디앤디파마텍\" OR \"올릭스\" GLP-1 RNAi 특허 2026"
     },
     {
       "source": "ClinicalTrials.gov 관심 자산 검색",
@@ -9917,19 +9921,21 @@
       "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
       "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-55",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
-        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "기존 동일 URL 및 직무 확인. 중복 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 직무번호 및 공식 채용 목록 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:werkenbij.amsterdamumc.org organoids January 2027 cancer research technician stem cells"
     },
     {
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
@@ -9937,19 +9943,21 @@
       "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
       "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-56",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
-        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "기존 동일 URL 및 직무 확인. 중복 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 직무번호 및 공식 채용 목록 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:uu.nl/en/organisation/working-at-utrecht-university/jobs \"January 2027\" organoid stem cells research"
     },
     {
       "source": "中国 CDE 의약품 임상등록",
@@ -10001,19 +10009,21 @@
       "url": "https://jobs.csiro.au/go/Science/7829200/",
       "query": "CSIRO 공식 바이오 연구 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-59",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
-        "https://jobs.csiro.au/go/Science/7829200/"
+        "https://jobs.csiro.au/go/Science/7829200/",
+        "https://jobs.csiro.au/job/Canberra%2C-ACT-Molecular-Laboratory-Developer-National-Biodiversity-DNA-Library/1371906566/"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "기존 동일 URL 및 직무 확인. 중복 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 직무번호 및 공식 채용 목록 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:jobs.csiro.au January 2027 biomedical human genomics research fellow"
     },
     {
       "source": "Manifold Bio 신경과학·대사 연구 채용",
@@ -10026,15 +10036,17 @@
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-60",
-      "last_attempt_at": "2026-12-28T23:47:22.392Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
         "https://job-boards.greenhouse.io/manifoldbio",
-        "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007"
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5318995007",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5127570007"
       ],
-      "evidence": "5318995007 직무와 지원 페이지 확인. 최초 게시일 미확인. 기존 신경계 약리 공고와 다른 직무.",
+      "evidence": "5127570007 계산생물학 직무 확인. 게시일 미상.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 목록의 다른 공고번호 대조",
-      "next_retry_at": "2026-12-29T00:47:57.000Z"
+      "next_action": "다른 직무번호 및 공식 채용 목록 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:job-boards.greenhouse.io/manifoldbio \"Computational Scientist\" assay development"
     },
     {
       "source": "올릭스 공식 LinkedIn",
@@ -10064,19 +10076,20 @@
       "url": "https://careers.abbvie.com/en/jobs",
       "query": "AbbVie 공식 채용",
       "checked_at": "2026-12-28T23:39:24Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-62",
-      "last_attempt_at": "2026-12-28T23:39:24Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
         "https://careers.abbvie.com/en/jobs"
       ],
-      "evidence": "공개 페이지 응답 확인. 개별 항목 및 게시일은 별도 검증 필요.",
+      "evidence": "애브비 비만 직무 본문 확인 실패. 다른 종양 직무 제외.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 직무번호 및 공식 채용 목록 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:careers.abbvie.com/job obesity metabolism clinical development director MASH 2026"
     },
     {
       "source": "careers.regeneron.com",
@@ -10084,19 +10097,20 @@
       "query": "Associate Scientist / ECEP / R53272 / Apply Now",
       "browser_job": 162120842585,
       "checked_at": "2026-12-28T23:41:52.350Z",
-      "status": "pending",
+      "status": "partial",
       "reason": "20261229-r53272 HTTP 403 2026-12-28T23:41:52.350Z",
       "report_date": "2026-12-29",
       "slot": "AM",
       "id": "20261229-AM-check-63",
-      "last_attempt_at": "2026-12-28T23:41:52.350Z",
+      "last_attempt_at": "2026-12-29T02:51:22Z",
       "attempted_routes": [
         "https://careers.regeneron.com/en/jobs/r53272/associate-scientist-ecep/"
       ],
-      "evidence": "20261229-r53272 HTTP 403 2026-12-28T23:41:52.350Z",
+      "evidence": "R53272 프랑스어 상세 본문 미확인. 접수 여부 불분명.",
       "verification_goal": "28일 오후·29일 오전 미확인 원문과 공개일 대조",
-      "next_action": "공식 상세 경로 또는 다른 공식 언어판에서 검증 후 중복 대조",
-      "next_retry_at": "2026-12-28T23:53:17.000Z"
+      "next_action": "다른 직무번호 및 공식 채용 목록 대조",
+      "next_retry_at": "2026-12-29T03:51:22.000Z",
+      "last_query": "site:regeneron.wd1.myworkdayjobs.com OR site:careers.regeneron.com R53272 ECEP associate scientist"
     }
   ],
   "completed_evidence": [

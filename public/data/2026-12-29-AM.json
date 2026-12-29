@@ -618,6 +618,58 @@
         "job_id": 162202341596,
         "reviewed_at": "2026-12-29T02:38:53.953Z"
       }
+    },
+    {
+      "id": "job-5127570007",
+      "event_key": "job:manifoldbio:5127570007",
+      "content_hash": "fnv1a:74be4802",
+      "report_date": "2026-12-29",
+      "slot": "AM",
+      "section": "social",
+      "kind": "job",
+      "company": "Manifold Bio",
+      "drug": null,
+      "nct": null,
+      "title": "매니폴드바이오, 보스턴에서 약물 후보 평가 데이터를 분석할 계산생물학 연구원 모집",
+      "highlight": "생체 내 시험의 데이터를 해석하고 후보물질 선정을 지원한다. 계산생물학 등 관련 박사 또는 이에 상응하는 산업계 경력 5년 이상을 요구한다.",
+      "summary": "[직무] 단백질체·전사체 데이터와 면역분석 결과를 해석하고 실험팀과 함께 후보물질의 평가 지표를 정한다. [자격] 차세대 염기서열 분석 데이터 해석, 통계 설계, 파이썬 역량이 필요하다. [구분] 같은 회사의 올리고핵산 접합체 분석법 개발 공고와 직무 및 공고번호가 다르다. 최초 게시일은 확인되지 않았다.",
+      "sources": [
+        {
+          "label": "매니폴드바이오 공식 공고 5127570007",
+          "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5127570007"
+        }
+      ],
+      "tags": [
+        "계산생물학",
+        "단백질체",
+        "전사체",
+        "보스턴",
+        "현재 공고"
+      ],
+      "published_at": null,
+      "first_discovered_at": "2026-12-29T02:48:30.217Z",
+      "collected_at": "2026-12-29T02:51:22Z",
+      "infographic": null,
+      "job": {
+        "id": "5127570007",
+        "field": "계산생물학·신약 후보 평가",
+        "expertise": "관련 박사 또는 동등한 산업계 경력 5년 이상, 통계·파이썬·염기서열 데이터 분석",
+        "posted_at": null,
+        "modified_at": null,
+        "posting_date_verified": false,
+        "status": "current_opening"
+      },
+      "research": {
+        "topics": [],
+        "category": "채용·업계",
+        "priority": 15
+      },
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 162206775485,
+        "reviewed_at": "2026-12-29T02:48:30.217Z"
+      }
     }
   ],
   "coverage": [
@@ -2321,6 +2373,160 @@
       "reason": "영어·일본어·캐나다 프랑스어판 상세 접근 실패.",
       "status": "unverified",
       "section": "social"
+    },
+    {
+      "source": "job-boards.greenhouse.io",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5127570007",
+      "query": "Manifold Bio / Computational Scientist, Assay Development / Boston / Python / Apply",
+      "checked_at": "2026-12-29T02:48:30.217Z",
+      "browser_job": 162206775485,
+      "status": "ok",
+      "reason": "5127570007 계산생물학 직무 확인. 게시일 미상."
+    },
+    {
+      "source": "werkenbij.amsterdamumc.org",
+      "section": "social",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+      "query": "astrocytes / 8 January 2027",
+      "checked_at": "2026-12-29T02:48:31.216Z",
+      "browser_job": 162206775485,
+      "status": "ok",
+      "reason": "기존 동일 URL 및 직무 확인. 중복 제외."
+    },
+    {
+      "source": "www.uu.nl",
+      "section": "social",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets",
+      "query": "Pancreatic islets / 7 January 2027",
+      "checked_at": "2026-12-29T02:48:32.093Z",
+      "browser_job": 162206775485,
+      "status": "ok",
+      "reason": "기존 동일 URL 및 직무 확인. 중복 제외."
+    },
+    {
+      "source": "jobs.csiro.au",
+      "section": "social",
+      "url": "https://jobs.csiro.au/job/Canberra%2C-ACT-Molecular-Laboratory-Developer-National-Biodiversity-DNA-Library/1371906566/",
+      "query": "Molecular Laboratory Developer / 24 January, 2027",
+      "checked_at": "2026-12-29T02:48:34.556Z",
+      "browser_job": 162206775485,
+      "status": "ok",
+      "reason": "기존 동일 URL 및 직무 확인. 중복 제외."
+    },
+    {
+      "source": "kind.krx.co.kr",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/external/dst/irReference/17985/%5B%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D%5D%20IR%20%EC%9E%90%EB%A3%8C_202602_NH%20%ED%95%B4%EC%99%B8IR.pdf",
+      "query": "DD01 / MASH / 2026",
+      "checked_at": "2026-12-29T02:48:36.379Z",
+      "browser_job": 162206775485,
+      "status": "unverified",
+      "reason": "KIND 2월 자료. 공개 웹에서 확인, 브라우저 탐색 실패."
+    },
+    {
+      "source": "www.kipris.or.kr",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "query": "특허 / 출원인",
+      "checked_at": "2026-12-29T02:48:54.500Z",
+      "browser_job": 162206775485,
+      "status": "unverified",
+      "reason": "특허 검색 양식 확인. 개별 출원 결과는 미확인."
+    },
+    {
+      "source": "ddpharmatech.com",
+      "section": "news",
+      "url": "https://ddpharmatech.com/m22.php",
+      "query": "MET-002o / MET-224o / MET-097o / ORALINK / 경구용 / GLP-1",
+      "checked_at": "2026-12-29T02:49:57.571Z",
+      "browser_job": 162207295689,
+      "status": "unverified",
+      "reason": "브라우저에서 파이프라인 코드 대조 미완료."
+    },
+    {
+      "source": "ddpharmatech.com",
+      "section": "news",
+      "url": "https://ddpharmatech.com/en/m22.php",
+      "query": "MET-002o / MET-224o / MET-097o / MET-GGGo / MET-AMYo / MET-875o / MET-GGGi / GLP-1",
+      "checked_at": "2026-12-29T02:51:07.556Z",
+      "browser_job": 162207673164,
+      "status": "ok",
+      "reason": "디앤디파마텍 영문 파이프라인 코드 대조. 기존 자료."
+    },
+    {
+      "source": "www.ddpharmatech.com",
+      "section": "news",
+      "url": "https://www.ddpharmatech.com/en/m22.php",
+      "query": "MET-002o / MET-224o / MET-097o / MET-GGGo / MET-AMYo / MET-875o / MET-GGGi / GLP-1",
+      "checked_at": "2026-12-29T02:51:11.575Z",
+      "browser_job": 162207673164,
+      "status": "ok",
+      "reason": "디앤디파마텍 영문 파이프라인 코드 대조. 기존 자료."
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "query": "site:kind.krx.co.kr/external/2026/12/28 올릭스 디앤디파마텍 226950 347850",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "KIND 2월 자료. 공개 웹에서 확인, 브라우저 탐색 실패."
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "query": "site:kipris.or.kr \"디앤디파마텍\" OR \"올릭스\" GLP-1 RNAi 특허 2026",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "특허 검색 양식 확인. 개별 출원 결과는 미확인."
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "section": "social",
+      "query": "site:werkenbij.amsterdamumc.org organoids January 2027 cancer research technician stem cells",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "기존 동일 URL 및 직무 확인. 중복 제외."
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "section": "social",
+      "query": "site:uu.nl/en/organisation/working-at-utrecht-university/jobs \"January 2027\" organoid stem cells research",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "기존 동일 URL 및 직무 확인. 중복 제외."
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "section": "social",
+      "query": "site:jobs.csiro.au January 2027 biomedical human genomics research fellow",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "기존 동일 URL 및 직무 확인. 중복 제외."
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "query": "site:job-boards.greenhouse.io/manifoldbio \"Computational Scientist\" assay development",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "5127570007 계산생물학 직무 확인. 게시일 미상."
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "query": "site:careers.abbvie.com/job obesity metabolism clinical development director MASH 2026",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "애브비 비만 직무 본문 확인 실패. 다른 종양 직무 제외."
+    },
+    {
+      "source": "careers.regeneron.com",
+      "section": "social",
+      "query": "site:regeneron.wd1.myworkdayjobs.com OR site:careers.regeneron.com R53272 ECEP associate scientist",
+      "checked_at": "2026-12-29T02:51:22Z",
+      "status": "unverified",
+      "reason": "R53272 프랑스어 상세 본문 미확인. 접수 여부 불분명."
     }
   ],
   "section_status": {
@@ -2331,10 +2537,10 @@
       "message": "전날 오후 자료에서 신규 등록 6건과 상태 변경 2건을 확인했습니다. 화이자 비만 3상 2건은 과거 등록으로 중복 게재하지 않았습니다."
     },
     "social": {
-      "message": "현재 공고 5건을 선별했습니다. 최초 게시일이 불분명한 공고는 신규로 집계하지 않았습니다. 베링거 공고는 마감 연도와 면접 연도가 달라 제외했습니다."
+      "message": "현재 공고 6건을 선별했습니다. 매니폴드바이오의 두 공고는 분석법 개발과 계산생물학으로 직무가 다릅니다. 최초 게시일이 불분명해 신규로 집계하지 않았습니다."
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-29T02:39:48Z",
+  "updated_at": "2026-12-29T02:51:22Z",
   "status": "partial"
 }

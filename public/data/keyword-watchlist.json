@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:47:36Z",
+  "updated_at": "2026-12-29T02:51:22Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -64,7 +64,14 @@
         "Neuraly",
         "뉴랄리",
         "DD01-DN-02",
-        "NCT06410924"
+        "NCT06410924",
+        "MET-002o",
+        "MET-224o",
+        "MET-097o",
+        "MET-GGGo",
+        "MET-AMYo",
+        "MET-875o",
+        "MET-GGGi"
       ],
       "patterns": [
         "\\bDD[\\s-]?\\d{2}[A-Z]?\\b",
@@ -83,6 +90,10 @@
         {
           "label": "디앤디파마텍 DD01 2상 연구번호 대조",
           "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16"
+        },
+        {
+          "label": "디앤디파마텍 경구·주사 후보물질별 코드",
+          "url": "https://ddpharmatech.com/en/m22.php"
         }
       ]
     },
