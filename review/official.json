@@ -1,54 +1,82 @@
 [
   {
-    "id": "20261229-jobcheck-0",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5308773007",
+    "id": "20261229-reg-NCT07980375",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07980375",
     "terms": [
-      "Senior Scientist, Bioanalytical Method Development",
-      "Madison",
-      "Arrowhead",
-      "LC-MS/MS",
-      "9+ years of relevant GxP experience"
+      "NCT07980375",
+      "Novo Nordisk A/S",
+      "NNC1741-0001",
+      "PHASE1",
+      "\"overallStatus\":\"RECRUITING\"",
+      "\"count\":50",
+      "Number of Treatment-Emergent Adverse Events (TEAEs)",
+      "2026-12-08",
+      "2026-12-28"
     ]
   },
   {
-    "id": "20261229-jobcheck-1",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+    "id": "20261229-reg-NCT07514260",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07514260",
     "terms": [
-      "Arrowhead",
-      "Associate Scientist I, Mechanistic Pharmacology"
+      "NCT07514260",
+      "AbbVie",
+      "ABBV-295",
+      "PHASE1",
+      "\"overallStatus\":\"COMPLETED\"",
+      "\"count\":24",
+      "Number of Participants with Adverse Events (AEs)",
+      "2026-04-07",
+      "2026-12-28"
     ]
   },
   {
-    "id": "20261229-jobcheck-2",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5279189007?gh_jid=5279189007",
+    "id": "20261229-reg-NCT07311850",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
     "terms": [
-      "Arrowhead",
-      "Director, Pharmacometrics"
+      "NCT07311850",
+      "Pfizer",
+      "PF-08653944",
+      "PHASE3",
+      "\"overallStatus\":\"ACTIVE_NOT_RECRUITING\"",
+      "\"count\":3578",
+      "Percent change from baseline in body weight",
+      "2025-12-31",
+      "2026-12-28"
     ]
   },
   {
-    "id": "20261229-jobcheck-3",
-    "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4458089009",
+    "id": "20261229-reg-NCT07400653",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
     "terms": [
-      "Alnylam",
-      "Principal Scientist, Biotransformation",
-      "Apply"
+      "NCT07400653",
+      "Pfizer",
+      "PF-08653944",
+      "PHASE3",
+      "\"overallStatus\":\"ACTIVE_NOT_RECRUITING\"",
+      "\"count\":1078",
+      "Percent Change from baseline in body weight",
+      "2026-02-10",
+      "2026-12-28"
     ]
   },
   {
-    "id": "20261229-jobcheck-4",
-    "url": "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+    "id": "20261229-reg-abb",
+    "url": "https://www.abbvieclinicaltrials.com/study/M26-009",
     "terms": [
-      "Lilly",
-      "not currently accepting applications"
+      "M26-009",
+      "NCT07514260",
+      "ABBV-295",
+      "Japanese"
     ]
   },
   {
-    "id": "20261229-jobcheck-5",
-    "url": "https://careers.lilly.com/us/en/job/R-117415",
+    "id": "20261229-reg-eu",
+    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00",
     "terms": [
-      "Lilly",
-      "not currently accepting applications"
+      "2026-525318-75-00",
+      "PF-08653944",
+      "Week 72",
+      "Phase III"
     ]
   }
 ]
