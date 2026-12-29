@@ -1,16 +1,15 @@
 [
   {
-    "id": "20261229-PM-vesper6-jp",
-    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260113",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549",
+    "id": "20261229-PM-vesper6-us",
     "terms": [
-      "jRCT2051260113",
+      "NCT07595549",
       "C6491013",
-      "VESPER-6",
       "PF-08653944",
-      "ファイザー",
-      "2026年7月17日",
-      "2026年11月18日",
-      "韓国"
+      "VESPER-6",
+      "991",
+      "ACTIVE_NOT_RECRUITING",
+      "2026-12-11"
     ]
   }
 ]
