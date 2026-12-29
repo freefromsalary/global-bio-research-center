@@ -1,40 +1,29 @@
 [
   {
-    "id": "20261229-PM-ir-3",
-    "url": "https://www.tga.gov.au/news/media-releases",
-    "terms": [
-      "TGA",
-      "24 December 2026",
-      "Unlawful erectile dysfunction medicine imports",
-      "4 January 2027"
-    ]
-  },
-  {
-    "id": "20261229-PM-ir-10",
-    "url": "https://investor.lilly.com/webcasts-and-presentations",
-    "terms": [
-      "Lilly Innovation Day 2026",
-      "December 7, 2026",
-      "More events are coming soon"
-    ]
-  },
-  {
-    "id": "20261229-PM-ir-6",
-    "url": "https://investors.adaptivebiotech.com/",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419851/0/en/nearly-100-abstracts-at-ash-2026-highlight-the-expanding-clinical-utility-of-clonoseq-mrd-testing-across-hematologic-malignancies.html",
+    "id": "20261229-PM-release-6",
     "terms": [
       "Adaptive Biotechnologies",
-      "clonoSEQ",
-      "12-11-2026",
-      "Nearly 100 Abstracts"
+      "December 11, 2026",
+      "clonoSEQ"
     ]
   },
   {
-    "id": "20261229-PM-ir-7",
-    "url": "https://ir.harmonybiosciences.com/",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html",
+    "id": "20261229-PM-release-7",
     "terms": [
       "Harmony Biosciences",
-      "Acquire Neurelis",
-      "Dec 16, 2026"
+      "December 16, 2026",
+      "Neurelis"
+    ]
+  },
+  {
+    "url": "https://www.prnewswire.com/news-releases/lilly-to-showcase-depth-and-breadth-of-clinical-stage-pipeline-at-innovation-day-2026-302958757.html",
+    "id": "20261229-PM-release-10",
+    "terms": [
+      "Eli Lilly and Company",
+      "Dec. 7, 2026",
+      "Innovation Day 2026"
     ]
   }
 ]
