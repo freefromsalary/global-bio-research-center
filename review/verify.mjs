@@ -55,6 +55,12 @@ try {
     }
     if(new URL(url).hostname==='clinicaltrials.gov' && /^\/api\/v2\/studies\/NCT\d{8}$/.test(studyPath)){
       const protocol=(await res.json())?.protocolSection;
+      if(protocol?.identificationModule?.nctId===studyPath.split('/').pop()){
+        const n=protocol.designModule?.enrollmentInfo;
+        if(Number.isInteger(n?.count)&&n.type==='ESTIMATED') result+=' planned='+n.count;
+        const state=protocol.statusModule?.overallStatus;
+        if(/^[A-Z_]{2,40}$/.test(state))result+=' recruitment='+state;
+      }
       if(protocol?.identificationModule?.nctId!==studyPath.split('/').pop())result='study identifier mismatch';
       else for(const key of ['studyFirstPostDateStruct','lastUpdatePostDateStruct','resultsFirstPostDateStruct']){
         const field=protocol.statusModule?.[key];

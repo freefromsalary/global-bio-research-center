@@ -1,50 +1,57 @@
 [
   {
-    "id": "20261229-PM-registry-0-0",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+    "id": "20261229-PM-review-NCT08011874",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08011874",
     "terms": [
-      "studies",
-      "totalCount"
+      "NCT08011874",
+      "2026-12-28",
+      "4D-150 IVT",
+      "Arshad Khanani",
+      "PHASE2",
+      "Non Proliferative Diabetic Retinopathy",
+      "Open-Label"
     ]
   },
   {
-    "id": "20261229-PM-registry-0-1",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+    "id": "20261229-PM-review-NCT08014240",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014240",
     "terms": [
-      "studies",
-      "totalCount"
+      "NCT08014240",
+      "2026-12-28",
+      "HX9428",
+      "Fujian Haixi",
+      "PHASE2",
+      "Aflibercept",
+      "Best-Corrected Visual Acuity",
+      "Week 24"
     ]
   },
   {
-    "id": "20261229-PM-registry-1-0",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+    "id": "20261229-PM-review-NCT08014149",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014149",
     "terms": [
-      "studies",
-      "totalCount"
+      "NCT08014149",
+      "2026-12-28",
+      "BHB-1893",
+      "Braveheart Bio",
+      "PHASE2",
+      "Placebo",
+      "Valsalva",
+      "Week 24"
     ]
   },
   {
-    "id": "20261229-PM-registry-1-1",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
+    "id": "20261229-PM-review-NCT08016073",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08016073",
     "terms": [
-      "studies",
-      "totalCount"
-    ]
-  },
-  {
-    "id": "20261229-PM-registry-2-0",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
-    "terms": [
-      "studies",
-      "totalCount"
-    ]
-  },
-  {
-    "id": "20261229-PM-registry-2-1",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-28%2C2026-12-29%5D&pageSize=100&countTotal=true&fields=NCTId%2CStudyFirstPostDate%2CResultsFirstPostDate%2CStudyType%2CInterventionType",
-    "terms": [
-      "studies",
-      "totalCount"
+      "NCT08016073",
+      "2026-12-28",
+      "MWN109",
+      "Shanghai Minwei",
+      "PHASE3",
+      "900",
+      "36 weeks",
+      "body weight"
     ]
   }
 ]
