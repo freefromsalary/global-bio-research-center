@@ -1,35 +1,35 @@
 [
   {
-    "id": "20261230-jp-2031260628",
-    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+    "id": "20261230-eu-osa1",
+    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526327-22-00?lang=en",
     "terms": [
-      "jRCT2031260628",
-      "ファイザー",
-      "Berobenatide",
+      "2026-526327-22-00",
       "C6491020",
-      "2026年10月27日"
+      "Pfizer",
+      "Berobenatide",
+      "04/12/2026"
     ]
   },
   {
-    "id": "20261230-jp-2051260176",
-    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+    "id": "20261230-eu-osa2",
+    "url": "https://euclinicaltrials.eu/ctis-public/view/2026-527014-23-00?lang=en",
     "terms": [
-      "jRCT2051260176",
-      "ファイザー",
-      "Berobenatide",
-      "C6491033",
-      "2026年9月17日"
-    ]
-  },
-  {
-    "id": "20261230-jp-2031260655",
-    "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
-    "terms": [
-      "jRCT2031260655",
-      "ファイザー",
-      "Berobenatide",
+      "2026-527014-23-00",
       "C6491021",
-      "2026年11月6日"
+      "Pfizer",
+      "Berobenatide",
+      "21/12/2026"
+    ]
+  },
+  {
+    "id": "20261230-pf-oa1",
+    "url": "https://www.pfizerclinicaltrials.com/nct07919678-knee-osteoarthritis-trial",
+    "terms": [
+      "Vesper-OA 1",
+      "monthly GLP-1",
+      "knee osteoarthritis",
+      "63 weeks",
+      "placebo"
     ]
   }
 ]
