@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:14:22Z",
+  "updated_at": "2026-12-30T15:24:08Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -12107,13 +12107,17 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:23:47.014Z",
       "attempted_routes": [
-        "https://www.anzctr.org.au/"
+        "https://www.anzctr.org.au/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "결과·주요 변경을 이전 자료와 비교",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 올릭스 호주 등록 3건의 상태는 모두 완료입니다. OLX75016-01의 지방간 환자 포함 기록은 2026년 9월 22일, 건강인 기록은 2025년 9월 20일에 마지막으로 갱신됐습니다. 남성형 탈모 OLX72021-01은 2024년 10월 27일 갱신됐습니다. 세 기록 모두 이번 회차 신규 등록이나 결과 발표로 집계하지 않았습니다. 서버 163365817779",
+      "next_action": "다른 관심 기업의 호주 신규 시험과 결과 등록 대조",
+      "next_retry_at": "2026-12-30T16:24:08.000Z",
+      "last_query": "site:anzctr.org.au OLX75016 OliX OLX702A date last updated | OLX72021-01 ACTRN12624001111561 ACTRN12624000023550 ACTRN12623000117617"
     },
     {
       "source": "EU CTIS",
@@ -13540,13 +13544,17 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:23:47.014Z",
       "attempted_routes": [
-        "https://www.anzctr.org.au/"
+        "https://www.anzctr.org.au/",
+        "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+        "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "결과·주요 변경을 이전 자료와 비교",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 올릭스 호주 등록 3건의 상태는 모두 완료입니다. OLX75016-01의 지방간 환자 포함 기록은 2026년 9월 22일, 건강인 기록은 2025년 9월 20일에 마지막으로 갱신됐습니다. 남성형 탈모 OLX72021-01은 2024년 10월 27일 갱신됐습니다. 세 기록 모두 이번 회차 신규 등록이나 결과 발표로 집계하지 않았습니다. 서버 163365817779",
+      "next_action": "다른 관심 기업의 호주 신규 시험과 결과 등록 대조",
+      "next_retry_at": "2026-12-30T16:24:08.000Z",
+      "last_query": "site:anzctr.org.au OLX75016 OliX OLX702A date last updated | OLX72021-01 ACTRN12624001111561 ACTRN12624000023550 ACTRN12623000117617"
     },
     {
       "source": "EU CTIS",

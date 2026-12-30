@@ -90,7 +90,7 @@
   "report_date": "2026-12-30",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-30T15:14:22Z",
+  "updated_at": "2026-12-30T15:24:08Z",
   "window": {
     "start": "2026-12-29T07:00:00.000Z",
     "end": "2026-12-29T23:00:00.000Z"
@@ -1512,6 +1512,57 @@
         {
           "url": "https://altimmune.applicantpro.com/jobs/",
           "result": "20261230-ai-1 missing required evidence terms=001 state=unconfirmed 2026-12-30T15:13:44.374Z"
+        }
+      ]
+    },
+    {
+      "source": "ANZCTR · 올릭스 3건",
+      "section": "clinical",
+      "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+      "query": "site:anzctr.org.au OLX75016 OliX OLX702A date last updated | OLX72021-01 ACTRN12624001111561 ACTRN12624000023550 ACTRN12623000117617",
+      "reason": "올릭스 호주 등록 3건의 상태는 모두 완료입니다. OLX75016-01의 지방간 환자 포함 기록은 2026년 9월 22일, 건강인 기록은 2025년 9월 20일에 마지막으로 갱신됐습니다. 남성형 탈모 OLX72021-01은 2024년 10월 27일 갱신됐습니다. 세 기록 모두 이번 회차 신규 등록이나 결과 발표로 집계하지 않았습니다.",
+      "checked_at": "2026-12-30T15:23:47.014Z",
+      "status": "ok",
+      "browser_job": 163365817779,
+      "checks": [
+        {
+          "id": "20261230-au-0",
+          "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
+          "terms": [
+            "ACTRN12624001111561",
+            "OLX75016-01",
+            "OliX",
+            "Completed",
+            "22/09/2026"
+          ],
+          "evidence": "20261230-au-0 matched 5 2026-12-30T15:23:41.448Z",
+          "checked_at": "2026-12-30T15:23:41.448Z"
+        },
+        {
+          "id": "20261230-au-1",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
+          "terms": [
+            "ACTRN12624000023550",
+            "OLX75016-01",
+            "OliX",
+            "Completed",
+            "20/09/2025"
+          ],
+          "evidence": "20261230-au-1 matched 5 2026-12-30T15:23:44.393Z",
+          "checked_at": "2026-12-30T15:23:44.393Z"
+        },
+        {
+          "id": "20261230-au-2",
+          "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
+          "terms": [
+            "ACTRN12623000117617",
+            "OLX72021-01",
+            "OliX",
+            "Completed",
+            "27/10/2024"
+          ],
+          "evidence": "20261230-au-2 matched 5 2026-12-30T15:23:47.014Z",
+          "checked_at": "2026-12-30T15:23:47.014Z"
         }
       ]
     }
