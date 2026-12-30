@@ -90,7 +90,7 @@
   "report_date": "2026-12-30",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-30T15:03:58Z",
+  "updated_at": "2026-12-30T15:14:22Z",
   "window": {
     "start": "2026-12-29T07:00:00.000Z",
     "end": "2026-12-29T23:00:00.000Z"
@@ -1457,6 +1457,61 @@
           "id": "5323549007",
           "first_published": "2026-12-10T14:44:29-05:00",
           "updated_at": "2026-12-10T14:44:29-05:00"
+        }
+      ]
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+      "routes": [
+        "https://ionis.com/careers",
+        "https://ionis.com/careers/postdoctoral-program",
+        "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q="
+      ],
+      "query": "site:ionis.com careers jobs antisense openings 2026 | site:recruiting.ultipro.com/ISI1000ISIS/ \"2026\" scientist \"Dec\" Ionis antisense discovery",
+      "reason": "아이오니스 공식 채용 페이지에서 기존 UKG 채용 주소가 유효한 연결 경로임을 확인했습니다. 공개 웹은 브라우저 미지원 안내, 서버는 회사 페이지 403 및 채용 목록 본문 공백으로 게시일 미확인입니다. 박사후 연구 프로그램 안내는 신규 공고로 집계하지 않았습니다.",
+      "checked_at": "2026-12-30T15:13:52.726Z",
+      "status": "partial",
+      "browser_job": 163359520513,
+      "checks": [
+        {
+          "url": "https://ionis.com/careers",
+          "result": "20261230-ai-2 HTTP 403 2026-12-30T15:13:44.554Z"
+        },
+        {
+          "url": "https://ionis.com/careers/postdoctoral-program",
+          "result": "20261230-ai-3 HTTP 403 2026-12-30T15:13:44.785Z"
+        },
+        {
+          "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+          "result": "20261230-ai-4 missing required evidence terms=00 state=empty 2026-12-30T15:13:52.726Z"
+        }
+      ]
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "routes": [
+        "https://altimmune.com/careers/",
+        "https://altimmune.applicantpro.com/jobs/",
+        "https://www.altimmune.com/careers/",
+        "https://altimmune.applicantpro.com/jobs/4312757"
+      ],
+      "query": "site:altimmune.com careers job openings Altimmune clinical development | site:altimmune.applicantpro.com December 2026 MASH jobs | \"Altimmune\" \"Associate Director, Clinical Data Management\" site:altimmune.applicantpro.com/jobs/ | site:linkedin.com/jobs/view \"Altimmune\" \"Drug Substance Development\" Morristown",
+      "reason": "알티뮨 공식 홈페이지의 채용 연결 주소는 기존 ApplicantPro와 일치합니다. 서버에서 회사 페이지 307, 채용 목록의 임상 데이터 관리 및 원료의약품 개발 직무명이 확인되지 않았습니다. 검색 색인의 과거 공고는 발행하지 않았습니다.",
+      "checked_at": "2026-12-30T15:13:44.374Z",
+      "status": "partial",
+      "browser_job": 163359520513,
+      "checks": [
+        {
+          "url": "https://altimmune.com/careers/",
+          "result": "20261230-ai-0 HTTP 307 2026-12-30T15:13:36.694Z"
+        },
+        {
+          "url": "https://altimmune.applicantpro.com/jobs/",
+          "result": "20261230-ai-1 missing required evidence terms=001 state=unconfirmed 2026-12-30T15:13:44.374Z"
         }
       ]
     }
