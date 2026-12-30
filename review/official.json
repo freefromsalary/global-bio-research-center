@@ -1,57 +1,44 @@
 [
   {
-    "id": "20261230-mm-0",
-    "url": "https://job-boards.greenhouse.io/manifoldbio",
+    "url": "https://altimmune.com/careers/",
+    "id": "20261230-ai-0",
     "terms": [
-      "Manifold Bio",
-      "Current openings",
-      "Metabolism"
+      "Altimmune",
+      "View Job Listings"
     ]
   },
   {
-    "id": "20261230-mm-1",
-    "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+    "url": "https://altimmune.applicantpro.com/jobs/",
+    "id": "20261230-ai-1",
     "terms": [
-      "Manifold Bio",
-      "Metabolism",
-      "siRNA",
-      "Boston"
+      "Clinical Data Management",
+      "Drug Substance Development",
+      "2026"
     ]
   },
   {
-    "id": "20261230-mm-2",
-    "url": "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+    "url": "https://ionis.com/careers",
+    "id": "20261230-ai-2",
     "terms": [
-      "5295048007",
-      "first_published",
-      "Metabolism"
+      "Ionis",
+      "Find job openings",
+      "Careers"
     ]
   },
   {
-    "id": "20261230-mm-3",
-    "url": "https://www.madrigalpharma.com/careers-culture/",
+    "url": "https://ionis.com/careers/postdoctoral-program",
+    "id": "20261230-ai-3",
     "terms": [
-      "Madrigal",
-      "MASH",
-      "Explore Job Opportunities"
+      "Postdoctoral program",
+      "Antisense Drug Discovery"
     ]
   },
   {
-    "id": "20261230-mm-4",
-    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+    "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+    "id": "20261230-ai-4",
     "terms": [
-      "Key Account Director",
-      "Seattle",
-      "JR_000975"
-    ]
-  },
-  {
-    "id": "20261230-mm-5",
-    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
-    "terms": [
-      "Commercial Strategy",
-      "Conshohocken",
-      "JR_000979"
+      "Ionis",
+      "2026"
     ]
   }
 ]
