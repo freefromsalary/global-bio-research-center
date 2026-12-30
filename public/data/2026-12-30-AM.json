@@ -1,11 +1,96 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "avxl-20261230",
+      "event_key": "avxl-20261230",
+      "content_hash": "fnv1a:944e0f1b",
+      "section": "news",
+      "kind": "earnings",
+      "title": "아나벡스, 소아 용량 협의로 레트증후군·취약 X 증후군 시험 준비 보류",
+      "highlight": "FDA가 레트증후군 3상 제안 용량에 동의하지 않아 두 시험의 개시 준비를 보류했다. 회계 4분기 순손실은 1,830만 달러다.",
+      "company": "Anavex Life Sciences",
+      "drug": "블라카메신",
+      "nct": null,
+      "summary": "FDA가 레트증후군 3상 제안 용량에 동의하지 않아 두 시험의 개시 준비를 보류했다. 회계 4분기 순손실은 1,830만 달러다. 회사는 레트증후군 소아 투여량에 대한 FDA 의견을 반영해 취약 X 증후군 2a상 준비도 멈췄다. 9월 말 현금 및 현금성 자산은 1억860만 달러였다. 미국 동부시간 29일 16시 30분 실적 콜을 예고했다. [해석] 두 적응증 모두 소아 용량 합의가 다음 단계의 관건이다. 콜 질의응답은 확인하지 못했다. [시점] 미국 동부시간 29일 발표. 30일 밤 지연 반영.",
+      "report_date": "2026-12-30",
+      "slot": "AM",
+      "tags": [
+        "Anavex Life Sciences",
+        "블라카메신",
+        "실적·컨콜"
+      ],
+      "sources": [
+        {
+          "label": "Anavex Life Sciences 공식 발표",
+          "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/"
+        },
+        {
+          "label": "SEC 실적 첨부자료",
+          "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm"
+        }
+      ],
+      "published_at": "2026-12-29T21:00:00Z",
+      "collected_at": "2026-12-30T14:28:33Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 163324529737,
+        "reviewed_at": "2026-12-30T14:15:47.188Z"
+      },
+      "research": {
+        "category": "실적·컨콜",
+        "priority": 35,
+        "topics": []
+      }
+    },
+    {
+      "id": "cmnd-20261230",
+      "event_key": "cmnd-20261230",
+      "content_hash": "fnv1a:bbe4c5f0",
+      "section": "news",
+      "kind": "company_news",
+      "title": "클리어마인드, 알코올 사용장애 환자 첫 그룹 투약 완료",
+      "highlight": "미국과 이스라엘에서 진행하는 1/2a상에서 첫 환자군 투약을 마쳤다.",
+      "company": "Clearmind Medicine",
+      "drug": "CMND-100",
+      "nct": null,
+      "summary": "미국과 이스라엘에서 진행하는 1/2a상에서 첫 환자군 투약을 마쳤다. 중등도~중증 알코올 사용장애 환자를 대상으로 안전성·내약성·약동학을 평가하고 치료 가능성을 탐색한다. [해석] 첫 그룹의 투약 완료만으로 치료 효과를 판단하기는 이르다. [시점] 미국 동부시간 29일 발표. 30일 밤 지연 반영.",
+      "report_date": "2026-12-30",
+      "slot": "AM",
+      "tags": [
+        "Clearmind Medicine",
+        "CMND-100",
+        "임상개발"
+      ],
+      "sources": [
+        {
+          "label": "Clearmind Medicine 공식 발표",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/29/3428014/0/en/clearmind-completes-dosing-of-first-cohort-of-alcohol-use-disorder-patients-in-its-phase-i-iia-clinical-trial-of-cmnd-100.html"
+        }
+      ],
+      "published_at": "2026-12-29T13:16:00Z",
+      "collected_at": "2026-12-30T14:28:33Z",
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 163324529737,
+        "reviewed_at": "2026-12-30T14:15:48.148Z"
+      },
+      "research": {
+        "category": "임상개발",
+        "priority": 15,
+        "topics": []
+      }
+    }
+  ],
   "display_mode": "research",
   "schema_version": 1,
   "report_date": "2026-12-30",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-30T03:26:18.681Z",
+  "updated_at": "2026-12-30T14:28:33Z",
   "window": {
     "start": "2026-12-29T07:00:00.000Z",
     "end": "2026-12-29T23:00:00.000Z"
@@ -447,17 +532,719 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 채용 목록과 개별 공고를 격리 브라우저로 확인. 웹 조사 대상."
+    },
+    {
+      "source": "BioSpace 바이오 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biospace.com/all-news.rss",
+      "query": "BioSpace 바이오 산업 뉴스 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "BioPharma Dive 산업 뉴스",
+      "section": "news",
+      "url": "https://www.biopharmadive.com/feeds/news/",
+      "query": "BioPharma Dive 산업 뉴스 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "BioSpace 채용·조직 동향",
+      "section": "social",
+      "url": "https://www.biospace.com/job-trends.rss",
+      "query": "BioSpace 채용·조직 동향 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "호주 TGA 공식 발표",
+      "section": "news",
+      "url": "https://www.tga.gov.au/news/media-releases",
+      "query": "호주 TGA 공식 발표 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "GlobeNewswire 바이오 전체 기업",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/biotechnology",
+      "query": "GlobeNewswire 바이오 전체 기업 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "GlobeNewswire 제약 전체 기업",
+      "section": "news",
+      "url": "https://rss.globenewswire.com/en/news/healthcare/pharmaceuticals",
+      "query": "GlobeNewswire 제약 전체 기업 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Adaptive 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://investors.adaptivebiotech.com/news-events/news-releases",
+      "query": "Adaptive 공식 실적·뉴스 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Harmony 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.harmonybiosciences.com/news-events/news-releases",
+      "query": "Harmony 공식 실적·뉴스 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Cytokinetics 공식 실적·뉴스",
+      "section": "news",
+      "url": "https://ir.cytokinetics.com/press-releases/",
+      "query": "Cytokinetics 공식 실적·뉴스 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Eli Lilly 공식 뉴스·실적",
+      "section": "news",
+      "url": "https://www.lilly.com/news/press-releases",
+      "query": "Eli Lilly 공식 뉴스·실적 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Eli Lilly 공식 IR 행사·컨콜",
+      "section": "news",
+      "url": "https://investor.lilly.com/webcasts-and-presentations",
+      "query": "Eli Lilly 공식 IR 행사·컨콜 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 대사",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
+      "query": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity OR overweight OR diabetes OR MASH OR MASLD OR metabolic dysfunction-associated steatohepatitis&filter.advanced=AREA[StudyFirstPostDate]RANGE[2026-12-29,2026-12-30]&pageSize=100&countTotal=true",
+      "status": "partial",
+      "reason": "등록처 3개 분야 약물·생물학적 제제 등 후보 7건은 모두 29일 오후 자료에 이미 포함됨. 결과·변경 검토는 별도.",
+      "checked_at": "2026-12-30T14:16:46.732Z",
+      "recorded_at": "2026-12-30T14:28:33Z",
+      "job_id": 163325189876,
+      "evidence": "2026-12-30T14:16:46.7361780Z ##[notice]20261230-ct11 matched 2 total=12 returned=12 candidateIds=NCT08018231,NCT08017282,NCT08017971 2026-12-30T14:16:46.732Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 심혈관·신장",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
+      "query": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular disease OR heart failure OR chronic kidney disease OR ASCVD OR lipoprotein(a)&filter.advanced=AREA[StudyFirstPostDate]RANGE[2026-12-29,2026-12-30]&pageSize=100&countTotal=true",
+      "status": "partial",
+      "reason": "등록처 3개 분야 약물·생물학적 제제 등 후보 7건은 모두 29일 오후 자료에 이미 포함됨. 결과·변경 검토는 별도.",
+      "checked_at": "2026-12-30T14:16:47.204Z",
+      "recorded_at": "2026-12-30T14:28:33Z",
+      "job_id": 163325189876,
+      "evidence": "2026-12-30T14:16:47.2053756Z ##[notice]20261230-ct12 matched 2 total=12 returned=12 candidateIds=NCT08017282,NCT08017971,NCT08017568,NCT08018075,NCT08016775,NCT08017555 2026-12-30T14:16:47.204Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 안과",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
+      "query": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular degeneration OR geographic atrophy OR retinal degeneration OR diabetic retinopathy OR glaucoma&filter.advanced=AREA[StudyFirstPostDate]RANGE[2026-12-29,2026-12-30]&pageSize=100&countTotal=true",
+      "status": "partial",
+      "reason": "등록처 3개 분야 약물·생물학적 제제 등 후보 7건은 모두 29일 오후 자료에 이미 포함됨. 결과·변경 검토는 별도.",
+      "checked_at": "2026-12-30T14:16:47.491Z",
+      "recorded_at": "2026-12-30T14:28:33Z",
+      "job_id": 163325189876,
+      "evidence": "2026-12-30T14:16:47.4928180Z ##[notice]20261230-ct13 matched 2 total=2 returned=2 candidateIds=NCT08017282 2026-12-30T14:16:47.491Z"
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "query": "Arrowhead 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Novo 공식 IR·실적·발표자료",
+      "section": "news",
+      "url": "https://www.novonordisk.com/investors.html",
+      "query": "Novo 공식 IR·실적·발표자료 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Boehringer 공식 뉴스룸",
+      "section": "news",
+      "url": "https://www.boehringer-ingelheim.com/",
+      "query": "Boehringer 공식 뉴스룸 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "SBP 공식 공시",
+      "section": "news",
+      "url": "https://www.en.sbpgroup.com/investor-relations/information-disclosure/p1/",
+      "query": "SBP 공식 공시 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Evommune 공식 IR·공시",
+      "section": "news",
+      "url": "https://ir.evommune.com/",
+      "query": "Evommune 공식 IR·공시 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Reuters 독립 취재",
+      "section": "news",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/",
+      "query": "Reuters 독립 취재 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹 본문 판독 실패. 대체 출처 확인 필요.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "전문매체 BioSpace",
+      "section": "news",
+      "url": "https://www.biospace.com/",
+      "query": "전문매체 BioSpace 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "전문매체 Fierce Biotech",
+      "section": "news",
+      "url": "https://www.fiercebiotech.com/",
+      "query": "전문매체 Fierce Biotech 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "DART 국내 공시",
+      "section": "news",
+      "url": "https://dart.fss.or.kr/",
+      "query": "DART 국내 공시 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹 본문 판독 실패. 대체 출처 확인 필요.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "디앤디파마텍 공식",
+      "section": "news",
+      "url": "https://ddpharmatech.com/",
+      "query": "디앤디파마텍 공식 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "ANZCTR",
+      "section": "clinical",
+      "url": "https://www.anzctr.org.au/",
+      "query": "ANZCTR 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "EU CTIS",
+      "section": "clinical",
+      "url": "https://euclinicaltrials.eu/",
+      "query": "EU CTIS 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "WHO ICTRP",
+      "section": "clinical",
+      "url": "https://trialsearch.who.int/",
+      "query": "WHO ICTRP 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "한국 CRIS",
+      "section": "clinical",
+      "url": "https://cris.nih.go.kr/",
+      "query": "한국 CRIS 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹 본문 판독 실패. 대체 출처 확인 필요.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "중국 ChiCTR",
+      "section": "clinical",
+      "url": "https://www.chictr.org.cn/",
+      "query": "중국 ChiCTR 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "일본 jRCT",
+      "section": "clinical",
+      "url": "https://rctportal.mhlw.go.jp/",
+      "query": "일본 jRCT 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+      "query": "Madrigal 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Novo 공식 채용",
+      "section": "social",
+      "url": "https://www.novonordisk.com/careers.html",
+      "query": "Novo 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "LinkedIn 공개 원문 검색",
+      "section": "social",
+      "url": "https://www.linkedin.com/",
+      "query": "LinkedIn 공개 원문 검색 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "X 공개 원문 검색",
+      "section": "social",
+      "url": "https://x.com/",
+      "query": "X 공개 원문 검색 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹 본문 판독 실패. 대체 출처 확인 필요.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Eli Lilly 공식 채용",
+      "section": "social",
+      "url": "https://careers.lilly.com/us/en/",
+      "query": "Eli Lilly 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Pfizer 공식 채용",
+      "section": "social",
+      "url": "https://www.pfizer.com/about/careers/join-us",
+      "query": "Pfizer 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Roche 공식 채용",
+      "section": "social",
+      "url": "https://careers.roche.com/global/en/search-results",
+      "query": "Roche 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Bristol Myers Squibb 공식 채용",
+      "section": "social",
+      "url": "https://careers.bms.com/",
+      "query": "Bristol Myers Squibb 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "GSK 공식 채용",
+      "section": "social",
+      "url": "https://www.gsk.com/en-gb/careers/",
+      "query": "GSK 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Genentech 공식 채용",
+      "section": "social",
+      "url": "https://careers.gene.com/us/en/search-results",
+      "query": "Genentech 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Alnylam Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.alnylam.com/careers#jsblk-search",
+      "query": "Alnylam Pharmaceuticals 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Ionis Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
+      "query": "Ionis Pharmaceuticals 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Merck & Co. (MSD) 공식 채용",
+      "section": "social",
+      "url": "https://jobs.merck.com/us/en",
+      "query": "Merck & Co. (MSD) 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Altimmune 공식 채용",
+      "section": "social",
+      "url": "https://altimmune.applicantpro.com/jobs/",
+      "query": "Altimmune 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹 본문 판독 실패. 대체 출처 확인 필요.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Boehringer Ingelheim 공식 채용",
+      "section": "social",
+      "url": "https://www.boehringer-ingelheim.com/careers",
+      "query": "Boehringer Ingelheim 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "AstraZeneca 공식 채용",
+      "section": "social",
+      "url": "https://careers.astrazeneca.com/",
+      "query": "AstraZeneca 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Novartis 공식 채용",
+      "section": "social",
+      "url": "https://www.novartis.com/careers",
+      "query": "Novartis 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Sanofi 공식 채용",
+      "section": "social",
+      "url": "https://jobs.sanofi.com/en",
+      "query": "Sanofi 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Amgen 공식 채용",
+      "section": "social",
+      "url": "https://careers.amgen.com/",
+      "query": "Amgen 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Gilead Sciences 공식 채용",
+      "section": "social",
+      "url": "https://www.gilead.com/careers",
+      "query": "Gilead Sciences 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Regeneron 공식 채용",
+      "section": "social",
+      "url": "https://careers.regeneron.com/",
+      "query": "Regeneron 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Vertex Pharmaceuticals 공식 채용",
+      "section": "social",
+      "url": "https://www.vrtx.com/careers/",
+      "query": "Vertex Pharmaceuticals 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Johnson & Johnson 공식 채용",
+      "section": "social",
+      "url": "https://www.careers.jnj.com/",
+      "query": "Johnson & Johnson 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "L’Oréal 공식 연구·혁신 채용",
+      "section": "social",
+      "url": "https://careers.loreal.com/en/research-innovation-careers",
+      "query": "L’Oréal 공식 연구·혁신 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "KIND 관심 기업 공시·IR",
+      "section": "news",
+      "url": "https://kind.krx.co.kr/disclosure/searchdisclosurebycorp.do?method=searchDisclosureByCorpMain",
+      "query": "KIND 관심 기업 공시·IR 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "KIPRIS 관심 자산·출원인 특허",
+      "section": "news",
+      "url": "https://www.kipris.or.kr/khome/search/searchResult.do?tab=patent",
+      "query": "KIPRIS 관심 자산·출원인 특허 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "ClinicalTrials.gov 관심 자산 검색",
+      "section": "news",
+      "url": "https://clinicaltrials.gov/",
+      "query": "ClinicalTrials.gov 관심 자산 검색 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹 본문 판독 실패. 대체 출처 확인 필요.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Pfizer 비만 파이프라인",
+      "section": "news",
+      "url": "https://www.pfizer.com/science/drug-product-pipeline",
+      "query": "Pfizer 비만 파이프라인 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+      "section": "social",
+      "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+      "query": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+      "section": "social",
+      "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+      "query": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "中国 CDE 의약품 임상등록",
+      "section": "clinical",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "query": "中国 CDE 의약품 임상등록 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "EPO 공식 Espacenet 법적 이벤트",
+      "section": "news",
+      "url": "https://worldwide.espacenet.com/",
+      "query": "EPO 공식 Espacenet 법적 이벤트 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹 본문 판독 실패. 대체 출처 확인 필요.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "CSIRO 공식 바이오 연구 채용",
+      "section": "social",
+      "url": "https://jobs.csiro.au/go/Science/7829200/",
+      "query": "CSIRO 공식 바이오 연구 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "query": "Manifold Bio 신경과학·대사 연구 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "올릭스 공식 LinkedIn",
+      "section": "social",
+      "url": "https://www.linkedin.com/company/olix",
+      "query": "올릭스 공식 LinkedIn 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "AbbVie 공식 채용",
+      "section": "social",
+      "url": "https://careers.abbvie.com/en/jobs",
+      "query": "AbbVie 공식 채용 2026-12-30",
+      "status": "partial",
+      "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
+      "checked_at": null,
+      "recorded_at": "2026-12-30T14:28:33Z"
+    },
+    {
+      "source": "기업명·자산별 별도 웹 검색",
+      "query": "\"2026.12.30\" 올릭스 디앤디파마텍 OLX702A DD18 공시 | \"2026-12-30\" site:ddpharmatech.com OR site:olixpharma.com DD01 OLX UCN2 | \"December 29, 2026\" Pfizer Metsera obesity oral acquisition partnership | \"December 30, 2026\" GSK Gilead AbbVie Madrigal MASH licensing | site:linkedin.com/posts \"OLX702A\" OR \"zabopegdutide\" December 2026 | site:kipris.or.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.30 | site:dart.fss.or.kr OR site:kind.krx.co.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.30",
+      "checked_at": "2026-12-30T14:28:33Z",
+      "status": "partial",
+      "reason": "직전 올릭스 정정 공시와 반복 자료 제외. 회차에 해당하는 신규 계약·권리 변동은 추가 대조 필요."
+    },
+    {
+      "source": "공식 채용 원문 및 게시일",
+      "section": "social",
+      "checked_at": "2026-12-30T14:28:33Z",
+      "status": "ok",
+      "job_ids": [
+        163324529737,
+        163325189876
+      ],
+      "checks": [
+        "2026-12-30T14:16:47.7636654Z ##[notice]20261230-post0 matched 2 first_published=2026-10-07T08:54:49-04:00 updated_at=2026-12-02T15:52:42-05:00 2026-12-30T14:16:47.763Z",
+        "2026-12-30T14:16:47.9961094Z ##[notice]20261230-post1 matched 2 first_published=2026-12-14T17:09:43-05:00 updated_at=2026-12-14T17:09:43-05:00 2026-12-30T14:16:47.995Z",
+        "2026-12-30T14:16:48.2194304Z ##[notice]20261230-post2 matched 2 first_published=2026-11-20T11:16:07-05:00 updated_at=2026-11-20T11:16:07-05:00 2026-12-30T14:16:48.218Z"
+      ],
+      "urls": [
+        "https://job-boards.greenhouse.io/superluminalrx/jobs/5446165008",
+        "https://job-boards.greenhouse.io/k18inc/jobs/5507430008",
+        "https://job-boards.greenhouse.io/citytherapeutics/jobs/5490688008"
+      ],
+      "reason": "Superluminal·K18·City Therapeutics 최초 게시일이 모두 조사 구간 이전. 중복 제외."
+    },
+    {
+      "source": "글로벌 뉴스 웹 검색 및 공식 원문",
+      "section": "news",
+      "query": "FDA biotech earnings clinical trial December 29 2026, 12월 30일 제약 바이오 임상 공시, LinkedIn X, PubMed, hair follicle scientist biologie peau",
+      "checked_at": "2026-12-30T14:28:33Z",
+      "status": "partial",
+      "reason": "일부 미국 공시와 배포사 접근 403. 회사 발표 및 대체 배포문에서 채택 항목 확인. 컨콜 본문 미확인."
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "아나벡스 실적과 클리어마인드 임상 진행 발표를 확인했습니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "message": "등록처 후보 7건은 29일 오후 수록분입니다. 그중 3건의 해설을 원래 날짜에 보완했습니다. 추가 결과 확인 중입니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "message": "공식 공고 3건은 최초 게시일이 조사 기간보다 앞서 제외했습니다. 다른 채용처는 확인 중입니다."
     }
   }
 }

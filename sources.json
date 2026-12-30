@@ -512,6 +512,33 @@
       "mode": "web_review",
       "enabled": false,
       "reason": "공식 채용 목록과 개별 공고를 격리 브라우저로 확인. 웹 조사 대상."
+    },
+    {
+      "name": "Superluminal Medicines 비만·대사 약리 공식 채용",
+      "company": "Superluminal Medicines",
+      "url": "https://job-boards.greenhouse.io/superluminalrx",
+      "section": "social",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 공고와 최초 게시일 대조 대상"
+    },
+    {
+      "name": "K18 모발·펩타이드 화학 공식 채용",
+      "company": "K18",
+      "url": "https://job-boards.greenhouse.io/k18inc",
+      "section": "social",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 공고와 최초 게시일 대조 대상"
+    },
+    {
+      "name": "City Therapeutics siRNA 접합체 화학 공식 채용",
+      "company": "City Therapeutics",
+      "url": "https://job-boards.greenhouse.io/citytherapeutics",
+      "section": "social",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 공고와 최초 게시일 대조 대상"
     }
   ]
 }

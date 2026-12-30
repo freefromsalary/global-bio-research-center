@@ -1,24 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:26:18.681Z",
+  "updated_at": "2026-12-30T14:28:33Z",
   "reports": [
+    {
+      "date": "2026-12-30",
+      "slot": "PM",
+      "file": "2026-12-30-PM.json",
+      "status": "partial",
+      "updated_at": "2026-12-30T14:28:33Z",
+      "count": 2,
+      "briefing_count": 2
+    },
     {
       "date": "2026-12-30",
       "slot": "AM",
       "file": "2026-12-30-AM.json",
-      "count": 0,
+      "count": 2,
       "status": "partial",
-      "updated_at": "2026-12-30T03:26:18.681Z",
-      "briefing_count": 0
+      "updated_at": "2026-12-30T14:28:33Z",
+      "briefing_count": 2
     },
     {
       "date": "2026-12-29",
       "slot": "PM",
       "file": "2026-12-29-PM.json",
       "count": 95,
-      "briefing_count": 6,
+      "briefing_count": 9,
       "status": "partial",
-      "updated_at": "2026-12-29T17:43:34Z"
+      "updated_at": "2026-12-30T14:28:33Z"
     },
     {
       "date": "2026-12-29",
