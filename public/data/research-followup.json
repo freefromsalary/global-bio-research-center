@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:43:49Z",
+  "updated_at": "2026-12-30T15:54:33Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -12748,13 +12748,22 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:54:10.616Z",
       "attempted_routes": [
-        "https://careers.loreal.com/en/research-innovation-careers"
+        "https://careers.loreal.com/en/research-innovation-careers",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/aesthetic-intelligence-and-insights-specialist/3456/46765889920",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/medical-aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/medical-aesthetic-intelligence-and-insights-specialist/3456/46765889920",
+        "https://careers.loreal.com/es/trabajo/aulnay-sous-bois/medical-aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-technician/3456/47427428608"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 로레알 메디컬 에스테틱 연구 협력 책임자(260383)와 피부과·미용의학 연구 동향 분석가(260384)는 공개 웹 본문에 12월 14일로 표시됐습니다. 서버 브라우저에서는 변경 주소도 404여서 현재 모집 여부는 미확인입니다. 연구기술자 공고 47427428608은 113개 보고서 대조 결과 12월 3일 오전에 이미 수록했습니다. 서버 163384309714, 163384930239",
+      "next_action": "로레알 공식 연구직 목록에서 공고번호 260383·260384 노출과 다른 신규 연구직 확인. 기존 404 주소 반복 제외.",
+      "next_retry_at": "2026-12-30T16:54:33.000Z",
+      "last_query": "site:careers.loreal.com \"hair\" \"research\" follicle biology December 2026 | technicien recherche biologie cutanée follicule pileux \"décembre 2026\" emploi"
     },
     {
       "source": "KIND 관심 기업 공시·IR",
@@ -14195,13 +14204,22 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:54:10.616Z",
       "attempted_routes": [
-        "https://careers.loreal.com/en/research-innovation-careers"
+        "https://careers.loreal.com/en/research-innovation-careers",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/aesthetic-intelligence-and-insights-specialist/3456/46765889920",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/medical-aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/medical-aesthetic-intelligence-and-insights-specialist/3456/46765889920",
+        "https://careers.loreal.com/es/trabajo/aulnay-sous-bois/medical-aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-technician/3456/47427428608"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 로레알 메디컬 에스테틱 연구 협력 책임자(260383)와 피부과·미용의학 연구 동향 분석가(260384)는 공개 웹 본문에 12월 14일로 표시됐습니다. 서버 브라우저에서는 변경 주소도 404여서 현재 모집 여부는 미확인입니다. 연구기술자 공고 47427428608은 113개 보고서 대조 결과 12월 3일 오전에 이미 수록했습니다. 서버 163384309714, 163384930239",
+      "next_action": "로레알 공식 연구직 목록에서 공고번호 260383·260384 노출과 다른 신규 연구직 확인. 기존 404 주소 반복 제외.",
+      "next_retry_at": "2026-12-30T16:54:33.000Z",
+      "last_query": "site:careers.loreal.com \"hair\" \"research\" follicle biology December 2026 | technicien recherche biologie cutanée follicule pileux \"décembre 2026\" emploi"
     },
     {
       "source": "KIND 관심 기업 공시·IR",

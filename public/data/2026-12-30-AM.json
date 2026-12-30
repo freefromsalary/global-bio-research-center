@@ -90,7 +90,7 @@
   "report_date": "2026-12-30",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-30T15:43:49Z",
+  "updated_at": "2026-12-30T15:54:33Z",
   "window": {
     "start": "2026-12-29T07:00:00.000Z",
     "end": "2026-12-29T23:00:00.000Z"
@@ -1673,6 +1673,82 @@
           ],
           "evidence": "20261230-pf-oa1 matched 5 2026-12-30T15:43:25.068Z",
           "checked_at": "2026-12-30T15:43:25.068Z"
+        }
+      ]
+    },
+    {
+      "source": "L’Oréal 연구·혁신 채용 상세",
+      "section": "social",
+      "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/medical-aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+      "query": "site:careers.loreal.com \"hair\" \"research\" follicle biology December 2026 | technicien recherche biologie cutanée follicule pileux \"décembre 2026\" emploi",
+      "reason": "로레알 메디컬 에스테틱 연구 협력 책임자(260383)와 피부과·미용의학 연구 동향 분석가(260384)는 공개 웹 본문에 12월 14일로 표시됐습니다. 서버 브라우저에서는 변경 주소도 404여서 현재 모집 여부는 미확인입니다. 연구기술자 공고 47427428608은 113개 보고서 대조 결과 12월 3일 오전에 이미 수록했습니다.",
+      "checked_at": "2026-12-30T15:54:10.616Z",
+      "status": "partial",
+      "checks": [
+        {
+          "id": "20261230-loreal-260384",
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/aesthetic-intelligence-and-insights-specialist/3456/46765889920",
+          "terms": [
+            "260384",
+            "Aulnay-sous-Bois",
+            "14 Dec 2026",
+            "Intelligence & Insights Specialist",
+            "dermatology"
+          ],
+          "browser_job": 163384309714,
+          "evidence": "20261230-loreal-260384 HTTP 404 reports=113 first=none 2026-12-30T15:53:11.917Z",
+          "checked_at": "2026-12-30T15:53:11.917Z"
+        },
+        {
+          "id": "20261230-loreal-ecosystem",
+          "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+          "terms": [
+            "Aulnay-sous-Bois",
+            "Capabilities",
+            "Ecosystem Lead"
+          ],
+          "browser_job": 163384309714,
+          "evidence": "20261230-loreal-ecosystem HTTP 404 reports=113 first=none 2026-12-30T15:53:12.996Z",
+          "checked_at": "2026-12-30T15:53:12.996Z"
+        },
+        {
+          "id": "20261230-loreal-technician",
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-technician/3456/47427428608",
+          "terms": [
+            "Aulnay-sous-Bois",
+            "Research Technician"
+          ],
+          "browser_job": 163384309714,
+          "evidence": "20261230-loreal-technician HTTP 404 reports=113 first=2026-12-03-AM 2026-12-30T15:53:13.866Z",
+          "checked_at": "2026-12-30T15:53:13.866Z"
+        },
+        {
+          "id": "20261230-loreal-medical-260383",
+          "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/medical-aesthetic-capabilities-and-ecosystem-lead/3456/46765889856",
+          "terms": [
+            "260383",
+            "Aulnay-sous-Bois",
+            "14 Dec 2026",
+            "Medical Aesthetic",
+            "Ecosystem Lead"
+          ],
+          "browser_job": 163384930239,
+          "evidence": "20261230-loreal-medical-260383 HTTP 404 reports=113 first=none 2026-12-30T15:54:09.726Z",
+          "checked_at": "2026-12-30T15:54:09.726Z"
+        },
+        {
+          "id": "20261230-loreal-medical-260384",
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/medical-aesthetic-intelligence-and-insights-specialist/3456/46765889920",
+          "terms": [
+            "260384",
+            "Aulnay-sous-Bois",
+            "14 Dec 2026",
+            "Medical Aesthetic",
+            "Intelligence & Insights Specialist"
+          ],
+          "browser_job": 163384930239,
+          "evidence": "20261230-loreal-medical-260384 HTTP 404 reports=113 first=none 2026-12-30T15:54:10.616Z",
+          "checked_at": "2026-12-30T15:54:10.616Z"
         }
       ]
     }
