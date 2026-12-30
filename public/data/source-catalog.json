@@ -485,6 +485,15 @@
       "mode": "web_review",
       "enabled": false,
       "reason": "공식 공고와 최초 게시일 대조 대상"
+    },
+    {
+      "name": "Alnylam 공식 채용 공고 목록",
+      "company": "Alnylam Pharmaceuticals",
+      "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+      "section": "social",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 게시판·개별 공고·최초 게시 시각을 격리 브라우저로 대조"
     }
   ]
 }

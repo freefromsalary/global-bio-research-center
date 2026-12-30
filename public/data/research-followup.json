@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:43:46Z",
+  "updated_at": "2026-12-30T14:53:34Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10990,19 +10990,24 @@
       "url": "https://www.alnylam.com/careers#jsblk-search",
       "query": "Alnylam Pharmaceuticals 공식 채용",
       "checked_at": "2026-12-29T07:05:02Z",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
       "id": "20261229-PM-check-40",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://www.alnylam.com/careers#jsblk-search"
+        "https://www.alnylam.com/careers#jsblk-search",
+        "https://www.alnylam.com/careers",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4400287009",
+        "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs"
       ],
-      "last_attempt_at": "2026-12-29T07:05:02Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-30T14:53:03.986Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 앨나일람 공식 채용 게시판의 현행 공고 96건 모두 12월 28일 16시 이전에 최초 게시됐습니다. 통계유전학 선임연구원 4400287009는 9월 14일 미국 동부시간 최초 게시, 12월 16일 수정으로 신규에서 제외했습니다. 이미 삭제된 공고는 확인 범위 밖입니다. 서버 163347074558",
+      "next_action": "다음 회차의 현행 공고 최초 게시 시각과 ID 대조",
+      "next_retry_at": null,
+      "last_query": "Alnylam Pharmaceuticals Senior Scientist Statistical Genetics 4400287009, first_published / updated_at"
     },
     {
       "source": "Ionis Pharmaceuticals 공식 채용",
@@ -12430,7 +12435,7 @@
       "section": "social",
       "url": "https://www.alnylam.com/careers#jsblk-search",
       "query": "Alnylam Pharmaceuticals 공식 채용 2026-12-30",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
       "checked_at": null,
       "recorded_at": "2026-12-30T14:28:33Z",
@@ -12438,13 +12443,18 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T14:53:03.986Z",
       "attempted_routes": [
-        "https://www.alnylam.com/careers#jsblk-search"
+        "https://www.alnylam.com/careers#jsblk-search",
+        "https://www.alnylam.com/careers",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4400287009",
+        "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 앨나일람 공식 채용 게시판의 현행 공고 96건 모두 12월 28일 16시 이전에 최초 게시됐습니다. 통계유전학 선임연구원 4400287009는 9월 14일 미국 동부시간 최초 게시, 12월 16일 수정으로 신규에서 제외했습니다. 이미 삭제된 공고는 확인 범위 밖입니다. 서버 163347074558",
+      "next_action": "다음 회차의 현행 공고 최초 게시 시각과 ID 대조",
+      "next_retry_at": null,
+      "last_query": "Alnylam Pharmaceuticals Senior Scientist Statistical Genetics 4400287009, first_published / updated_at"
     },
     {
       "source": "Ionis Pharmaceuticals 공식 채용",
@@ -13842,7 +13852,7 @@
       "section": "social",
       "url": "https://www.alnylam.com/careers#jsblk-search",
       "query": "Alnylam Pharmaceuticals 공식 채용 2026-12-30",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
       "checked_at": null,
       "recorded_at": "2026-12-30T14:28:33Z",
@@ -13850,13 +13860,18 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T14:53:03.986Z",
       "attempted_routes": [
-        "https://www.alnylam.com/careers#jsblk-search"
+        "https://www.alnylam.com/careers#jsblk-search",
+        "https://www.alnylam.com/careers",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4400287009",
+        "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 앨나일람 공식 채용 게시판의 현행 공고 96건 모두 12월 28일 16시 이전에 최초 게시됐습니다. 통계유전학 선임연구원 4400287009는 9월 14일 미국 동부시간 최초 게시, 12월 16일 수정으로 신규에서 제외했습니다. 이미 삭제된 공고는 확인 범위 밖입니다. 서버 163347074558",
+      "next_action": "다음 회차의 현행 공고 최초 게시 시각과 ID 대조",
+      "next_retry_at": null,
+      "last_query": "Alnylam Pharmaceuticals Senior Scientist Statistical Genetics 4400287009, first_published / updated_at"
     },
     {
       "source": "Ionis Pharmaceuticals 공식 채용",
