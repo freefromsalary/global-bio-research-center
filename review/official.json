@@ -1,75 +1,22 @@
 [
   {
-    "id": "20261230-cross-NCT07575932",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
-    "terms": [
-      "NCT07575932",
-      "Pfizer",
-      "SOLIS-1",
-      "PF-08653945"
-    ]
-  },
-  {
-    "id": "20261230-cross-NCT07794774",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
-    "terms": [
-      "NCT07794774",
-      "Pfizer",
-      "C6491033"
-    ]
-  },
-  {
-    "id": "20261230-cross-NCT07792954",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
-    "terms": [
-      "NCT07792954",
-      "Pfizer",
-      "C6491018"
-    ]
-  },
-  {
-    "id": "20261230-cross-NCT07874633",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
-    "terms": [
-      "NCT07874633",
-      "Pfizer",
-      "C6491029"
-    ]
-  },
-  {
-    "id": "20261230-cross-NCT07823608",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
-    "terms": [
-      "NCT07823608",
-      "Pfizer",
-      "C6491020"
-    ]
-  },
-  {
-    "id": "20261230-cross-NCT07881757",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
-    "terms": [
-      "NCT07881757",
-      "Pfizer",
-      "C6491021"
-    ]
-  },
-  {
-    "id": "20261230-cross-NCT06410924",
+    "id": "20261230-cross-NCT06410924-protocol",
     "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
     "terms": [
       "NCT06410924",
-      "DD01",
-      "Pharmatech"
+      "DD01-DN-02",
+      "PHASE2",
+      "DD01"
     ]
   },
   {
-    "id": "20261230-cross-NCT08014435",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014435",
+    "id": "20261230-dd01-origin",
+    "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
     "terms": [
-      "NCT08014435",
-      "GSK",
-      "efimosfermin"
+      "DD01",
+      "NCT06410924",
+      "MASH",
+      "48 weeks"
     ]
   }
 ]
