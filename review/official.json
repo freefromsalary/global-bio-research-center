@@ -1,33 +1,62 @@
 [
   {
-    "id": "20261230-avxl",
-    "url": "https://www.globenewswire.com/news-release/2026/12/29/3428218/29248/en/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update.html",
+    "id": "20261230-n0",
+    "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm",
     "terms": [
       "Anavex",
       "December 29, 2026",
-      "18.3 million",
       "pediatric dosing",
       "Fragile X"
     ]
   },
   {
-    "id": "20261230-oscotec",
-    "url": "https://oscotec.com/ko/archives/411943",
+    "id": "20261230-n1",
+    "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/",
     "terms": [
-      "세비도플레닙",
-      "12월 30, 2026",
-      "Cmax",
-      "아지오스"
+      "Anavex",
+      "December 29, 2026",
+      "pediatric dosing",
+      "Fragile X"
     ]
   },
   {
-    "id": "20261230-curocell",
-    "url": "https://curocellbtx.com/news/media/%ED%81%90%EB%A1%9C%EC%85%80-%EB%A6%BC%EC%B9%B4%ED%86%A0-%EC%B2%AB-%EC%83%81%EC%97%85-%ED%99%98%EC%9E%90-%ED%88%AC%EC%97%AC-%EC%99%84%EB%A3%8C/",
+    "id": "20261230-n4",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/29/3428014/0/en/clearmind-completes-dosing-of-first-cohort-of-alcohol-use-disorder-patients-in-its-phase-i-iia-clinical-trial-of-cmnd-100.html",
     "terms": [
-      "큐로셀",
-      "2026-12-30",
-      "첫 상업",
-      "림카토"
+      "Clearmind",
+      "December 29, 2026",
+      "CMND-100",
+      "first cohort"
+    ]
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/superluminalrx/jobs/5446165008",
+    "id": "20261230-j0",
+    "terms": [
+      "Superluminal",
+      "In-Vivo Pharmacology",
+      "obesity",
+      "Boston"
+    ]
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/k18inc/jobs/5507430008",
+    "id": "20261230-j1",
+    "terms": [
+      "K18",
+      "Peptide Chemistry Platform Lead",
+      "hair follicle",
+      "Temporary"
+    ]
+  },
+  {
+    "url": "https://job-boards.greenhouse.io/citytherapeutics/jobs/5490688008",
+    "id": "20261230-j2",
+    "terms": [
+      "City Therapeutics",
+      "Conjugation Chemistry",
+      "siRNA",
+      "Cambridge"
     ]
   }
 ]
