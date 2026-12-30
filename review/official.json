@@ -1,44 +1,35 @@
 [
   {
-    "url": "https://altimmune.com/careers/",
-    "id": "20261230-ai-0",
+    "id": "20261230-au-0",
+    "url": "https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624001111561",
     "terms": [
-      "Altimmune",
-      "View Job Listings"
+      "ACTRN12624001111561",
+      "OLX75016-01",
+      "OliX",
+      "Completed",
+      "22/09/2026"
     ]
   },
   {
-    "url": "https://altimmune.applicantpro.com/jobs/",
-    "id": "20261230-ai-1",
+    "id": "20261230-au-1",
+    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12624000023550",
     "terms": [
-      "Clinical Data Management",
-      "Drug Substance Development",
-      "2026"
+      "ACTRN12624000023550",
+      "OLX75016-01",
+      "OliX",
+      "Completed",
+      "20/09/2025"
     ]
   },
   {
-    "url": "https://ionis.com/careers",
-    "id": "20261230-ai-2",
+    "id": "20261230-au-2",
+    "url": "https://anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=ACTRN12623000117617",
     "terms": [
-      "Ionis",
-      "Find job openings",
-      "Careers"
-    ]
-  },
-  {
-    "url": "https://ionis.com/careers/postdoctoral-program",
-    "id": "20261230-ai-3",
-    "terms": [
-      "Postdoctoral program",
-      "Antisense Drug Discovery"
-    ]
-  },
-  {
-    "url": "https://recruiting.ultipro.com/ISI1000ISIS/JobBoard/14a66400-68fa-4847-8593-af776328cfd2/?o=postedDateDesc&q=",
-    "id": "20261230-ai-4",
-    "terms": [
-      "Ionis",
-      "2026"
+      "ACTRN12623000117617",
+      "OLX72021-01",
+      "OliX",
+      "Completed",
+      "27/10/2024"
     ]
   }
 ]
