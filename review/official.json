@@ -1,62 +1,50 @@
 [
   {
-    "id": "20261230-n0",
-    "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm",
+    "id": "20261230-ct11",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
     "terms": [
-      "Anavex",
-      "December 29, 2026",
-      "pediatric dosing",
-      "Fragile X"
+      "studies",
+      "totalCount"
     ]
   },
   {
-    "id": "20261230-n1",
-    "url": "https://anavex.com/news/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update/",
+    "id": "20261230-ct12",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
     "terms": [
-      "Anavex",
-      "December 29, 2026",
-      "pediatric dosing",
-      "Fragile X"
+      "studies",
+      "totalCount"
     ]
   },
   {
-    "id": "20261230-n4",
-    "url": "https://rss.globenewswire.com/news-release/2026/12/29/3428014/0/en/clearmind-completes-dosing-of-first-cohort-of-alcohol-use-disorder-patients-in-its-phase-i-iia-clinical-trial-of-cmnd-100.html",
+    "id": "20261230-ct13",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
     "terms": [
-      "Clearmind",
-      "December 29, 2026",
-      "CMND-100",
-      "first cohort"
+      "studies",
+      "totalCount"
     ]
   },
   {
-    "url": "https://job-boards.greenhouse.io/superluminalrx/jobs/5446165008",
-    "id": "20261230-j0",
+    "url": "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008",
+    "id": "20261230-post0",
     "terms": [
-      "Superluminal",
-      "In-Vivo Pharmacology",
-      "obesity",
-      "Boston"
+      "5446165008",
+      "first_published"
     ]
   },
   {
-    "url": "https://job-boards.greenhouse.io/k18inc/jobs/5507430008",
-    "id": "20261230-j1",
+    "url": "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008",
+    "id": "20261230-post1",
     "terms": [
-      "K18",
-      "Peptide Chemistry Platform Lead",
-      "hair follicle",
-      "Temporary"
+      "5507430008",
+      "first_published"
     ]
   },
   {
-    "url": "https://job-boards.greenhouse.io/citytherapeutics/jobs/5490688008",
-    "id": "20261230-j2",
+    "url": "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008",
+    "id": "20261230-post2",
     "terms": [
-      "City Therapeutics",
-      "Conjugation Chemistry",
-      "siRNA",
-      "Cambridge"
+      "5490688008",
+      "first_published"
     ]
   }
 ]

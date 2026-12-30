@@ -6,7 +6,7 @@ const hosts=new Set(["anavex.com","oscotec.com","curocellbtx.com","www.pfizercli
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
-  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!hosts.has(new URL(url).host)&&url!=='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
+  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)&&!hosts.has(new URL(url).host)&&url!=='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
   const page=await browser.newPage({serviceWorkers:'block'});
   await page.route('**/*',route=>{
    const req=route.request(),u=new URL(req.url());
@@ -51,6 +51,10 @@ try {
         const dates=[job.first_published,job.updated_at].map(d=>typeof d==='string'&&/^20\d\d-\d\d-\d\dT[0-9:+.Z-]+$/.test(d)?d:'unknown');
         console.log('::notice::'+id+' listing='+job.id+' first_published='+dates[0]+' updated_at='+dates[1]+' '+new Date().toISOString());
       }
+    }
+    if(["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)){
+      const job=await res.json();
+      if(String(job.id)===new URL(url).pathname.split('/').pop())for(const key of ['first_published','updated_at'])if(/^20[0-9T:+.Z-]+$/.test(job[key]))result+=' '+key+'='+job[key];
     }
     const studyPath=new URL(url).pathname;
     if(new URL(url).hostname==='clinicaltrials.gov' && studyPath==='/api/v2/studies'){
