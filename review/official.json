@@ -1,29 +1,57 @@
 [
   {
-    "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
-    "id": "20261230-alnylam-0",
+    "id": "20261230-mm-0",
+    "url": "https://job-boards.greenhouse.io/manifoldbio",
     "terms": [
+      "Manifold Bio",
       "Current openings",
-      "Alnylam"
+      "Metabolism"
     ]
   },
   {
-    "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4400287009",
-    "id": "20261230-alnylam-1",
+    "id": "20261230-mm-1",
+    "url": "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
     "terms": [
-      "Statistical Genetics",
-      "Cambridge",
-      "Alnylam Human Genetics",
-      "RNAi"
+      "Manifold Bio",
+      "Metabolism",
+      "siRNA",
+      "Boston"
     ]
   },
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
-    "id": "20261230-alnylam-2",
+    "id": "20261230-mm-2",
+    "url": "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
     "terms": [
+      "5295048007",
       "first_published",
-      "Alnylam",
-      "updated_at"
+      "Metabolism"
+    ]
+  },
+  {
+    "id": "20261230-mm-3",
+    "url": "https://www.madrigalpharma.com/careers-culture/",
+    "terms": [
+      "Madrigal",
+      "MASH",
+      "Explore Job Opportunities"
+    ]
+  },
+  {
+    "id": "20261230-mm-4",
+    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+    "terms": [
+      "Key Account Director",
+      "Seattle",
+      "JR_000975"
+    ]
+  },
+  {
+    "id": "20261230-mm-5",
+    "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
+    "terms": [
+      "Commercial Strategy",
+      "Conshohocken",
+      "JR_000979"
     ]
   }
 ]
