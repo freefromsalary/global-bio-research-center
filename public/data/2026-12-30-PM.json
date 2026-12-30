@@ -795,6 +795,67 @@
       "checked_at": "2026-12-30T14:28:33Z",
       "status": "partial",
       "reason": "일부 미국 공시와 배포사 접근 403. 회사 발표 및 대체 배포문에서 채택 항목 확인. 컨콜 본문 미확인."
+    },
+    {
+      "source": "ClinicalTrials.gov · 화이자·GSK·디앤디파마텍 8건",
+      "section": "clinical",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+      "query": "NCT07575932 NCT07794774 NCT07792954 NCT07874633 NCT07823608 NCT07881757 NCT06410924 NCT08014435 DD01-DN-02",
+      "checked_at": "2026-12-30T14:34:46Z",
+      "checks": [
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07575932",
+          "evidence": "20261230-cross-NCT07575932 matched 4 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=940 phases=same primaryMeasureTime=same priorType=ACTUAL actual=940 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-08 lastUpdatePostDateStruct=2026-12-29 2026-12-30T14:33:03.436Z"
+        },
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07794774",
+          "evidence": "20261230-cross-NCT07794774 matched 3 sponsorID=C6491033 archived=2026-12-29 priorState=RECRUITING priorCount=197 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=197 recruitment=RECRUITING studyFirstPostDateStruct=2026-08-31 lastUpdatePostDateStruct=2026-12-29 2026-12-30T14:33:03.828Z"
+        },
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+          "evidence": "20261230-cross-NCT07792954 matched 3 sponsorID=C6491018 archived=2026-12-11 priorState=RECRUITING priorCount=300 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=300 recruitment=RECRUITING studyFirstPostDateStruct=2026-08-28 lastUpdatePostDateStruct=2026-12-11 2026-12-30T14:33:04.125Z"
+        },
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+          "evidence": "20261230-cross-NCT07874633 matched 3 sponsorID=C6491029 archived=2026-12-29 priorState=RECRUITING priorCount=432 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=432 recruitment=RECRUITING studyFirstPostDateStruct=2026-10-15 lastUpdatePostDateStruct=2026-12-29 2026-12-30T14:33:04.425Z"
+        },
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07823608",
+          "evidence": "20261230-cross-NCT07823608 matched 3 sponsorID=C6491020 archived=2026-12-29 priorState=RECRUITING priorCount=258 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=258 recruitment=RECRUITING studyFirstPostDateStruct=2026-09-16 lastUpdatePostDateStruct=2026-12-29 2026-12-30T14:33:04.723Z"
+        },
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07881757",
+          "evidence": "20261230-cross-NCT07881757 matched 3 sponsorID=C6491021 archived=2026-12-29 priorState=RECRUITING priorCount=258 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=258 recruitment=RECRUITING studyFirstPostDateStruct=2026-10-19 lastUpdatePostDateStruct=2026-12-29 2026-12-30T14:33:05.023Z"
+        },
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+          "evidence": "20261230-cross-NCT06410924 missing required evidence terms=110 state=unconfirmed 2026-12-30T14:33:11.740Z"
+        },
+        {
+          "job": 163335107270,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT08014435",
+          "evidence": "20261230-cross-NCT08014435 matched 3 archived=2026-12-28 priorState=NOT_YET_RECRUITING priorCount=720 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=720 recruitment=NOT_YET_RECRUITING studyFirstPostDateStruct=2026-12-28 lastUpdatePostDateStruct=2026-12-28 2026-12-30T14:33:12.092Z"
+        },
+        {
+          "job": 163335624169,
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+          "evidence": "20261230-cross-NCT06410924-protocol matched 4 archived=noDatedMatch actual=67 recruitment=COMPLETED studyFirstPostDateStruct=2024-05-13 lastUpdatePostDateStruct=2026-05-01 2026-12-30T14:34:02.665Z"
+        },
+        {
+          "job": 163335624169,
+          "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+          "evidence": "20261230-dd01-origin timeout 2026-12-30T14:34:20.858Z"
+        }
+      ],
+      "status": "partial",
+      "reason": "화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과."
     }
   ],
   "section_status": {
@@ -813,5 +874,5 @@
     "end": "2026-12-30T07:00:00.000Z"
   },
   "status": "partial",
-  "updated_at": "2026-12-30T14:28:33Z"
+  "updated_at": "2026-12-30T14:34:46Z"
 }
