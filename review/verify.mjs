@@ -6,7 +6,7 @@ const hosts=new Set(["anavex.com","oscotec.com","curocellbtx.com","www.pfizercli
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
-  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)&&url!=='https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs'&&!hosts.has(new URL(url).host)&&url!=='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
+  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)&&url!=='https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs'&&url!=='https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs'&&!hosts.has(new URL(url).host)&&url!=='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
   const page=await browser.newPage({serviceWorkers:'block'});
   await page.route('**/*',route=>{
    const req=route.request(),u=new URL(req.url());
@@ -44,7 +44,7 @@ try {
       const dates=text.match(/(?:\d{1,2}\s+December\s+2026|December\s+\d{1,2},?\s+2026)/gi)||[];
       result+=' dates='+[...new Set(dates.map(t=>t.replace(/\s+/g,' ')))].slice(0,6).join('|');
     }
-    if(url==='https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs'||url==='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'){
+    if(url==='https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs'||url==='https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs'||url==='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'){
       const {jobs}=await res.json();
       for(const job of jobs){
         if(!/^\d{8,13}$/.test(String(job.id)))continue;

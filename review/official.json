@@ -1,30 +1,29 @@
 [
   {
-    "id": "20261230-arrow-index",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+    "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+    "id": "20261230-alnylam-0",
     "terms": [
-      "Arrowhead",
-      "Mechanistic Pharmacology",
-      "Bioassays"
+      "Current openings",
+      "Alnylam"
     ]
   },
   {
-    "id": "20261230-arrow-job",
-    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+    "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4400287009",
+    "id": "20261230-alnylam-1",
     "terms": [
-      "Arrowhead",
-      "Mechanistic Pharmacology",
-      "Madison",
+      "Statistical Genetics",
+      "Cambridge",
+      "Alnylam Human Genetics",
       "RNAi"
     ]
   },
   {
-    "id": "20261230-arrow-list",
-    "url": "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
+    "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+    "id": "20261230-alnylam-2",
     "terms": [
-      "5301262007",
-      "Mechanistic Pharmacology",
-      "first_published"
+      "first_published",
+      "Alnylam",
+      "updated_at"
     ]
   }
 ]
