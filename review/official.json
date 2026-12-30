@@ -1,50 +1,38 @@
 [
   {
-    "id": "20261230-ct11",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=obesity%20OR%20overweight%20OR%20diabetes%20OR%20MASH%20OR%20MASLD%20OR%20metabolic%20dysfunction-associated%20steatohepatitis&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
+    "id": "20261230-NCT08018231",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08018231",
     "terms": [
-      "studies",
-      "totalCount"
+      "NCT08018231",
+      "2026-12-29",
+      "Lilly",
+      "LY4279635",
+      "PHASE1",
+      "Serious Adverse"
     ]
   },
   {
-    "id": "20261230-ct12",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=cardiovascular%20disease%20OR%20heart%20failure%20OR%20chronic%20kidney%20disease%20OR%20ASCVD%20OR%20lipoprotein(a)&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
+    "id": "20261230-NCT08017971",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08017971",
     "terms": [
-      "studies",
-      "totalCount"
+      "NCT08017971",
+      "2026-12-29",
+      "HighTide",
+      "HTD1801",
+      "PHASE2",
+      "UACR"
     ]
   },
   {
-    "id": "20261230-ct13",
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.cond=macular%20degeneration%20OR%20geographic%20atrophy%20OR%20retinal%20degeneration%20OR%20diabetic%20retinopathy%20OR%20glaucoma&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-29%2C2026-12-30%5D&pageSize=100&countTotal=true",
+    "id": "20261230-NCT08016775",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT08016775",
     "terms": [
-      "studies",
-      "totalCount"
-    ]
-  },
-  {
-    "url": "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008",
-    "id": "20261230-post0",
-    "terms": [
-      "5446165008",
-      "first_published"
-    ]
-  },
-  {
-    "url": "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008",
-    "id": "20261230-post1",
-    "terms": [
-      "5507430008",
-      "first_published"
-    ]
-  },
-  {
-    "url": "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008",
-    "id": "20261230-post2",
-    "terms": [
-      "5490688008",
-      "first_published"
+      "NCT08016775",
+      "2026-12-29",
+      "Edgewise",
+      "EDG-7500",
+      "PHASE3",
+      "pVO2"
     ]
   }
 ]
