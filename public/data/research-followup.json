@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:34:46Z",
+  "updated_at": "2026-12-30T14:43:46Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -10451,19 +10451,22 @@
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
       "query": "Arrowhead 공식 채용",
       "checked_at": "2026-12-29T07:04:49Z",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
       "id": "20261229-PM-check-14",
       "report_date": "2026-12-29",
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://arrowheadpharma.com/en-us/careers/job-openings"
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+        "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs"
       ],
-      "last_attempt_at": "2026-12-29T07:04:49Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2026-12-30T14:43:21.554Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 애로헤드 공식 채용 목록의 현행 공고 54건 모두 최초 게시 시각이 12월 29일 오전 조사 구간보다 앞섭니다. 약리 연구직 5301262007은 11월 19일 오전에 이미 수록되어 12월 14일 수정분을 재게시하지 않았습니다. 목록에서 사라진 공고는 확인 범위에 포함되지 않습니다. 서버 163341261464",
+      "next_action": "다음 회차의 현행 공고 최초 게시 시각과 ID 대조",
+      "next_retry_at": null,
+      "last_query": "site:job-boards.greenhouse.io Arrowhead pharmaceuticals December 2026 scientist RNAi | Arrowhead Mechanistic Pharmacology 5301262007, first_published / updated_at"
     },
     {
       "source": "Novo 공식 IR·실적·발표자료",
@@ -11875,7 +11878,7 @@
       "section": "social",
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
       "query": "Arrowhead 공식 채용 2026-12-30",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
       "checked_at": null,
       "recorded_at": "2026-12-30T14:28:33Z",
@@ -11883,13 +11886,16 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T14:43:21.554Z",
       "attempted_routes": [
-        "https://arrowheadpharma.com/en-us/careers/job-openings"
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+        "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 애로헤드 공식 채용 목록의 현행 공고 54건 모두 최초 게시 시각이 12월 29일 오전 조사 구간보다 앞섭니다. 약리 연구직 5301262007은 11월 19일 오전에 이미 수록되어 12월 14일 수정분을 재게시하지 않았습니다. 목록에서 사라진 공고는 확인 범위에 포함되지 않습니다. 서버 163341261464",
+      "next_action": "다음 회차의 현행 공고 최초 게시 시각과 ID 대조",
+      "next_retry_at": null,
+      "last_query": "site:job-boards.greenhouse.io Arrowhead pharmaceuticals December 2026 scientist RNAi | Arrowhead Mechanistic Pharmacology 5301262007, first_published / updated_at"
     },
     {
       "source": "Novo 공식 IR·실적·발표자료",
@@ -13284,7 +13290,7 @@
       "section": "social",
       "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
       "query": "Arrowhead 공식 채용 2026-12-30",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
       "checked_at": null,
       "recorded_at": "2026-12-30T14:28:33Z",
@@ -13292,13 +13298,16 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T14:43:21.554Z",
       "attempted_routes": [
-        "https://arrowheadpharma.com/en-us/careers/job-openings"
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+        "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 애로헤드 공식 채용 목록의 현행 공고 54건 모두 최초 게시 시각이 12월 29일 오전 조사 구간보다 앞섭니다. 약리 연구직 5301262007은 11월 19일 오전에 이미 수록되어 12월 14일 수정분을 재게시하지 않았습니다. 목록에서 사라진 공고는 확인 범위에 포함되지 않습니다. 서버 163341261464",
+      "next_action": "다음 회차의 현행 공고 최초 게시 시각과 ID 대조",
+      "next_retry_at": null,
+      "last_query": "site:job-boards.greenhouse.io Arrowhead pharmaceuticals December 2026 scientist RNAi | Arrowhead Mechanistic Pharmacology 5301262007, first_published / updated_at"
     },
     {
       "source": "Novo 공식 IR·실적·발표자료",

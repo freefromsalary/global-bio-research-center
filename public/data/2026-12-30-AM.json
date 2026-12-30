@@ -90,7 +90,7 @@
   "report_date": "2026-12-30",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-30T14:34:46Z",
+  "updated_at": "2026-12-30T14:43:46Z",
   "window": {
     "start": "2026-12-29T07:00:00.000Z",
     "end": "2026-12-29T23:00:00.000Z"
@@ -1295,6 +1295,28 @@
       ],
       "status": "partial",
       "reason": "화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과."
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+        "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs"
+      ],
+      "checked_at": "2026-12-30T14:43:21.554Z",
+      "query": "site:job-boards.greenhouse.io Arrowhead pharmaceuticals December 2026 scientist RNAi | Arrowhead Mechanistic Pharmacology 5301262007, first_published / updated_at",
+      "reason": "애로헤드 공식 채용 목록의 현행 공고 54건 모두 최초 게시 시각이 12월 29일 오전 조사 구간보다 앞섭니다. 약리 연구직 5301262007은 11월 19일 오전에 이미 수록되어 12월 14일 수정분을 재게시하지 않았습니다. 목록에서 사라진 공고는 확인 범위에 포함되지 않습니다.",
+      "status": "ok",
+      "browser_job": 163341261464,
+      "checks": [
+        "2026-12-30T14:43:20.8362235Z ##[notice]20261230-arrow-index matched 3 2026-12-30T14:43:20.833Z",
+        "2026-12-30T14:43:21.3146674Z ##[notice]20261230-arrow-job matched 4 reports=113 first=2026-11-19-AM 2026-12-30T14:43:21.314Z",
+        "2026-12-30T14:43:21.5732425Z ##[notice]20261230-arrow-list matched 3 2026-12-30T14:43:21.554Z"
+      ],
+      "current_listings": 54,
+      "new_in_window": 0
     }
   ],
   "section_status": {

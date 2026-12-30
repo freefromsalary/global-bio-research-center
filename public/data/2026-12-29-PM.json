@@ -9134,6 +9134,28 @@
         "2026-12-30T14:26:53.8864218Z ##[notice]20261230-NCT08016775 matched 6 archived=2026-12-29 priorState=NOT_YET_RECRUITING priorCount=600 planned=600 recruitment=NOT_YET_RECRUITING studyFirstPostDateStruct=2026-12-29 lastUpdatePostDateStruct=2026-12-29 2026-12-30T14:26:53.885Z"
       ],
       "reason": "기존 보고서의 등록 3건을 검토해 한국어 해설을 보완함."
+    },
+    {
+      "source": "Arrowhead 공식 채용",
+      "section": "social",
+      "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+      "routes": [
+        "https://arrowheadpharma.com/en-us/careers/job-openings",
+        "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
+        "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs"
+      ],
+      "checked_at": "2026-12-30T14:43:21.554Z",
+      "query": "site:job-boards.greenhouse.io Arrowhead pharmaceuticals December 2026 scientist RNAi | Arrowhead Mechanistic Pharmacology 5301262007, first_published / updated_at",
+      "reason": "애로헤드 공식 채용 목록의 현행 공고 54건 모두 최초 게시 시각이 12월 29일 오전 조사 구간보다 앞섭니다. 약리 연구직 5301262007은 11월 19일 오전에 이미 수록되어 12월 14일 수정분을 재게시하지 않았습니다. 목록에서 사라진 공고는 확인 범위에 포함되지 않습니다.",
+      "status": "ok",
+      "browser_job": 163341261464,
+      "checks": [
+        "2026-12-30T14:43:20.8362235Z ##[notice]20261230-arrow-index matched 3 2026-12-30T14:43:20.833Z",
+        "2026-12-30T14:43:21.3146674Z ##[notice]20261230-arrow-job matched 4 reports=113 first=2026-11-19-AM 2026-12-30T14:43:21.314Z",
+        "2026-12-30T14:43:21.5732425Z ##[notice]20261230-arrow-list matched 3 2026-12-30T14:43:21.554Z"
+      ],
+      "current_listings": 54,
+      "new_in_window": 0
     }
   ],
   "section_status": {
@@ -9148,6 +9170,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-30T14:28:33Z",
+  "updated_at": "2026-12-30T14:43:46Z",
   "status": "partial"
 }
