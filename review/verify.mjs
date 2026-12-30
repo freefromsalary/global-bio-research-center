@@ -83,6 +83,13 @@ try {
                 if(/^[A-Z_]{2,40}$/.test(b.status)) result+=' priorState='+b.status;
                 const count=b.enrollment?.count??b.enrollment;
                 if(Number.isInteger(count))result+=' priorCount='+count;
+                const sameList=(a,b)=>Array.isArray(a)&&Array.isArray(b)&&a.length&&b.length?
+                  (JSON.stringify([...a].sort())===JSON.stringify([...b].sort())?'same':'different'):'unknown';
+                const outcomes=arr=>arr?.map?.(o=>JSON.stringify([o.measure,o.timeFrame]));
+                result+=' phases='+sameList(b.phases,protocol.designModule?.phases);
+                result+=' primaryMeasureTime='+sameList(outcomes(b.primary_outcomes),outcomes(protocol.outcomesModule?.primaryOutcomes));
+                const prevType=b.enrollment?.type;
+                if(['ACTUAL','ESTIMATED'].includes(prevType))result+=' priorType='+prevType;
                 found=true;return;
               }
             }
@@ -93,6 +100,7 @@ try {
         }catch{result+=' archived=readError'}
         const n=protocol.designModule?.enrollmentInfo;
         if(Number.isInteger(n?.count)&&n.type==='ESTIMATED') result+=' planned='+n.count;
+        if(Number.isInteger(n?.count)&&n.type==='ACTUAL') result+=' actual='+n.count;
         const state=protocol.statusModule?.overallStatus;
         if(/^[A-Z_]{2,40}$/.test(state))result+=' recruitment='+state;
       }
