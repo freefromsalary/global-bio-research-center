@@ -90,7 +90,7 @@
   "report_date": "2026-12-30",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2026-12-30T15:33:26Z",
+  "updated_at": "2026-12-30T15:43:49Z",
   "window": {
     "start": "2026-12-29T07:00:00.000Z",
     "end": "2026-12-29T23:00:00.000Z"
@@ -1614,6 +1614,65 @@
           ],
           "evidence": "20261230-jp-2031260655 matched 5 2026-12-30T15:33:08.107Z",
           "checked_at": "2026-12-30T15:33:08.107Z"
+        }
+      ]
+    },
+    {
+      "source": "EU CTIS 및 화이자 · VESPER",
+      "section": "clinical",
+      "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526327-22-00?lang=en",
+      "query": "site:euclinicaltrials.eu VESPER Pfizer berobenatide obesity C6491022 VESPER-6 | site:euclinicaltrials.eu PF-08653944 VESPER-6 obesity Pfizer | site:www.pfizerclinicaltrials.com \"VESPER-6\" OR \"VESPER-OA 1\" berobenatide",
+      "reason": "화이자 수면무호흡증 임상 VESPER-OSA 1과 2의 EU 기록에서 각각 12월 4일과 21일을 확인했습니다. 공개 웹에서 상세 본문은 열리지 않아 검색 자료의 시험 개시일과 서버 브라우저의 날짜를 대조했습니다. 최초 등록이나 30일 변경 근거로 사용하지 않았습니다. 별도 무릎 골관절염 VESPER-OA 1은 화이자 본문에서 월 1회 GLP-1 제제와 위약을 비교하는 약 63주 참여 설계를 확인했습니다. 일본 등록일은 미확인입니다.",
+      "checked_at": "2026-12-30T15:43:25.068Z",
+      "status": "partial",
+      "unreadable_web": [
+        "https://euclinicaltrials.eu/ctis-public/view/2026-525318-75-00?lang=en",
+        "https://euclinicaltrials.eu/ctis-public/view/2026-526327-22-00",
+        "https://euclinicaltrials.eu/ctis-public/view/2026-526334-67-00",
+        "https://euclinicaltrials.eu/ctis-public/view/2025-523975-48-00?lang=en",
+        "https://euclinicaltrials.eu/ctis-public/view/2025-523974-18-00",
+        "https://euclinicaltrials.eu/ctis-public/view/2026-525600-10-00"
+      ],
+      "browser_job": 163378317520,
+      "checks": [
+        {
+          "id": "20261230-eu-osa1",
+          "url": "https://euclinicaltrials.eu/ctis-public/view/2026-526327-22-00?lang=en",
+          "terms": [
+            "2026-526327-22-00",
+            "C6491020",
+            "Pfizer",
+            "Berobenatide",
+            "04/12/2026"
+          ],
+          "evidence": "20261230-eu-osa1 matched 5 2026-12-30T15:43:22.720Z",
+          "checked_at": "2026-12-30T15:43:22.720Z"
+        },
+        {
+          "id": "20261230-eu-osa2",
+          "url": "https://euclinicaltrials.eu/ctis-public/view/2026-527014-23-00?lang=en",
+          "terms": [
+            "2026-527014-23-00",
+            "C6491021",
+            "Pfizer",
+            "Berobenatide",
+            "21/12/2026"
+          ],
+          "evidence": "20261230-eu-osa2 matched 5 2026-12-30T15:43:24.430Z",
+          "checked_at": "2026-12-30T15:43:24.430Z"
+        },
+        {
+          "id": "20261230-pf-oa1",
+          "url": "https://www.pfizerclinicaltrials.com/nct07919678-knee-osteoarthritis-trial",
+          "terms": [
+            "Vesper-OA 1",
+            "monthly GLP-1",
+            "knee osteoarthritis",
+            "63 weeks",
+            "placebo"
+          ],
+          "evidence": "20261230-pf-oa1 matched 5 2026-12-30T15:43:25.068Z",
+          "checked_at": "2026-12-30T15:43:25.068Z"
         }
       ]
     }
