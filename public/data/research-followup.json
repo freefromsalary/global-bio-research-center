@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:24:08Z",
+  "updated_at": "2026-12-30T15:33:26Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -12216,13 +12216,19 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:33:08.107Z",
       "attempted_routes": [
-        "https://rctportal.mhlw.go.jp/"
+        "https://rctportal.mhlw.go.jp/",
+        "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+        "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+        "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
+        "https://jrct.mhlw.go.jp/latest-detail/jRCT2031260689",
+        "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2051260113"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "결과·주요 변경을 이전 자료와 비교",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자의 월 1회 베로베나타이드 일본 3상 등록일과 최종 갱신일이 각각 일치합니다. 일본 비만 환자 대상 VESPER-JM은 9월 17일, 수면무호흡증 환자 중 양압기 사용군 대상 VESPER-OSA 1은 10월 27일, 미사용군 대상 OSA 2는 11월 6일입니다. 세 건은 기존 등록으로 분류했습니다. 서버 163371957201",
+      "next_action": "jRCT2031260689 및 jRCT2051260113은 후생성 포털 및 jRCT 상세 본문 접근 실패. 화이자 공식 시험 사이트에서 대조",
+      "next_retry_at": "2026-12-30T16:33:26.000Z",
+      "last_query": "site:rctportal.mhlw.go.jp berobenatide ファイザー 肥満 | jRCT2031260689 jRCT2031260628 jRCT2051260176 jRCT2031260655 jRCT2051260113"
     },
     {
       "source": "Madrigal 공식 채용",
@@ -13653,13 +13659,19 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:33:08.107Z",
       "attempted_routes": [
-        "https://rctportal.mhlw.go.jp/"
+        "https://rctportal.mhlw.go.jp/",
+        "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+        "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+        "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
+        "https://jrct.mhlw.go.jp/latest-detail/jRCT2031260689",
+        "https://jrct.mhlw.go.jp/en-latest-detail/jRCT2051260113"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "결과·주요 변경을 이전 자료와 비교",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자의 월 1회 베로베나타이드 일본 3상 등록일과 최종 갱신일이 각각 일치합니다. 일본 비만 환자 대상 VESPER-JM은 9월 17일, 수면무호흡증 환자 중 양압기 사용군 대상 VESPER-OSA 1은 10월 27일, 미사용군 대상 OSA 2는 11월 6일입니다. 세 건은 기존 등록으로 분류했습니다. 서버 163371957201",
+      "next_action": "jRCT2031260689 및 jRCT2051260113은 후생성 포털 및 jRCT 상세 본문 접근 실패. 화이자 공식 시험 사이트에서 대조",
+      "next_retry_at": "2026-12-30T16:33:26.000Z",
+      "last_query": "site:rctportal.mhlw.go.jp berobenatide ファイザー 肥満 | jRCT2031260689 jRCT2031260628 jRCT2051260176 jRCT2031260655 jRCT2051260113"
     },
     {
       "source": "Madrigal 공식 채용",

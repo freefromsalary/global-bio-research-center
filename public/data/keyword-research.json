@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:24:08Z",
+  "updated_at": "2026-12-30T15:33:26Z",
   "status": "partial",
   "items": [
     {
@@ -12480,6 +12480,62 @@
         "AM",
         "PM"
       ]
+    },
+    {
+      "source": "후생노동성 · 화이자 일본 임상 3건",
+      "section": "clinical",
+      "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+      "query": "site:rctportal.mhlw.go.jp berobenatide ファイザー 肥満 | jRCT2031260689 jRCT2031260628 jRCT2051260176 jRCT2031260655 jRCT2051260113",
+      "reason": "화이자의 월 1회 베로베나타이드 일본 3상 등록일과 최종 갱신일이 각각 일치합니다. 일본 비만 환자 대상 VESPER-JM은 9월 17일, 수면무호흡증 환자 중 양압기 사용군 대상 VESPER-OSA 1은 10월 27일, 미사용군 대상 OSA 2는 11월 6일입니다. 세 건은 기존 등록으로 분류했습니다.",
+      "checked_at": "2026-12-30T15:33:08.107Z",
+      "status": "ok",
+      "browser_job": 163371957201,
+      "checks": [
+        {
+          "id": "20261230-jp-2031260628",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+          "terms": [
+            "jRCT2031260628",
+            "ファイザー",
+            "Berobenatide",
+            "C6491020",
+            "2026年10月27日"
+          ],
+          "evidence": "20261230-jp-2031260628 matched 5 2026-12-30T15:33:06.229Z",
+          "checked_at": "2026-12-30T15:33:06.229Z"
+        },
+        {
+          "id": "20261230-jp-2051260176",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+          "terms": [
+            "jRCT2051260176",
+            "ファイザー",
+            "Berobenatide",
+            "C6491033",
+            "2026年9月17日"
+          ],
+          "evidence": "20261230-jp-2051260176 matched 5 2026-12-30T15:33:07.081Z",
+          "checked_at": "2026-12-30T15:33:07.081Z"
+        },
+        {
+          "id": "20261230-jp-2031260655",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
+          "terms": [
+            "jRCT2031260655",
+            "ファイザー",
+            "Berobenatide",
+            "C6491021",
+            "2026年11月6日"
+          ],
+          "evidence": "20261230-jp-2031260655 matched 5 2026-12-30T15:33:08.107Z",
+          "checked_at": "2026-12-30T15:33:08.107Z"
+        }
+      ],
+      "report_date": "2026-12-30",
+      "slots": [
+        "AM",
+        "PM"
+      ]
     }
   ],
   "sessions": [
@@ -12787,11 +12843,62 @@
               "checked_at": "2026-12-30T15:23:47.014Z"
             }
           ]
+        },
+        {
+          "source": "후생노동성 · 화이자 일본 임상 3건",
+          "section": "clinical",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+          "query": "site:rctportal.mhlw.go.jp berobenatide ファイザー 肥満 | jRCT2031260689 jRCT2031260628 jRCT2051260176 jRCT2031260655 jRCT2051260113",
+          "reason": "화이자의 월 1회 베로베나타이드 일본 3상 등록일과 최종 갱신일이 각각 일치합니다. 일본 비만 환자 대상 VESPER-JM은 9월 17일, 수면무호흡증 환자 중 양압기 사용군 대상 VESPER-OSA 1은 10월 27일, 미사용군 대상 OSA 2는 11월 6일입니다. 세 건은 기존 등록으로 분류했습니다.",
+          "checked_at": "2026-12-30T15:33:08.107Z",
+          "status": "ok",
+          "browser_job": 163371957201,
+          "checks": [
+            {
+              "id": "20261230-jp-2031260628",
+              "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+              "terms": [
+                "jRCT2031260628",
+                "ファイザー",
+                "Berobenatide",
+                "C6491020",
+                "2026年10月27日"
+              ],
+              "evidence": "20261230-jp-2031260628 matched 5 2026-12-30T15:33:06.229Z",
+              "checked_at": "2026-12-30T15:33:06.229Z"
+            },
+            {
+              "id": "20261230-jp-2051260176",
+              "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+              "terms": [
+                "jRCT2051260176",
+                "ファイザー",
+                "Berobenatide",
+                "C6491033",
+                "2026年9月17日"
+              ],
+              "evidence": "20261230-jp-2051260176 matched 5 2026-12-30T15:33:07.081Z",
+              "checked_at": "2026-12-30T15:33:07.081Z"
+            },
+            {
+              "id": "20261230-jp-2031260655",
+              "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
+              "terms": [
+                "jRCT2031260655",
+                "ファイザー",
+                "Berobenatide",
+                "C6491021",
+                "2026年11月6日"
+              ],
+              "evidence": "20261230-jp-2031260655 matched 5 2026-12-30T15:33:08.107Z",
+              "checked_at": "2026-12-30T15:33:08.107Z"
+            }
+          ]
         }
       ],
-      "updated_at": "2026-12-30T15:24:08Z",
+      "updated_at": "2026-12-30T15:33:26Z",
       "status": "partial",
-      "summary": "관심 임상 8건의 최종 갱신일은 모두 12월 30일 이전입니다. 다른 자산과 공시·특허는 추가 확인 중입니다. 올릭스 호주 등록 3건도 최근 갱신일이 조사 기간보다 앞섭니다."
+      "summary": "관심 임상 8건의 최종 갱신일은 모두 12월 30일 이전입니다. 다른 자산과 공시·특허는 추가 확인 중입니다. 올릭스 호주 등록 3건도 최근 갱신일이 조사 기간보다 앞섭니다. 화이자 일본 등록 3건도 최근 갱신일이 조사 기간보다 앞섭니다."
     },
     {
       "report_date": "2026-12-30",
@@ -13097,11 +13204,62 @@
               "checked_at": "2026-12-30T15:23:47.014Z"
             }
           ]
+        },
+        {
+          "source": "후생노동성 · 화이자 일본 임상 3건",
+          "section": "clinical",
+          "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+          "query": "site:rctportal.mhlw.go.jp berobenatide ファイザー 肥満 | jRCT2031260689 jRCT2031260628 jRCT2051260176 jRCT2031260655 jRCT2051260113",
+          "reason": "화이자의 월 1회 베로베나타이드 일본 3상 등록일과 최종 갱신일이 각각 일치합니다. 일본 비만 환자 대상 VESPER-JM은 9월 17일, 수면무호흡증 환자 중 양압기 사용군 대상 VESPER-OSA 1은 10월 27일, 미사용군 대상 OSA 2는 11월 6일입니다. 세 건은 기존 등록으로 분류했습니다.",
+          "checked_at": "2026-12-30T15:33:08.107Z",
+          "status": "ok",
+          "browser_job": 163371957201,
+          "checks": [
+            {
+              "id": "20261230-jp-2031260628",
+              "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260628",
+              "terms": [
+                "jRCT2031260628",
+                "ファイザー",
+                "Berobenatide",
+                "C6491020",
+                "2026年10月27日"
+              ],
+              "evidence": "20261230-jp-2031260628 matched 5 2026-12-30T15:33:06.229Z",
+              "checked_at": "2026-12-30T15:33:06.229Z"
+            },
+            {
+              "id": "20261230-jp-2051260176",
+              "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2051260176",
+              "terms": [
+                "jRCT2051260176",
+                "ファイザー",
+                "Berobenatide",
+                "C6491033",
+                "2026年9月17日"
+              ],
+              "evidence": "20261230-jp-2051260176 matched 5 2026-12-30T15:33:07.081Z",
+              "checked_at": "2026-12-30T15:33:07.081Z"
+            },
+            {
+              "id": "20261230-jp-2031260655",
+              "url": "https://rctportal.mhlw.go.jp/detail/jr?trial_id=jRCT2031260655",
+              "terms": [
+                "jRCT2031260655",
+                "ファイザー",
+                "Berobenatide",
+                "C6491021",
+                "2026年11月6日"
+              ],
+              "evidence": "20261230-jp-2031260655 matched 5 2026-12-30T15:33:08.107Z",
+              "checked_at": "2026-12-30T15:33:08.107Z"
+            }
+          ]
         }
       ],
-      "updated_at": "2026-12-30T15:24:08Z",
+      "updated_at": "2026-12-30T15:33:26Z",
       "status": "partial",
-      "summary": "관심 임상 8건의 최종 갱신일은 모두 12월 30일 이전입니다. 다른 자산과 공시·특허는 추가 확인 중입니다. 올릭스 호주 등록 3건도 최근 갱신일이 조사 기간보다 앞섭니다."
+      "summary": "관심 임상 8건의 최종 갱신일은 모두 12월 30일 이전입니다. 다른 자산과 공시·특허는 추가 확인 중입니다. 올릭스 호주 등록 3건도 최근 갱신일이 조사 기간보다 앞섭니다. 화이자 일본 등록 3건도 최근 갱신일이 조사 기간보다 앞섭니다."
     },
     {
       "report_date": "2026-12-03",
