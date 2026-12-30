@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:53:34Z",
+  "updated_at": "2026-12-30T15:03:58Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -12233,13 +12233,19 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:03:26.438Z",
       "attempted_routes": [
-        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 마드리갈 공식 홈페이지에서 MASH 관련 채용 경로를 확인했습니다. JR_000975와 JR_000979는 영문 대체 주소에서도 본문을 읽지 못했고 서버에서는 요청 제한(429)이 발생했습니다. 최초 게시일 및 구체적인 업무가 확인되지 않아 제외했습니다. 서버 163353304394",
+      "next_action": "회사 공식 LinkedIn에서 두 공고번호 및 게시 시각 대조",
+      "next_retry_at": "2026-12-30T16:03:58.000Z",
+      "last_query": "site:madrigalpharma.wd501.myworkdayjobs.com MASH business development December 2026 Madrigal jobs | site:madrigalpharma.com careers join us MASH workday"
     },
     {
       "source": "Novo 공식 채용",
@@ -12940,7 +12946,7 @@
       "section": "social",
       "url": "https://job-boards.greenhouse.io/manifoldbio",
       "query": "Manifold Bio 신경과학·대사 연구 채용 2026-12-30",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
       "checked_at": null,
       "recorded_at": "2026-12-30T14:28:33Z",
@@ -12948,13 +12954,16 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:03:25.389Z",
       "attempted_routes": [
-        "https://job-boards.greenhouse.io/manifoldbio"
+        "https://job-boards.greenhouse.io/manifoldbio",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+        "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 매니폴드 바이오 현행 공고 15건 모두 29일 16시 이전에 게시됐습니다. 신경과학·대사 약리 직무 5295048007은 113개 보고서 대조 결과 27일 오전에 이미 수록됐습니다. 서버 163353304394",
+      "next_action": "다음 정규 회차 최초 게시일 대조",
+      "next_retry_at": null,
+      "last_query": "site:job-boards.greenhouse.io/manifoldbio metabolic scientist December 2026"
     },
     {
       "source": "올릭스 공식 LinkedIn",
@@ -13650,13 +13659,19 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:03:26.438Z",
       "attempted_routes": [
-        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal"
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 마드리갈 공식 홈페이지에서 MASH 관련 채용 경로를 확인했습니다. JR_000975와 JR_000979는 영문 대체 주소에서도 본문을 읽지 못했고 서버에서는 요청 제한(429)이 발생했습니다. 최초 게시일 및 구체적인 업무가 확인되지 않아 제외했습니다. 서버 163353304394",
+      "next_action": "회사 공식 LinkedIn에서 두 공고번호 및 게시 시각 대조",
+      "next_retry_at": "2026-12-30T16:03:58.000Z",
+      "last_query": "site:madrigalpharma.wd501.myworkdayjobs.com MASH business development December 2026 Madrigal jobs | site:madrigalpharma.com careers join us MASH workday"
     },
     {
       "source": "Novo 공식 채용",
@@ -14357,7 +14372,7 @@
       "section": "social",
       "url": "https://job-boards.greenhouse.io/manifoldbio",
       "query": "Manifold Bio 신경과학·대사 연구 채용 2026-12-30",
-      "status": "partial",
+      "status": "completed",
       "reason": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
       "checked_at": null,
       "recorded_at": "2026-12-30T14:28:33Z",
@@ -14365,13 +14380,16 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2026-12-30T15:03:25.389Z",
       "attempted_routes": [
-        "https://job-boards.greenhouse.io/manifoldbio"
+        "https://job-boards.greenhouse.io/manifoldbio",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+        "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 매니폴드 바이오 현행 공고 15건 모두 29일 16시 이전에 게시됐습니다. 신경과학·대사 약리 직무 5295048007은 113개 보고서 대조 결과 27일 오전에 이미 수록됐습니다. 서버 163353304394",
+      "next_action": "다음 정규 회차 최초 게시일 대조",
+      "next_retry_at": null,
+      "last_query": "site:job-boards.greenhouse.io/manifoldbio metabolic scientist December 2026"
     },
     {
       "source": "올릭스 공식 LinkedIn",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T14:34:46Z",
+  "updated_at": "2026-12-30T15:03:58Z",
   "status": "partial",
   "items": [
     {
@@ -12397,6 +12397,33 @@
         "AM",
         "PM"
       ]
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://www.madrigalpharma.com/careers-culture/",
+      "routes": [
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1"
+      ],
+      "query": "site:madrigalpharma.wd501.myworkdayjobs.com MASH business development December 2026 Madrigal jobs | site:madrigalpharma.com careers join us MASH workday",
+      "reason": "마드리갈 공식 홈페이지에서 MASH 관련 채용 경로를 확인했습니다. JR_000975와 JR_000979는 영문 대체 주소에서도 본문을 읽지 못했고 서버에서는 요청 제한(429)이 발생했습니다. 최초 게시일 및 구체적인 업무가 확인되지 않아 제외했습니다.",
+      "checked_at": "2026-12-30T15:03:26.438Z",
+      "status": "partial",
+      "browser_job": 163353304394,
+      "checks": [
+        "20261230-mm-3 matched 3 2026-12-30T15:03:25.749Z",
+        "20261230-mm-4 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.100Z",
+        "20261230-mm-5 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.438Z"
+      ],
+      "report_date": "2026-12-30",
+      "slots": [
+        "AM",
+        "PM"
+      ]
     }
   ],
   "sessions": [
@@ -12631,9 +12658,31 @@
           ],
           "status": "partial",
           "reason": "화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과."
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "section": "social",
+          "url": "https://www.madrigalpharma.com/careers-culture/",
+          "routes": [
+            "https://www.madrigalpharma.com/careers-culture/",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1"
+          ],
+          "query": "site:madrigalpharma.wd501.myworkdayjobs.com MASH business development December 2026 Madrigal jobs | site:madrigalpharma.com careers join us MASH workday",
+          "reason": "마드리갈 공식 홈페이지에서 MASH 관련 채용 경로를 확인했습니다. JR_000975와 JR_000979는 영문 대체 주소에서도 본문을 읽지 못했고 서버에서는 요청 제한(429)이 발생했습니다. 최초 게시일 및 구체적인 업무가 확인되지 않아 제외했습니다.",
+          "checked_at": "2026-12-30T15:03:26.438Z",
+          "status": "partial",
+          "browser_job": 163353304394,
+          "checks": [
+            "20261230-mm-3 matched 3 2026-12-30T15:03:25.749Z",
+            "20261230-mm-4 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.100Z",
+            "20261230-mm-5 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.438Z"
+          ]
         }
       ],
-      "updated_at": "2026-12-30T14:34:46Z",
+      "updated_at": "2026-12-30T15:03:58Z",
       "status": "partial",
       "summary": "관심 임상 8건의 최종 갱신일은 모두 12월 30일 이전입니다. 다른 자산과 공시·특허는 추가 확인 중입니다."
     },
@@ -12868,9 +12917,31 @@
           ],
           "status": "partial",
           "reason": "화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과."
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "section": "social",
+          "url": "https://www.madrigalpharma.com/careers-culture/",
+          "routes": [
+            "https://www.madrigalpharma.com/careers-culture/",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+            "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1"
+          ],
+          "query": "site:madrigalpharma.wd501.myworkdayjobs.com MASH business development December 2026 Madrigal jobs | site:madrigalpharma.com careers join us MASH workday",
+          "reason": "마드리갈 공식 홈페이지에서 MASH 관련 채용 경로를 확인했습니다. JR_000975와 JR_000979는 영문 대체 주소에서도 본문을 읽지 못했고 서버에서는 요청 제한(429)이 발생했습니다. 최초 게시일 및 구체적인 업무가 확인되지 않아 제외했습니다.",
+          "checked_at": "2026-12-30T15:03:26.438Z",
+          "status": "partial",
+          "browser_job": 163353304394,
+          "checks": [
+            "20261230-mm-3 matched 3 2026-12-30T15:03:25.749Z",
+            "20261230-mm-4 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.100Z",
+            "20261230-mm-5 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.438Z"
+          ]
         }
       ],
-      "updated_at": "2026-12-30T14:34:46Z",
+      "updated_at": "2026-12-30T15:03:58Z",
       "status": "partial",
       "summary": "관심 임상 8건의 최종 갱신일은 모두 12월 30일 이전입니다. 다른 자산과 공시·특허는 추가 확인 중입니다."
     },

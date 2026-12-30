@@ -2110,6 +2110,125 @@
           "updated_at": "2026-12-15T13:14:16-05:00"
         }
       ]
+    },
+    {
+      "source": "Madrigal 공식 채용",
+      "section": "social",
+      "url": "https://www.madrigalpharma.com/careers-culture/",
+      "routes": [
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/Seattle-WA/Key-Account-Director_JR_000975-2",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/madrigal/job/PA---Conshohocken---Office/Associate-Director--Commercial-Strategy-Operations---Project-Management_JR_000979-1"
+      ],
+      "query": "site:madrigalpharma.wd501.myworkdayjobs.com MASH business development December 2026 Madrigal jobs | site:madrigalpharma.com careers join us MASH workday",
+      "reason": "마드리갈 공식 홈페이지에서 MASH 관련 채용 경로를 확인했습니다. JR_000975와 JR_000979는 영문 대체 주소에서도 본문을 읽지 못했고 서버에서는 요청 제한(429)이 발생했습니다. 최초 게시일 및 구체적인 업무가 확인되지 않아 제외했습니다.",
+      "checked_at": "2026-12-30T15:03:26.438Z",
+      "status": "partial",
+      "browser_job": 163353304394,
+      "checks": [
+        "20261230-mm-3 matched 3 2026-12-30T15:03:25.749Z",
+        "20261230-mm-4 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.100Z",
+        "20261230-mm-5 HTTP 429 reports=113 first=none 2026-12-30T15:03:26.438Z"
+      ]
+    },
+    {
+      "source": "Manifold Bio 신경과학·대사 연구 채용",
+      "section": "social",
+      "url": "https://job-boards.greenhouse.io/manifoldbio",
+      "routes": [
+        "https://job-boards.greenhouse.io/manifoldbio",
+        "https://job-boards.greenhouse.io/manifoldbio/jobs/5295048007",
+        "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs"
+      ],
+      "query": "site:job-boards.greenhouse.io/manifoldbio metabolic scientist December 2026",
+      "reason": "매니폴드 바이오 현행 공고 15건 모두 29일 16시 이전에 게시됐습니다. 신경과학·대사 약리 직무 5295048007은 113개 보고서 대조 결과 27일 오전에 이미 수록됐습니다.",
+      "checked_at": "2026-12-30T15:03:25.389Z",
+      "status": "ok",
+      "browser_job": 163353304394,
+      "checks": [
+        "20261230-mm-0 matched 3 2026-12-30T15:03:24.747Z",
+        "20261230-mm-1 matched 4 reports=113 first=2026-12-27-AM 2026-12-30T15:03:25.211Z",
+        "20261230-mm-2 matched 3 2026-12-30T15:03:25.389Z"
+      ],
+      "posting_dates": [
+        {
+          "id": "5106191007",
+          "first_published": "2026-04-13T11:11:37-04:00",
+          "updated_at": "2026-04-30T15:57:00-04:00"
+        },
+        {
+          "id": "5295039007",
+          "first_published": "2026-11-13T15:39:29-05:00",
+          "updated_at": "2026-11-13T15:41:17-05:00"
+        },
+        {
+          "id": "5127570007",
+          "first_published": "2026-05-04T11:08:11-04:00",
+          "updated_at": "2026-11-16T15:04:35-05:00"
+        },
+        {
+          "id": "4815948007",
+          "first_published": "2025-08-04T14:10:34-04:00",
+          "updated_at": "2026-05-19T10:50:34-04:00"
+        },
+        {
+          "id": "5294572007",
+          "first_published": "2026-11-13T11:25:59-05:00",
+          "updated_at": "2026-11-27T17:51:44-05:00"
+        },
+        {
+          "id": "5127283007",
+          "first_published": "2026-05-03T17:34:36-04:00",
+          "updated_at": "2026-05-12T16:27:31-04:00"
+        },
+        {
+          "id": "5318995007",
+          "first_published": "2026-12-07T15:56:09-05:00",
+          "updated_at": "2026-12-17T15:47:23-05:00"
+        },
+        {
+          "id": "5069336007",
+          "first_published": "2026-03-04T13:47:57-05:00",
+          "updated_at": "2026-08-11T15:06:26-04:00"
+        },
+        {
+          "id": "5295048007",
+          "first_published": "2026-11-13T15:53:41-05:00",
+          "updated_at": "2026-11-13T15:53:56-05:00"
+        },
+        {
+          "id": "5318856007",
+          "first_published": "2026-12-07T14:02:41-05:00",
+          "updated_at": "2026-12-17T15:48:37-05:00"
+        },
+        {
+          "id": "5318817007",
+          "first_published": "2026-12-07T13:47:00-05:00",
+          "updated_at": "2026-12-17T15:49:47-05:00"
+        },
+        {
+          "id": "5336167007",
+          "first_published": "2026-12-23T15:44:37-05:00",
+          "updated_at": "2026-12-23T15:44:37-05:00"
+        },
+        {
+          "id": "5301235007",
+          "first_published": "2026-11-18T18:13:18-05:00",
+          "updated_at": "2026-11-18T18:13:18-05:00"
+        },
+        {
+          "id": "5267857007",
+          "first_published": "2026-10-19T10:07:34-04:00",
+          "updated_at": "2026-10-23T11:33:22-04:00"
+        },
+        {
+          "id": "5323549007",
+          "first_published": "2026-12-10T14:44:29-05:00",
+          "updated_at": "2026-12-10T14:44:29-05:00"
+        }
+      ]
     }
   ],
   "section_status": {
@@ -2128,5 +2247,5 @@
     "end": "2026-12-30T07:00:00.000Z"
   },
   "status": "partial",
-  "updated_at": "2026-12-30T14:53:34Z"
+  "updated_at": "2026-12-30T15:03:58Z"
 }
