@@ -1,22 +1,30 @@
 [
   {
-    "id": "20261230-cross-NCT06410924-protocol",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+    "id": "20261230-arrow-index",
+    "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
     "terms": [
-      "NCT06410924",
-      "DD01-DN-02",
-      "PHASE2",
-      "DD01"
+      "Arrowhead",
+      "Mechanistic Pharmacology",
+      "Bioassays"
     ]
   },
   {
-    "id": "20261230-dd01-origin",
-    "url": "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+    "id": "20261230-arrow-job",
+    "url": "https://arrowheadpharma.com/en-us/careers/job-openings/5301262007?gh_jid=5301262007",
     "terms": [
-      "DD01",
-      "NCT06410924",
-      "MASH",
-      "48 weeks"
+      "Arrowhead",
+      "Mechanistic Pharmacology",
+      "Madison",
+      "RNAi"
+    ]
+  },
+  {
+    "id": "20261230-arrow-list",
+    "url": "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
+    "terms": [
+      "5301262007",
+      "Mechanistic Pharmacology",
+      "first_published"
     ]
   }
 ]
