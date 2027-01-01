@@ -1,82 +1,26 @@
 [
   {
-    "id": "20270101-ct-NCT07089823",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+    "id": "20270101-window-0",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
     "terms": [
-      "NCT07089823",
-      "YP05002",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
+      "totalCount",
+      "studies"
     ]
   },
   {
-    "id": "20270101-ct-NCT07311850",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+    "id": "20270101-window-1",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
     "terms": [
-      "NCT07311850",
-      "PF-08653944",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
+      "totalCount",
+      "studies"
     ]
   },
   {
-    "id": "20270101-ct-NCT07400653",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+    "id": "20270101-window-2",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D%20AND%20(OLX10212%20OR%20OLX702A%20OR%20OLX72021%20OR%20DD01%20OR%20DD18%20OR%20zabopegdutide%20OR%20berobenatide%20OR%20PF-08653944%20OR%20YP05002%20OR%20resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
     "terms": [
-      "NCT07400653",
-      "PF-08653944",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
-    ]
-  },
-  {
-    "id": "20270101-ct-NCT07595549",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549",
-    "terms": [
-      "NCT07595549",
-      "C6491013",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
-    ]
-  },
-  {
-    "id": "20270101-ct-NCT07985666",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
-    "terms": [
-      "NCT07985666",
-      "OLX10212",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
-    ]
-  },
-  {
-    "id": "20270101-ct-NCT05643118",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
-    "terms": [
-      "NCT05643118",
-      "OLX10212",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
-    ]
-  },
-  {
-    "id": "20270101-ct-NCT07327359",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
-    "terms": [
-      "NCT07327359",
-      "OLX72021",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
-    ]
-  },
-  {
-    "id": "20270101-ct-NCT06410924",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-    "terms": [
-      "NCT06410924",
-      "DD01",
-      "studyFirstPostDateStruct",
-      "lastUpdatePostDateStruct"
+      "totalCount",
+      "studies"
     ]
   }
 ]
