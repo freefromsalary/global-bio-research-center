@@ -174,6 +174,92 @@
       "status": "partial",
       "section": "news",
       "reason": "12월 31일~1월 1일 공동 조사. 개별 확인한 자료만 발행. 나머지 회사별 원문 및 등록처 확인은 진행 중입니다."
+    },
+    {
+      "source": "로레알 피부 연구·싱가포르 연구직",
+      "section": "social",
+      "status": "partial",
+      "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+      "query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés",
+      "checks": [
+        {
+          "id": "20270101-skin-0",
+          "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+          "terms": [
+            "263748",
+            "28 Dec 2026",
+            "Research Engineer",
+            "matrice extracellulaire",
+            "Aulnay-sous-Bois"
+          ],
+          "evidence": "20270101-skin-0 matched 5 date=28 Dec 2026 datePosted=2026-12-10 ref=263748 reports=117 first=none 2027-01-01T14:06:30.333Z",
+          "checked_at": "2027-01-01T14:06:30.333Z"
+        },
+        {
+          "id": "20270101-skin-1",
+          "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+          "terms": [
+            "263748",
+            "28 Dec 2026",
+            "Research Engineer",
+            "matrice extracellulaire",
+            "Aulnay-sous-Bois"
+          ],
+          "evidence": "20270101-skin-1 matched 5 date=28 Dec 2026 datePosted=2026-12-10 ref=263748 reports=117 first=none 2027-01-01T14:06:31.339Z",
+          "checked_at": "2027-01-01T14:06:31.339Z"
+        },
+        {
+          "id": "20270101-sg-0",
+          "url": "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
+          "terms": [
+            "259001",
+            "02 Dec 2026",
+            "Bioinformatics",
+            "OneSG"
+          ],
+          "evidence": "20270101-sg-0 HTTP 404 reports=117 first=none 2027-01-01T14:06:32.910Z",
+          "checked_at": "2027-01-01T14:06:32.910Z"
+        },
+        {
+          "id": "20270101-sg-1",
+          "url": "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568",
+          "terms": [
+            "259121",
+            "02 Dec 2026",
+            "Microbiome Research",
+            "OneSG"
+          ],
+          "evidence": "20270101-sg-1 HTTP 404 reports=117 first=none 2027-01-01T14:06:34.215Z",
+          "checked_at": "2027-01-01T14:06:34.215Z"
+        }
+      ],
+      "checked_at": "2027-01-01T14:06:34.215Z",
+      "browser_job": 164584492139,
+      "reason": "프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다."
+    },
+    {
+      "source": "올릭스 주요 파이프라인",
+      "section": "clinical",
+      "status": "ok",
+      "url": "https://www.olixpharma.com/rnd/rnd03.php",
+      "query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com",
+      "checks": [
+        {
+          "id": "20270101-olix-rnd",
+          "url": "https://www.olixpharma.com/rnd/rnd03.php",
+          "terms": [
+            "OLX101A",
+            "OLX104C",
+            "OLX301A",
+            "OLX702A"
+          ],
+          "evidence": "20270101-olix-rnd matched 4 2027-01-01T14:06:36.780Z",
+          "checked_at": "2027-01-01T14:06:36.780Z"
+        }
+      ],
+      "browser_job": 164584492139,
+      "checked_at": "2027-01-01T14:06:36.780Z",
+      "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
     }
   ],
   "items": [
@@ -242,5 +328,5 @@
     }
   },
   "status": "partial",
-  "updated_at": "2027-01-01T14:02:29Z"
+  "updated_at": "2027-01-01T14:07:17Z"
 }

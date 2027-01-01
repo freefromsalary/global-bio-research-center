@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:02:29Z",
+  "updated_at": "2027-01-01T14:07:17Z",
   "status": "partial",
   "items": [
     {
@@ -12751,6 +12751,31 @@
         }
       ],
       "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "올릭스 주요 파이프라인",
+      "section": "clinical",
+      "status": "ok",
+      "url": "https://www.olixpharma.com/rnd/rnd03.php",
+      "query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com",
+      "checks": [
+        {
+          "id": "20270101-olix-rnd",
+          "url": "https://www.olixpharma.com/rnd/rnd03.php",
+          "terms": [
+            "OLX101A",
+            "OLX104C",
+            "OLX301A",
+            "OLX702A"
+          ],
+          "evidence": "20270101-olix-rnd matched 4 2027-01-01T14:06:36.780Z",
+          "checked_at": "2027-01-01T14:06:36.780Z"
+        }
+      ],
+      "browser_job": 164584492139,
+      "checked_at": "2027-01-01T14:06:36.780Z",
+      "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다.",
       "period": "2026-12-31-AM ~ 2027-01-01-PM"
     }
   ],
@@ -28950,7 +28975,7 @@
       "report_date": "2026-12-31",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:02:29Z",
+      "updated_at": "2027-01-01T14:07:17Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29032,15 +29057,39 @@
             }
           ],
           "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        },
+        {
+          "source": "올릭스 주요 파이프라인",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://www.olixpharma.com/rnd/rnd03.php",
+          "query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com",
+          "checks": [
+            {
+              "id": "20270101-olix-rnd",
+              "url": "https://www.olixpharma.com/rnd/rnd03.php",
+              "terms": [
+                "OLX101A",
+                "OLX104C",
+                "OLX301A",
+                "OLX702A"
+              ],
+              "evidence": "20270101-olix-rnd matched 4 2027-01-01T14:06:36.780Z",
+              "checked_at": "2027-01-01T14:06:36.780Z"
+            }
+          ],
+          "browser_job": 164584492139,
+          "checked_at": "2027-01-01T14:06:36.780Z",
+          "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
     },
     {
       "report_date": "2026-12-31",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:02:29Z",
+      "updated_at": "2027-01-01T14:07:17Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29122,15 +29171,39 @@
             }
           ],
           "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        },
+        {
+          "source": "올릭스 주요 파이프라인",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://www.olixpharma.com/rnd/rnd03.php",
+          "query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com",
+          "checks": [
+            {
+              "id": "20270101-olix-rnd",
+              "url": "https://www.olixpharma.com/rnd/rnd03.php",
+              "terms": [
+                "OLX101A",
+                "OLX104C",
+                "OLX301A",
+                "OLX702A"
+              ],
+              "evidence": "20270101-olix-rnd matched 4 2027-01-01T14:06:36.780Z",
+              "checked_at": "2027-01-01T14:06:36.780Z"
+            }
+          ],
+          "browser_job": 164584492139,
+          "checked_at": "2027-01-01T14:06:36.780Z",
+          "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
     },
     {
       "report_date": "2027-01-01",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:02:29Z",
+      "updated_at": "2027-01-01T14:07:17Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29212,15 +29285,39 @@
             }
           ],
           "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        },
+        {
+          "source": "올릭스 주요 파이프라인",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://www.olixpharma.com/rnd/rnd03.php",
+          "query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com",
+          "checks": [
+            {
+              "id": "20270101-olix-rnd",
+              "url": "https://www.olixpharma.com/rnd/rnd03.php",
+              "terms": [
+                "OLX101A",
+                "OLX104C",
+                "OLX301A",
+                "OLX702A"
+              ],
+              "evidence": "20270101-olix-rnd matched 4 2027-01-01T14:06:36.780Z",
+              "checked_at": "2027-01-01T14:06:36.780Z"
+            }
+          ],
+          "browser_job": 164584492139,
+          "checked_at": "2027-01-01T14:06:36.780Z",
+          "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
     },
     {
       "report_date": "2027-01-01",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:02:29Z",
+      "updated_at": "2027-01-01T14:07:17Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29302,9 +29399,33 @@
             }
           ],
           "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        },
+        {
+          "source": "올릭스 주요 파이프라인",
+          "section": "clinical",
+          "status": "ok",
+          "url": "https://www.olixpharma.com/rnd/rnd03.php",
+          "query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com",
+          "checks": [
+            {
+              "id": "20270101-olix-rnd",
+              "url": "https://www.olixpharma.com/rnd/rnd03.php",
+              "terms": [
+                "OLX101A",
+                "OLX104C",
+                "OLX301A",
+                "OLX702A"
+              ],
+              "evidence": "20270101-olix-rnd matched 4 2027-01-01T14:06:36.780Z",
+              "checked_at": "2027-01-01T14:06:36.780Z"
+            }
+          ],
+          "browser_job": 164584492139,
+          "checked_at": "2027-01-01T14:06:36.780Z",
+          "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
     }
   ],
   "pending_after_cutoff": [

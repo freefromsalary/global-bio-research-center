@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:02:29Z",
+  "updated_at": "2027-01-01T14:07:17Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -14525,14 +14525,16 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:36.780Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://www.ddpharmatech.com/en/m22.php"
+        "https://www.ddpharmatech.com/en/m22.php",
+        "https://www.olixpharma.com/rnd/rnd03.php"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
-      "next_action": "올릭스 원문과 개발코드 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
+      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
     },
     {
       "id": "2026-12-31-AM-follow-2",
@@ -14577,14 +14579,19 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:34.215Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
-      "next_action": "로레알 공식 사이트에서 피부 생물학 직무 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
+      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
     },
     {
       "id": "2026-12-31-AM-follow-5",
@@ -14630,14 +14637,16 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:36.780Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://www.ddpharmatech.com/en/m22.php"
+        "https://www.ddpharmatech.com/en/m22.php",
+        "https://www.olixpharma.com/rnd/rnd03.php"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
-      "next_action": "올릭스 원문과 개발코드 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
+      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
     },
     {
       "id": "2026-12-31-PM-follow-2",
@@ -14682,14 +14691,19 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:34.215Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
-      "next_action": "로레알 공식 사이트에서 피부 생물학 직무 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
+      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
     },
     {
       "id": "2026-12-31-PM-follow-5",
@@ -14735,14 +14749,16 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:36.780Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://www.ddpharmatech.com/en/m22.php"
+        "https://www.ddpharmatech.com/en/m22.php",
+        "https://www.olixpharma.com/rnd/rnd03.php"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
-      "next_action": "올릭스 원문과 개발코드 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
+      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
     },
     {
       "id": "2027-01-01-AM-follow-2",
@@ -14787,14 +14803,19 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:34.215Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
-      "next_action": "로레알 공식 사이트에서 피부 생물학 직무 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
+      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
     },
     {
       "id": "2027-01-01-AM-follow-5",
@@ -14840,14 +14861,16 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:36.780Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://www.ddpharmatech.com/en/m22.php"
+        "https://www.ddpharmatech.com/en/m22.php",
+        "https://www.olixpharma.com/rnd/rnd03.php"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
-      "next_action": "올릭스 원문과 개발코드 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
+      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
     },
     {
       "id": "2027-01-01-PM-follow-2",
@@ -14892,14 +14915,19 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:06:34.215Z",
       "attempted_routes": [
         "공개 웹 검색",
-        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
+        "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
-      "next_action": "로레알 공식 사이트에서 피부 생물학 직무 대조",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
+      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
+      "next_retry_at": "2027-01-01T15:07:17.000Z",
+      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
     },
     {
       "id": "2027-01-01-PM-follow-5",
