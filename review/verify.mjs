@@ -162,8 +162,8 @@ try {
     const links=await page.locator('a[href]').evaluateAll(as=>as.filter(a=>/KX-826|LUNBOTINIB|D-2570|INVENTISBIO/i.test(a.innerText)).map(a=>a.href).filter(h=>/^https:\/\/(?:www1?\.hkexnews\.hk|asia\.tools\.euroland\.com)\/[a-z0-9_./-]+\.pdf$/i.test(h)).slice(0,5)).catch(()=>[]);
     result+=' links='+links.join(',');
   }
-  if(['careers.loreal.com','job-boards.greenhouse.io','arrowheadpharma.com','madrigalpharma.wd501.myworkdayjobs.com'].includes(new URL(url).hostname)){
-    const job=new URL(url).pathname.match(/_(JR_\d{6})(?:-\d+)?$/)?.[1] || new URL(url).pathname.match(/\/(\d{10,13})\/?$/)?.[1];
+  if(['www.uu.nl','werkenbij.amsterdamumc.org','careers.abbvie.com','careers.loreal.com','job-boards.greenhouse.io','arrowheadpharma.com','madrigalpharma.wd501.myworkdayjobs.com'].includes(new URL(url).hostname)){
+    let job=new URL(url).pathname.match(/_(JR_\d{6})(?:-\d+)?$/)?.[1] || new URL(url).pathname.match(/\/(\d{10,13})\/?$/)?.[1];
     const body=await page.locator('body').innerText({timeout:2000}).catch(()=>'');
     const ref=body.match(/(?:reference number|job id|numéro de référence|número de referência|número de referencia)\s*:?\s*(\d{5,9})/i)?.[1];
     const date=body.match(/\b\d{1,2} [A-Za-zÀ-ÿ]{3,10} 2026\b/)?.[0];
@@ -173,6 +173,12 @@ try {
     })).catch(()=>[]);
     for(const s of posting)if(typeof s==='string'&&/^20\d\d-\d\d-\d\d(?:T[0-9:+.Z-]+)?$/.test(s))result+=' datePosted='+s;
     if(ref)result+=' ref='+ref;
+    if (['www.uu.nl','werkenbij.amsterdamumc.org','careers.abbvie.com'].includes(new URL(url).hostname)) {
+      const code=body.match(/Job ID:\s*(R\d{7,10})/i)?.[1];
+      const slug=new URL(url).pathname.split('/').filter(Boolean).pop();
+      job=code || (slug?.length>24 ? slug : null);
+      if(code)result+=' id='+code;
+    }
     if(job)try{
       const reports=JSON.parse(readFileSync('public/data/index.json','utf8')).reports;
       let checked=0, matches=[];
@@ -181,7 +187,7 @@ try {
         const data=JSON.parse(readFileSync('public/data/'+file,'utf8'));
         checked++;
         if(data.items.some(t=>t.section==='social'&&(
-          JSON.stringify(t).includes(job)||(new URL(url).hostname==='careers.loreal.com'&&ref&&/loreal\.com/i.test(JSON.stringify(t))&&JSON.stringify(t).split(/\D+/).includes(ref)))))matches.push(file.slice(0,-5));
+          JSON.stringify(t).includes(job)||t.sources?.some(s=>s.url===url)||(new URL(url).hostname==='careers.loreal.com'&&ref&&/loreal\.com/i.test(JSON.stringify(t))&&JSON.stringify(t).split(/\D+/).includes(ref)))))matches.push(file.slice(0,-5));
       }
       result+=' reports='+checked+' first='+(matches.sort()[0]||'none');
     }catch{result+=' archive=incomplete'}
