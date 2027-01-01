@@ -46,7 +46,7 @@
   "report_date": "2026-12-31",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2027-01-01T15:47:49Z",
+  "updated_at": "2027-01-01T15:58:25Z",
   "window": {
     "start": "2026-12-30T07:00:00.000Z",
     "end": "2026-12-30T23:00:00.000Z"
@@ -1910,6 +1910,145 @@
       ],
       "checked_at": "2027-01-01T15:47:26.904Z",
       "reason": "공개 웹에서 화이자 12월 15일 SEC 자료와 투자자 발표를 대조했습니다. 베로베나타이드 개발비 지원 한도는 2028년까지 총 15억 달러이며, 2027년 전망에 반영한 약 6억 달러는 그 일부입니다. 기존 키워드와 중복입니다. 마드리갈 레즈디프라 3분기 매출 4억 3,130만 달러는 11월 3일 발표 자료입니다. PNPLA3 자산 발표는 5월 5일, 화이자 야오파마 계약은 2025년 12월 9일입니다. 서버 브라우저는 8건 접근 제한과 2건 탐색 실패로 대조하지 못했습니다. 이번 회차 신규 사건으로 올리지 않았습니다."
+    },
+    {
+      "source": "마드리갈 임상개발·화이자 비만·릴리 연구 채용",
+      "section": "social",
+      "status": "partial",
+      "url": "https://www.madrigalpharma.com/careers-culture/",
+      "query": "site:madrigalpharma.com careers job openings MASH workday | site:madrigalpharma.wd501.myworkdayjobs.com clinical development MASH scientist medical director December 2026 | site:careers.abbvie.com \"December 31, 2026\" scientist skin biology after:2026-12-29 | site:careers.astrazeneca.com \"31/12/2026\" scientist metabolism kidney after:2026-12-28 | site:careers.lilly.com scientist obesity diabetes after:2026-12-29 before:2027-01-02 | site:pfizer.wd1.myworkdayjobs.com obesity clinical after:2026-12-29 before:2027-01-02 | site:pfizer.com \"4961920\" obesity job | site:pfizer.com \"4969714\" obesity UK | site:pfizer.com \"4968563\" lifecycle management obesity | site:madrigalpharma.wd501.myworkdayjobs.com \"JR_000735\" date",
+      "checks": [
+        {
+          "id": "20270101-mdjob-0",
+          "url": "https://www.madrigalpharma.com/careers-culture/",
+          "terms": [
+            "MASH",
+            "Explore Opportunities"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-0 matched 2 2027-01-01T15:56:07.127Z",
+          "checked_at": "2027-01-01T15:56:07.127Z"
+        },
+        {
+          "id": "20270101-mdjob-1",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-GB/madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+          "terms": [
+            "JR_000749",
+            "Clinical Scientist"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-1 missing required evidence terms=00 state=empty datePosted=2026-06-09 reports=117 first=none 2027-01-01T15:56:14.243Z",
+          "checked_at": "2027-01-01T15:56:14.243Z"
+        },
+        {
+          "id": "20270101-mdjob-2",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/MA---Waltham---Office/Senior-Director--Translational-Medicine---Early-Clinical-Development_JR_000558-1",
+          "terms": [
+            "JR_000558",
+            "Translational Medicine"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-2 missing required evidence terms=00 state=empty datePosted=2026-11-19 reports=117 first=none 2027-01-01T15:56:21.305Z",
+          "checked_at": "2027-01-01T15:56:21.305Z"
+        },
+        {
+          "id": "20270101-mdjob-3",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
+          "terms": [
+            "4968563",
+            "Obesity Lifecycle Management"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-3 HTTP 429 reports=117 first=2026-12-26-AM 2027-01-01T15:56:21.765Z",
+          "checked_at": "2027-01-01T15:56:21.765Z"
+        },
+        {
+          "id": "20270101-mdjob-4",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+          "terms": [
+            "4961920",
+            "Obesity Early Pipeline"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-4 HTTP 429 reports=117 first=none 2027-01-01T15:56:22.165Z",
+          "checked_at": "2027-01-01T15:56:22.165Z"
+        },
+        {
+          "id": "20270101-mdjob-5",
+          "url": "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+          "terms": [
+            "not currently accepting applications"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-5 missing required evidence terms=0 state=empty 2027-01-01T15:56:29.190Z",
+          "checked_at": "2027-01-01T15:56:29.190Z"
+        },
+        {
+          "id": "20270101-mdjob-6",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+          "terms": [
+            "JR_000735",
+            "Clinical Development"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-6 missing required evidence terms=00 state=empty reports=117 first=none 2027-01-01T15:56:36.167Z",
+          "checked_at": "2027-01-01T15:56:36.167Z"
+        },
+        {
+          "id": "20270101-mdjob-7",
+          "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1",
+          "terms": [
+            "4969714",
+            "Obesity ICO"
+          ],
+          "job_id": 164624624535,
+          "evidence": "20270101-mdjob-7 HTTP 429 reports=117 first=none 2027-01-01T15:56:36.557Z",
+          "checked_at": "2027-01-01T15:56:36.557Z"
+        },
+        {
+          "id": "20270101-mdcorp-0",
+          "url": "https://www.pfizer.com/about/careers/job/4961920",
+          "terms": [
+            "4961920",
+            "Obesity Early Pipeline"
+          ],
+          "job_id": 164625173647,
+          "evidence": "20270101-mdcorp-0 HTTP 403 reports=117 first=none 2027-01-01T15:58:05.089Z",
+          "checked_at": "2027-01-01T15:58:05.089Z"
+        },
+        {
+          "id": "20270101-mdcorp-1",
+          "url": "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+          "terms": [
+            "4969714",
+            "Obesity Brand Marketing Lead",
+            "Walton Oaks"
+          ],
+          "job_id": 164625173647,
+          "evidence": "20270101-mdcorp-1 HTTP 403 reports=117 first=none 2027-01-01T15:58:05.495Z",
+          "checked_at": "2027-01-01T15:58:05.495Z"
+        },
+        {
+          "id": "20270101-mdcorp-2",
+          "url": "https://www.pfizer.com/about/careers/job/4968563",
+          "terms": [
+            "4968563",
+            "Obesity Lifecycle Management",
+            "01/03/2027"
+          ],
+          "job_id": 164625173647,
+          "evidence": "20270101-mdcorp-2 HTTP 403 reports=117 first=2026-12-26-AM 2027-01-01T15:58:05.832Z",
+          "checked_at": "2027-01-01T15:58:05.832Z"
+        }
+      ],
+      "checked_at": "2027-01-01T15:58:05.832Z",
+      "reason": "마드리갈 공식 채용 연결을 확인했습니다. JR_000749·JR_000558 게시 메타데이터는 각각 6월 9일·11월 19일이며 두 건과 JR_000735의 서버 본문은 비어 있었습니다. 화이자 4968563은 12월 26일 오전에 수록됐습니다. 4969714는 공식 페이지에 7일 전으로만 표시되고 4961920은 검색 화면으로 연결됐습니다. 화이자 서버 검증은 429·403으로 미확인입니다. 릴리 R-116904는 웹에서 지원 종료로 표시됐으나 서버 본문은 비어 있었습니다. 이 공고들은 이번 회차 신규로 집계하지 않았습니다.",
+      "alternate_routes": [
+        "https://madrigalpharma.wd501.myworkdayjobs.com/madrigal/job/pa---conshohocken---office/executive-director--clinical-scientist_jr_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/pfizercareers/job/United-States---New-York---New-York-City/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1"
+      ]
     }
   ],
   "section_status": {

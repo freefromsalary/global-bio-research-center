@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:47:49Z",
+  "updated_at": "2027-01-01T15:58:25Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -14706,7 +14706,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:47:13.500Z",
+      "last_attempt_at": "2027-01-01T15:58:05.832Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
@@ -14750,12 +14750,23 @@
         "https://job-boards.greenhouse.io/superluminalrx",
         "https://job-boards.greenhouse.io/k18inc",
         "https://job-boards.greenhouse.io/citytherapeutics",
-        "https://job-boards.greenhouse.io/alnylampharmaceuticals"
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-GB/madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/MA---Waltham---Office/Senior-Director--Translational-Medicine---Early-Clinical-Development_JR_000558-1",
+        "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1",
+        "https://www.pfizer.com/about/careers/job/4961920",
+        "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+        "https://www.pfizer.com/about/careers/job/4968563"
       ],
-      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482",
-      "next_action": "마드리갈 회사 채용 안내·개별 공고와 대형 제약사 직무별 날짜 대조",
-      "next_retry_at": "2027-01-01T15:47:49.000Z",
-      "last_query": "\"31/12/2026\" site:careers.astrazeneca.com scientist OR research OR clinical | \"December 31, 2026\" site:jobs.sanofi.com OR site:careers.abbvie.com OR site:careers.lilly.com research scientist | site:job-boards.greenhouse.io \"obesity\" drug discovery scientist after:2026-12-29 before:2027-01-02 | site:jobs.boehringer-ingelheim.com \"Dec 31, 2026\" research scientist OR clinical | \"31 Dec 2026\" site:careers.loreal.com research skin OR hair OR models"
+      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482 마드리갈 공식 채용 연결을 확인했습니다. JR_000749·JR_000558 게시 메타데이터는 각각 6월 9일·11월 19일이며 두 건과 JR_000735의 서버 본문은 비어 있었습니다. 화이자 4968563은 12월 26일 오전에 수록됐습니다. 4969714는 공식 페이지에 7일 전으로만 표시되고 4961920은 검색 화면으로 연결됐습니다. 화이자 서버 검증은 429·403으로 미확인입니다. 릴리 R-116904는 웹에서 지원 종료로 표시됐으나 서버 본문은 비어 있었습니다. 이 공고들은 이번 회차 신규로 집계하지 않았습니다. 서버 164624624535·164625173647",
+      "next_action": "마드리갈 JR_000735의 공식 게시일과 화이자 4969714의 정확한 게시일은 추가 검증하고 다음 기업군의 개별 공고를 우선 대조",
+      "next_retry_at": "2027-01-01T16:58:25.000Z",
+      "last_query": "site:madrigalpharma.com careers job openings MASH workday | site:madrigalpharma.wd501.myworkdayjobs.com clinical development MASH scientist medical director December 2026 | site:careers.abbvie.com \"December 31, 2026\" scientist skin biology after:2026-12-29 | site:careers.astrazeneca.com \"31/12/2026\" scientist metabolism kidney after:2026-12-28 | site:careers.lilly.com scientist obesity diabetes after:2026-12-29 before:2027-01-02 | site:pfizer.wd1.myworkdayjobs.com obesity clinical after:2026-12-29 before:2027-01-02 | site:pfizer.com \"4961920\" obesity job | site:pfizer.com \"4969714\" obesity UK | site:pfizer.com \"4968563\" lifecycle management obesity | site:madrigalpharma.wd501.myworkdayjobs.com \"JR_000735\" date"
     },
     {
       "id": "2026-12-31-PM-follow-0",
@@ -14922,7 +14933,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:47:13.500Z",
+      "last_attempt_at": "2027-01-01T15:58:05.832Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
@@ -14966,12 +14977,23 @@
         "https://job-boards.greenhouse.io/superluminalrx",
         "https://job-boards.greenhouse.io/k18inc",
         "https://job-boards.greenhouse.io/citytherapeutics",
-        "https://job-boards.greenhouse.io/alnylampharmaceuticals"
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-GB/madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/MA---Waltham---Office/Senior-Director--Translational-Medicine---Early-Clinical-Development_JR_000558-1",
+        "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1",
+        "https://www.pfizer.com/about/careers/job/4961920",
+        "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+        "https://www.pfizer.com/about/careers/job/4968563"
       ],
-      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482",
-      "next_action": "마드리갈 회사 채용 안내·개별 공고와 대형 제약사 직무별 날짜 대조",
-      "next_retry_at": "2027-01-01T15:47:49.000Z",
-      "last_query": "\"31/12/2026\" site:careers.astrazeneca.com scientist OR research OR clinical | \"December 31, 2026\" site:jobs.sanofi.com OR site:careers.abbvie.com OR site:careers.lilly.com research scientist | site:job-boards.greenhouse.io \"obesity\" drug discovery scientist after:2026-12-29 before:2027-01-02 | site:jobs.boehringer-ingelheim.com \"Dec 31, 2026\" research scientist OR clinical | \"31 Dec 2026\" site:careers.loreal.com research skin OR hair OR models"
+      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482 마드리갈 공식 채용 연결을 확인했습니다. JR_000749·JR_000558 게시 메타데이터는 각각 6월 9일·11월 19일이며 두 건과 JR_000735의 서버 본문은 비어 있었습니다. 화이자 4968563은 12월 26일 오전에 수록됐습니다. 4969714는 공식 페이지에 7일 전으로만 표시되고 4961920은 검색 화면으로 연결됐습니다. 화이자 서버 검증은 429·403으로 미확인입니다. 릴리 R-116904는 웹에서 지원 종료로 표시됐으나 서버 본문은 비어 있었습니다. 이 공고들은 이번 회차 신규로 집계하지 않았습니다. 서버 164624624535·164625173647",
+      "next_action": "마드리갈 JR_000735의 공식 게시일과 화이자 4969714의 정확한 게시일은 추가 검증하고 다음 기업군의 개별 공고를 우선 대조",
+      "next_retry_at": "2027-01-01T16:58:25.000Z",
+      "last_query": "site:madrigalpharma.com careers job openings MASH workday | site:madrigalpharma.wd501.myworkdayjobs.com clinical development MASH scientist medical director December 2026 | site:careers.abbvie.com \"December 31, 2026\" scientist skin biology after:2026-12-29 | site:careers.astrazeneca.com \"31/12/2026\" scientist metabolism kidney after:2026-12-28 | site:careers.lilly.com scientist obesity diabetes after:2026-12-29 before:2027-01-02 | site:pfizer.wd1.myworkdayjobs.com obesity clinical after:2026-12-29 before:2027-01-02 | site:pfizer.com \"4961920\" obesity job | site:pfizer.com \"4969714\" obesity UK | site:pfizer.com \"4968563\" lifecycle management obesity | site:madrigalpharma.wd501.myworkdayjobs.com \"JR_000735\" date"
     },
     {
       "id": "2027-01-01-AM-follow-0",
@@ -15138,7 +15160,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:47:13.500Z",
+      "last_attempt_at": "2027-01-01T15:58:05.832Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
@@ -15182,12 +15204,23 @@
         "https://job-boards.greenhouse.io/superluminalrx",
         "https://job-boards.greenhouse.io/k18inc",
         "https://job-boards.greenhouse.io/citytherapeutics",
-        "https://job-boards.greenhouse.io/alnylampharmaceuticals"
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-GB/madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/MA---Waltham---Office/Senior-Director--Translational-Medicine---Early-Clinical-Development_JR_000558-1",
+        "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1",
+        "https://www.pfizer.com/about/careers/job/4961920",
+        "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+        "https://www.pfizer.com/about/careers/job/4968563"
       ],
-      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482",
-      "next_action": "마드리갈 회사 채용 안내·개별 공고와 대형 제약사 직무별 날짜 대조",
-      "next_retry_at": "2027-01-01T15:47:49.000Z",
-      "last_query": "\"31/12/2026\" site:careers.astrazeneca.com scientist OR research OR clinical | \"December 31, 2026\" site:jobs.sanofi.com OR site:careers.abbvie.com OR site:careers.lilly.com research scientist | site:job-boards.greenhouse.io \"obesity\" drug discovery scientist after:2026-12-29 before:2027-01-02 | site:jobs.boehringer-ingelheim.com \"Dec 31, 2026\" research scientist OR clinical | \"31 Dec 2026\" site:careers.loreal.com research skin OR hair OR models"
+      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482 마드리갈 공식 채용 연결을 확인했습니다. JR_000749·JR_000558 게시 메타데이터는 각각 6월 9일·11월 19일이며 두 건과 JR_000735의 서버 본문은 비어 있었습니다. 화이자 4968563은 12월 26일 오전에 수록됐습니다. 4969714는 공식 페이지에 7일 전으로만 표시되고 4961920은 검색 화면으로 연결됐습니다. 화이자 서버 검증은 429·403으로 미확인입니다. 릴리 R-116904는 웹에서 지원 종료로 표시됐으나 서버 본문은 비어 있었습니다. 이 공고들은 이번 회차 신규로 집계하지 않았습니다. 서버 164624624535·164625173647",
+      "next_action": "마드리갈 JR_000735의 공식 게시일과 화이자 4969714의 정확한 게시일은 추가 검증하고 다음 기업군의 개별 공고를 우선 대조",
+      "next_retry_at": "2027-01-01T16:58:25.000Z",
+      "last_query": "site:madrigalpharma.com careers job openings MASH workday | site:madrigalpharma.wd501.myworkdayjobs.com clinical development MASH scientist medical director December 2026 | site:careers.abbvie.com \"December 31, 2026\" scientist skin biology after:2026-12-29 | site:careers.astrazeneca.com \"31/12/2026\" scientist metabolism kidney after:2026-12-28 | site:careers.lilly.com scientist obesity diabetes after:2026-12-29 before:2027-01-02 | site:pfizer.wd1.myworkdayjobs.com obesity clinical after:2026-12-29 before:2027-01-02 | site:pfizer.com \"4961920\" obesity job | site:pfizer.com \"4969714\" obesity UK | site:pfizer.com \"4968563\" lifecycle management obesity | site:madrigalpharma.wd501.myworkdayjobs.com \"JR_000735\" date"
     },
     {
       "id": "2027-01-01-PM-follow-0",
@@ -15354,7 +15387,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:47:13.500Z",
+      "last_attempt_at": "2027-01-01T15:58:05.832Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
@@ -15398,12 +15431,23 @@
         "https://job-boards.greenhouse.io/superluminalrx",
         "https://job-boards.greenhouse.io/k18inc",
         "https://job-boards.greenhouse.io/citytherapeutics",
-        "https://job-boards.greenhouse.io/alnylampharmaceuticals"
+        "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+        "https://www.madrigalpharma.com/careers-culture/",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-GB/madrigal/job/PA---Conshohocken---Office/Executive-Director--Clinical-Scientist_JR_000749-1",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/MA---Waltham---Office/Senior-Director--Translational-Medicine---Early-Clinical-Development_JR_000558-1",
+        "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Director--HTA--Value---Evidence--HV-E---Obesity-Early-Pipeline_4961920-1",
+        "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4",
+        "https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/Senior-Director--Clinical-Development_JR_000735",
+        "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1",
+        "https://www.pfizer.com/about/careers/job/4961920",
+        "https://www.pfizer.com/about/careers/job/4969714?langcode=en",
+        "https://www.pfizer.com/about/careers/job/4968563"
       ],
-      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482",
-      "next_action": "마드리갈 회사 채용 안내·개별 공고와 대형 제약사 직무별 날짜 대조",
-      "next_retry_at": "2027-01-01T15:47:49.000Z",
-      "last_query": "\"31/12/2026\" site:careers.astrazeneca.com scientist OR research OR clinical | \"December 31, 2026\" site:jobs.sanofi.com OR site:careers.abbvie.com OR site:careers.lilly.com research scientist | site:job-boards.greenhouse.io \"obesity\" drug discovery scientist after:2026-12-29 before:2027-01-02 | site:jobs.boehringer-ingelheim.com \"Dec 31, 2026\" research scientist OR clinical | \"31 Dec 2026\" site:careers.loreal.com research skin OR hair OR models"
+      "evidence": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다. 앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다. 서버 164599021290·164599362482 마드리갈 공식 채용 연결을 확인했습니다. JR_000749·JR_000558 게시 메타데이터는 각각 6월 9일·11월 19일이며 두 건과 JR_000735의 서버 본문은 비어 있었습니다. 화이자 4968563은 12월 26일 오전에 수록됐습니다. 4969714는 공식 페이지에 7일 전으로만 표시되고 4961920은 검색 화면으로 연결됐습니다. 화이자 서버 검증은 429·403으로 미확인입니다. 릴리 R-116904는 웹에서 지원 종료로 표시됐으나 서버 본문은 비어 있었습니다. 이 공고들은 이번 회차 신규로 집계하지 않았습니다. 서버 164624624535·164625173647",
+      "next_action": "마드리갈 JR_000735의 공식 게시일과 화이자 4969714의 정확한 게시일은 추가 검증하고 다음 기업군의 개별 공고를 우선 대조",
+      "next_retry_at": "2027-01-01T16:58:25.000Z",
+      "last_query": "site:madrigalpharma.com careers job openings MASH workday | site:madrigalpharma.wd501.myworkdayjobs.com clinical development MASH scientist medical director December 2026 | site:careers.abbvie.com \"December 31, 2026\" scientist skin biology after:2026-12-29 | site:careers.astrazeneca.com \"31/12/2026\" scientist metabolism kidney after:2026-12-28 | site:careers.lilly.com scientist obesity diabetes after:2026-12-29 before:2027-01-02 | site:pfizer.wd1.myworkdayjobs.com obesity clinical after:2026-12-29 before:2027-01-02 | site:pfizer.com \"4961920\" obesity job | site:pfizer.com \"4969714\" obesity UK | site:pfizer.com \"4968563\" lifecycle management obesity | site:madrigalpharma.wd501.myworkdayjobs.com \"JR_000735\" date"
     },
     {
       "id": "2027-01-01-PM-cn-cde",
