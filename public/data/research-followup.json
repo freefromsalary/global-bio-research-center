@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:17:40Z",
+  "updated_at": "2027-01-01T14:27:54Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -14545,13 +14545,27 @@
       "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:27:32.568Z",
       "attempted_routes": [
-        "공개 웹 검색"
+        "공개 웹 검색",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-ouro-medicines-to-advance-first-in-class-t-cell-engager-program-for-autoimmune-diseases",
+        "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-present-jp-morgan-2027-healthcare",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-reports-third-quarter-2026-financial",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+        "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-blackstone-life-sciences-announce-strategic",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+        "https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+        "https://www.prnewswire.com/news-releases/abbvie-completes-acquisition-of-apogee-therapeutics-302868995.html",
+        "https://rss.globenewswire.com/news-release/2026/12/17/3423444/0/en/madrigal-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
+        "https://www.globenewswire.com/news-release/2026/11/03/3394036/0/en/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
+        "https://www.blackstone.com/news/press/pfizer-and-blackstone-life-sciences-announce-strategic-funding-agreement-for-obesity-program/",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
       ],
-      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다.",
-      "next_action": "회사별 IR·공시 발표일 확인",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다. GSK의 옥스퍼드 협력은 12월 8일, 에피모스퍼민 인수 완료는 2025년 7월입니다. 애브비의 아포지 인수 완료는 9월 3일입니다. 길리어드의 오로 관련 비용은 이미 3분기 발표에서 확인했습니다. 마드리갈의 12월 17일 발표는 1월 11일 행사 예고입니다. 화이자·블랙스톤의 11월 비만 약물 공동개발비 조달 발표와 마드리갈 3분기 실적은 웹에서 읽었으나 서버 대조는 접근 제한으로 보류했습니다. 이 자료를 연말 신규 계약으로 집계하지 않았습니다. 서버 164591812975·164592196795",
+      "next_action": "화이자 비만 개발비 계약과 마드리갈 실적을 별도 공시·투자자 자료로 대조하고 연말 추가 계약 확인",
+      "next_retry_at": "2027-01-01T15:27:54.000Z",
+      "last_query": "site:gsk.com efimosfermin MASH partnership December 2026 after:2026-12-20 | site:gilead.com MASH partnership acquisition December 2026 after:2026-12-20 | site:news.abbvie.com license acquisition partnership after:2026-12-23 before:2027-01-02 | site:ir.madrigalpharma.com MASH license Rezdiffra after:2026-12-20 before:2027-01-02 | site:pfizer.com obesity partnership acquisition oral berobenatide after:2026-12-23 before:2027-01-02 | \"December 31, 2026\" licensing deal MASH Gilead AbbVie GSK Madrigal after:2026-12-30 before:2027-01-02 | site:www.gilead.com/news/news-details/2026 \"December\" \"license\" Gilead enters agreement | site:news.abbvie.com/2026-12 \"acquisition\" AbbVie news release | site:ir.madrigalpharma.com \"December\" 2026 MASH acquisition license 2026 Rezdiffra news 2026-12 | site:www.gsk.com/en-gb/media/press-releases/ December 2026 GSK acquisition December partnership agreement | site:www.pfizer.com/news/press-release December 2026 \"obesity\" Pfizer Metsera December 2026 | site:sec.gov/Archives/edgar/data/ \"December 31, 2026\" \"Madrigal\" 8-K before:2027-01-02 after:2026-12-29 | site:sec.gov \"December 31, 2026\" \"AbbVie\" Gilead merger licensing acquisition before:2027-01-02 after:2026-12-29 | \"Dec 31, 2026\" Pfizer Gilead AbbVie \"agreement\" site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com before:2027-01-02 after:2026-12-29 | site:www.gilead.com \"Completes Acquisition of Ouro\" 2026 Gilead closing | site:www.gilead.com \"December\" 2026 \"Gilead\" acquisition licensing 2026 agreement entered December 2026 | site:prnewswire.com AbbVie Completes Acquisition of Apogee Therapeutics Sept 3 2026 | site:globenewswire.com Madrigal Pharmaceuticals to Present J.P. Morgan 2027 December 17 | site:globenewswire.com Madrigal Pharmaceuticals November 3 2026 third quarter 431.3 million | site:blackstone.com Pfizer berobenatide 2026 strategic funding | site:www.gilead.com/news/news-details/2026 Gilead Third Quarter financial results 2026 | site:sec.gov Gilead Ouro Medicines completed acquisition closed 2026 date"
     },
     {
       "id": "2026-12-31-AM-follow-3",
@@ -14681,13 +14695,27 @@
       "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:27:32.568Z",
       "attempted_routes": [
-        "공개 웹 검색"
+        "공개 웹 검색",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-ouro-medicines-to-advance-first-in-class-t-cell-engager-program-for-autoimmune-diseases",
+        "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-present-jp-morgan-2027-healthcare",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-reports-third-quarter-2026-financial",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+        "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-blackstone-life-sciences-announce-strategic",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+        "https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+        "https://www.prnewswire.com/news-releases/abbvie-completes-acquisition-of-apogee-therapeutics-302868995.html",
+        "https://rss.globenewswire.com/news-release/2026/12/17/3423444/0/en/madrigal-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
+        "https://www.globenewswire.com/news-release/2026/11/03/3394036/0/en/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
+        "https://www.blackstone.com/news/press/pfizer-and-blackstone-life-sciences-announce-strategic-funding-agreement-for-obesity-program/",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
       ],
-      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다.",
-      "next_action": "회사별 IR·공시 발표일 확인",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다. GSK의 옥스퍼드 협력은 12월 8일, 에피모스퍼민 인수 완료는 2025년 7월입니다. 애브비의 아포지 인수 완료는 9월 3일입니다. 길리어드의 오로 관련 비용은 이미 3분기 발표에서 확인했습니다. 마드리갈의 12월 17일 발표는 1월 11일 행사 예고입니다. 화이자·블랙스톤의 11월 비만 약물 공동개발비 조달 발표와 마드리갈 3분기 실적은 웹에서 읽었으나 서버 대조는 접근 제한으로 보류했습니다. 이 자료를 연말 신규 계약으로 집계하지 않았습니다. 서버 164591812975·164592196795",
+      "next_action": "화이자 비만 개발비 계약과 마드리갈 실적을 별도 공시·투자자 자료로 대조하고 연말 추가 계약 확인",
+      "next_retry_at": "2027-01-01T15:27:54.000Z",
+      "last_query": "site:gsk.com efimosfermin MASH partnership December 2026 after:2026-12-20 | site:gilead.com MASH partnership acquisition December 2026 after:2026-12-20 | site:news.abbvie.com license acquisition partnership after:2026-12-23 before:2027-01-02 | site:ir.madrigalpharma.com MASH license Rezdiffra after:2026-12-20 before:2027-01-02 | site:pfizer.com obesity partnership acquisition oral berobenatide after:2026-12-23 before:2027-01-02 | \"December 31, 2026\" licensing deal MASH Gilead AbbVie GSK Madrigal after:2026-12-30 before:2027-01-02 | site:www.gilead.com/news/news-details/2026 \"December\" \"license\" Gilead enters agreement | site:news.abbvie.com/2026-12 \"acquisition\" AbbVie news release | site:ir.madrigalpharma.com \"December\" 2026 MASH acquisition license 2026 Rezdiffra news 2026-12 | site:www.gsk.com/en-gb/media/press-releases/ December 2026 GSK acquisition December partnership agreement | site:www.pfizer.com/news/press-release December 2026 \"obesity\" Pfizer Metsera December 2026 | site:sec.gov/Archives/edgar/data/ \"December 31, 2026\" \"Madrigal\" 8-K before:2027-01-02 after:2026-12-29 | site:sec.gov \"December 31, 2026\" \"AbbVie\" Gilead merger licensing acquisition before:2027-01-02 after:2026-12-29 | \"Dec 31, 2026\" Pfizer Gilead AbbVie \"agreement\" site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com before:2027-01-02 after:2026-12-29 | site:www.gilead.com \"Completes Acquisition of Ouro\" 2026 Gilead closing | site:www.gilead.com \"December\" 2026 \"Gilead\" acquisition licensing 2026 agreement entered December 2026 | site:prnewswire.com AbbVie Completes Acquisition of Apogee Therapeutics Sept 3 2026 | site:globenewswire.com Madrigal Pharmaceuticals to Present J.P. Morgan 2027 December 17 | site:globenewswire.com Madrigal Pharmaceuticals November 3 2026 third quarter 431.3 million | site:blackstone.com Pfizer berobenatide 2026 strategic funding | site:www.gilead.com/news/news-details/2026 Gilead Third Quarter financial results 2026 | site:sec.gov Gilead Ouro Medicines completed acquisition closed 2026 date"
     },
     {
       "id": "2026-12-31-PM-follow-3",
@@ -14817,13 +14845,27 @@
       "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:27:32.568Z",
       "attempted_routes": [
-        "공개 웹 검색"
+        "공개 웹 검색",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-ouro-medicines-to-advance-first-in-class-t-cell-engager-program-for-autoimmune-diseases",
+        "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-present-jp-morgan-2027-healthcare",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-reports-third-quarter-2026-financial",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+        "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-blackstone-life-sciences-announce-strategic",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+        "https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+        "https://www.prnewswire.com/news-releases/abbvie-completes-acquisition-of-apogee-therapeutics-302868995.html",
+        "https://rss.globenewswire.com/news-release/2026/12/17/3423444/0/en/madrigal-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
+        "https://www.globenewswire.com/news-release/2026/11/03/3394036/0/en/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
+        "https://www.blackstone.com/news/press/pfizer-and-blackstone-life-sciences-announce-strategic-funding-agreement-for-obesity-program/",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
       ],
-      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다.",
-      "next_action": "회사별 IR·공시 발표일 확인",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다. GSK의 옥스퍼드 협력은 12월 8일, 에피모스퍼민 인수 완료는 2025년 7월입니다. 애브비의 아포지 인수 완료는 9월 3일입니다. 길리어드의 오로 관련 비용은 이미 3분기 발표에서 확인했습니다. 마드리갈의 12월 17일 발표는 1월 11일 행사 예고입니다. 화이자·블랙스톤의 11월 비만 약물 공동개발비 조달 발표와 마드리갈 3분기 실적은 웹에서 읽었으나 서버 대조는 접근 제한으로 보류했습니다. 이 자료를 연말 신규 계약으로 집계하지 않았습니다. 서버 164591812975·164592196795",
+      "next_action": "화이자 비만 개발비 계약과 마드리갈 실적을 별도 공시·투자자 자료로 대조하고 연말 추가 계약 확인",
+      "next_retry_at": "2027-01-01T15:27:54.000Z",
+      "last_query": "site:gsk.com efimosfermin MASH partnership December 2026 after:2026-12-20 | site:gilead.com MASH partnership acquisition December 2026 after:2026-12-20 | site:news.abbvie.com license acquisition partnership after:2026-12-23 before:2027-01-02 | site:ir.madrigalpharma.com MASH license Rezdiffra after:2026-12-20 before:2027-01-02 | site:pfizer.com obesity partnership acquisition oral berobenatide after:2026-12-23 before:2027-01-02 | \"December 31, 2026\" licensing deal MASH Gilead AbbVie GSK Madrigal after:2026-12-30 before:2027-01-02 | site:www.gilead.com/news/news-details/2026 \"December\" \"license\" Gilead enters agreement | site:news.abbvie.com/2026-12 \"acquisition\" AbbVie news release | site:ir.madrigalpharma.com \"December\" 2026 MASH acquisition license 2026 Rezdiffra news 2026-12 | site:www.gsk.com/en-gb/media/press-releases/ December 2026 GSK acquisition December partnership agreement | site:www.pfizer.com/news/press-release December 2026 \"obesity\" Pfizer Metsera December 2026 | site:sec.gov/Archives/edgar/data/ \"December 31, 2026\" \"Madrigal\" 8-K before:2027-01-02 after:2026-12-29 | site:sec.gov \"December 31, 2026\" \"AbbVie\" Gilead merger licensing acquisition before:2027-01-02 after:2026-12-29 | \"Dec 31, 2026\" Pfizer Gilead AbbVie \"agreement\" site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com before:2027-01-02 after:2026-12-29 | site:www.gilead.com \"Completes Acquisition of Ouro\" 2026 Gilead closing | site:www.gilead.com \"December\" 2026 \"Gilead\" acquisition licensing 2026 agreement entered December 2026 | site:prnewswire.com AbbVie Completes Acquisition of Apogee Therapeutics Sept 3 2026 | site:globenewswire.com Madrigal Pharmaceuticals to Present J.P. Morgan 2027 December 17 | site:globenewswire.com Madrigal Pharmaceuticals November 3 2026 third quarter 431.3 million | site:blackstone.com Pfizer berobenatide 2026 strategic funding | site:www.gilead.com/news/news-details/2026 Gilead Third Quarter financial results 2026 | site:sec.gov Gilead Ouro Medicines completed acquisition closed 2026 date"
     },
     {
       "id": "2027-01-01-AM-follow-3",
@@ -14953,13 +14995,27 @@
       "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:02:29Z",
+      "last_attempt_at": "2027-01-01T14:27:32.568Z",
       "attempted_routes": [
-        "공개 웹 검색"
+        "공개 웹 검색",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-ouro-medicines-to-advance-first-in-class-t-cell-engager-program-for-autoimmune-diseases",
+        "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-present-jp-morgan-2027-healthcare",
+        "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-reports-third-quarter-2026-financial",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
+        "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-blackstone-life-sciences-announce-strategic",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
+        "https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+        "https://www.prnewswire.com/news-releases/abbvie-completes-acquisition-of-apogee-therapeutics-302868995.html",
+        "https://rss.globenewswire.com/news-release/2026/12/17/3423444/0/en/madrigal-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
+        "https://www.globenewswire.com/news-release/2026/11/03/3394036/0/en/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
+        "https://www.blackstone.com/news/press/pfizer-and-blackstone-life-sciences-announce-strategic-funding-agreement-for-obesity-program/",
+        "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"
       ],
-      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다.",
-      "next_action": "회사별 IR·공시 발표일 확인",
-      "next_retry_at": "2027-01-01T14:12:29.000Z"
+      "evidence": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다. GSK의 옥스퍼드 협력은 12월 8일, 에피모스퍼민 인수 완료는 2025년 7월입니다. 애브비의 아포지 인수 완료는 9월 3일입니다. 길리어드의 오로 관련 비용은 이미 3분기 발표에서 확인했습니다. 마드리갈의 12월 17일 발표는 1월 11일 행사 예고입니다. 화이자·블랙스톤의 11월 비만 약물 공동개발비 조달 발표와 마드리갈 3분기 실적은 웹에서 읽었으나 서버 대조는 접근 제한으로 보류했습니다. 이 자료를 연말 신규 계약으로 집계하지 않았습니다. 서버 164591812975·164592196795",
+      "next_action": "화이자 비만 개발비 계약과 마드리갈 실적을 별도 공시·투자자 자료로 대조하고 연말 추가 계약 확인",
+      "next_retry_at": "2027-01-01T15:27:54.000Z",
+      "last_query": "site:gsk.com efimosfermin MASH partnership December 2026 after:2026-12-20 | site:gilead.com MASH partnership acquisition December 2026 after:2026-12-20 | site:news.abbvie.com license acquisition partnership after:2026-12-23 before:2027-01-02 | site:ir.madrigalpharma.com MASH license Rezdiffra after:2026-12-20 before:2027-01-02 | site:pfizer.com obesity partnership acquisition oral berobenatide after:2026-12-23 before:2027-01-02 | \"December 31, 2026\" licensing deal MASH Gilead AbbVie GSK Madrigal after:2026-12-30 before:2027-01-02 | site:www.gilead.com/news/news-details/2026 \"December\" \"license\" Gilead enters agreement | site:news.abbvie.com/2026-12 \"acquisition\" AbbVie news release | site:ir.madrigalpharma.com \"December\" 2026 MASH acquisition license 2026 Rezdiffra news 2026-12 | site:www.gsk.com/en-gb/media/press-releases/ December 2026 GSK acquisition December partnership agreement | site:www.pfizer.com/news/press-release December 2026 \"obesity\" Pfizer Metsera December 2026 | site:sec.gov/Archives/edgar/data/ \"December 31, 2026\" \"Madrigal\" 8-K before:2027-01-02 after:2026-12-29 | site:sec.gov \"December 31, 2026\" \"AbbVie\" Gilead merger licensing acquisition before:2027-01-02 after:2026-12-29 | \"Dec 31, 2026\" Pfizer Gilead AbbVie \"agreement\" site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com before:2027-01-02 after:2026-12-29 | site:www.gilead.com \"Completes Acquisition of Ouro\" 2026 Gilead closing | site:www.gilead.com \"December\" 2026 \"Gilead\" acquisition licensing 2026 agreement entered December 2026 | site:prnewswire.com AbbVie Completes Acquisition of Apogee Therapeutics Sept 3 2026 | site:globenewswire.com Madrigal Pharmaceuticals to Present J.P. Morgan 2027 December 17 | site:globenewswire.com Madrigal Pharmaceuticals November 3 2026 third quarter 431.3 million | site:blackstone.com Pfizer berobenatide 2026 strategic funding | site:www.gilead.com/news/news-details/2026 Gilead Third Quarter financial results 2026 | site:sec.gov Gilead Ouro Medicines completed acquisition closed 2026 date"
     },
     {
       "id": "2027-01-01-PM-follow-3",
