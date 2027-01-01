@@ -66,6 +66,10 @@ try {
       if(String(job.id)===new URL(url).pathname.split('/').pop())for(const key of ['first_published','updated_at'])if(/^20[0-9T:+.Z-]+$/.test(job[key]))result+=' '+key+'='+job[key];
     }
     const studyPath=new URL(url).pathname;
+    if(url==='https://clinicaltrials.gov/api/v2/version'){
+      const stamp=(await res.json()).dataTimestamp;
+      if(/^20[0-9T:+.Z-]+$/.test(stamp))result+=' dataTimestamp='+stamp;
+    }
     if(new URL(url).hostname==='clinicaltrials.gov' && studyPath==='/api/v2/studies'){
       const data=await res.json();
       if(!Array.isArray(data.studies)||!Number.isInteger(data.totalCount))result='invalid registry response';

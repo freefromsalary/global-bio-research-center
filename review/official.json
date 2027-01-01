@@ -1,36 +1,27 @@
 [
   {
-    "id": "20270101-post-0",
-    "url": "https://t.me/s/olix_official",
+    "id": "20270101-version",
+    "url": "https://clinicaltrials.gov/api/v2/version",
     "terms": [
-      "대표이사 주주서한",
-      "2027년",
-      "올릭스"
+      "dataTimestamp",
+      "2026-12-29",
+      "apiVersion"
     ]
   },
   {
-    "id": "20270101-post-1",
-    "url": "https://t.me/s/olix_official",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+    "id": "20270101-recheck-0",
     "terms": [
-      "2026_OliX 주주서한.pdf"
+      "totalCount",
+      "studies"
     ]
   },
   {
-    "id": "20270101-post-2",
-    "url": "https://t.me/s/dndpharmatech",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+    "id": "20270101-recheck-1",
     "terms": [
-      "DD18",
-      "UCN2",
-      "2027년 내 IND"
-    ]
-  },
-  {
-    "id": "20270101-post-3",
-    "url": "https://t.me/s/dndpharmatech",
-    "terms": [
-      "화이자",
-      "계약 해지를 요청한 단계",
-      "권리 귀속"
+      "totalCount",
+      "studies"
     ]
   }
 ]
