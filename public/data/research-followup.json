@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:47:49Z",
+  "updated_at": "2027-01-01T14:58:15Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -11407,12 +11407,15 @@
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/tenure-track-assistant-professor-in-liver-research"
       ],
-      "last_attempt_at": "2026-12-29T07:05:09Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 20270101-org-1 matched 3 datePosted=2026-12-15 reports=117 first=2026-12-23-AM 2027-01-01T14:56:18.903Z 20270101-org-2 matched 3 datePosted=2026-12-29 reports=117 first=none 2027-01-01T14:56:21.382Z 20270101-umc-liver matched 5 datePosted=2026-12-29 reports=117 first=none 2027-01-01T14:57:35.043Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
@@ -11427,12 +11430,14 @@
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
       ],
-      "last_attempt_at": "2026-12-29T07:05:10Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 20270101-org-0 matched 4 datePosted=2026-12-14 reports=117 first=2026-12-14-PM 2027-01-01T14:56:16.256Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "中国 CDE 의약품 임상등록",
@@ -11509,10 +11514,11 @@
       "attempted_routes": [
         "https://jobs.csiro.au/go/Science/7829200/"
       ],
-      "last_attempt_at": "2026-12-29T07:05:11Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 20270101-org-5 matched 3 2027-01-01T14:56:26.724Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "Manifold Bio 신경과학·대사 연구 채용",
@@ -11574,12 +11580,16 @@
       "slot": "PM",
       "verification_goal": "29일 08~16시 KST 원문 공개시각 및 과거 중복 대조",
       "attempted_routes": [
-        "https://careers.abbvie.com/en/jobs"
+        "https://careers.abbvie.com/en/jobs",
+        "https://careers.abbvie.com/en/job/senior-scientist-quantitative-bioimaging-in-worcester-ma-jid-33317",
+        "https://careers.abbvie.com/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556",
+        "https://careers.abbvie.com/en/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556"
       ],
-      "last_attempt_at": "2026-12-29T07:05:12Z",
-      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료.",
-      "next_action": "채용 상세와 공고번호·게시일을 공식 채용처에서 대조",
-      "next_retry_at": "2026-12-29T08:12:54.000Z"
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
+      "evidence": "공개 페이지 일부 확인. 해당 시간대 개별 발표·공고 전체 대조는 미완료. 20270101-org-3 matched 3 datePosted=2026-12-18T20:10:45+00:00 id=R00150661 reports=117 first=none 2027-01-01T14:56:22.663Z 20270101-org-4 HTTP 200 datePosted=2026-12-22T11:22:33+00:00 id=R00146327 reports=117 first=none 2027-01-01T14:56:24.300Z 20270101-abb-alt matched 4 datePosted=2026-12-22T11:22:33+00:00 id=R00146327 reports=117 first=none 2027-01-01T14:57:36.419Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "BioSpace 바이오 산업 뉴스",
@@ -12882,13 +12892,16 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
-        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/tenure-track-assistant-professor-in-liver-research"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-1 matched 3 datePosted=2026-12-15 reports=117 first=2026-12-23-AM 2027-01-01T14:56:18.903Z 20270101-org-2 matched 3 datePosted=2026-12-29 reports=117 first=none 2027-01-01T14:56:21.382Z 20270101-umc-liver matched 5 datePosted=2026-12-29 reports=117 first=none 2027-01-01T14:57:35.043Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
@@ -12903,13 +12916,15 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
-        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-0 matched 4 datePosted=2026-12-14 reports=117 first=2026-12-14-PM 2027-01-01T14:56:16.256Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "中国 CDE 의약품 임상등록",
@@ -12966,13 +12981,14 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
         "https://jobs.csiro.au/go/Science/7829200/"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-5 matched 3 2027-01-01T14:56:26.724Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "Manifold Bio 신경과학·대사 연구 채용",
@@ -13032,13 +13048,17 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
-        "https://careers.abbvie.com/en/jobs"
+        "https://careers.abbvie.com/en/jobs",
+        "https://careers.abbvie.com/en/job/senior-scientist-quantitative-bioimaging-in-worcester-ma-jid-33317",
+        "https://careers.abbvie.com/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556",
+        "https://careers.abbvie.com/en/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-3 matched 3 datePosted=2026-12-18T20:10:45+00:00 id=R00150661 reports=117 first=none 2027-01-01T14:56:22.663Z 20270101-org-4 HTTP 200 datePosted=2026-12-22T11:22:33+00:00 id=R00146327 reports=117 first=none 2027-01-01T14:56:24.300Z 20270101-abb-alt matched 4 datePosted=2026-12-22T11:22:33+00:00 id=R00146327 reports=117 first=none 2027-01-01T14:57:36.419Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "BioSpace 바이오 산업 뉴스",
@@ -14341,13 +14361,16 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
-        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies"
+        "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
+        "https://werkenbij.amsterdamumc.org/en/vacatures/research/tenure-track-assistant-professor-in-liver-research"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-1 matched 3 datePosted=2026-12-15 reports=117 first=2026-12-23-AM 2027-01-01T14:56:18.903Z 20270101-org-2 matched 3 datePosted=2026-12-29 reports=117 first=none 2027-01-01T14:56:21.382Z 20270101-umc-liver matched 5 datePosted=2026-12-29 reports=117 first=none 2027-01-01T14:57:35.043Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
@@ -14362,13 +14385,15 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
-        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs"
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+        "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-0 matched 4 datePosted=2026-12-14 reports=117 first=2026-12-14-PM 2027-01-01T14:56:16.256Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "中国 CDE 의약품 임상등록",
@@ -14425,13 +14450,14 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
         "https://jobs.csiro.au/go/Science/7829200/"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-5 matched 3 2027-01-01T14:56:26.724Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "source": "Manifold Bio 신경과학·대사 연구 채용",
@@ -14491,13 +14517,17 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T14:57:36.419Z",
       "attempted_routes": [
-        "https://careers.abbvie.com/en/jobs"
+        "https://careers.abbvie.com/en/jobs",
+        "https://careers.abbvie.com/en/job/senior-scientist-quantitative-bioimaging-in-worcester-ma-jid-33317",
+        "https://careers.abbvie.com/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556",
+        "https://careers.abbvie.com/en/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "공식 채용 상세와 공고번호 및 최초게시일 대조",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 20270101-org-3 matched 3 datePosted=2026-12-18T20:10:45+00:00 id=R00150661 reports=117 first=none 2027-01-01T14:56:22.663Z 20270101-org-4 HTTP 200 datePosted=2026-12-22T11:22:33+00:00 id=R00146327 reports=117 first=none 2027-01-01T14:56:24.300Z 20270101-abb-alt matched 4 datePosted=2026-12-22T11:22:33+00:00 id=R00146327 reports=117 first=none 2027-01-01T14:57:36.419Z",
+      "next_action": "추가 직무의 공식 게시일·공고번호 확인, 대조한 공고는 재발행 제외",
+      "next_retry_at": "2027-01-01T15:58:15.000Z",
+      "last_query": "site:www.uu.nl/en/organisation/working-at-utrecht-university/jobs organoids stem cells diabetes \"2027\" December 2026 | site:werkenbij.amsterdamumc.org organoids \"2027\" PhD cancer biology december 2026 | site:jobs.csiro.au \"Dec 2026\" \"Jan 2027\" biology genomics scientist | site:careers.abbvie.com \"December 30, 2026\" scientist fibrosis ophthalmology | site:careers.abbvie.com \"organoids\" skin biology scientist after:2026-12-28 | \"Tenure Track Assistant Professor in Liver Research\" Amsterdam UMC December 29 2026 time site:academictransfer.com OR site:werkenbij.amsterdamumc.org | site:careers.abbvie.com/en/job \"R00146327\" Oxford"
     },
     {
       "id": "2026-12-31-AM-follow-0",
