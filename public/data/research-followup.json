@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:58:15Z",
+  "updated_at": "2027-01-01T15:06:52Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -12939,13 +12939,19 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T15:06:25.377Z",
       "attempted_routes": [
-        "https://www.chinadrugtrials.org.cn/"
+        "https://www.chinadrugtrials.org.cn/",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "결과·주요 변경을 이전 자료와 비교",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
+      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
+      "next_retry_at": "2027-01-01T16:06:52.000Z",
+      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com"
     },
     {
       "source": "EPO 공식 Espacenet 법적 이벤트",
@@ -14408,13 +14414,19 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:28:33Z",
+      "last_attempt_at": "2027-01-01T15:06:25.377Z",
       "attempted_routes": [
-        "https://www.chinadrugtrials.org.cn/"
+        "https://www.chinadrugtrials.org.cn/",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료.",
-      "next_action": "결과·주요 변경을 이전 자료와 비교",
-      "next_retry_at": "2026-12-30T14:58:33.000Z"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
+      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
+      "next_retry_at": "2027-01-01T16:06:52.000Z",
+      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com"
     },
     {
       "source": "EPO 공식 Espacenet 법적 이벤트",
@@ -15332,6 +15344,98 @@
       "next_action": "마드리갈 회사 채용 안내·개별 공고와 대형 제약사 직무별 날짜 대조",
       "next_retry_at": "2027-01-01T15:47:49.000Z",
       "last_query": "\"31/12/2026\" site:careers.astrazeneca.com scientist OR research OR clinical | \"December 31, 2026\" site:jobs.sanofi.com OR site:careers.abbvie.com OR site:careers.lilly.com research scientist | site:job-boards.greenhouse.io \"obesity\" drug discovery scientist after:2026-12-29 before:2027-01-02 | site:jobs.boehringer-ingelheim.com \"Dec 31, 2026\" research scientist OR clinical | \"31 Dec 2026\" site:careers.loreal.com research skin OR hair OR models"
+    },
+    {
+      "id": "2027-01-01-PM-cn-cde",
+      "report_date": "2027-01-01",
+      "slot": "PM",
+      "source": "中国 CDE 의약품 임상등록",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "verification_goal": "중국 공식 최초 공개와 변경일 대조",
+      "query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "status": "partial",
+      "attempted_routes": [
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://www.chinadrugtrials.org.cn/",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
+      ],
+      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
+      "last_attempt_at": "2027-01-01T15:06:25.377Z",
+      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
+      "next_retry_at": "2027-01-01T16:06:52.000Z"
+    },
+    {
+      "id": "2027-01-01-AM-cn-cde",
+      "report_date": "2027-01-01",
+      "slot": "AM",
+      "source": "中国 CDE 의약품 임상등록",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "verification_goal": "중국 공식 최초 공개와 변경일 대조",
+      "query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "status": "partial",
+      "attempted_routes": [
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://www.chinadrugtrials.org.cn/",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
+      ],
+      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
+      "last_attempt_at": "2027-01-01T15:06:25.377Z",
+      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
+      "next_retry_at": "2027-01-01T16:06:52.000Z"
+    },
+    {
+      "id": "2026-12-31-PM-cn-cde",
+      "report_date": "2026-12-31",
+      "slot": "PM",
+      "source": "中国 CDE 의약품 임상등록",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "verification_goal": "중국 공식 최초 공개와 변경일 대조",
+      "query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "status": "partial",
+      "attempted_routes": [
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://www.chinadrugtrials.org.cn/",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
+      ],
+      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
+      "last_attempt_at": "2027-01-01T15:06:25.377Z",
+      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
+      "next_retry_at": "2027-01-01T16:06:52.000Z"
+    },
+    {
+      "id": "2026-12-31-AM-cn-cde",
+      "report_date": "2026-12-31",
+      "slot": "AM",
+      "source": "中国 CDE 의약품 임상등록",
+      "url": "https://www.chinadrugtrials.org.cn/",
+      "verification_goal": "중국 공식 최초 공개와 변경일 대조",
+      "query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "status": "partial",
+      "attempted_routes": [
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+        "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+        "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+        "https://www.chinadrugtrials.org.cn/",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
+      ],
+      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
+      "last_attempt_at": "2027-01-01T15:06:25.377Z",
+      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
+      "next_retry_at": "2027-01-01T16:06:52.000Z"
     }
   ],
   "completed_evidence": [

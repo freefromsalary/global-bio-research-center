@@ -46,7 +46,7 @@
   "report_date": "2026-12-31",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2027-01-01T14:47:49Z",
+  "updated_at": "2027-01-01T15:06:52Z",
   "window": {
     "start": "2026-12-30T07:00:00.000Z",
     "end": "2026-12-30T23:00:00.000Z"
@@ -1518,6 +1518,91 @@
       ],
       "checked_at": "2027-01-01T14:47:13.500Z",
       "reason": "앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다."
+    },
+    {
+      "source": "화이자 중국 비만 임상 · 회사와 미국 등록처 대조",
+      "section": "clinical",
+      "status": "partial",
+      "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+      "query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
+      "checks": [
+        {
+          "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+          "id": "20270101-pfcn-0",
+          "terms": [
+            "berobenatide",
+            "China",
+            "placebo",
+            "Zhenjiang"
+          ],
+          "job_id": 164606019074,
+          "evidence": "20270101-pfcn-0 matched 4 2027-01-01T15:06:10.877Z",
+          "checked_at": "2027-01-01T15:06:10.877Z"
+        },
+        {
+          "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+          "id": "20270101-pfcn-1",
+          "terms": [
+            "berobenatide",
+            "China",
+            "placebo",
+            "Huizhou"
+          ],
+          "job_id": 164606019074,
+          "evidence": "20270101-pfcn-1 matched 4 2027-01-01T15:06:11.725Z",
+          "checked_at": "2027-01-01T15:06:11.725Z"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+          "id": "20270101-pfctr-0",
+          "terms": [
+            "NCT07792954",
+            "C6491018",
+            "China",
+            "Berobenatide"
+          ],
+          "job_id": 164606019074,
+          "evidence": "20270101-pfctr-0 matched 4 sponsorID=C6491018 archived=2026-12-11 priorState=RECRUITING priorCount=300 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=300 recruitment=RECRUITING studyFirstPostDateStruct=2026-08-28 lastUpdatePostDateStruct=2026-12-11 2027-01-01T15:06:12.212Z",
+          "checked_at": "2027-01-01T15:06:12.212Z"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+          "id": "20270101-pfctr-1",
+          "terms": [
+            "NCT07874633",
+            "C6491029",
+            "China",
+            "Berobenatide"
+          ],
+          "job_id": 164606019074,
+          "evidence": "20270101-pfctr-1 matched 4 sponsorID=C6491029 archived=2026-12-29 priorState=RECRUITING priorCount=432 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=432 recruitment=RECRUITING studyFirstPostDateStruct=2026-10-15 lastUpdatePostDateStruct=2026-12-29 2027-01-01T15:06:12.526Z",
+          "checked_at": "2027-01-01T15:06:12.526Z"
+        },
+        {
+          "id": "20270101-cde",
+          "url": "https://www.chinadrugtrials.org.cn/",
+          "terms": [
+            "试验公示和查询",
+            "高级查询"
+          ],
+          "job_id": 164606019074,
+          "evidence": "20270101-cde HTTP 200 2027-01-01T15:06:17.095Z",
+          "checked_at": "2027-01-01T15:06:17.095Z"
+        },
+        {
+          "id": "20270101-cde-advanced",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+          "terms": [
+            "登记号",
+            "试验"
+          ],
+          "job_id": 164606019074,
+          "evidence": "20270101-cde-advanced missing required evidence terms=00 state=empty 2027-01-01T15:06:25.377Z",
+          "checked_at": "2027-01-01T15:06:25.377Z"
+        }
+      ],
+      "checked_at": "2027-01-01T15:06:25.377Z",
+      "reason": "화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다."
     }
   ],
   "section_status": {
