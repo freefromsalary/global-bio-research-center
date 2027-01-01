@@ -1,23 +1,58 @@
 [
   {
-    "id": "20270101-umc-liver",
-    "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/tenure-track-assistant-professor-in-liver-research",
+    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
+    "id": "20270101-pfcn-0",
     "terms": [
-      "Amsterdam UMC",
-      "Liver Research",
-      "organoid technology",
-      "PhD degree",
-      "29 January 2027"
+      "berobenatide",
+      "China",
+      "placebo",
+      "Zhenjiang"
     ]
   },
   {
-    "id": "20270101-abb-alt",
-    "url": "https://careers.abbvie.com/en/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556",
+    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
+    "id": "20270101-pfcn-1",
     "terms": [
-      "AbbVie",
-      "R00146327",
-      "Functional Reprogramming",
-      "organoids"
+      "berobenatide",
+      "China",
+      "placebo",
+      "Huizhou"
+    ]
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
+    "id": "20270101-pfctr-0",
+    "terms": [
+      "NCT07792954",
+      "C6491018",
+      "China",
+      "Berobenatide"
+    ]
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
+    "id": "20270101-pfctr-1",
+    "terms": [
+      "NCT07874633",
+      "C6491029",
+      "China",
+      "Berobenatide"
+    ]
+  },
+  {
+    "id": "20270101-cde",
+    "url": "https://www.chinadrugtrials.org.cn/",
+    "terms": [
+      "试验公示和查询",
+      "高级查询"
+    ]
+  },
+  {
+    "id": "20270101-cde-advanced",
+    "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+    "terms": [
+      "登记号",
+      "试验"
     ]
   }
 ]
