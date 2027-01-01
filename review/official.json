@@ -1,47 +1,34 @@
 [
   {
-    "id": "20270101-seres",
-    "url": "https://rss.globenewswire.com/news-release/2026/12/30/3428646/0/en/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value.html",
+    "id": "20270101-cn",
+    "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23385.html",
     "terms": [
-      "Seres Therapeutics",
-      "December 30, 2026",
-      "16:00 ET",
-      "strategic alternatives",
-      "SER-155"
+      "2026-11-14",
+      "2027年1月1日",
+      "107种药品",
+      "3331",
+      "CAR-T"
     ]
   },
   {
-    "id": "20270101-sil",
-    "url": "https://rss.globenewswire.com/news-release/2026/12/31/3428821/0/en/silexion-therapeutics-announces-successful-completion-of-first-cohort-dosing-in-phase-2-3-clinical-trial-of-sil204-in-locally-advanced-pancreatic-cancer.html",
+    "id": "20270101-pbl",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900066",
     "terms": [
-      "Silexion",
-      "December 31, 2026",
-      "08:00 ET",
-      "SIL204",
-      "All four patients"
+      "프레스티지바이오로직스",
+      "국내 바이오기업",
+      "2,097,400,000",
+      "2026-12-31",
+      "계속적 공시유보"
     ]
   },
   {
-    "id": "20270101-vc",
-    "url": "https://www.prnewswire.com/news-releases/nda-accepted-by-nmpa-for-vcare-pharmatechs-vc005-tablets-the-companys-third-self-developed-class-1-innovative-drug-302976962.html",
+    "id": "20270101-ocsct",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07548632",
     "terms": [
-      "Vcare PharmaTech",
-      "Dec 31, 2026",
-      "08:50 ET",
-      "VC005",
-      "66% and 79%"
-    ]
-  },
-  {
-    "id": "20270101-ocs",
-    "url": "https://rss.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
-    "terms": [
+      "NCT07548632",
+      "Licaminlimab",
       "Oculis",
-      "December 31, 2026",
-      "16:05 ET",
-      "PREDICT-1",
-      "176 patients",
-      "both not met"
+      "PREDICT-1"
     ]
   }
 ]
