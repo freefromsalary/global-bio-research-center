@@ -1,42 +1,47 @@
 [
   {
-    "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=111",
-    "id": "20261230-dd-0",
+    "id": "20270101-seres",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/30/3428646/0/en/seres-therapeutics-announces-exploration-of-strategic-alternatives-to-maximize-stakeholder-value.html",
     "terms": [
-      "디앤디파마텍",
-      "2026.11.09",
-      "자보페그두타이드",
-      "AASLD"
+      "Seres Therapeutics",
+      "December 30, 2026",
+      "16:00 ET",
+      "strategic alternatives",
+      "SER-155"
     ]
   },
   {
-    "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=110",
-    "id": "20261230-dd-1",
+    "id": "20270101-sil",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/31/3428821/0/en/silexion-therapeutics-announces-successful-completion-of-first-cohort-dosing-in-phase-2-3-clinical-trial-of-sil204-in-locally-advanced-pancreatic-cancer.html",
     "terms": [
-      "디앤디파마텍",
-      "2026.11.05",
-      "UCN2",
-      "DD18"
+      "Silexion",
+      "December 31, 2026",
+      "08:00 ET",
+      "SIL204",
+      "All four patients"
     ]
   },
   {
-    "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=112",
-    "id": "20261230-dd-2",
+    "id": "20270101-vc",
+    "url": "https://www.prnewswire.com/news-releases/nda-accepted-by-nmpa-for-vcare-pharmatechs-vc005-tablets-the-companys-third-self-developed-class-1-innovative-drug-302976962.html",
     "terms": [
-      "디앤디파마텍",
-      "2026.11.10",
-      "자보페그두타이드",
-      "Best of The Liver Meeting"
+      "Vcare PharmaTech",
+      "Dec 31, 2026",
+      "08:50 ET",
+      "VC005",
+      "66% and 79%"
     ]
   },
   {
-    "url": "https://ddpharmatech.com/",
-    "id": "20261230-dd-3",
+    "id": "20270101-ocs",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
     "terms": [
-      "디앤디파마텍",
-      "2026.11.12",
-      "지알파",
-      "투자 참여"
+      "Oculis",
+      "December 31, 2026",
+      "16:05 ET",
+      "PREDICT-1",
+      "176 patients",
+      "both not met"
     ]
   }
 ]
