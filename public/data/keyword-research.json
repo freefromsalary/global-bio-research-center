@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:07:17Z",
+  "updated_at": "2027-01-01T14:17:40Z",
   "status": "partial",
   "items": [
     {
@@ -12776,6 +12776,201 @@
       "browser_job": 164584492139,
       "checked_at": "2027-01-01T14:06:36.780Z",
       "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다.",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "ClinicalTrials.gov · 연말 등록일 및 결과 공개일",
+      "section": "clinical",
+      "status": "partial",
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+      "query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+      "checks": [
+        {
+          "id": "20270101-ct-NCT07089823",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+          "terms": [
+            "NCT07089823",
+            "YP05002",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT07089823 matched 4 archived=noDatedMatch actual=79 recruitment=COMPLETED studyFirstPostDateStruct=2025-07-28 lastUpdatePostDateStruct=2026-07-30 2027-01-01T14:15:47.554Z",
+          "checked_at": "2027-01-01T14:15:47.554Z"
+        },
+        {
+          "id": "20270101-ct-NCT07311850",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+          "terms": [
+            "NCT07311850",
+            "PF-08653944",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT07311850 matched 4 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=3578 phases=same primaryMeasureTime=same priorType=ACTUAL actual=3578 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2025-12-31 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:47.914Z",
+          "checked_at": "2027-01-01T14:15:47.914Z"
+        },
+        {
+          "id": "20270101-ct-NCT07400653",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+          "terms": [
+            "NCT07400653",
+            "PF-08653944",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT07400653 matched 4 sponsorID=C6491008 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=1078 phases=same primaryMeasureTime=same priorType=ACTUAL actual=1078 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-02-10 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:48.274Z",
+          "checked_at": "2027-01-01T14:15:48.274Z"
+        },
+        {
+          "id": "20270101-ct-NCT07595549",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549",
+          "terms": [
+            "NCT07595549",
+            "C6491013",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT07595549 matched 4 sponsorID=C6491013 archived=2026-12-11 priorState=ACTIVE_NOT_RECRUITING priorCount=991 phases=same primaryMeasureTime=same priorType=ACTUAL actual=991 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-19 lastUpdatePostDateStruct=2026-12-11 2027-01-01T14:15:48.566Z",
+          "checked_at": "2027-01-01T14:15:48.566Z"
+        },
+        {
+          "id": "20270101-ct-NCT07985666",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+          "terms": [
+            "NCT07985666",
+            "OLX10212",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT07985666 matched 4 archived=2026-12-21 priorState=NOT_YET_RECRUITING priorCount=64 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=64 recruitment=NOT_YET_RECRUITING studyFirstPostDateStruct=2026-12-10 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:48.894Z",
+          "checked_at": "2027-01-01T14:15:48.894Z"
+        },
+        {
+          "id": "20270101-ct-NCT05643118",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+          "terms": [
+            "NCT05643118",
+            "OLX10212",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT05643118 matched 4 archived=noDatedMatch actual=21 recruitment=COMPLETED studyFirstPostDateStruct=2022-12-08 lastUpdatePostDateStruct=2025-12-11 2027-01-01T14:15:49.256Z",
+          "checked_at": "2027-01-01T14:15:49.256Z"
+        },
+        {
+          "id": "20270101-ct-NCT07327359",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+          "terms": [
+            "NCT07327359",
+            "OLX72021",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT07327359 matched 4 archived=noDatedMatch planned=158 recruitment=RECRUITING studyFirstPostDateStruct=2026-01-08 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:49.597Z",
+          "checked_at": "2027-01-01T14:15:49.597Z"
+        },
+        {
+          "id": "20270101-ct-NCT06410924",
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+          "terms": [
+            "NCT06410924",
+            "DD01",
+            "studyFirstPostDateStruct",
+            "lastUpdatePostDateStruct"
+          ],
+          "job_id": 164588022707,
+          "evidence": "20270101-ct-NCT06410924 matched 4 archived=noDatedMatch actual=67 recruitment=COMPLETED studyFirstPostDateStruct=2024-05-13 lastUpdatePostDateStruct=2026-05-01 2027-01-01T14:15:49.918Z",
+          "checked_at": "2027-01-01T14:15:49.918Z"
+        },
+        {
+          "id": "20270101-window-0",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+          "terms": [
+            "totalCount",
+            "studies"
+          ],
+          "job_id": 164588263609,
+          "evidence": "20270101-window-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.064Z",
+          "checked_at": "2027-01-01T14:16:29.064Z"
+        },
+        {
+          "id": "20270101-window-1",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+          "terms": [
+            "totalCount",
+            "studies"
+          ],
+          "job_id": 164588263609,
+          "evidence": "20270101-window-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.313Z",
+          "checked_at": "2027-01-01T14:16:29.313Z"
+        },
+        {
+          "id": "20270101-window-2",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D%20AND%20(OLX10212%20OR%20OLX702A%20OR%20OLX72021%20OR%20DD01%20OR%20DD18%20OR%20zabopegdutide%20OR%20berobenatide%20OR%20PF-08653944%20OR%20YP05002%20OR%20resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+          "terms": [
+            "totalCount",
+            "studies"
+          ],
+          "job_id": 164588263609,
+          "evidence": "20270101-window-2 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.549Z",
+          "checked_at": "2027-01-01T14:16:29.549Z"
+        },
+        {
+          "id": "20270101-ct-control-0",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "terms": [
+            "totalCount",
+            "studies"
+          ],
+          "job_id": 164588483658,
+          "evidence": "20270101-ct-control-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.132Z",
+          "checked_at": "2027-01-01T14:17:14.132Z"
+        },
+        {
+          "id": "20270101-ct-control-1",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "terms": [
+            "totalCount",
+            "studies"
+          ],
+          "job_id": 164588483658,
+          "evidence": "20270101-ct-control-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.739Z",
+          "checked_at": "2027-01-01T14:17:14.739Z"
+        },
+        {
+          "id": "20270101-ct-control-2",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "terms": [
+            "totalCount",
+            "studies",
+            "NCT07311850"
+          ],
+          "job_id": 164588483658,
+          "evidence": "20270101-ct-control-2 matched 3 total=1 returned=1 candidateIds=NCT07311850 2027-01-01T14:17:14.976Z",
+          "checked_at": "2027-01-01T14:17:14.976Z"
+        },
+        {
+          "id": "20270101-ct-control-3",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "terms": [
+            "totalCount",
+            "studies",
+            "NCT07985666"
+          ],
+          "job_id": 164588483658,
+          "evidence": "20270101-ct-control-3 matched 3 total=1 returned=1 candidateIds=NCT07985666 2027-01-01T14:17:15.224Z",
+          "checked_at": "2027-01-01T14:17:15.224Z"
+        }
+      ],
+      "checked_at": "2027-01-01T14:17:15.224Z",
+      "reason": "공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다.",
       "period": "2026-12-31-AM ~ 2027-01-01-PM"
     }
   ],
@@ -28975,7 +29170,7 @@
       "report_date": "2026-12-31",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:07:17Z",
+      "updated_at": "2027-01-01T14:17:40Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29081,15 +29276,209 @@
           "browser_job": 164584492139,
           "checked_at": "2027-01-01T14:06:36.780Z",
           "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov · 연말 등록일 및 결과 공개일",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+          "query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "checks": [
+            {
+              "id": "20270101-ct-NCT07089823",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+              "terms": [
+                "NCT07089823",
+                "YP05002",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07089823 matched 4 archived=noDatedMatch actual=79 recruitment=COMPLETED studyFirstPostDateStruct=2025-07-28 lastUpdatePostDateStruct=2026-07-30 2027-01-01T14:15:47.554Z",
+              "checked_at": "2027-01-01T14:15:47.554Z"
+            },
+            {
+              "id": "20270101-ct-NCT07311850",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+              "terms": [
+                "NCT07311850",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07311850 matched 4 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=3578 phases=same primaryMeasureTime=same priorType=ACTUAL actual=3578 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2025-12-31 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:47.914Z",
+              "checked_at": "2027-01-01T14:15:47.914Z"
+            },
+            {
+              "id": "20270101-ct-NCT07400653",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+              "terms": [
+                "NCT07400653",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07400653 matched 4 sponsorID=C6491008 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=1078 phases=same primaryMeasureTime=same priorType=ACTUAL actual=1078 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-02-10 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:48.274Z",
+              "checked_at": "2027-01-01T14:15:48.274Z"
+            },
+            {
+              "id": "20270101-ct-NCT07595549",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549",
+              "terms": [
+                "NCT07595549",
+                "C6491013",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07595549 matched 4 sponsorID=C6491013 archived=2026-12-11 priorState=ACTIVE_NOT_RECRUITING priorCount=991 phases=same primaryMeasureTime=same priorType=ACTUAL actual=991 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-19 lastUpdatePostDateStruct=2026-12-11 2027-01-01T14:15:48.566Z",
+              "checked_at": "2027-01-01T14:15:48.566Z"
+            },
+            {
+              "id": "20270101-ct-NCT07985666",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+              "terms": [
+                "NCT07985666",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07985666 matched 4 archived=2026-12-21 priorState=NOT_YET_RECRUITING priorCount=64 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=64 recruitment=NOT_YET_RECRUITING studyFirstPostDateStruct=2026-12-10 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:48.894Z",
+              "checked_at": "2027-01-01T14:15:48.894Z"
+            },
+            {
+              "id": "20270101-ct-NCT05643118",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+              "terms": [
+                "NCT05643118",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT05643118 matched 4 archived=noDatedMatch actual=21 recruitment=COMPLETED studyFirstPostDateStruct=2022-12-08 lastUpdatePostDateStruct=2025-12-11 2027-01-01T14:15:49.256Z",
+              "checked_at": "2027-01-01T14:15:49.256Z"
+            },
+            {
+              "id": "20270101-ct-NCT07327359",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+              "terms": [
+                "NCT07327359",
+                "OLX72021",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07327359 matched 4 archived=noDatedMatch planned=158 recruitment=RECRUITING studyFirstPostDateStruct=2026-01-08 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:49.597Z",
+              "checked_at": "2027-01-01T14:15:49.597Z"
+            },
+            {
+              "id": "20270101-ct-NCT06410924",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+              "terms": [
+                "NCT06410924",
+                "DD01",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT06410924 matched 4 archived=noDatedMatch actual=67 recruitment=COMPLETED studyFirstPostDateStruct=2024-05-13 lastUpdatePostDateStruct=2026-05-01 2027-01-01T14:15:49.918Z",
+              "checked_at": "2027-01-01T14:15:49.918Z"
+            },
+            {
+              "id": "20270101-window-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.064Z",
+              "checked_at": "2027-01-01T14:16:29.064Z"
+            },
+            {
+              "id": "20270101-window-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.313Z",
+              "checked_at": "2027-01-01T14:16:29.313Z"
+            },
+            {
+              "id": "20270101-window-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D%20AND%20(OLX10212%20OR%20OLX702A%20OR%20OLX72021%20OR%20DD01%20OR%20DD18%20OR%20zabopegdutide%20OR%20berobenatide%20OR%20PF-08653944%20OR%20YP05002%20OR%20resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-2 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.549Z",
+              "checked_at": "2027-01-01T14:16:29.549Z"
+            },
+            {
+              "id": "20270101-ct-control-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.132Z",
+              "checked_at": "2027-01-01T14:17:14.132Z"
+            },
+            {
+              "id": "20270101-ct-control-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.739Z",
+              "checked_at": "2027-01-01T14:17:14.739Z"
+            },
+            {
+              "id": "20270101-ct-control-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07311850"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-2 matched 3 total=1 returned=1 candidateIds=NCT07311850 2027-01-01T14:17:14.976Z",
+              "checked_at": "2027-01-01T14:17:14.976Z"
+            },
+            {
+              "id": "20270101-ct-control-3",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07985666"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-3 matched 3 total=1 returned=1 candidateIds=NCT07985666 2027-01-01T14:17:15.224Z",
+              "checked_at": "2027-01-01T14:17:15.224Z"
+            }
+          ],
+          "checked_at": "2027-01-01T14:17:15.224Z",
+          "reason": "공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다."
     },
     {
       "report_date": "2026-12-31",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:07:17Z",
+      "updated_at": "2027-01-01T14:17:40Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29195,15 +29584,209 @@
           "browser_job": 164584492139,
           "checked_at": "2027-01-01T14:06:36.780Z",
           "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov · 연말 등록일 및 결과 공개일",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+          "query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "checks": [
+            {
+              "id": "20270101-ct-NCT07089823",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+              "terms": [
+                "NCT07089823",
+                "YP05002",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07089823 matched 4 archived=noDatedMatch actual=79 recruitment=COMPLETED studyFirstPostDateStruct=2025-07-28 lastUpdatePostDateStruct=2026-07-30 2027-01-01T14:15:47.554Z",
+              "checked_at": "2027-01-01T14:15:47.554Z"
+            },
+            {
+              "id": "20270101-ct-NCT07311850",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+              "terms": [
+                "NCT07311850",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07311850 matched 4 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=3578 phases=same primaryMeasureTime=same priorType=ACTUAL actual=3578 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2025-12-31 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:47.914Z",
+              "checked_at": "2027-01-01T14:15:47.914Z"
+            },
+            {
+              "id": "20270101-ct-NCT07400653",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+              "terms": [
+                "NCT07400653",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07400653 matched 4 sponsorID=C6491008 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=1078 phases=same primaryMeasureTime=same priorType=ACTUAL actual=1078 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-02-10 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:48.274Z",
+              "checked_at": "2027-01-01T14:15:48.274Z"
+            },
+            {
+              "id": "20270101-ct-NCT07595549",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549",
+              "terms": [
+                "NCT07595549",
+                "C6491013",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07595549 matched 4 sponsorID=C6491013 archived=2026-12-11 priorState=ACTIVE_NOT_RECRUITING priorCount=991 phases=same primaryMeasureTime=same priorType=ACTUAL actual=991 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-19 lastUpdatePostDateStruct=2026-12-11 2027-01-01T14:15:48.566Z",
+              "checked_at": "2027-01-01T14:15:48.566Z"
+            },
+            {
+              "id": "20270101-ct-NCT07985666",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+              "terms": [
+                "NCT07985666",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07985666 matched 4 archived=2026-12-21 priorState=NOT_YET_RECRUITING priorCount=64 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=64 recruitment=NOT_YET_RECRUITING studyFirstPostDateStruct=2026-12-10 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:48.894Z",
+              "checked_at": "2027-01-01T14:15:48.894Z"
+            },
+            {
+              "id": "20270101-ct-NCT05643118",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+              "terms": [
+                "NCT05643118",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT05643118 matched 4 archived=noDatedMatch actual=21 recruitment=COMPLETED studyFirstPostDateStruct=2022-12-08 lastUpdatePostDateStruct=2025-12-11 2027-01-01T14:15:49.256Z",
+              "checked_at": "2027-01-01T14:15:49.256Z"
+            },
+            {
+              "id": "20270101-ct-NCT07327359",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+              "terms": [
+                "NCT07327359",
+                "OLX72021",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07327359 matched 4 archived=noDatedMatch planned=158 recruitment=RECRUITING studyFirstPostDateStruct=2026-01-08 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:49.597Z",
+              "checked_at": "2027-01-01T14:15:49.597Z"
+            },
+            {
+              "id": "20270101-ct-NCT06410924",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+              "terms": [
+                "NCT06410924",
+                "DD01",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT06410924 matched 4 archived=noDatedMatch actual=67 recruitment=COMPLETED studyFirstPostDateStruct=2024-05-13 lastUpdatePostDateStruct=2026-05-01 2027-01-01T14:15:49.918Z",
+              "checked_at": "2027-01-01T14:15:49.918Z"
+            },
+            {
+              "id": "20270101-window-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.064Z",
+              "checked_at": "2027-01-01T14:16:29.064Z"
+            },
+            {
+              "id": "20270101-window-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.313Z",
+              "checked_at": "2027-01-01T14:16:29.313Z"
+            },
+            {
+              "id": "20270101-window-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D%20AND%20(OLX10212%20OR%20OLX702A%20OR%20OLX72021%20OR%20DD01%20OR%20DD18%20OR%20zabopegdutide%20OR%20berobenatide%20OR%20PF-08653944%20OR%20YP05002%20OR%20resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-2 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.549Z",
+              "checked_at": "2027-01-01T14:16:29.549Z"
+            },
+            {
+              "id": "20270101-ct-control-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.132Z",
+              "checked_at": "2027-01-01T14:17:14.132Z"
+            },
+            {
+              "id": "20270101-ct-control-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.739Z",
+              "checked_at": "2027-01-01T14:17:14.739Z"
+            },
+            {
+              "id": "20270101-ct-control-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07311850"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-2 matched 3 total=1 returned=1 candidateIds=NCT07311850 2027-01-01T14:17:14.976Z",
+              "checked_at": "2027-01-01T14:17:14.976Z"
+            },
+            {
+              "id": "20270101-ct-control-3",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07985666"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-3 matched 3 total=1 returned=1 candidateIds=NCT07985666 2027-01-01T14:17:15.224Z",
+              "checked_at": "2027-01-01T14:17:15.224Z"
+            }
+          ],
+          "checked_at": "2027-01-01T14:17:15.224Z",
+          "reason": "공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다."
     },
     {
       "report_date": "2027-01-01",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:07:17Z",
+      "updated_at": "2027-01-01T14:17:40Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29309,15 +29892,209 @@
           "browser_job": 164584492139,
           "checked_at": "2027-01-01T14:06:36.780Z",
           "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov · 연말 등록일 및 결과 공개일",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+          "query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "checks": [
+            {
+              "id": "20270101-ct-NCT07089823",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+              "terms": [
+                "NCT07089823",
+                "YP05002",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07089823 matched 4 archived=noDatedMatch actual=79 recruitment=COMPLETED studyFirstPostDateStruct=2025-07-28 lastUpdatePostDateStruct=2026-07-30 2027-01-01T14:15:47.554Z",
+              "checked_at": "2027-01-01T14:15:47.554Z"
+            },
+            {
+              "id": "20270101-ct-NCT07311850",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+              "terms": [
+                "NCT07311850",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07311850 matched 4 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=3578 phases=same primaryMeasureTime=same priorType=ACTUAL actual=3578 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2025-12-31 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:47.914Z",
+              "checked_at": "2027-01-01T14:15:47.914Z"
+            },
+            {
+              "id": "20270101-ct-NCT07400653",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+              "terms": [
+                "NCT07400653",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07400653 matched 4 sponsorID=C6491008 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=1078 phases=same primaryMeasureTime=same priorType=ACTUAL actual=1078 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-02-10 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:48.274Z",
+              "checked_at": "2027-01-01T14:15:48.274Z"
+            },
+            {
+              "id": "20270101-ct-NCT07595549",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549",
+              "terms": [
+                "NCT07595549",
+                "C6491013",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07595549 matched 4 sponsorID=C6491013 archived=2026-12-11 priorState=ACTIVE_NOT_RECRUITING priorCount=991 phases=same primaryMeasureTime=same priorType=ACTUAL actual=991 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-19 lastUpdatePostDateStruct=2026-12-11 2027-01-01T14:15:48.566Z",
+              "checked_at": "2027-01-01T14:15:48.566Z"
+            },
+            {
+              "id": "20270101-ct-NCT07985666",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+              "terms": [
+                "NCT07985666",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07985666 matched 4 archived=2026-12-21 priorState=NOT_YET_RECRUITING priorCount=64 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=64 recruitment=NOT_YET_RECRUITING studyFirstPostDateStruct=2026-12-10 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:48.894Z",
+              "checked_at": "2027-01-01T14:15:48.894Z"
+            },
+            {
+              "id": "20270101-ct-NCT05643118",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+              "terms": [
+                "NCT05643118",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT05643118 matched 4 archived=noDatedMatch actual=21 recruitment=COMPLETED studyFirstPostDateStruct=2022-12-08 lastUpdatePostDateStruct=2025-12-11 2027-01-01T14:15:49.256Z",
+              "checked_at": "2027-01-01T14:15:49.256Z"
+            },
+            {
+              "id": "20270101-ct-NCT07327359",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+              "terms": [
+                "NCT07327359",
+                "OLX72021",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07327359 matched 4 archived=noDatedMatch planned=158 recruitment=RECRUITING studyFirstPostDateStruct=2026-01-08 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:49.597Z",
+              "checked_at": "2027-01-01T14:15:49.597Z"
+            },
+            {
+              "id": "20270101-ct-NCT06410924",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+              "terms": [
+                "NCT06410924",
+                "DD01",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT06410924 matched 4 archived=noDatedMatch actual=67 recruitment=COMPLETED studyFirstPostDateStruct=2024-05-13 lastUpdatePostDateStruct=2026-05-01 2027-01-01T14:15:49.918Z",
+              "checked_at": "2027-01-01T14:15:49.918Z"
+            },
+            {
+              "id": "20270101-window-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.064Z",
+              "checked_at": "2027-01-01T14:16:29.064Z"
+            },
+            {
+              "id": "20270101-window-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.313Z",
+              "checked_at": "2027-01-01T14:16:29.313Z"
+            },
+            {
+              "id": "20270101-window-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D%20AND%20(OLX10212%20OR%20OLX702A%20OR%20OLX72021%20OR%20DD01%20OR%20DD18%20OR%20zabopegdutide%20OR%20berobenatide%20OR%20PF-08653944%20OR%20YP05002%20OR%20resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-2 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.549Z",
+              "checked_at": "2027-01-01T14:16:29.549Z"
+            },
+            {
+              "id": "20270101-ct-control-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.132Z",
+              "checked_at": "2027-01-01T14:17:14.132Z"
+            },
+            {
+              "id": "20270101-ct-control-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.739Z",
+              "checked_at": "2027-01-01T14:17:14.739Z"
+            },
+            {
+              "id": "20270101-ct-control-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07311850"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-2 matched 3 total=1 returned=1 candidateIds=NCT07311850 2027-01-01T14:17:14.976Z",
+              "checked_at": "2027-01-01T14:17:14.976Z"
+            },
+            {
+              "id": "20270101-ct-control-3",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07985666"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-3 matched 3 total=1 returned=1 candidateIds=NCT07985666 2027-01-01T14:17:15.224Z",
+              "checked_at": "2027-01-01T14:17:15.224Z"
+            }
+          ],
+          "checked_at": "2027-01-01T14:17:15.224Z",
+          "reason": "공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다."
     },
     {
       "report_date": "2027-01-01",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-01T14:07:17Z",
+      "updated_at": "2027-01-01T14:17:40Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -29423,9 +30200,203 @@
           "browser_job": 164584492139,
           "checked_at": "2027-01-01T14:06:36.780Z",
           "reason": "공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov · 연말 등록일 및 결과 공개일",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+          "query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "checks": [
+            {
+              "id": "20270101-ct-NCT07089823",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07089823",
+              "terms": [
+                "NCT07089823",
+                "YP05002",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07089823 matched 4 archived=noDatedMatch actual=79 recruitment=COMPLETED studyFirstPostDateStruct=2025-07-28 lastUpdatePostDateStruct=2026-07-30 2027-01-01T14:15:47.554Z",
+              "checked_at": "2027-01-01T14:15:47.554Z"
+            },
+            {
+              "id": "20270101-ct-NCT07311850",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07311850",
+              "terms": [
+                "NCT07311850",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07311850 matched 4 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=3578 phases=same primaryMeasureTime=same priorType=ACTUAL actual=3578 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2025-12-31 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:47.914Z",
+              "checked_at": "2027-01-01T14:15:47.914Z"
+            },
+            {
+              "id": "20270101-ct-NCT07400653",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07400653",
+              "terms": [
+                "NCT07400653",
+                "PF-08653944",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07400653 matched 4 sponsorID=C6491008 archived=2026-12-29 priorState=ACTIVE_NOT_RECRUITING priorCount=1078 phases=same primaryMeasureTime=same priorType=ACTUAL actual=1078 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-02-10 lastUpdatePostDateStruct=2026-12-29 2027-01-01T14:15:48.274Z",
+              "checked_at": "2027-01-01T14:15:48.274Z"
+            },
+            {
+              "id": "20270101-ct-NCT07595549",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07595549",
+              "terms": [
+                "NCT07595549",
+                "C6491013",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07595549 matched 4 sponsorID=C6491013 archived=2026-12-11 priorState=ACTIVE_NOT_RECRUITING priorCount=991 phases=same primaryMeasureTime=same priorType=ACTUAL actual=991 recruitment=ACTIVE_NOT_RECRUITING studyFirstPostDateStruct=2026-05-19 lastUpdatePostDateStruct=2026-12-11 2027-01-01T14:15:48.566Z",
+              "checked_at": "2027-01-01T14:15:48.566Z"
+            },
+            {
+              "id": "20270101-ct-NCT07985666",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07985666",
+              "terms": [
+                "NCT07985666",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07985666 matched 4 archived=2026-12-21 priorState=NOT_YET_RECRUITING priorCount=64 phases=same primaryMeasureTime=same priorType=ESTIMATED planned=64 recruitment=NOT_YET_RECRUITING studyFirstPostDateStruct=2026-12-10 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:48.894Z",
+              "checked_at": "2027-01-01T14:15:48.894Z"
+            },
+            {
+              "id": "20270101-ct-NCT05643118",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT05643118",
+              "terms": [
+                "NCT05643118",
+                "OLX10212",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT05643118 matched 4 archived=noDatedMatch actual=21 recruitment=COMPLETED studyFirstPostDateStruct=2022-12-08 lastUpdatePostDateStruct=2025-12-11 2027-01-01T14:15:49.256Z",
+              "checked_at": "2027-01-01T14:15:49.256Z"
+            },
+            {
+              "id": "20270101-ct-NCT07327359",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT07327359",
+              "terms": [
+                "NCT07327359",
+                "OLX72021",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT07327359 matched 4 archived=noDatedMatch planned=158 recruitment=RECRUITING studyFirstPostDateStruct=2026-01-08 lastUpdatePostDateStruct=2026-12-21 2027-01-01T14:15:49.597Z",
+              "checked_at": "2027-01-01T14:15:49.597Z"
+            },
+            {
+              "id": "20270101-ct-NCT06410924",
+              "url": "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
+              "terms": [
+                "NCT06410924",
+                "DD01",
+                "studyFirstPostDateStruct",
+                "lastUpdatePostDateStruct"
+              ],
+              "job_id": 164588022707,
+              "evidence": "20270101-ct-NCT06410924 matched 4 archived=noDatedMatch actual=67 recruitment=COMPLETED studyFirstPostDateStruct=2024-05-13 lastUpdatePostDateStruct=2026-05-01 2027-01-01T14:15:49.918Z",
+              "checked_at": "2027-01-01T14:15:49.918Z"
+            },
+            {
+              "id": "20270101-window-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.064Z",
+              "checked_at": "2027-01-01T14:16:29.064Z"
+            },
+            {
+              "id": "20270101-window-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D&query.cond=Obesity%20OR%20MASLD%20OR%20MASH%20OR%20diabetes%20OR%20cardiovascular%20OR%20chronic%20kidney%20disease%20OR%20macular%20degeneration%20OR%20glaucoma%20OR%20dry%20eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.313Z",
+              "checked_at": "2027-01-01T14:16:29.313Z"
+            },
+            {
+              "id": "20270101-window-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B12%2F30%2F2026%2C%2001%2F01%2F2027%5D%20AND%20(OLX10212%20OR%20OLX702A%20OR%20OLX72021%20OR%20DD01%20OR%20DD18%20OR%20zabopegdutide%20OR%20berobenatide%20OR%20PF-08653944%20OR%20YP05002%20OR%20resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588263609,
+              "evidence": "20270101-window-2 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:16:29.549Z",
+              "checked_at": "2027-01-01T14:16:29.549Z"
+            },
+            {
+              "id": "20270101-ct-control-0",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.132Z",
+              "checked_at": "2027-01-01T14:17:14.132Z"
+            },
+            {
+              "id": "20270101-ct-control-1",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T14:17:14.739Z",
+              "checked_at": "2027-01-01T14:17:14.739Z"
+            },
+            {
+              "id": "20270101-ct-control-2",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07311850"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-2 matched 3 total=1 returned=1 candidateIds=NCT07311850 2027-01-01T14:17:14.976Z",
+              "checked_at": "2027-01-01T14:17:14.976Z"
+            },
+            {
+              "id": "20270101-ct-control-3",
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "terms": [
+                "totalCount",
+                "studies",
+                "NCT07985666"
+              ],
+              "job_id": 164588483658,
+              "evidence": "20270101-ct-control-3 matched 3 total=1 returned=1 candidateIds=NCT07985666 2027-01-01T14:17:15.224Z",
+              "checked_at": "2027-01-01T14:17:15.224Z"
+            }
+          ],
+          "checked_at": "2027-01-01T14:17:15.224Z",
+          "reason": "공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다."
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다."
     }
   ],
   "pending_after_cutoff": [
