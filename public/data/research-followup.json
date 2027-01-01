@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:54:33Z",
+  "updated_at": "2027-01-01T13:50:38Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -12083,16 +12083,19 @@
       "report_date": "2026-12-30",
       "slot": "AM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:34:46Z",
+      "last_attempt_at": "2026-12-30T16:03:23.990Z",
       "attempted_routes": [
         "https://ddpharmatech.com/",
         "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16"
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=110",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=112"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과.",
-      "next_action": "회사 뉴스룸의 후속 자료와 공시 대조",
-      "next_retry_at": "2026-12-30T15:34:46.000Z",
-      "last_query": "NCT07575932 NCT07794774 NCT07792954 NCT07874633 NCT07823608 NCT07881757 NCT06410924 NCT08014435 DD01-DN-02"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과. 디앤디파마텍 11월 5일 자료는 DD18 파트너링 논의 계획이며 계약 체결 근거는 없습니다. DD01의 미국간학회 발표와 선정 소식은 11월 9일과 10일, 지알파 투자 소식은 11월 12일 자료로 12월 30일 신규 집계에서 제외했습니다. 서버 163390597635",
+      "next_action": "12월 후속 계약 여부를 KIND와 DART 공시로 확인",
+      "next_retry_at": "2027-01-01T13:50:38Z",
+      "last_query": "site:ddpharmatech.com 12월 2026 디앤디파마텍 DD01 DD18 공지 | 2026 December zabopegdutide news | 디앤디파마텍 2026.12.30 공시 계약 DD18 DD01"
     },
     {
       "source": "ANZCTR",
@@ -13539,16 +13542,19 @@
       "report_date": "2026-12-30",
       "slot": "PM",
       "verification_goal": "회차 내 발표 시각·기수록 여부 확인",
-      "last_attempt_at": "2026-12-30T14:34:46Z",
+      "last_attempt_at": "2026-12-30T16:03:23.990Z",
       "attempted_routes": [
         "https://ddpharmatech.com/",
         "https://clinicaltrials.gov/api/v2/studies/NCT06410924",
-        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16"
+        "https://ddpharmatech.com/en/board/board.php?bo_table=press_en&idx=16",
+        "https://ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=110",
+        "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=112"
       ],
-      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과.",
-      "next_action": "회사 뉴스룸의 후속 자료와 공시 대조",
-      "next_retry_at": "2026-12-30T15:34:46.000Z",
-      "last_query": "NCT07575932 NCT07794774 NCT07792954 NCT07874633 NCT07823608 NCT07881757 NCT06410924 NCT08014435 DD01-DN-02"
+      "evidence": "공개 웹에서 목록 또는 홈페이지 조회. 개별 발표·공고 시각과 회차별 전수 검증은 미완료. 화이자 비만 시험 6건과 GSK 에피모스퍼민 시험 1건은 저장된 기준 자료와 모집 상태·등록 인원 및 유형·단계·일차 평가변수명과 평가 시점이 같습니다. SOLIS-1은 실제 등록 940명입니다. DD01-DN-02는 67명, 완료 상태로 최종 갱신일이 5월 1일입니다. 과거 비교 자료가 없어 변경으로 집계하지 않았습니다. 공개 웹 API 판독 실패 뒤 서버에서 등록처 본문 확인. DD01 회사 자료는 웹에서 읽었으나 서버 재검증 시간 초과. 디앤디파마텍 11월 5일 자료는 DD18 파트너링 논의 계획이며 계약 체결 근거는 없습니다. DD01의 미국간학회 발표와 선정 소식은 11월 9일과 10일, 지알파 투자 소식은 11월 12일 자료로 12월 30일 신규 집계에서 제외했습니다. 서버 163390597635",
+      "next_action": "12월 후속 계약 여부를 KIND와 DART 공시로 확인",
+      "next_retry_at": "2027-01-01T13:50:38Z",
+      "last_query": "site:ddpharmatech.com 12월 2026 디앤디파마텍 DD01 DD18 공지 | 2026 December zabopegdutide news | 디앤디파마텍 2026.12.30 공시 계약 DD18 DD01"
     },
     {
       "source": "ANZCTR",

@@ -2521,6 +2521,66 @@
           "checked_at": "2026-12-30T15:54:10.616Z"
         }
       ]
+    },
+    {
+      "source": "디앤디파마텍 공식 발표",
+      "section": "news",
+      "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+      "query": "site:ddpharmatech.com 12월 2026 디앤디파마텍 DD01 DD18 공지 | 2026 December zabopegdutide news | 디앤디파마텍 2026.12.30 공시 계약 DD18 DD01",
+      "reason": "디앤디파마텍 11월 5일 자료는 DD18 파트너링 논의 계획이며 계약 체결 근거는 없습니다. DD01의 미국간학회 발표와 선정 소식은 11월 9일과 10일, 지알파 투자 소식은 11월 12일 자료로 12월 30일 신규 집계에서 제외했습니다.",
+      "checked_at": "2026-12-30T16:03:23.990Z",
+      "status": "partial",
+      "browser_job": 163390597635,
+      "checks": [
+        {
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=111",
+          "id": "20261230-dd-0",
+          "terms": [
+            "디앤디파마텍",
+            "2026.11.09",
+            "자보페그두타이드",
+            "AASLD"
+          ],
+          "evidence": "20261230-dd-0 matched 4 2026-12-30T16:03:14.791Z",
+          "checked_at": "2026-12-30T16:03:14.791Z"
+        },
+        {
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press&idx=110",
+          "id": "20261230-dd-1",
+          "terms": [
+            "디앤디파마텍",
+            "2026.11.05",
+            "UCN2",
+            "DD18"
+          ],
+          "evidence": "20261230-dd-1 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2026-12-30T16:03:18.584Z",
+          "checked_at": "2026-12-30T16:03:18.584Z"
+        },
+        {
+          "url": "https://www.ddpharmatech.com/en/board/board.php?bo_table=press&idx=112",
+          "id": "20261230-dd-2",
+          "terms": [
+            "디앤디파마텍",
+            "2026.11.10",
+            "자보페그두타이드",
+            "Best of The Liver Meeting"
+          ],
+          "evidence": "20261230-dd-2 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2026-12-30T16:03:22.193Z",
+          "checked_at": "2026-12-30T16:03:22.193Z"
+        },
+        {
+          "url": "https://ddpharmatech.com/",
+          "id": "20261230-dd-3",
+          "terms": [
+            "디앤디파마텍",
+            "2026.11.12",
+            "지알파",
+            "투자 참여"
+          ],
+          "evidence": "20261230-dd-3 matched 4 2026-12-30T16:03:23.990Z",
+          "checked_at": "2026-12-30T16:03:23.990Z"
+        }
+      ]
     }
   ],
   "section_status": {
@@ -2539,5 +2599,5 @@
     "end": "2026-12-30T07:00:00.000Z"
   },
   "status": "partial",
-  "updated_at": "2026-12-30T15:54:33Z"
+  "updated_at": "2027-01-01T13:50:38Z"
 }
