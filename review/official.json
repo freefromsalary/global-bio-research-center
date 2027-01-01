@@ -1,34 +1,41 @@
 [
   {
-    "id": "20270101-cn",
-    "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23385.html",
+    "id": "20270101-dd01",
+    "url": "https://www.ddpharmatech.com/en/m22.php",
     "terms": [
-      "2026-11-14",
+      "Zabopegdutide",
+      "DD01",
+      "MASH",
+      "Fast Track"
+    ]
+  },
+  {
+    "id": "20270101-az",
+    "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+    "terms": [
+      "R-266615",
+      "14/12/2026",
+      "Gothenburg",
+      "Metabolism"
+    ]
+  },
+  {
+    "id": "20270101-brief",
+    "url": "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html",
+    "terms": [
       "2027年1月1日",
-      "107种药品",
+      "107种",
       "3331",
-      "CAR-T"
+      "肿瘤药物31种"
     ]
   },
   {
-    "id": "20270101-pbl",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231900066",
+    "id": "20270101-notice",
+    "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_53_23387.html",
     "terms": [
-      "프레스티지바이오로직스",
-      "국내 바이오기업",
-      "2,097,400,000",
-      "2026-12-31",
-      "계속적 공시유보"
-    ]
-  },
-  {
-    "id": "20270101-ocsct",
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07548632",
-    "terms": [
-      "NCT07548632",
-      "Licaminlimab",
-      "Oculis",
-      "PREDICT-1"
+      "2027年1月1日",
+      "新版药品目录",
+      "商业健康保险"
     ]
   }
 ]
