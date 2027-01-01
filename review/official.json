@@ -1,46 +1,26 @@
 [
   {
-    "id": "20270101-kr-0",
-    "url": "https://www.epo.org/en/searching-for-patents/legal/bulletin",
-    "terms": [
-      "European Patent Bulletin",
-      "Wednesday"
-    ]
-  },
-  {
-    "id": "20270101-kr-1",
-    "url": "https://kind.krx.co.kr/disclosure/details.do?method=searchDetailsMain",
-    "terms": [
-      "상세검색",
-      "공시유형"
-    ]
-  },
-  {
-    "id": "20270101-kr-2",
-    "url": "https://www.kipris.or.kr/khome/search/searchResult.do",
-    "terms": [
-      "지식재산정보",
-      "검색"
-    ]
-  },
-  {
-    "id": "20270101-kr-3",
-    "url": "https://dart.fss.or.kr/html/search/SearchCompanyIR3_M.html?textCrpNM=%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D",
-    "terms": [
-      "디앤디파마텍",
-      "2026.12"
-    ]
-  },
-  {
-    "id": "20270101-kr-4",
-    "url": "https://dart.fss.or.kr/html/search/SearchCompanyIR3_M.html?textCrpNM=%EC%98%AC%EB%A6%AD%EC%8A%A4",
+    "id": "20270101-olix-ir",
+    "url": "https://www.olixpharma.com/ir/public_info.php",
     "terms": [
       "올릭스",
-      "2026.12"
+      "2026/12/29",
+      "증권 발행결과",
+      "임상시험 계획 승인신청",
+      "2026/12/23"
     ]
   },
   {
-    "id": "20270101-kr-5",
+    "id": "20270101-dd-ir",
+    "url": "https://www.ddpharmatech.com/m52.php",
+    "terms": [
+      "공시정보",
+      "디앤디파마텍",
+      "2026"
+    ]
+  },
+  {
+    "id": "20270101-olix-dart",
     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900251",
     "terms": [
       "올릭스",
