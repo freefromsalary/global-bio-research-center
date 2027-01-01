@@ -1,35 +1,62 @@
 [
   {
-    "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+    "id": "20270101-funding-0",
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/exhibit991-93026earningspr.htm",
     "terms": [
-      "263748",
-      "matrice extracellulaire",
-      "28 Dec 2026"
-    ],
-    "id": "20270101-skincell-0"
+      "Madrigal",
+      "Nov. 3, 2026",
+      "Rezdiffra",
+      "$431.3 million"
+    ]
   },
   {
-    "url": "https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748",
+    "id": "20270101-funding-1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm",
     "terms": [
-      "263748"
-    ],
-    "id": "20270101-skincell-1"
+      "Madrigal Pharmaceuticals",
+      "September 30, 2026",
+      "10-Q"
+    ]
   },
   {
-    "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
+    "id": "20270101-funding-2",
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
     "terms": [
-      "clonogénicité",
-      "Skin Homeostasis",
-      "Aulnay"
-    ],
-    "id": "20270101-skincell-2"
+      "Pfizer",
+      "December 15, 2026",
+      "Blackstone Life Sciences",
+      "$600 million",
+      "$1.5 billion",
+      "berobenatide"
+    ]
   },
   {
-    "url": "https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756",
+    "id": "20270101-funding-3",
+    "url": "https://www.pfizer.com/print/pdf/node/563784",
     "terms": [
-      "matrice extracellulaire",
-      "Aulnay"
-    ],
-    "id": "20270101-skincell-3"
+      "November 11, 2026",
+      "Blackstone",
+      "Pfizer",
+      "$1.5 billion",
+      "berobenatide"
+    ]
+  },
+  {
+    "id": "20270101-funding-4",
+    "url": "https://ir.madrigalpharma.com/node/17406",
+    "terms": [
+      "Madrigal",
+      "May 05, 2026",
+      "PNPLA3"
+    ]
+  },
+  {
+    "id": "20270101-funding-5",
+    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+    "terms": [
+      "December 09, 2025",
+      "YaoPharma",
+      "YP05002"
+    ]
   }
 ]
