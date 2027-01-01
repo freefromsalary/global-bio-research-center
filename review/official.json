@@ -1,27 +1,17 @@
 [
   {
-    "id": "20270101-bd-0",
-    "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-ouro-medicines-to-advance-first-in-class-t-cell-engager-program-for-autoimmune-diseases",
-    "terms": [
-      "Gilead",
-      "definitive agreement",
-      "Ouro Medicines",
-      "OM336"
-    ]
-  },
-  {
-    "id": "20270101-bd-1",
-    "url": "https://news.abbvie.com/2026-09-03-AbbVie-Completes-Acquisition-of-Apogee-Therapeutics",
+    "id": "20270101-bdalt-0",
+    "url": "https://www.prnewswire.com/news-releases/abbvie-completes-acquisition-of-apogee-therapeutics-302868995.html",
     "terms": [
       "AbbVie",
       "Apogee Therapeutics",
-      "Sept. 3, 2026",
-      "acquisition"
+      "Sep 03, 2026",
+      "Acquisition"
     ]
   },
   {
-    "id": "20270101-bd-2",
-    "url": "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-present-jp-morgan-2027-healthcare",
+    "id": "20270101-bdalt-1",
+    "url": "https://rss.globenewswire.com/news-release/2026/12/17/3423444/0/en/madrigal-pharmaceuticals-to-present-at-the-j-p-morgan-2027-healthcare-conference.html",
     "terms": [
       "Madrigal",
       "December 17, 2026",
@@ -30,28 +20,18 @@
     ]
   },
   {
-    "id": "20270101-bd-3",
-    "url": "https://ir.madrigalpharma.com/news-releases/news-release-details/madrigal-pharmaceuticals-reports-third-quarter-2026-financial",
+    "id": "20270101-bdalt-2",
+    "url": "https://www.globenewswire.com/news-release/2026/11/03/3394036/0/en/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates.html",
     "terms": [
       "Madrigal",
-      "November 3, 2026",
+      "November 03, 2026",
       "Rezdiffra",
       "431.3 million"
     ]
   },
   {
-    "id": "20270101-bd-4",
-    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-and-oxford-create-major-strategic-alliance-to-accelerate-medical-research-and-innovation/",
-    "terms": [
-      "GSK",
-      "Oxford",
-      "08 December 2026",
-      "strategic alliance"
-    ]
-  },
-  {
-    "id": "20270101-bd-5",
-    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-blackstone-life-sciences-announce-strategic",
+    "id": "20270101-bdalt-3",
+    "url": "https://www.blackstone.com/news/press/pfizer-and-blackstone-life-sciences-announce-strategic-funding-agreement-for-obesity-program/",
     "terms": [
       "Pfizer",
       "Blackstone",
@@ -61,22 +41,13 @@
     ]
   },
   {
-    "id": "20270101-bd-6",
-    "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/",
-    "terms": [
-      "GSK",
-      "07 July 2025",
-      "efimosfermin",
-      "acquisition"
-    ]
-  },
-  {
-    "id": "20270101-bd-7",
-    "url": "https://investors.gilead.com/news/news-details/2026/Gilead-Sciences-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+    "id": "20270101-bdalt-4",
+    "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results",
     "terms": [
       "Gilead",
-      "October 29, 2026",
-      "Third Quarter 2026"
+      "Third Quarter 2026",
+      "Ouro Medicines",
+      "12.4 billion"
     ]
   }
 ]
