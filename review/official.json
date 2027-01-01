@@ -1,58 +1,36 @@
 [
   {
-    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07792954-obesity-trial",
-    "id": "20270101-pfcn-0",
+    "id": "20270101-channel-0",
+    "url": "https://t.me/s/olix_official",
     "terms": [
-      "berobenatide",
-      "China",
-      "placebo",
-      "Zhenjiang"
+      "대표이사 주주서한",
+      "2027년",
+      "올릭스"
     ]
   },
   {
-    "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
-    "id": "20270101-pfcn-1",
+    "id": "20270101-channel-1",
+    "url": "https://t.me/s/olix_official",
     "terms": [
-      "berobenatide",
-      "China",
-      "placebo",
-      "Huizhou"
+      "2026_OliX 주주서한.pdf"
     ]
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
-    "id": "20270101-pfctr-0",
+    "id": "20270101-channel-2",
+    "url": "https://t.me/s/dndpharmatech",
     "terms": [
-      "NCT07792954",
-      "C6491018",
-      "China",
-      "Berobenatide"
+      "DD18",
+      "UCN2",
+      "2027년 내 IND"
     ]
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
-    "id": "20270101-pfctr-1",
+    "id": "20270101-channel-3",
+    "url": "https://t.me/s/dndpharmatech",
     "terms": [
-      "NCT07874633",
-      "C6491029",
-      "China",
-      "Berobenatide"
-    ]
-  },
-  {
-    "id": "20270101-cde",
-    "url": "https://www.chinadrugtrials.org.cn/",
-    "terms": [
-      "试验公示和查询",
-      "高级查询"
-    ]
-  },
-  {
-    "id": "20270101-cde-advanced",
-    "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
-    "terms": [
-      "登记号",
-      "试验"
+      "화이자",
+      "계약 해지를 요청한 단계",
+      "권리 귀속"
     ]
   }
 ]

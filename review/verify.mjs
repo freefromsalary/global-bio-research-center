@@ -58,7 +58,11 @@ try {
       for(const job of jobs){
         if(!/^\d{8,13}$/.test(String(job.id)))continue;
         const dates=[job.first_published,job.updated_at].map(d=>typeof d==='string'&&/^20\d\d-\d\d-\d\dT[0-9:+.Z-]+$/.test(d)?d:'unknown');
-        console.log('::notice::'+id+' listing='+job.id+' first_published='+dates[0]+' updated_at='+dates[1]+' '+new Date().toISOString());
+        if(/^https:\/\/t\.me\/s\/(olix_official|dndpharmatech)$/.test(url)&&result.startsWith('matched ')){
+    const posts=await page.locator('[data-post]').evaluateAll((nodes,terms)=>nodes.map(node=>{const key=node.getAttribute('data-post');const stamp=node.querySelector('time[datetime]')?.getAttribute('datetime');const body=node.innerText.normalize('NFKC').replace(/\s/g,'').toLowerCase();return /^(olix_official|dndpharmatech)\/\d+$/.test(key)&&/^20\d\d-\d\d-\d\dT[0-9:+.Z-]+$/.test(stamp)&&terms.every(t=>body.includes(t.normalize('NFKC').replace(/\s/g,'').toLowerCase()))?key+'@'+stamp:null}).filter(Boolean).slice(-5),terms);
+    result=posts.length?result+' datedPosts='+posts.join(','):'no dated post match';
+  }
+  console.log('::notice::'+id+' listing='+job.id+' first_published='+dates[0]+' updated_at='+dates[1]+' '+new Date().toISOString());
       }
     }
     if(["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)){
