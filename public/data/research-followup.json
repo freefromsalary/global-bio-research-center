@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:19:09Z",
+  "updated_at": "2027-01-01T15:26:11Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -14629,7 +14629,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:17:15.224Z",
+      "last_attempt_at": "2027-01-01T15:25:47.547Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://clinicaltrials.gov/study/NCT07089823",
@@ -14654,12 +14654,13 @@
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
-        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+        "https://clinicaltrials.gov/api/v2/version"
       ],
-      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658",
-      "next_action": "등록처 최신 반영일을 확인하고 12월 30일 이후 최초 공개·결과 공개를 재조회. 국가별 원문 병행.",
-      "next_retry_at": "2027-01-01T15:17:40.000Z",
-      "last_query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658 공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다. 서버 164613395070",
+      "next_action": "미국 등록처 dataTimestamp가 갱신되면 해당 기간 최초 공개·결과·변경을 다시 비교하고 그 전에는 타국 등록처를 우선 확인",
+      "next_retry_at": "2027-01-01T16:26:11.000Z",
+      "last_query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체"
     },
     {
       "id": "2026-12-31-AM-follow-4",
@@ -14832,7 +14833,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:17:15.224Z",
+      "last_attempt_at": "2027-01-01T15:25:47.547Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://clinicaltrials.gov/study/NCT07089823",
@@ -14857,12 +14858,13 @@
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
-        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+        "https://clinicaltrials.gov/api/v2/version"
       ],
-      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658",
-      "next_action": "등록처 최신 반영일을 확인하고 12월 30일 이후 최초 공개·결과 공개를 재조회. 국가별 원문 병행.",
-      "next_retry_at": "2027-01-01T15:17:40.000Z",
-      "last_query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658 공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다. 서버 164613395070",
+      "next_action": "미국 등록처 dataTimestamp가 갱신되면 해당 기간 최초 공개·결과·변경을 다시 비교하고 그 전에는 타국 등록처를 우선 확인",
+      "next_retry_at": "2027-01-01T16:26:11.000Z",
+      "last_query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체"
     },
     {
       "id": "2026-12-31-PM-follow-4",
@@ -15035,7 +15037,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:17:15.224Z",
+      "last_attempt_at": "2027-01-01T15:25:47.547Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://clinicaltrials.gov/study/NCT07089823",
@@ -15060,12 +15062,13 @@
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
-        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+        "https://clinicaltrials.gov/api/v2/version"
       ],
-      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658",
-      "next_action": "등록처 최신 반영일을 확인하고 12월 30일 이후 최초 공개·결과 공개를 재조회. 국가별 원문 병행.",
-      "next_retry_at": "2027-01-01T15:17:40.000Z",
-      "last_query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658 공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다. 서버 164613395070",
+      "next_action": "미국 등록처 dataTimestamp가 갱신되면 해당 기간 최초 공개·결과·변경을 다시 비교하고 그 전에는 타국 등록처를 우선 확인",
+      "next_retry_at": "2027-01-01T16:26:11.000Z",
+      "last_query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체"
     },
     {
       "id": "2027-01-01-AM-follow-4",
@@ -15238,7 +15241,7 @@
       "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:17:15.224Z",
+      "last_attempt_at": "2027-01-01T15:25:47.547Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://clinicaltrials.gov/study/NCT07089823",
@@ -15263,12 +15266,13 @@
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
         "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BLastUpdatePostDate%5DRANGE%5B2026-12-29%2C%202026-12-29%5D%20AND%20NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
-        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+        "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-10%2C%202026-12-10%5D%20AND%20NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+        "https://clinicaltrials.gov/api/v2/version"
       ],
-      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658",
-      "next_action": "등록처 최신 반영일을 확인하고 12월 30일 이후 최초 공개·결과 공개를 재조회. 국가별 원문 병행.",
-      "next_retry_at": "2027-01-01T15:17:40.000Z",
-      "last_query": "site:clinicaltrials.gov \"NCT07089823\" YP05002 | site:clinicaltrials.gov \"NCT07311850\" \"NCT07400653\" obesity | site:clinicaltrials.gov NCT07595549 VESPER-6 PF-08653944 | site:clinicaltrials.gov OLX10212 NCT07985666 NCT05643118 OLX72021 NCT07327359 | site:clinicaltrials.gov DD01 NCT06410924 MASLD D&D | query.term=AREA[StudyFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[12/30/2026, 01/01/2027]&query.cond=Obesity OR MASLD OR MASH OR diabetes OR cardiovascular OR chronic kidney disease OR macular degeneration OR glaucoma OR dry eye&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[12/30/2026, 01/01/2027] AND (OLX10212 OR OLX702A OR OLX72021 OR DD01 OR DD18 OR zabopegdutide OR berobenatide OR PF-08653944 OR YP05002 OR resmetirom)&countTotal=true&pageSize=100&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[ResultsFirstPostDate]RANGE[2026-12-30, 2027-01-01]&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[LastUpdatePostDate]RANGE[2026-12-29, 2026-12-29] AND NCT07311850&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType | query.term=AREA[StudyFirstPostDate]RANGE[2026-12-10, 2026-12-10] AND NCT07985666&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType"
+      "evidence": "개별 등록일과 기준자료 대조가 남아 있습니다. 공개 웹 상세는 본문 로딩 제한 또는 확인 화면이 표시돼 공식 공개 API를 서버에서 대조했습니다. 관심 임상 8건의 최종 갱신일은 모두 12월 29일 이전 또는 당일입니다. 비교 가능한 4건은 모집 상태·인원·단계·주요 평가변수와 시점이 동일했습니다. 나머지 4건은 비교 자료가 없습니다. 12월 30일~1월 1일 등록처 전체 최초 공개와 결과 최초 공개 조회가 모두 0건으로 반환되었습니다. 과거 날짜 대조 2건은 정상 조회됐으나 최신 데이터 반영 지연 가능성이 있어 재확인합니다. 서버 164588022707·164588263609·164588483658 공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다. 서버 164613395070",
+      "next_action": "미국 등록처 dataTimestamp가 갱신되면 해당 기간 최초 공개·결과·변경을 다시 비교하고 그 전에는 타국 등록처를 우선 확인",
+      "next_retry_at": "2027-01-01T16:26:11.000Z",
+      "last_query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체"
     },
     {
       "id": "2027-01-01-PM-follow-4",

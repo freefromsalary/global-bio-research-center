@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:19:09Z",
+  "updated_at": "2027-01-01T15:26:11Z",
   "status": "partial",
   "items": [
     {
@@ -13467,6 +13467,57 @@
       ],
       "checked_at": "2027-01-01T15:17:02.422Z",
       "reason": "올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다.",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "ClinicalTrials.gov 등록처 데이터 반영 시각",
+      "section": "clinical",
+      "status": "partial",
+      "url": "https://clinicaltrials.gov/api/v2/version",
+      "query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체",
+      "checks": [
+        {
+          "id": "20270101-version",
+          "url": "https://clinicaltrials.gov/api/v2/version",
+          "terms": [
+            "dataTimestamp",
+            "2026-12-29",
+            "apiVersion"
+          ],
+          "job_id": 164613395070,
+          "evidence": "20270101-version matched 3 dataTimestamp=2026-12-29T10:00:05 2027-01-01T15:25:47.044Z",
+          "checked_at": "2027-01-01T15:25:47.044Z"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "id": "20270101-recheck-0",
+          "terms": [
+            "totalCount",
+            "studies"
+          ],
+          "job_id": 164613395070,
+          "evidence": "20270101-recheck-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.323Z",
+          "checked_at": "2027-01-01T15:25:47.323Z"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+          "id": "20270101-recheck-1",
+          "terms": [
+            "totalCount",
+            "studies"
+          ],
+          "job_id": 164613395070,
+          "evidence": "20270101-recheck-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.547Z",
+          "checked_at": "2027-01-01T15:25:47.547Z"
+        }
+      ],
+      "checked_at": "2027-01-01T15:25:47.547Z",
+      "reason": "공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다.",
+      "unverified": [
+        "https://clinicaltrials.gov/api/v2/studies?sort=StudyFirstPostDate:desc&pageSize=1&fields=NCTId,StudyFirstPostDate&countTotal=true",
+        "https://clinicaltrials.gov/api/v2/studies?sort=ResultsFirstPostDate:desc&pageSize=1&fields=NCTId,ResultsFirstPostDate&countTotal=true",
+        "https://clinicaltrials.gov/api/v2/studies?sort=LastUpdatePostDate:desc&pageSize=1&fields=NCTId,LastUpdatePostDate&countTotal=true"
+      ],
       "period": "2026-12-31-AM ~ 2027-01-01-PM"
     }
   ],
@@ -29871,7 +29922,7 @@
       "report_date": "2026-12-31",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-01T15:19:09Z",
+      "updated_at": "2027-01-01T15:26:11Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -30612,15 +30663,65 @@
           ],
           "checked_at": "2027-01-01T15:17:02.422Z",
           "reason": "올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 등록처 데이터 반영 시각",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/version",
+          "query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체",
+          "checks": [
+            {
+              "id": "20270101-version",
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "dataTimestamp",
+                "2026-12-29",
+                "apiVersion"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-version matched 3 dataTimestamp=2026-12-29T10:00:05 2027-01-01T15:25:47.044Z",
+              "checked_at": "2027-01-01T15:25:47.044Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-0",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.323Z",
+              "checked_at": "2027-01-01T15:25:47.323Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-1",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.547Z",
+              "checked_at": "2027-01-01T15:25:47.547Z"
+            }
+          ],
+          "checked_at": "2027-01-01T15:25:47.547Z",
+          "reason": "공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다.",
+          "unverified": [
+            "https://clinicaltrials.gov/api/v2/studies?sort=StudyFirstPostDate:desc&pageSize=1&fields=NCTId,StudyFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=ResultsFirstPostDate:desc&pageSize=1&fields=NCTId,ResultsFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=LastUpdatePostDate:desc&pageSize=1&fields=NCTId,LastUpdatePostDate&countTotal=true"
+          ]
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
     },
     {
       "report_date": "2026-12-31",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-01T15:19:09Z",
+      "updated_at": "2027-01-01T15:26:11Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -31361,15 +31462,65 @@
           ],
           "checked_at": "2027-01-01T15:17:02.422Z",
           "reason": "올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 등록처 데이터 반영 시각",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/version",
+          "query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체",
+          "checks": [
+            {
+              "id": "20270101-version",
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "dataTimestamp",
+                "2026-12-29",
+                "apiVersion"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-version matched 3 dataTimestamp=2026-12-29T10:00:05 2027-01-01T15:25:47.044Z",
+              "checked_at": "2027-01-01T15:25:47.044Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-0",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.323Z",
+              "checked_at": "2027-01-01T15:25:47.323Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-1",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.547Z",
+              "checked_at": "2027-01-01T15:25:47.547Z"
+            }
+          ],
+          "checked_at": "2027-01-01T15:25:47.547Z",
+          "reason": "공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다.",
+          "unverified": [
+            "https://clinicaltrials.gov/api/v2/studies?sort=StudyFirstPostDate:desc&pageSize=1&fields=NCTId,StudyFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=ResultsFirstPostDate:desc&pageSize=1&fields=NCTId,ResultsFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=LastUpdatePostDate:desc&pageSize=1&fields=NCTId,LastUpdatePostDate&countTotal=true"
+          ]
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
     },
     {
       "report_date": "2027-01-01",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-01T15:19:09Z",
+      "updated_at": "2027-01-01T15:26:11Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -32110,15 +32261,65 @@
           ],
           "checked_at": "2027-01-01T15:17:02.422Z",
           "reason": "올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 등록처 데이터 반영 시각",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/version",
+          "query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체",
+          "checks": [
+            {
+              "id": "20270101-version",
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "dataTimestamp",
+                "2026-12-29",
+                "apiVersion"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-version matched 3 dataTimestamp=2026-12-29T10:00:05 2027-01-01T15:25:47.044Z",
+              "checked_at": "2027-01-01T15:25:47.044Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-0",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.323Z",
+              "checked_at": "2027-01-01T15:25:47.323Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-1",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.547Z",
+              "checked_at": "2027-01-01T15:25:47.547Z"
+            }
+          ],
+          "checked_at": "2027-01-01T15:25:47.547Z",
+          "reason": "공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다.",
+          "unverified": [
+            "https://clinicaltrials.gov/api/v2/studies?sort=StudyFirstPostDate:desc&pageSize=1&fields=NCTId,StudyFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=ResultsFirstPostDate:desc&pageSize=1&fields=NCTId,ResultsFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=LastUpdatePostDate:desc&pageSize=1&fields=NCTId,LastUpdatePostDate&countTotal=true"
+          ]
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
     },
     {
       "report_date": "2027-01-01",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-01T15:19:09Z",
+      "updated_at": "2027-01-01T15:26:11Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -32859,9 +33060,59 @@
           ],
           "checked_at": "2027-01-01T15:17:02.422Z",
           "reason": "올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 등록처 데이터 반영 시각",
+          "section": "clinical",
+          "status": "partial",
+          "url": "https://clinicaltrials.gov/api/v2/version",
+          "query": "dataTimestamp, StudyFirstPostDate 및 ResultsFirstPostDate 2026-12-30 ~ 2027-01-01 전체",
+          "checks": [
+            {
+              "id": "20270101-version",
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "dataTimestamp",
+                "2026-12-29",
+                "apiVersion"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-version matched 3 dataTimestamp=2026-12-29T10:00:05 2027-01-01T15:25:47.044Z",
+              "checked_at": "2027-01-01T15:25:47.044Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-0",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-0 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.323Z",
+              "checked_at": "2027-01-01T15:25:47.323Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
+              "id": "20270101-recheck-1",
+              "terms": [
+                "totalCount",
+                "studies"
+              ],
+              "job_id": 164613395070,
+              "evidence": "20270101-recheck-1 matched 2 total=0 returned=0 candidateIds= 2027-01-01T15:25:47.547Z",
+              "checked_at": "2027-01-01T15:25:47.547Z"
+            }
+          ],
+          "checked_at": "2027-01-01T15:25:47.547Z",
+          "reason": "공식 API와 서버 브라우저에서 확인한 데이터 기준 시각은 2026-12-29T10:00:05입니다. 12월 30일~1월 1일 최초 공개와 결과 공개 조회 모두 0건을 반환했지만 해당 기간의 데이터 반영 전이므로 신규 유무를 판단할 수 없습니다. 최신순 개별 날짜 조회는 공개 웹에서 접근하지 못했습니다.",
+          "unverified": [
+            "https://clinicaltrials.gov/api/v2/studies?sort=StudyFirstPostDate:desc&pageSize=1&fields=NCTId,StudyFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=ResultsFirstPostDate:desc&pageSize=1&fields=NCTId,ResultsFirstPostDate&countTotal=true",
+            "https://clinicaltrials.gov/api/v2/studies?sort=LastUpdatePostDate:desc&pageSize=1&fields=NCTId,LastUpdatePostDate&countTotal=true"
+          ]
         }
       ],
-      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다."
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
     }
   ],
   "pending_after_cutoff": [
