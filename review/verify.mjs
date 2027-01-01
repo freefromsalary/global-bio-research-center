@@ -166,8 +166,8 @@ try {
     const links=await page.locator('a[href]').evaluateAll(as=>as.filter(a=>/KX-826|LUNBOTINIB|D-2570|INVENTISBIO/i.test(a.innerText)).map(a=>a.href).filter(h=>/^https:\/\/(?:www1?\.hkexnews\.hk|asia\.tools\.euroland\.com)\/[a-z0-9_./-]+\.pdf$/i.test(h)).slice(0,5)).catch(()=>[]);
     result+=' links='+links.join(',');
   }
-  if(['www.uu.nl','werkenbij.amsterdamumc.org','careers.abbvie.com','careers.loreal.com','job-boards.greenhouse.io','arrowheadpharma.com','pfizer.wd1.myworkdayjobs.com','madrigalpharma.wd501.myworkdayjobs.com'].includes(new URL(url).hostname)){
-    let job=new URL(url).pathname.match(/_(JR_\d{6}|\d{7})(?:-\d+)?$/)?.[1] || new URL(url).pathname.match(/\/(\d{10,13})\/?$/)?.[1];
+  if(['www.uu.nl','werkenbij.amsterdamumc.org','careers.abbvie.com','careers.loreal.com','job-boards.greenhouse.io','arrowheadpharma.com','www.pfizer.com','pfizer.wd1.myworkdayjobs.com','madrigalpharma.wd501.myworkdayjobs.com'].includes(new URL(url).hostname)){
+    let job=new URL(url).pathname.match(/\/about\/careers\/job\/(\d{7})$/)?.[1] || new URL(url).pathname.match(/_(JR_\d{6}|\d{7})(?:-\d+)?$/)?.[1] || new URL(url).pathname.match(/\/(\d{10,13})\/?$/)?.[1];
     const body=await page.locator('body').innerText({timeout:2000}).catch(()=>'');
     const ref=body.match(/(?:reference number|job id|numéro de référence|número de referência|número de referencia)\s*:?\s*(\d{5,9})/i)?.[1];
     const date=body.match(/\b\d{1,2} [A-Za-zÀ-ÿ]{3,10} 2026\b/)?.[0];
