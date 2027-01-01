@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "report_date": "2027-01-01",
+  "slot": "PM",
+  "display_mode": "research",
+  "window": {
+    "start": "2026-12-31T23:00:00.000Z",
+    "end": "2027-01-01T07:00:00.000Z"
+  },
+  "coverage": [
+    {
+      "source": "중국 국가의료보장국 · 상하이 루이진병원",
+      "url": "https://www2.xinhuanet.com/politics/20270101/917b190dc7634e309a756c510cc0227a/c.html",
+      "section": "news",
+      "status": "ok",
+      "count": 1,
+      "checked_at": "2027-01-01T14:01:09.641Z",
+      "checks": [
+        {
+          "id": "20270101-cn",
+          "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_14_23385.html",
+          "terms": [
+            "2026-11-14",
+            "2027年1月1日",
+            "107种药品",
+            "3331",
+            "CAR-T"
+          ],
+          "job_id": 164581212031,
+          "evidence": "20270101-cn timeout 2027-01-01T13:57:12.492Z",
+          "checked_at": "2027-01-01T13:57:12.492Z"
+        },
+        {
+          "id": "20270101-notice",
+          "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_53_23387.html",
+          "terms": [
+            "2027年1月1日",
+            "新版药品目录",
+            "商业健康保险"
+          ],
+          "job_id": 164581826277,
+          "evidence": "20270101-notice matched 3 2027-01-01T13:59:28.730Z",
+          "checked_at": "2027-01-01T13:59:28.730Z"
+        },
+        {
+          "id": "20270101-brief",
+          "url": "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html",
+          "terms": [
+            "2027年1月1日",
+            "107种",
+            "3331",
+            "肿瘤药物31种"
+          ],
+          "job_id": 164581826277,
+          "evidence": "20270101-brief matched 4 2027-01-01T13:59:24.437Z",
+          "checked_at": "2027-01-01T13:59:24.437Z"
+        },
+        {
+          "id": "20270101-hubei",
+          "url": "https://news.hbtv.com.cn/p/4650913.html",
+          "terms": [
+            "2027-01-01",
+            "10:45",
+            "CAR-T",
+            "28.86",
+            "瑞基奥仑赛"
+          ],
+          "job_id": 164582549761,
+          "evidence": "20270101-hubei matched 5 2027-01-01T14:01:08.016Z",
+          "checked_at": "2027-01-01T14:01:08.016Z"
+        },
+        {
+          "id": "20270101-xin",
+          "url": "https://www2.xinhuanet.com/politics/20270101/917b190dc7634e309a756c510cc0227a/c.html",
+          "terms": [
+            "2027-01-01",
+            "10:57",
+            "瑞金医院",
+            "CAR-T",
+            "瑞基奥仑赛"
+          ],
+          "job_id": 164582549761,
+          "evidence": "20270101-xin matched 5 2027-01-01T14:01:09.641Z",
+          "checked_at": "2027-01-01T14:01:09.641Z"
+        }
+      ],
+      "reason": "1월 1일 시행과 당일 신화사 보도 시각을 기준으로 분류했다. 정책 발표는 11월 14일이다. 정부 본문과 서버의 보도 시각·금액 대조. 최초 정부 URL 시간 초과 후 시행 공문과 설명회로 대체."
+    },
+    {
+      "source": "KIND·DART·KIPRIS 검색",
+      "section": "news",
+      "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다."
+    },
+    {
+      "source": "디앤디파마텍·올릭스·LinkedIn",
+      "section": "news",
+      "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
+      "checks": [
+        {
+          "id": "20270101-dd01",
+          "url": "https://www.ddpharmatech.com/en/m22.php",
+          "terms": [
+            "Zabopegdutide",
+            "DD01",
+            "MASH",
+            "Fast Track"
+          ],
+          "job_id": 164581826277,
+          "evidence": "20270101-dd01 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-01T13:59:19.278Z",
+          "checked_at": "2027-01-01T13:59:19.278Z"
+        }
+      ],
+      "url": "https://www.ddpharmatech.com/en/m22.php"
+    },
+    {
+      "source": "화이자 및 MASH 사업개발",
+      "section": "news",
+      "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다."
+    },
+    {
+      "source": "ClinicalTrials.gov 키워드",
+      "section": "clinical",
+      "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "개별 등록일과 기준자료 대조가 남아 있습니다."
+    },
+    {
+      "source": "LinkedIn·X",
+      "section": "social",
+      "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+    },
+    {
+      "source": "공식 채용 검색",
+      "section": "social",
+      "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다.",
+      "checks": [
+        {
+          "id": "20270101-az",
+          "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+          "terms": [
+            "R-266615",
+            "14/12/2026",
+            "Gothenburg",
+            "Metabolism"
+          ],
+          "job_id": 164581826277,
+          "evidence": "20270101-az matched 4 2027-01-01T13:59:19.965Z",
+          "checked_at": "2027-01-01T13:59:19.965Z"
+        }
+      ],
+      "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+    },
+    {
+      "source": "연말·연초 공개 웹 통합 검색",
+      "query": "\"January 1, 2027\" biotech pharma approval drug announcement China NMPA after:2026-12-30 | \"December 31, 2026\" site:globenewswire.com therapeutics FDA announces after:2026-12-30 | \"December 30, 2026\" site:globenewswire.com biotech FDA clinical after:2026-12-29 | \"2026年12月31日\" 创新药 获批 公司 新药 site:hkexnews.hk | \"2027年1月1日\" 医保 创新药 药企 site:gov.cn | site:prnewswire.com \"Dec. 31, 2026\" biotechnology phase trial after:2026-12-30 | site:ir.oculis.com PREDICT-1 topline December 31 2026 licaminlimab | site:globenewswire.com \"PREDICT-1\" December 31 2026 Oculis  ET | site:ir.serestherapeutics.com strategic alternatives December 30 2026 | site:globenewswire.com \"Silexion\" first cohort dosing SIL204 december 31 ET | \"Jan. 1, 2027\" biotech China approval site:prnewswire.com before:2027-01-02 | \"2027년 1월 1일\" 약가 제약 건강보험 급여 적용 신약 after:2026-12-30 | site:hira.or.kr 키트루다 2027.1.1 피하주사 급여 2026 12 | site:mohw.go.kr 2027년 1월 1일 약제 대장암 신약 2026 12 | site:oculis.com \"PREDICT-1\" Dec 31 topline | \"December 30, 2026\" \"16:00 ET\" Seres strategic alternatives site:rss.globenewswire.com | \"December 31, 2026\" pharma partnership China approval \"HKT\" after:2026-12-30 before:2027-01-01 | site:clinicaltrials.gov \"PREDICT-1\" licaminlimab dry eye NCT | site:gov.cn \"2027年1月1日\" 国家医保局 创新药 2027-01-01 after:2026-12-31 | site:nhsa.gov.cn 2027年1月1日 新版医保目录 落地 2027-01-01 after:2026-12-31 | site:prnewswire.com \"Jan 01, 2027\" China drug innovative pharma before:2027-01-02 | site:globenewswire.com \"December 31, 2026\" \"18:00 ET\" biotech acquisition after:2026-12-30 | \"2026년 12월 31일\" 바이오 기술이전 오전 신약 식약처 after:2026-12-30 | site:nhsa.gov.cn 2026年 药品目录 1月1日起 实施 谈判 2026年12月 | site:nhsa.gov.cn \"2027年1月1日\" 目录 2026年 通知 正式执行 | \"2027-01-01\" \"医保\" 新药 落地 1月1日 记者 2027 10: after:2026-12-31 | \"2026-12-31\" \"신약\" 승인 국내 제약 공시 오전 10: site:biospectator.com OR site:dailypharm.com | \"December 31, 2026\" \"biotech\" drug \"HKT\" morning company announcement Asia licensing after:2026-12-30 | \"PREDICT-1\" \"NCT\" Oculis licaminlimab 176 | \"2027-01-01\" 医院 \"首张\" 医保 1月1日上午 CAR-T site:gov.cn OR site:edu.cn OR site:com.cn | \"2027年1月1日\" \"上午\" 医保 首张 处方 创新药 复星凯特 患者  上海 | \"December 31, 2026\" \"HKT\" pharmaceutical approval site:prnasia.com \"2026-12-31\" | \"2026-12-31\" \"新药\" 获批 12月31日上午 site:news.cn OR site:gov.cn OR site:com.cn | \"2026-12-31\" 제약 바이오 공급계약 공시 2026-12-31 오전 after:2026-12-30 | \"Jan 1, 2027\" \"pharma\" \"IST\" Indian pharma drug approval acquisition Jan 1 2027 10:00 NSE India site:business-standard.com OR site:moneycontrol.com | \"2027年1月1日\" 医保 首批  CAR-T site:fosunkitebio.com OR site:fosunpharma.com OR site:relmabio.com OR site:shanghai.gov.cn | site:nhsa.gov.cn 2027年1月1日 医保 CAR-T 浙江 首批 医院 2027年1月1日上午 | site:prnewswire.com \"Dec 31, 2026, 19:\" pharmaceutical OR biotech OR drug | site:globenewswire.com \"December 31, 2026 18:\" therapeutics OR biosciences OR pharmaceutical | \"2027年1月1日\" \"医保\" \"上午\" 首批 患者 医院 CAR-T 上海 浙江 site:news.cn OR site:cnr.cn OR site:cctv.com OR site:people.com.cn | \"2027年1月1日\" \"医保\" \"上午\" 首批 患者 医院 CAR-T 上海 浙江 site:weixin.qq.com OR site:gov.cn OR site:org.cn OR site:edu.cn | site:gov.hk 2027年1月1日 醫療 藥物 醫管局 2027年1月1日 上午 | site:gov.cn \"2027-01-01\" 药品 2027-01-01  医保 局 2027-01-01 10: | \"2027-01-01\" \"新版医保\" \"2027-01-01 09\" 实施 107 种 1月1日 after:2026-12-31 | \"2027-01-01\" \"新版医保\" \"2027-01-01 10\"  1月1日 after:2026-12-31 | \"2027-01-01\" \"新版医保\" 实施 CAR-T 上海 1月1日 11: after:2026-12-31",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "status": "partial",
+      "section": "news",
+      "reason": "12월 31일~1월 1일 공동 조사. 개별 확인한 자료만 발행. 나머지 회사별 원문 및 등록처 확인은 진행 중입니다."
+    }
+  ],
+  "items": [
+    {
+      "id": "20270101-xin",
+      "event_key": "20270101-xin",
+      "content_hash": "fnv1a:7fd1079a",
+      "report_date": "2027-01-01",
+      "slot": "PM",
+      "company": "중국 국가의료보장국 · 상하이 루이진병원",
+      "drug": "瑞基奥仑赛 · CAR-T",
+      "title": "중국 림프종 CAR-T 급여 시행, 상하이 루이진병원 첫 처방 보도",
+      "summary": "중국의 새 보험 목록 시행 첫날 루이진병원이 급여 적용 후 첫 CAR-T 처방을 발행했다고 신화사가 보도했다. 국가의료보장국은 1월 1일부터 기본보험 목록에 의약품 107종을 추가했다. 후베이성 방송이 보도한 해당 CAR-T의 협상 지급 기준은 28만 8,600위안이다. [해석] 지급 기준과 환자 본인부담액은 다르다. 실제 부담은 지역별 보장 조건에 따라 달라진다. [시점] 1월 1일 시행과 당일 신화사 보도 시각을 기준으로 분류했다. 정책 발표는 11월 14일이다. 1월 1일 밤 지연 반영.",
+      "highlight": "중국의 새 보험 목록 시행 첫날 루이진병원이 급여 적용 후 첫 CAR-T 처방을 발행했다고 신화사가 보도했다.",
+      "section": "news",
+      "kind": "company_news",
+      "tags": [
+        "중국 국가의료보장국 · 상하이 루이진병원",
+        "瑞基奥仑赛 · CAR-T",
+        "산업 뉴스"
+      ],
+      "sources": [
+        {
+          "label": "신화사 · 현장 보도",
+          "url": "https://www2.xinhuanet.com/politics/20270101/917b190dc7634e309a756c510cc0227a/c.html"
+        },
+        {
+          "label": "국가의료보장국 시행 공문",
+          "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_53_23387.html"
+        },
+        {
+          "label": "정부 설명회",
+          "url": "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html"
+        },
+        {
+          "label": "후베이 방송",
+          "url": "https://news.hbtv.com.cn/p/4650913.html"
+        }
+      ],
+      "published_at": "2027-01-01T02:57:20Z",
+      "collected_at": "2027-01-01T14:01:09.641Z",
+      "nct": null,
+      "infographic": null,
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 164582549761,
+        "reviewed_at": "2027-01-01T14:01:09.641Z"
+      },
+      "research": {
+        "category": "산업 뉴스",
+        "topics": [],
+        "priority": 15
+      }
+    }
+  ],
+  "section_status": {
+    "news": {
+      "message": "원문 대조 후 수록 1건. 추가 출처 확인 중입니다."
+    },
+    "clinical": {
+      "message": "원문 대조 후 수록 0건. 추가 출처 확인 중입니다."
+    },
+    "social": {
+      "message": "원문 대조 후 수록 0건. 회사별 공고와 최초 게시일 추가 확인 중입니다."
+    }
+  },
+  "status": "partial",
+  "updated_at": "2027-01-01T14:02:29Z"
+}

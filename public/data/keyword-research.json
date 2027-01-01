@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T13:50:38Z",
+  "updated_at": "2027-01-01T14:02:29Z",
   "status": "partial",
   "items": [
     {
@@ -12665,6 +12665,93 @@
         "AM",
         "PM"
       ]
+    },
+    {
+      "source": "KIND·DART·KIPRIS 검색",
+      "section": "news",
+      "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다.",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "디앤디파마텍·올릭스·LinkedIn",
+      "section": "news",
+      "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
+      "checks": [
+        {
+          "id": "20270101-dd01",
+          "url": "https://www.ddpharmatech.com/en/m22.php",
+          "terms": [
+            "Zabopegdutide",
+            "DD01",
+            "MASH",
+            "Fast Track"
+          ],
+          "job_id": 164581826277,
+          "evidence": "20270101-dd01 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-01T13:59:19.278Z",
+          "checked_at": "2027-01-01T13:59:19.278Z"
+        }
+      ],
+      "url": "https://www.ddpharmatech.com/en/m22.php",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "화이자 및 MASH 사업개발",
+      "section": "news",
+      "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다.",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "ClinicalTrials.gov 키워드",
+      "section": "clinical",
+      "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "개별 등록일과 기준자료 대조가 남아 있습니다.",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "LinkedIn·X",
+      "section": "social",
+      "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
+    },
+    {
+      "source": "공식 채용 검색",
+      "section": "social",
+      "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
+      "status": "partial",
+      "checked_at": "2027-01-01T14:02:29Z",
+      "reason": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다.",
+      "checks": [
+        {
+          "id": "20270101-az",
+          "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+          "terms": [
+            "R-266615",
+            "14/12/2026",
+            "Gothenburg",
+            "Metabolism"
+          ],
+          "job_id": 164581826277,
+          "evidence": "20270101-az matched 4 2027-01-01T13:59:19.965Z",
+          "checked_at": "2027-01-01T13:59:19.965Z"
+        }
+      ],
+      "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+      "period": "2026-12-31-AM ~ 2027-01-01-PM"
     }
   ],
   "sessions": [
@@ -28858,6 +28945,366 @@
       "updated_at": "2026-12-29T15:11:49Z",
       "status": "partial",
       "summary": "올릭스 OLX10212 미국 2a상 계획 승인 공시와 한국 신청을 한 건으로 묶었습니다. 올릭스 OLX702A 임상보고서 수령 소식과 호주 등록 기록은 기존 자료로 확인했습니다. 디앤디파마텍의 학회 자료도 중복 제외했습니다. 화이자와 MASH 제휴, 국내 공시·특허 상세는 추가 확인 중입니다. 올릭스 호주 등록 2건과 미국 등록처 3건의 마지막 갱신일은 모두 12월 29일 이전으로 확인했습니다. 화이자 VESPER-6의 일본·미국 등록번호를 시험계획서 번호로 연결했습니다. 일본의 이전 모집 계획은 신규 소식에서 제외했습니다."
+    },
+    {
+      "report_date": "2026-12-31",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2027-01-01T14:02:29Z",
+      "coverage": [
+        {
+          "source": "KIND·DART·KIPRIS 검색",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다."
+        },
+        {
+          "source": "디앤디파마텍·올릭스·LinkedIn",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
+          "checks": [
+            {
+              "id": "20270101-dd01",
+              "url": "https://www.ddpharmatech.com/en/m22.php",
+              "terms": [
+                "Zabopegdutide",
+                "DD01",
+                "MASH",
+                "Fast Track"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-dd01 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-01T13:59:19.278Z",
+              "checked_at": "2027-01-01T13:59:19.278Z"
+            }
+          ],
+          "url": "https://www.ddpharmatech.com/en/m22.php"
+        },
+        {
+          "source": "화이자 및 MASH 사업개발",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 키워드",
+          "section": "clinical",
+          "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "개별 등록일과 기준자료 대조가 남아 있습니다."
+        },
+        {
+          "source": "LinkedIn·X",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
+          "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        },
+        {
+          "source": "공식 채용 검색",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다.",
+          "checks": [
+            {
+              "id": "20270101-az",
+              "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+              "terms": [
+                "R-266615",
+                "14/12/2026",
+                "Gothenburg",
+                "Metabolism"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-az matched 4 2027-01-01T13:59:19.965Z",
+              "checked_at": "2027-01-01T13:59:19.965Z"
+            }
+          ],
+          "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        }
+      ],
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
+    },
+    {
+      "report_date": "2026-12-31",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2027-01-01T14:02:29Z",
+      "coverage": [
+        {
+          "source": "KIND·DART·KIPRIS 검색",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다."
+        },
+        {
+          "source": "디앤디파마텍·올릭스·LinkedIn",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
+          "checks": [
+            {
+              "id": "20270101-dd01",
+              "url": "https://www.ddpharmatech.com/en/m22.php",
+              "terms": [
+                "Zabopegdutide",
+                "DD01",
+                "MASH",
+                "Fast Track"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-dd01 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-01T13:59:19.278Z",
+              "checked_at": "2027-01-01T13:59:19.278Z"
+            }
+          ],
+          "url": "https://www.ddpharmatech.com/en/m22.php"
+        },
+        {
+          "source": "화이자 및 MASH 사업개발",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 키워드",
+          "section": "clinical",
+          "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "개별 등록일과 기준자료 대조가 남아 있습니다."
+        },
+        {
+          "source": "LinkedIn·X",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
+          "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        },
+        {
+          "source": "공식 채용 검색",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다.",
+          "checks": [
+            {
+              "id": "20270101-az",
+              "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+              "terms": [
+                "R-266615",
+                "14/12/2026",
+                "Gothenburg",
+                "Metabolism"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-az matched 4 2027-01-01T13:59:19.965Z",
+              "checked_at": "2027-01-01T13:59:19.965Z"
+            }
+          ],
+          "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        }
+      ],
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
+    },
+    {
+      "report_date": "2027-01-01",
+      "slot": "AM",
+      "status": "partial",
+      "updated_at": "2027-01-01T14:02:29Z",
+      "coverage": [
+        {
+          "source": "KIND·DART·KIPRIS 검색",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다."
+        },
+        {
+          "source": "디앤디파마텍·올릭스·LinkedIn",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
+          "checks": [
+            {
+              "id": "20270101-dd01",
+              "url": "https://www.ddpharmatech.com/en/m22.php",
+              "terms": [
+                "Zabopegdutide",
+                "DD01",
+                "MASH",
+                "Fast Track"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-dd01 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-01T13:59:19.278Z",
+              "checked_at": "2027-01-01T13:59:19.278Z"
+            }
+          ],
+          "url": "https://www.ddpharmatech.com/en/m22.php"
+        },
+        {
+          "source": "화이자 및 MASH 사업개발",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 키워드",
+          "section": "clinical",
+          "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "개별 등록일과 기준자료 대조가 남아 있습니다."
+        },
+        {
+          "source": "LinkedIn·X",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
+          "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        },
+        {
+          "source": "공식 채용 검색",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다.",
+          "checks": [
+            {
+              "id": "20270101-az",
+              "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+              "terms": [
+                "R-266615",
+                "14/12/2026",
+                "Gothenburg",
+                "Metabolism"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-az matched 4 2027-01-01T13:59:19.965Z",
+              "checked_at": "2027-01-01T13:59:19.965Z"
+            }
+          ],
+          "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        }
+      ],
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
+    },
+    {
+      "report_date": "2027-01-01",
+      "slot": "PM",
+      "status": "partial",
+      "updated_at": "2027-01-01T14:02:29Z",
+      "coverage": [
+        {
+          "source": "KIND·DART·KIPRIS 검색",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다."
+        },
+        {
+          "source": "디앤디파마텍·올릭스·LinkedIn",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다.",
+          "checks": [
+            {
+              "id": "20270101-dd01",
+              "url": "https://www.ddpharmatech.com/en/m22.php",
+              "terms": [
+                "Zabopegdutide",
+                "DD01",
+                "MASH",
+                "Fast Track"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-dd01 matched 4 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-01T13:59:19.278Z",
+              "checked_at": "2027-01-01T13:59:19.278Z"
+            }
+          ],
+          "url": "https://www.ddpharmatech.com/en/m22.php"
+        },
+        {
+          "source": "화이자 및 MASH 사업개발",
+          "section": "news",
+          "query": "after:2026-12-30 before:2027-01-02 Pfizer obesity berobenatide oral acquisition GSK Gilead AbbVie Madrigal MASH license",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "기존 자료와 구별되는 신규 계약 및 개발 변경은 추가 대조가 필요합니다."
+        },
+        {
+          "source": "ClinicalTrials.gov 키워드",
+          "section": "clinical",
+          "query": "after:2026-12-30 before:2027-01-02 site:clinicaltrials.gov berobenatide DD01 OLX702A MASH obesity trials",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "개별 등록일과 기준자료 대조가 남아 있습니다."
+        },
+        {
+          "source": "LinkedIn·X",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "로레알 피부 생물학 채용 링크는 본문 미확인입니다.",
+          "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117"
+        },
+        {
+          "source": "공식 채용 검색",
+          "section": "social",
+          "query": "after:2026-12-30 before:2027-01-02 site:careers.loreal.com OR site:careers.lilly.com OR site:careers.roche.com OR site:jobs.sanofi.com OR site:careers.astrazeneca.com scientist organoid obesity retina",
+          "status": "partial",
+          "checked_at": "2027-01-01T14:02:29Z",
+          "reason": "아스트라제네카 대사 연구직 R-266615의 표시일은 12월 14일입니다. 이번 기간 신규에서 제외했습니다.",
+          "checks": [
+            {
+              "id": "20270101-az",
+              "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/",
+              "terms": [
+                "R-266615",
+                "14/12/2026",
+                "Gothenburg",
+                "Metabolism"
+              ],
+              "job_id": 164581826277,
+              "evidence": "20270101-az matched 4 2027-01-01T13:59:19.965Z",
+              "checked_at": "2027-01-01T13:59:19.965Z"
+            }
+          ],
+          "url": "https://careers.astrazeneca.com/job/gothenburg/principal-scientist-metabolism-bioscience-research-cvrm/7684/104643827952/"
+        }
+      ],
+      "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다."
     }
   ],
   "pending_after_cutoff": [
