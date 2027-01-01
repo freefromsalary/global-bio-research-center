@@ -1,57 +1,23 @@
 [
   {
-    "id": "20270101-org-0",
-    "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/research-technician-in-pluripotent-cell-culture-and-pancreatic-islets",
-    "terms": [
-      "Research Technician",
-      "Pancreatic islets",
-      "7 January 2027",
-      "organoid"
-    ]
-  },
-  {
-    "id": "20270101-org-1",
-    "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/unravelling-intracellular-lipid-trafficking-in-alzheimers-disease-astrocytes-",
-    "terms": [
-      "lipid trafficking",
-      "astrocytes",
-      "8 January 2027"
-    ]
-  },
-  {
-    "id": "20270101-org-2",
+    "id": "20270101-umc-liver",
     "url": "https://werkenbij.amsterdamumc.org/en/vacatures/research/tenure-track-assistant-professor-in-liver-research",
     "terms": [
+      "Amsterdam UMC",
       "Liver Research",
-      "Metabolic liver diseases",
+      "organoid technology",
+      "PhD degree",
       "29 January 2027"
     ]
   },
   {
-    "id": "20270101-org-3",
-    "url": "https://careers.abbvie.com/en/job/senior-scientist-quantitative-bioimaging-in-worcester-ma-jid-33317",
+    "id": "20270101-abb-alt",
+    "url": "https://careers.abbvie.com/en/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556",
     "terms": [
-      "R00150661",
-      "Quantitative Bioimaging",
-      "Worcester"
-    ]
-  },
-  {
-    "id": "20270101-org-4",
-    "url": "https://careers.abbvie.com/job/senior-scientist-functional-reprogramming-in-oxford-england-jid-29556",
-    "terms": [
+      "AbbVie",
       "R00146327",
       "Functional Reprogramming",
       "organoids"
-    ]
-  },
-  {
-    "id": "20270101-org-5",
-    "url": "https://jobs.csiro.au/go/Science/7829200/",
-    "terms": [
-      "Science",
-      "Research Scientists",
-      "104329"
     ]
   }
 ]
