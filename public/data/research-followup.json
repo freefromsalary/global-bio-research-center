@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:26:11Z",
+  "updated_at": "2027-01-01T15:36:58Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -14671,19 +14671,21 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:34.215Z",
+      "last_attempt_at": "2027-01-01T15:36:36.977Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
         "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
-        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568",
+        "https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748",
+        "https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
-      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139 로레알 263748은 세포외기질 모델 연구직으로 지원 링크의 번호와 일치합니다. 최초 게시 데이터는 12월 10일이며 화면에는 28일로 표시됩니다. LinkedIn 검색에서 4501817117은 피부세포의 집락 형성 능력 예측, 4500695756은 세포외기질 연구로 나타나 두 공고를 구분했습니다. LinkedIn 본문은 요청 제한(429), 지원 페이지는 접근 제한(403)으로 4501817117의 회사 공고 번호와 게시일은 확인하지 못했습니다. 서버 164617457995",
+      "next_action": "로레알 현지 채용 목록에서 clonogénicité, Skin Homeostasis & Longevity 및 고속 이미징 직무의 고유 번호·게시일 확인. 263748과 병합하지 않음.",
+      "next_retry_at": "2027-01-01T16:36:58.000Z",
+      "last_query": "\"4501817117\" L’Oréal biologie peau Aulnay | site:careers.loreal.com \"biologie peau\" ingénieur de recherche décembre 2026 | \"Ingénieur.e de recherche\" \"Biologie Peau\" L’Oréal Aulnay 2026 fibrose offre référence | site:careers.loreal.com \"skin biology\" research engineer Aulnay december 2026 | site:careers.loreal.com \"Aulnay\" \"biologie\" \"peau\" CDD recherche in vitro 2026 décembre after:2026-12-15 | site:careers.loreal.com skin biology cell culture hair follicles research scientist after:2026-12-23 | site:linkedin.com/jobs/view \"biologie peau\" L’Oréal CDD matrice 2026 | site:careers.loreal.com recherche \"biologie\" \"Cheveu\" stage décembre 2026 | site:careers.loreal.com \"clonogénicité\" \"Skin\" | \"criblage prédictif de la clonogénicité\" L’Oréal emploi 2026 Aulnay | site:careers.loreal.com \"Skin Homeostasis\" \"Longevity\" ingénieur 2026 | site:careers.loreal.com \"Biologie Peau\" Aulnay \"imagerie\""
     },
     {
       "id": "2026-12-31-AM-follow-5",
@@ -14875,19 +14877,21 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:34.215Z",
+      "last_attempt_at": "2027-01-01T15:36:36.977Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
         "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
-        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568",
+        "https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748",
+        "https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
-      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139 로레알 263748은 세포외기질 모델 연구직으로 지원 링크의 번호와 일치합니다. 최초 게시 데이터는 12월 10일이며 화면에는 28일로 표시됩니다. LinkedIn 검색에서 4501817117은 피부세포의 집락 형성 능력 예측, 4500695756은 세포외기질 연구로 나타나 두 공고를 구분했습니다. LinkedIn 본문은 요청 제한(429), 지원 페이지는 접근 제한(403)으로 4501817117의 회사 공고 번호와 게시일은 확인하지 못했습니다. 서버 164617457995",
+      "next_action": "로레알 현지 채용 목록에서 clonogénicité, Skin Homeostasis & Longevity 및 고속 이미징 직무의 고유 번호·게시일 확인. 263748과 병합하지 않음.",
+      "next_retry_at": "2027-01-01T16:36:58.000Z",
+      "last_query": "\"4501817117\" L’Oréal biologie peau Aulnay | site:careers.loreal.com \"biologie peau\" ingénieur de recherche décembre 2026 | \"Ingénieur.e de recherche\" \"Biologie Peau\" L’Oréal Aulnay 2026 fibrose offre référence | site:careers.loreal.com \"skin biology\" research engineer Aulnay december 2026 | site:careers.loreal.com \"Aulnay\" \"biologie\" \"peau\" CDD recherche in vitro 2026 décembre after:2026-12-15 | site:careers.loreal.com skin biology cell culture hair follicles research scientist after:2026-12-23 | site:linkedin.com/jobs/view \"biologie peau\" L’Oréal CDD matrice 2026 | site:careers.loreal.com recherche \"biologie\" \"Cheveu\" stage décembre 2026 | site:careers.loreal.com \"clonogénicité\" \"Skin\" | \"criblage prédictif de la clonogénicité\" L’Oréal emploi 2026 Aulnay | site:careers.loreal.com \"Skin Homeostasis\" \"Longevity\" ingénieur 2026 | site:careers.loreal.com \"Biologie Peau\" Aulnay \"imagerie\""
     },
     {
       "id": "2026-12-31-PM-follow-5",
@@ -15079,19 +15083,21 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:34.215Z",
+      "last_attempt_at": "2027-01-01T15:36:36.977Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
         "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
-        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568",
+        "https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748",
+        "https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
-      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139 로레알 263748은 세포외기질 모델 연구직으로 지원 링크의 번호와 일치합니다. 최초 게시 데이터는 12월 10일이며 화면에는 28일로 표시됩니다. LinkedIn 검색에서 4501817117은 피부세포의 집락 형성 능력 예측, 4500695756은 세포외기질 연구로 나타나 두 공고를 구분했습니다. LinkedIn 본문은 요청 제한(429), 지원 페이지는 접근 제한(403)으로 4501817117의 회사 공고 번호와 게시일은 확인하지 못했습니다. 서버 164617457995",
+      "next_action": "로레알 현지 채용 목록에서 clonogénicité, Skin Homeostasis & Longevity 및 고속 이미징 직무의 고유 번호·게시일 확인. 263748과 병합하지 않음.",
+      "next_retry_at": "2027-01-01T16:36:58.000Z",
+      "last_query": "\"4501817117\" L’Oréal biologie peau Aulnay | site:careers.loreal.com \"biologie peau\" ingénieur de recherche décembre 2026 | \"Ingénieur.e de recherche\" \"Biologie Peau\" L’Oréal Aulnay 2026 fibrose offre référence | site:careers.loreal.com \"skin biology\" research engineer Aulnay december 2026 | site:careers.loreal.com \"Aulnay\" \"biologie\" \"peau\" CDD recherche in vitro 2026 décembre after:2026-12-15 | site:careers.loreal.com skin biology cell culture hair follicles research scientist after:2026-12-23 | site:linkedin.com/jobs/view \"biologie peau\" L’Oréal CDD matrice 2026 | site:careers.loreal.com recherche \"biologie\" \"Cheveu\" stage décembre 2026 | site:careers.loreal.com \"clonogénicité\" \"Skin\" | \"criblage prédictif de la clonogénicité\" L’Oréal emploi 2026 Aulnay | site:careers.loreal.com \"Skin Homeostasis\" \"Longevity\" ingénieur 2026 | site:careers.loreal.com \"Biologie Peau\" Aulnay \"imagerie\""
     },
     {
       "id": "2027-01-01-AM-follow-5",
@@ -15283,19 +15289,21 @@
       "query": "after:2026-12-30 before:2027-01-02 site:linkedin.com OR site:x.com biotech skin hair organoid research vacancy jobs",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:34.215Z",
+      "last_attempt_at": "2027-01-01T15:36:36.977Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
         "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
         "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
-        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568"
+        "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568",
+        "https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748",
+        "https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756"
       ],
-      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139",
-      "next_action": "LinkedIn 4501817117과 동일한 로레알 직무번호를 회사 지원 페이지에서 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:careers.loreal.com \"Biologie Peau\" \"Ingénieur\" Aulnay 2026 | site:careers.loreal.com \"Skin Biology\" research engineer Aulnay 2026 skin models | \"Ingénieur(e) de Recherche - Biologie Peau\" L’Oréal Aulnay recherche modèle ref | site:careers.loreal.com \"biologie\" \"peau\" Aulnay modèles cutanés"
+      "evidence": "로레알 피부 생물학 채용 링크는 본문 미확인입니다. 프랑스 피부 섬유화·노화 연구직 263748은 2D·3D 피부 모델과 세포외기질 분석 경험을 요구합니다. 공식 영문·불문 페이지의 게시 데이터는 12월 10일, 화면 날짜는 12월 28일입니다. 수정일은 불명확합니다. 117개 회차에 없었으나 과거 공고로 제외했습니다. LinkedIn 피부 생물학 직무와 동일한지는 미확인입니다. 싱가포르 259001·259121은 웹에서 12월 2일로 표시됐으나 서버는 404를 반환했습니다. 서버 164584492139 로레알 263748은 세포외기질 모델 연구직으로 지원 링크의 번호와 일치합니다. 최초 게시 데이터는 12월 10일이며 화면에는 28일로 표시됩니다. LinkedIn 검색에서 4501817117은 피부세포의 집락 형성 능력 예측, 4500695756은 세포외기질 연구로 나타나 두 공고를 구분했습니다. LinkedIn 본문은 요청 제한(429), 지원 페이지는 접근 제한(403)으로 4501817117의 회사 공고 번호와 게시일은 확인하지 못했습니다. 서버 164617457995",
+      "next_action": "로레알 현지 채용 목록에서 clonogénicité, Skin Homeostasis & Longevity 및 고속 이미징 직무의 고유 번호·게시일 확인. 263748과 병합하지 않음.",
+      "next_retry_at": "2027-01-01T16:36:58.000Z",
+      "last_query": "\"4501817117\" L’Oréal biologie peau Aulnay | site:careers.loreal.com \"biologie peau\" ingénieur de recherche décembre 2026 | \"Ingénieur.e de recherche\" \"Biologie Peau\" L’Oréal Aulnay 2026 fibrose offre référence | site:careers.loreal.com \"skin biology\" research engineer Aulnay december 2026 | site:careers.loreal.com \"Aulnay\" \"biologie\" \"peau\" CDD recherche in vitro 2026 décembre after:2026-12-15 | site:careers.loreal.com skin biology cell culture hair follicles research scientist after:2026-12-23 | site:linkedin.com/jobs/view \"biologie peau\" L’Oréal CDD matrice 2026 | site:careers.loreal.com recherche \"biologie\" \"Cheveu\" stage décembre 2026 | site:careers.loreal.com \"clonogénicité\" \"Skin\" | \"criblage prédictif de la clonogénicité\" L’Oréal emploi 2026 Aulnay | site:careers.loreal.com \"Skin Homeostasis\" \"Longevity\" ingénieur 2026 | site:careers.loreal.com \"Biologie Peau\" Aulnay \"imagerie\""
     },
     {
       "id": "2027-01-01-PM-follow-5",

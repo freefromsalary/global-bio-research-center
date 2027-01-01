@@ -1719,6 +1719,62 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 게시판·개별 공고·최초 게시 시각을 격리 브라우저로 대조"
+    },
+    {
+      "source": "로레알 피부생물학 연구직 비교",
+      "section": "social",
+      "status": "partial",
+      "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+      "query": "\"4501817117\" L’Oréal biologie peau Aulnay | site:careers.loreal.com \"biologie peau\" ingénieur de recherche décembre 2026 | \"Ingénieur.e de recherche\" \"Biologie Peau\" L’Oréal Aulnay 2026 fibrose offre référence | site:careers.loreal.com \"skin biology\" research engineer Aulnay december 2026 | site:careers.loreal.com \"Aulnay\" \"biologie\" \"peau\" CDD recherche in vitro 2026 décembre after:2026-12-15 | site:careers.loreal.com skin biology cell culture hair follicles research scientist after:2026-12-23 | site:linkedin.com/jobs/view \"biologie peau\" L’Oréal CDD matrice 2026 | site:careers.loreal.com recherche \"biologie\" \"Cheveu\" stage décembre 2026 | site:careers.loreal.com \"clonogénicité\" \"Skin\" | \"criblage prédictif de la clonogénicité\" L’Oréal emploi 2026 Aulnay | site:careers.loreal.com \"Skin Homeostasis\" \"Longevity\" ingénieur 2026 | site:careers.loreal.com \"Biologie Peau\" Aulnay \"imagerie\"",
+      "checks": [
+        {
+          "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
+          "terms": [
+            "263748",
+            "matrice extracellulaire",
+            "28 Dec 2026"
+          ],
+          "id": "20270101-skincell-0",
+          "job_id": 164617457995,
+          "evidence": "20270101-skincell-0 matched 3 date=28 Dec 2026 datePosted=2026-12-10 ref=263748 reports=117 first=none 2027-01-01T15:36:36.352Z",
+          "checked_at": "2027-01-01T15:36:36.352Z"
+        },
+        {
+          "url": "https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748",
+          "terms": [
+            "263748"
+          ],
+          "id": "20270101-skincell-1",
+          "job_id": 164617457995,
+          "evidence": "20270101-skincell-1 HTTP 403 2027-01-01T15:36:36.596Z",
+          "checked_at": "2027-01-01T15:36:36.596Z"
+        },
+        {
+          "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
+          "terms": [
+            "clonogénicité",
+            "Skin Homeostasis",
+            "Aulnay"
+          ],
+          "id": "20270101-skincell-2",
+          "job_id": 164617457995,
+          "evidence": "20270101-skincell-2 HTTP 429 2027-01-01T15:36:36.800Z",
+          "checked_at": "2027-01-01T15:36:36.800Z"
+        },
+        {
+          "url": "https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756",
+          "terms": [
+            "matrice extracellulaire",
+            "Aulnay"
+          ],
+          "id": "20270101-skincell-3",
+          "job_id": 164617457995,
+          "evidence": "20270101-skincell-3 HTTP 429 2027-01-01T15:36:36.977Z",
+          "checked_at": "2027-01-01T15:36:36.977Z"
+        }
+      ],
+      "checked_at": "2027-01-01T15:36:36.977Z",
+      "reason": "로레알 263748은 세포외기질 모델 연구직으로 지원 링크의 번호와 일치합니다. 최초 게시 데이터는 12월 10일이며 화면에는 28일로 표시됩니다. LinkedIn 검색에서 4501817117은 피부세포의 집락 형성 능력 예측, 4500695756은 세포외기질 연구로 나타나 두 공고를 구분했습니다. LinkedIn 본문은 요청 제한(429), 지원 페이지는 접근 제한(403)으로 4501817117의 회사 공고 번호와 게시일은 확인하지 못했습니다."
     }
   ],
   "items": [
@@ -1787,5 +1843,5 @@
     }
   },
   "status": "partial",
-  "updated_at": "2027-01-01T15:30:26.063Z"
+  "updated_at": "2027-01-01T15:36:58Z"
 }
