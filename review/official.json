@@ -1,26 +1,7 @@
 [
   {
-    "id": "20270101-funding-0",
-    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/exhibit991-93026earningspr.htm",
-    "terms": [
-      "Madrigal",
-      "Nov. 3, 2026",
-      "Rezdiffra",
-      "$431.3 million"
-    ]
-  },
-  {
-    "id": "20270101-funding-1",
-    "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm",
-    "terms": [
-      "Madrigal Pharmaceuticals",
-      "September 30, 2026",
-      "10-Q"
-    ]
-  },
-  {
-    "id": "20270101-funding-2",
-    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+    "id": "20270101-iralt-0",
+    "url": "https://s206.q4cdn.com/795948973/files/doc_events/2026/Dec/15/PFE-2027-Financial-Guidance-Press-Release-FINAL.pdf",
     "terms": [
       "Pfizer",
       "December 15, 2026",
@@ -31,32 +12,34 @@
     ]
   },
   {
-    "id": "20270101-funding-3",
-    "url": "https://www.pfizer.com/print/pdf/node/563784",
+    "id": "20270101-iralt-1",
+    "url": "https://s206.q4cdn.com/795948973/files/doc_events/2026/Dec/15/Full-Year-2027-Guidance-Charts-FINAL.pdf",
     "terms": [
-      "November 11, 2026",
-      "Blackstone",
       "Pfizer",
+      "December 15, 2026",
+      "Blackstone Life Sciences",
+      "$600 million",
       "$1.5 billion",
       "berobenatide"
     ]
   },
   {
-    "id": "20270101-funding-4",
-    "url": "https://ir.madrigalpharma.com/node/17406",
+    "id": "20270101-iralt-2",
+    "url": "https://ir.madrigalpharma.com/static-files/ea470e63-adcf-42ea-9751-214c96fcb13f",
     "terms": [
-      "Madrigal",
-      "May 05, 2026",
-      "PNPLA3"
+      "Madrigal Pharmaceuticals",
+      "September 30, 2026",
+      "10-Q"
     ]
   },
   {
-    "id": "20270101-funding-5",
-    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+    "id": "20270101-iralt-3",
+    "url": "https://ir.madrigalpharma.com/node/17756",
     "terms": [
-      "December 09, 2025",
-      "YaoPharma",
-      "YP05002"
+      "Madrigal",
+      "Nov. 3, 2026",
+      "Rezdiffra",
+      "$431.3 million"
     ]
   }
 ]
