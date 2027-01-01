@@ -126,7 +126,7 @@
     {
       "id": "job-4731228005",
       "event_key": "job:nutrafol:4731228005",
-      "content_hash": "fnv1a:d583e8b9",
+      "content_hash": "fnv1a:52be18df",
       "section": "social",
       "kind": "job",
       "report_date": "2026-12-29",
@@ -135,7 +135,7 @@
       "drug": null,
       "nct": null,
       "title": "뉴트라폴, 모발 성장과 두피 건강을 연구할 세포·분자생물학 전문가 모집",
-      "summary": "[직무] 미국 원격 근무로 모발 성장에 관여하는 생물학적 표적을 발굴하고 외부 연구진과 세포·조직 및 오믹스 연구를 설계한다. [자격] 산업계 경험 3년 이상과 세포·분자생물학 전문성을 선호한다. 피부과학이나 모발 생물학 지식도 우대한다. [해석] 초기 표적 발굴과 연구 설계를 담당하며 특정 탈모 치료제의 임상 진입을 뜻하지 않는다. [시점] 최초 게시일과 수정일을 확인할 수 없어 현재 공고로만 소개한다.",
+      "summary": "[직무] 미국 원격 근무로 모발 성장에 관여하는 생물학적 표적을 발굴하고 외부 연구진과 세포·조직 및 오믹스 연구를 설계한다. [자격] 산업계 경험 3년 이상과 세포·분자생물학 전문성을 선호한다. 피부과학이나 모발 생물학 지식도 우대한다. [해석] 초기 표적 발굴과 연구 설계를 담당하며 특정 탈모 치료제의 임상 진입을 뜻하지 않는다. [시점] 미국 동부시간 9월 24일 최초 게시, 12월 23일 수정. 12월 29일에 처음 소개한 기존 공고다.",
       "highlight": "모발 성장과 두피 건강의 초기 연구 표적을 찾는 미국 원격 직무다. 세포·분자생물학과 오믹스 연구 경험이 관련된다.",
       "sources": [
         {
@@ -156,7 +156,7 @@
         "job_id": 162318986270,
         "reviewed_at": "2026-12-29T07:07:16.289Z"
       },
-      "published_at": null,
+      "published_at": "2026-09-24T15:46:46-04:00",
       "first_discovered_at": null,
       "collected_at": "2026-12-29T07:12:54Z",
       "infographic": null,
@@ -171,9 +171,9 @@
         "field": "모발·두피 연구개발",
         "expertise": "세포·분자생물학, 산업계 3년 이상 선호",
         "status": "current_opening",
-        "posted_at": null,
-        "modified_at": null,
-        "posting_date_verified": false
+        "posted_at": "2026-09-24T15:46:46-04:00",
+        "modified_at": "2026-12-23T17:15:04-05:00",
+        "posting_date_verified": true
       }
     },
     {
@@ -9179,6 +9179,45 @@
       ],
       "current_listings": 96,
       "new_in_window": 0
+    },
+    {
+      "source": "Nutrafol 4731228005",
+      "url": "https://job-boards.greenhouse.io/nutrafol/jobs/4731228005",
+      "section": "social",
+      "status": "ok",
+      "checked_at": "2027-01-01T14:47:13.118Z",
+      "checks": [
+        {
+          "id": "20270101-jobs-6",
+          "url": "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-6 matched 4 2027-01-01T14:46:25.652Z",
+          "checked_at": "2027-01-01T14:46:25.652Z",
+          "count": 6,
+          "latest_posted_at": "2026-12-21T23:55:55.000Z",
+          "latest_modified_at": "2026-12-23T22:15:04.000Z"
+        },
+        {
+          "id": "20270101-nutrafol",
+          "url": "https://job-boards.greenhouse.io/nutrafol/jobs/4731228005",
+          "terms": [
+            "Research and Innovation Scientist",
+            "Nutrafol",
+            "hair growth",
+            "scalp health"
+          ],
+          "job_id": 164599362482,
+          "evidence": "20270101-nutrafol matched 4 reports=117 first=2026-12-29-PM 2027-01-01T14:47:13.118Z",
+          "checked_at": "2027-01-01T14:47:13.118Z"
+        }
+      ],
+      "reason": "20270101-jobs-6 listing=4731228005 first_published=2026-09-24T15:46:46-04:00 updated_at=2026-12-23T17:15:04-05:00 2027-01-01T14:46:25.652Z"
     }
   ],
   "section_status": {
@@ -9193,6 +9232,6 @@
     }
   },
   "display_mode": "research",
-  "updated_at": "2026-12-30T14:53:34Z",
+  "updated_at": "2027-01-01T14:47:49Z",
   "status": "partial"
 }

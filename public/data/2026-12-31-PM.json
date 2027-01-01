@@ -49,7 +49,7 @@
   "report_date": "2026-12-31",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2027-01-01T14:39:12Z",
+  "updated_at": "2027-01-01T14:47:49Z",
   "window": {
     "start": "2026-12-30T23:00:00.000Z",
     "end": "2026-12-31T07:00:00.000Z"
@@ -1208,6 +1208,319 @@
       ],
       "checked_at": "2027-01-01T14:38:53.639Z",
       "reason": "올릭스 공식 공시 목록의 1월 1일 21시 42분 기준 최신 자료는 12월 29일 임상 정정 2건과 증권 발행결과입니다. DART 개별 공시에서 전환우선주 37만 주를 대조해 과거 자료로 제외했습니다. 디앤디파마텍 공시 목록은 날짜를 불러오지 못했습니다. KIND·KIPRIS는 검색 화면만 확인했습니다. DART 기업별 검색 결과와 EPO 권리 변동은 미확인입니다."
+    },
+    {
+      "source": "공식 채용 목록 · 게시일과 수정일 대조",
+      "section": "social",
+      "status": "partial",
+      "query": "\"31/12/2026\" site:careers.astrazeneca.com scientist OR research OR clinical | \"December 31, 2026\" site:jobs.sanofi.com OR site:careers.abbvie.com OR site:careers.lilly.com research scientist | site:job-boards.greenhouse.io \"obesity\" drug discovery scientist after:2026-12-29 before:2027-01-02 | site:jobs.boehringer-ingelheim.com \"Dec 31, 2026\" research scientist OR clinical | \"31 Dec 2026\" site:careers.loreal.com research skin OR hair OR models",
+      "checks": [
+        {
+          "id": "20270101-jobs-0",
+          "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-0 matched 4 2027-01-01T14:46:23.900Z",
+          "checked_at": "2027-01-01T14:46:23.900Z",
+          "count": 96,
+          "latest_posted_at": "2026-12-22T13:55:32.000Z",
+          "latest_modified_at": "2026-12-23T17:34:38.000Z"
+        },
+        {
+          "id": "20270101-jobs-1",
+          "url": "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-1 matched 4 2027-01-01T14:46:24.249Z",
+          "checked_at": "2027-01-01T14:46:24.249Z",
+          "count": 54,
+          "latest_posted_at": "2026-12-23T21:28:33.000Z",
+          "latest_modified_at": "2026-12-23T21:28:33.000Z"
+        },
+        {
+          "id": "20270101-jobs-2",
+          "url": "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-2 matched 4 2027-01-01T14:46:24.538Z",
+          "checked_at": "2027-01-01T14:46:24.538Z",
+          "count": 15,
+          "latest_posted_at": "2026-12-23T20:44:37.000Z",
+          "latest_modified_at": "2026-12-23T20:44:37.000Z"
+        },
+        {
+          "id": "20270101-jobs-3",
+          "url": "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-3 matched 4 2027-01-01T14:46:24.840Z",
+          "checked_at": "2027-01-01T14:46:24.840Z",
+          "count": 2,
+          "latest_posted_at": "2026-10-15T02:01:16.000Z",
+          "latest_modified_at": "2026-12-22T22:12:11.000Z"
+        },
+        {
+          "id": "20270101-jobs-4",
+          "url": "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-4 matched 4 2027-01-01T14:46:25.121Z",
+          "checked_at": "2027-01-01T14:46:25.121Z",
+          "count": 4,
+          "latest_posted_at": "2026-12-14T22:09:43.000Z",
+          "latest_modified_at": "2026-12-14T22:09:43.000Z"
+        },
+        {
+          "id": "20270101-jobs-5",
+          "url": "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-5 matched 4 2027-01-01T14:46:25.382Z",
+          "checked_at": "2027-01-01T14:46:25.382Z",
+          "count": 16,
+          "latest_posted_at": "2026-12-03T14:41:50.000Z",
+          "latest_modified_at": "2026-12-03T14:47:03.000Z"
+        },
+        {
+          "id": "20270101-jobs-6",
+          "url": "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs",
+          "terms": [
+            "jobs",
+            "first_published",
+            "updated_at",
+            "absolute_url"
+          ],
+          "job_id": 164599021290,
+          "evidence": "20270101-jobs-6 matched 4 2027-01-01T14:46:25.652Z",
+          "checked_at": "2027-01-01T14:46:25.652Z",
+          "count": 6,
+          "latest_posted_at": "2026-12-21T23:55:55.000Z",
+          "latest_modified_at": "2026-12-23T22:15:04.000Z"
+        },
+        {
+          "id": "20270101-nutrafol",
+          "url": "https://job-boards.greenhouse.io/nutrafol/jobs/4731228005",
+          "terms": [
+            "Research and Innovation Scientist",
+            "Nutrafol",
+            "hair growth",
+            "scalp health"
+          ],
+          "job_id": 164599362482,
+          "evidence": "20270101-nutrafol matched 4 reports=117 first=2026-12-29-PM 2027-01-01T14:47:13.118Z",
+          "checked_at": "2027-01-01T14:47:13.118Z"
+        },
+        {
+          "id": "20270101-madrigalboard",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "terms": [
+            "Madrigal",
+            "Search"
+          ],
+          "job_id": 164599362482,
+          "evidence": "20270101-madrigalboard HTTP 429 2027-01-01T14:47:13.500Z",
+          "checked_at": "2027-01-01T14:47:13.500Z"
+        }
+      ],
+      "visited": [
+        {
+          "source": "Arrowhead 공식 채용",
+          "url": "https://arrowheadpharma.com/en-us/careers/job-openings",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Madrigal 공식 채용",
+          "url": "https://madrigalpharma.wd501.myworkdayjobs.com/Madrigal",
+          "state": "본문 미표시·서버 429"
+        },
+        {
+          "source": "Novo 공식 채용",
+          "url": "https://www.novonordisk.com/careers.html",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Eli Lilly 공식 채용",
+          "url": "https://careers.lilly.com/us/en/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Pfizer 공식 채용",
+          "url": "https://www.pfizer.com/about/careers/join-us",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Roche 공식 채용",
+          "url": "https://careers.roche.com/global/en/search-results",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Bristol Myers Squibb 공식 채용",
+          "url": "https://careers.bms.com/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "GSK 공식 채용",
+          "url": "https://www.gsk.com/en-gb/careers/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Genentech 공식 채용",
+          "url": "https://careers.gene.com/us/en/search-results",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Alnylam Pharmaceuticals 공식 채용",
+          "url": "https://www.alnylam.com/careers#jsblk-search",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Ionis Pharmaceuticals 공식 채용",
+          "url": "https://ionis.com/careers",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Merck & Co. (MSD) 공식 채용",
+          "url": "https://jobs.merck.com/us/en",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Altimmune 공식 채용",
+          "url": "https://altimmune.com/careers/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Boehringer Ingelheim 공식 채용",
+          "url": "https://www.boehringer-ingelheim.com/careers",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "AstraZeneca 공식 채용",
+          "url": "https://careers.astrazeneca.com/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Novartis 공식 채용",
+          "url": "https://www.novartis.com/careers",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Sanofi 공식 채용",
+          "url": "https://jobs.sanofi.com/en",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Amgen 공식 채용",
+          "url": "https://careers.amgen.com/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Gilead Sciences 공식 채용",
+          "url": "https://www.gilead.com/careers",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Regeneron 공식 채용",
+          "url": "https://careers.regeneron.com/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Vertex Pharmaceuticals 공식 채용",
+          "url": "https://www.vrtx.com/careers/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Johnson & Johnson 공식 채용",
+          "url": "https://www.careers.jnj.com/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "L’Oréal 공식 연구·혁신 채용",
+          "url": "https://careers.loreal.com/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Amsterdam UMC 공식 오가노이드·종양면역 연구 채용",
+          "url": "https://werkenbij.amsterdamumc.org/en/vacancies/all-vacancies",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Utrecht University 공식 줄기세포·당뇨·오가노이드 채용",
+          "url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "CSIRO 공식 바이오 연구 채용",
+          "url": "https://jobs.csiro.au/go/Science/7829200/",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Manifold Bio 신경과학·대사 연구 채용",
+          "url": "https://job-boards.greenhouse.io/manifoldbio",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "AbbVie 공식 채용",
+          "url": "https://careers.abbvie.com/en/jobs",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Nutrafol 모발·두피 과학 연구 채용",
+          "url": "https://job-boards.greenhouse.io/nutrafol",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Superluminal Medicines 비만·대사 약리 공식 채용",
+          "url": "https://job-boards.greenhouse.io/superluminalrx",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "K18 모발·펩타이드 화학 공식 채용",
+          "url": "https://job-boards.greenhouse.io/k18inc",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "City Therapeutics siRNA 접합체 화학 공식 채용",
+          "url": "https://job-boards.greenhouse.io/citytherapeutics",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        },
+        {
+          "source": "Alnylam 공식 채용 공고 목록",
+          "url": "https://job-boards.greenhouse.io/alnylampharmaceuticals",
+          "state": "공개 웹 페이지 확인·개별 공고 별도 대조"
+        }
+      ],
+      "checked_at": "2027-01-01T14:47:13.500Z",
+      "reason": "앨나일람 96건, 애로우헤드 54건, 매니폴드바이오 15건, 슈퍼루미널 2건, K18 4건, 시티테라퓨틱스 16건, 뉴트라폴 6건의 최초 게시·수정 시각을 확인했습니다. 현재 공개된 193건 중 12월 30일 16시부터 1월 1일 16시까지 한국시간 기준 신규·수정 공고는 없었습니다. 마드리갈은 요청 제한으로 미확인입니다. 다른 회사의 개별 공고와 마감·삭제 이력은 별도 확인이 필요합니다."
     }
   ],
   "section_status": {
@@ -1218,7 +1531,7 @@
       "message": "원문 대조 후 수록 0건. 추가 출처 확인 중입니다."
     },
     "social": {
-      "message": "원문 대조 후 수록 0건. 회사별 공고와 최초 게시일 추가 확인 중입니다."
+      "message": "공식 채용 게시판 7곳의 193건에서 이 회차에 처음 게시된 공고는 없었습니다. 나머지 기업은 확인 중입니다."
     }
   }
 }
