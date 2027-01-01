@@ -1,24 +1,54 @@
 [
   {
-    "id": "20270101-hubei",
-    "url": "https://news.hbtv.com.cn/p/4650913.html",
+    "id": "20270101-skin-0",
+    "url": "https://careers.loreal.com/fr/emploi/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
     "terms": [
-      "2027-01-01",
-      "10:45",
-      "CAR-T",
-      "28.86",
-      "瑞基奥仑赛"
+      "263748",
+      "28 Dec 2026",
+      "Research Engineer",
+      "matrice extracellulaire",
+      "Aulnay-sous-Bois"
     ]
   },
   {
-    "id": "20270101-xin",
-    "url": "https://www2.xinhuanet.com/politics/20270101/917b190dc7634e309a756c510cc0227a/c.html",
+    "id": "20270101-skin-1",
+    "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
     "terms": [
-      "2027-01-01",
-      "10:57",
-      "瑞金医院",
-      "CAR-T",
-      "瑞基奥仑赛"
+      "263748",
+      "28 Dec 2026",
+      "Research Engineer",
+      "matrice extracellulaire",
+      "Aulnay-sous-Bois"
+    ]
+  },
+  {
+    "id": "20270101-sg-0",
+    "url": "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-bioinformatics-and-data-analysis/3456/46239235776",
+    "terms": [
+      "259001",
+      "02 Dec 2026",
+      "Bioinformatics",
+      "OneSG"
+    ]
+  },
+  {
+    "id": "20270101-sg-1",
+    "url": "https://careers.loreal.com/pt-pt/vaga/singapur/onesg-jan-2027-jan-2028-research-and-innovation-apprentice-microbiome-research-lab-based/3456/46280117568",
+    "terms": [
+      "259121",
+      "02 Dec 2026",
+      "Microbiome Research",
+      "OneSG"
+    ]
+  },
+  {
+    "id": "20270101-olix-rnd",
+    "url": "https://www.olixpharma.com/rnd/rnd03.php",
+    "terms": [
+      "OLX101A",
+      "OLX104C",
+      "OLX301A",
+      "OLX702A"
     ]
   }
 ]
