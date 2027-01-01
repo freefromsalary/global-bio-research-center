@@ -46,7 +46,7 @@
   "report_date": "2026-12-31",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2027-01-01T15:36:58Z",
+  "updated_at": "2027-01-01T15:47:49Z",
   "window": {
     "start": "2026-12-30T07:00:00.000Z",
     "end": "2026-12-30T23:00:00.000Z"
@@ -1766,6 +1766,150 @@
       ],
       "checked_at": "2027-01-01T15:36:36.977Z",
       "reason": "로레알 263748은 세포외기질 모델 연구직으로 지원 링크의 번호와 일치합니다. 최초 게시 데이터는 12월 10일이며 화면에는 28일로 표시됩니다. LinkedIn 검색에서 4501817117은 피부세포의 집락 형성 능력 예측, 4500695756은 세포외기질 연구로 나타나 두 공고를 구분했습니다. LinkedIn 본문은 요청 제한(429), 지원 페이지는 접근 제한(403)으로 4501817117의 회사 공고 번호와 게시일은 확인하지 못했습니다."
+    },
+    {
+      "source": "화이자·마드리갈 SEC 공시와 회사 투자자 자료 대조",
+      "section": "news",
+      "status": "partial",
+      "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+      "query": "site:sec.gov Madrigal 2026 September 30 Rezdiffra 10-Q 2026 | site:pfizer.com Blackstone funding 2026 obesity November 2026 investor | site:sec.gov Pfizer November 2026 Blackstone obesity program 2026 | site:ir.madrigalpharma.com December 2026 licensing deal MASH after:2026-12-25 | Pfizer obesity partnership December after:2026-12-29 before:2027-01-02 biotech licensing | site:s206.q4cdn.com Pfizer guidance 2027 \"Blackstone\" $600 million December 2026 | site:investors.pfizer.com \"Blackstone\" 2026 berobenatide 2028 | site:madrigalpharma.com \"$431.3 million\" 2026 third quarter Madrigal pdf | site:businesswire.com 2026 Pfizer blackstone berobenatide agreement November 11",
+      "checks": [
+        {
+          "id": "20270101-funding-0",
+          "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069093/exhibit991-93026earningspr.htm",
+          "terms": [
+            "Madrigal",
+            "Nov. 3, 2026",
+            "Rezdiffra",
+            "$431.3 million"
+          ],
+          "job_id": 164620848545,
+          "evidence": "20270101-funding-0 HTTP 403 2027-01-01T15:45:56.786Z",
+          "checked_at": "2027-01-01T15:45:56.786Z"
+        },
+        {
+          "id": "20270101-funding-1",
+          "url": "https://www.sec.gov/Archives/edgar/data/1157601/000162828026069145/mdgl-20260930.htm",
+          "terms": [
+            "Madrigal Pharmaceuticals",
+            "September 30, 2026",
+            "10-Q"
+          ],
+          "job_id": 164620848545,
+          "evidence": "20270101-funding-1 HTTP 403 2027-01-01T15:45:57.114Z",
+          "checked_at": "2027-01-01T15:45:57.114Z"
+        },
+        {
+          "id": "20270101-funding-2",
+          "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+          "terms": [
+            "Pfizer",
+            "December 15, 2026",
+            "Blackstone Life Sciences",
+            "$600 million",
+            "$1.5 billion",
+            "berobenatide"
+          ],
+          "job_id": 164620848545,
+          "evidence": "20270101-funding-2 HTTP 403 2027-01-01T15:45:57.367Z",
+          "checked_at": "2027-01-01T15:45:57.367Z"
+        },
+        {
+          "id": "20270101-funding-3",
+          "url": "https://www.pfizer.com/print/pdf/node/563784",
+          "terms": [
+            "November 11, 2026",
+            "Blackstone",
+            "Pfizer",
+            "$1.5 billion",
+            "berobenatide"
+          ],
+          "job_id": 164620848545,
+          "evidence": "20270101-funding-3 HTTP 403 2027-01-01T15:45:57.799Z",
+          "checked_at": "2027-01-01T15:45:57.799Z"
+        },
+        {
+          "id": "20270101-funding-4",
+          "url": "https://ir.madrigalpharma.com/node/17406",
+          "terms": [
+            "Madrigal",
+            "May 05, 2026",
+            "PNPLA3"
+          ],
+          "job_id": 164620848545,
+          "evidence": "20270101-funding-4 HTTP 403 2027-01-01T15:45:58.228Z",
+          "checked_at": "2027-01-01T15:45:58.228Z"
+        },
+        {
+          "id": "20270101-funding-5",
+          "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-collaboration-and-license-agreement",
+          "terms": [
+            "December 09, 2025",
+            "YaoPharma",
+            "YP05002"
+          ],
+          "job_id": 164620848545,
+          "evidence": "20270101-funding-5 HTTP 403 2027-01-01T15:45:58.540Z",
+          "checked_at": "2027-01-01T15:45:58.540Z"
+        },
+        {
+          "id": "20270101-iralt-0",
+          "url": "https://s206.q4cdn.com/795948973/files/doc_events/2026/Dec/15/PFE-2027-Financial-Guidance-Press-Release-FINAL.pdf",
+          "terms": [
+            "Pfizer",
+            "December 15, 2026",
+            "Blackstone Life Sciences",
+            "$600 million",
+            "$1.5 billion",
+            "berobenatide"
+          ],
+          "job_id": 164621332694,
+          "evidence": "20270101-iralt-0 navigation failed 2027-01-01T15:47:26.362Z",
+          "checked_at": "2027-01-01T15:47:26.362Z"
+        },
+        {
+          "id": "20270101-iralt-1",
+          "url": "https://s206.q4cdn.com/795948973/files/doc_events/2026/Dec/15/Full-Year-2027-Guidance-Charts-FINAL.pdf",
+          "terms": [
+            "Pfizer",
+            "December 15, 2026",
+            "Blackstone Life Sciences",
+            "$600 million",
+            "$1.5 billion",
+            "berobenatide"
+          ],
+          "job_id": 164621332694,
+          "evidence": "20270101-iralt-1 navigation failed 2027-01-01T15:47:26.540Z",
+          "checked_at": "2027-01-01T15:47:26.540Z"
+        },
+        {
+          "id": "20270101-iralt-2",
+          "url": "https://ir.madrigalpharma.com/static-files/ea470e63-adcf-42ea-9751-214c96fcb13f",
+          "terms": [
+            "Madrigal Pharmaceuticals",
+            "September 30, 2026",
+            "10-Q"
+          ],
+          "job_id": 164621332694,
+          "evidence": "20270101-iralt-2 HTTP 403 2027-01-01T15:47:26.775Z",
+          "checked_at": "2027-01-01T15:47:26.775Z"
+        },
+        {
+          "id": "20270101-iralt-3",
+          "url": "https://ir.madrigalpharma.com/node/17756",
+          "terms": [
+            "Madrigal",
+            "Nov. 3, 2026",
+            "Rezdiffra",
+            "$431.3 million"
+          ],
+          "job_id": 164621332694,
+          "evidence": "20270101-iralt-3 HTTP 403 2027-01-01T15:47:26.904Z",
+          "checked_at": "2027-01-01T15:47:26.904Z"
+        }
+      ],
+      "checked_at": "2027-01-01T15:47:26.904Z",
+      "reason": "공개 웹에서 화이자 12월 15일 SEC 자료와 투자자 발표를 대조했습니다. 베로베나타이드 개발비 지원 한도는 2028년까지 총 15억 달러이며, 2027년 전망에 반영한 약 6억 달러는 그 일부입니다. 기존 키워드와 중복입니다. 마드리갈 레즈디프라 3분기 매출 4억 3,130만 달러는 11월 3일 발표 자료입니다. PNPLA3 자산 발표는 5월 5일, 화이자 야오파마 계약은 2025년 12월 9일입니다. 서버 브라우저는 8건 접근 제한과 2건 탐색 실패로 대조하지 못했습니다. 이번 회차 신규 사건으로 올리지 않았습니다."
     }
   ],
   "section_status": {
