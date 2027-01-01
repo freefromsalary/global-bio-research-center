@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:06:52Z",
+  "updated_at": "2027-01-01T15:19:09Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -14576,16 +14576,18 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:36.780Z",
+      "last_attempt_at": "2027-01-01T15:17:02.422Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://www.ddpharmatech.com/en/m22.php",
-        "https://www.olixpharma.com/rnd/rnd03.php"
+        "https://www.olixpharma.com/rnd/rnd03.php",
+        "https://t.me/s/olix_official",
+        "https://t.me/s/dndpharmatech"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
-      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139 올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다. 서버 164610081209",
+      "next_action": "올릭스 주주서한 PDF의 공개 웹판이나 공식 IR 대체 본문에서 신규 개발 단계 확인",
+      "next_retry_at": "2027-01-01T16:19:09.000Z",
+      "last_query": "올릭스 2026 주주서한 12월 2027 OLX702A 2026년 12월 30일 대표이사 | site:olixpharma.com \"주주서한\" 2026 12월 | site:t.me 올릭스 \"2026_OliX\" 주주서한 탈모 | DD18 UCN2 2027년 내 IND 화이자 권리 귀속"
     },
     {
       "id": "2026-12-31-AM-follow-2",
@@ -14777,16 +14779,18 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:36.780Z",
+      "last_attempt_at": "2027-01-01T15:17:02.422Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://www.ddpharmatech.com/en/m22.php",
-        "https://www.olixpharma.com/rnd/rnd03.php"
+        "https://www.olixpharma.com/rnd/rnd03.php",
+        "https://t.me/s/olix_official",
+        "https://t.me/s/dndpharmatech"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
-      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139 올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다. 서버 164610081209",
+      "next_action": "올릭스 주주서한 PDF의 공개 웹판이나 공식 IR 대체 본문에서 신규 개발 단계 확인",
+      "next_retry_at": "2027-01-01T16:19:09.000Z",
+      "last_query": "올릭스 2026 주주서한 12월 2027 OLX702A 2026년 12월 30일 대표이사 | site:olixpharma.com \"주주서한\" 2026 12월 | site:t.me 올릭스 \"2026_OliX\" 주주서한 탈모 | DD18 UCN2 2027년 내 IND 화이자 권리 귀속"
     },
     {
       "id": "2026-12-31-PM-follow-2",
@@ -14978,16 +14982,18 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:36.780Z",
+      "last_attempt_at": "2027-01-01T15:17:02.422Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://www.ddpharmatech.com/en/m22.php",
-        "https://www.olixpharma.com/rnd/rnd03.php"
+        "https://www.olixpharma.com/rnd/rnd03.php",
+        "https://t.me/s/olix_official",
+        "https://t.me/s/dndpharmatech"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
-      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139 올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다. 서버 164610081209",
+      "next_action": "올릭스 주주서한 PDF의 공개 웹판이나 공식 IR 대체 본문에서 신규 개발 단계 확인",
+      "next_retry_at": "2027-01-01T16:19:09.000Z",
+      "last_query": "올릭스 2026 주주서한 12월 2027 OLX702A 2026년 12월 30일 대표이사 | site:olixpharma.com \"주주서한\" 2026 12월 | site:t.me 올릭스 \"2026_OliX\" 주주서한 탈모 | DD18 UCN2 2027년 내 IND 화이자 권리 귀속"
     },
     {
       "id": "2027-01-01-AM-follow-2",
@@ -15179,16 +15185,18 @@
       "query": "after:2026-12-30 before:2027-01-02 DD01 DD18 zabopegdutide OliX OLX702A 비만 디앤디파마텍 올릭스 site:ddpharmatech.com OR site:olixpharma.com OR site:linkedin.com",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:06:36.780Z",
+      "last_attempt_at": "2027-01-01T15:17:02.422Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://www.ddpharmatech.com/en/m22.php",
-        "https://www.olixpharma.com/rnd/rnd03.php"
+        "https://www.olixpharma.com/rnd/rnd03.php",
+        "https://t.me/s/olix_official",
+        "https://t.me/s/dndpharmatech"
       ],
-      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139",
-      "next_action": "올릭스 공식 채널·공시의 날짜별 변경 확인",
-      "next_retry_at": "2027-01-01T15:07:17.000Z",
-      "last_query": "site:olixpharma.com \"2026.12\" OLX702A OLX10212 올릭스 12월 31일 | site:olixpharma.com OLX702A OLX75016 pipeline OLX 한국 파이프라인 | 올릭스 공식 홈페이지 파이프라인 OLX702A OLX10212 site:www.olixpharma.com"
+      "evidence": "디앤디파마텍 공식 자료에서 DD01의 MASH 개발을 대조했습니다. 회차 내 신규 발표 근거는 부족합니다. 공식 페이지의 OLX101A·OLX104C·OLX301A·OLX702A는 모두 기존 관심 목록에 포함된 코드입니다. 이 페이지로는 개발 단계 변경일을 확인할 수 없습니다. 서버 164584492139 올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다. 서버 164610081209",
+      "next_action": "올릭스 주주서한 PDF의 공개 웹판이나 공식 IR 대체 본문에서 신규 개발 단계 확인",
+      "next_retry_at": "2027-01-01T16:19:09.000Z",
+      "last_query": "올릭스 2026 주주서한 12월 2027 OLX702A 2026년 12월 30일 대표이사 | site:olixpharma.com \"주주서한\" 2026 12월 | site:t.me 올릭스 \"2026_OliX\" 주주서한 탈모 | DD18 UCN2 2027년 내 IND 화이자 권리 귀속"
     },
     {
       "id": "2027-01-01-PM-follow-2",

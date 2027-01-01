@@ -46,7 +46,7 @@
   "report_date": "2026-12-31",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2027-01-01T15:06:52Z",
+  "updated_at": "2027-01-01T15:19:09Z",
   "window": {
     "start": "2026-12-30T07:00:00.000Z",
     "end": "2026-12-30T23:00:00.000Z"
@@ -1603,6 +1603,63 @@
       ],
       "checked_at": "2027-01-01T15:06:25.377Z",
       "reason": "화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다."
+    },
+    {
+      "source": "올릭스·디앤디파마텍 공식 채널",
+      "section": "news",
+      "status": "partial",
+      "url": "https://t.me/s/olix_official",
+      "query": "올릭스 2026 주주서한 12월 2027 OLX702A 2026년 12월 30일 대표이사 | site:olixpharma.com \"주주서한\" 2026 12월 | site:t.me 올릭스 \"2026_OliX\" 주주서한 탈모 | DD18 UCN2 2027년 내 IND 화이자 권리 귀속",
+      "checks": [
+        {
+          "id": "20270101-post-0",
+          "url": "https://t.me/s/olix_official",
+          "terms": [
+            "대표이사 주주서한",
+            "2027년",
+            "올릭스"
+          ],
+          "job_id": 164610081209,
+          "evidence": "20270101-post-0 matched 3 datedPosts=olix_official/172@2026-12-29T07:20:08+00:00 2027-01-01T15:16:59.817Z",
+          "checked_at": "2027-01-01T15:16:59.817Z"
+        },
+        {
+          "id": "20270101-post-1",
+          "url": "https://t.me/s/olix_official",
+          "terms": [
+            "2026_OliX 주주서한.pdf"
+          ],
+          "job_id": 164610081209,
+          "evidence": "20270101-post-1 matched 1 datedPosts=olix_official/173@2026-12-29T07:20:15+00:00 2027-01-01T15:17:00.690Z",
+          "checked_at": "2027-01-01T15:17:00.690Z"
+        },
+        {
+          "id": "20270101-post-2",
+          "url": "https://t.me/s/dndpharmatech",
+          "terms": [
+            "DD18",
+            "UCN2",
+            "2027년 내 IND"
+          ],
+          "job_id": 164610081209,
+          "evidence": "20270101-post-2 matched 3 datedPosts=dndpharmatech/42@2026-12-09T23:06:23+00:00 2027-01-01T15:17:01.614Z",
+          "checked_at": "2027-01-01T15:17:01.614Z"
+        },
+        {
+          "id": "20270101-post-3",
+          "url": "https://t.me/s/dndpharmatech",
+          "terms": [
+            "화이자",
+            "계약 해지를 요청한 단계",
+            "권리 귀속"
+          ],
+          "job_id": 164610081209,
+          "evidence": "20270101-post-3 matched 3 datedPosts=dndpharmatech/41@2026-12-09T23:06:14+00:00 2027-01-01T15:17:02.422Z",
+          "checked_at": "2027-01-01T15:17:02.422Z"
+        }
+      ],
+      "checked_at": "2027-01-01T15:17:02.422Z",
+      "reason": "올릭스 주주서한 안내 및 첨부 게시 시각은 12월 29일 16시 20분입니다. PDF 내용은 별도 확인이 필요합니다. 디앤디파마텍의 12월 10일 08시 06분 게시물 중 멧세라 계약 해지 요청은 기존 항목과 중복이고, DD18 임상시험계획 제출 목표는 12월 10일 오후 키워드로 소급 반영했습니다. 연말 신규 사건으로 집계하지 않았습니다."
     }
   ],
   "section_status": {
