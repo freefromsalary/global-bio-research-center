@@ -15,7 +15,7 @@ const jobLists=new Set([
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
-  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)&&!jobLists.has(url)&&!hosts.has(new URL(url).host)&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
+  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)&&!["https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748","https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117","https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756"].includes(url)&&!jobLists.has(url)&&!hosts.has(new URL(url).host)&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
   const page=await browser.newPage({serviceWorkers:'block'});
   await page.route('**/*',route=>{
    const req=route.request(),u=new URL(req.url());

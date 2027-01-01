@@ -1,27 +1,35 @@
 [
   {
-    "id": "20270101-version",
-    "url": "https://clinicaltrials.gov/api/v2/version",
+    "url": "https://careers.loreal.com/en/job/aulnay-sous-bois/research-engineer-advanced-research/3456/47651911680",
     "terms": [
-      "dataTimestamp",
-      "2026-12-29",
-      "apiVersion"
-    ]
+      "263748",
+      "matrice extracellulaire",
+      "28 Dec 2026"
+    ],
+    "id": "20270101-skincell-0"
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
-    "id": "20270101-recheck-0",
+    "url": "https://careers-apply.loreal.com/job/Applicationmethods?jobId=263748",
     "terms": [
-      "totalCount",
-      "studies"
-    ]
+      "263748"
+    ],
+    "id": "20270101-skincell-1"
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=AREA%5BResultsFirstPostDate%5DRANGE%5B2026-12-30%2C%202027-01-01%5D&countTotal=true&pageSize=10&fields=NCTId,StudyType,InterventionType",
-    "id": "20270101-recheck-1",
+    "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-e-de-recherche-biologie-peau-at-l-or%C3%A9al-4501817117",
     "terms": [
-      "totalCount",
-      "studies"
-    ]
+      "clonogénicité",
+      "Skin Homeostasis",
+      "Aulnay"
+    ],
+    "id": "20270101-skincell-2"
+  },
+  {
+    "url": "https://fr.linkedin.com/jobs/view/research-engineer-advanced-research-at-l-or%C3%A9al-4500695756",
+    "terms": [
+      "matrice extracellulaire",
+      "Aulnay"
+    ],
+    "id": "20270101-skincell-3"
   }
 ]
