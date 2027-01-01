@@ -15,6 +15,12 @@ try {
    const candidates=items.filter(i=>i.editorial_review?.status==='reviewed' && i.report_date && i.slot && i.title).sort((a,b)=>(b.report_date+b.slot).localeCompare(a.report_date+a.slot));
    const changed = candidates.filter(i=>reports.some(r=>r.updated_at===reports.map(x=>x.updated_at).sort().at(-1)&&r.items.includes(i)));
    const samples=changed.length?changed.slice(0,6):candidates.slice(0,1);
+   // A delayed discovery may belong to an older report date.
+   if (kw && candidates.length) {
+     const foundAt = i => Date.parse(i.collected_at) || 0;
+     const latest = candidates.reduce((a,b)=>foundAt(b)>foundAt(a)?b:a);
+     if (!samples.includes(latest)) samples.push(latest);
+   }
    if (!samples.length) { console.log('No reviewed sample',section);continue; }
    for(const item of samples){
    if(kw){
