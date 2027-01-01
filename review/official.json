@@ -1,32 +1,72 @@
 [
   {
-    "id": "20270101-olix-ir",
-    "url": "https://www.olixpharma.com/ir/public_info.php",
+    "id": "20270101-jobs-0",
+    "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
     "terms": [
-      "올릭스",
-      "2026/12/29",
-      "증권 발행결과",
-      "임상시험 계획 승인신청",
-      "2026/12/23"
+      "jobs",
+      "first_published",
+      "updated_at",
+      "absolute_url"
     ]
   },
   {
-    "id": "20270101-dd-ir",
-    "url": "https://www.ddpharmatech.com/m52.php",
+    "id": "20270101-jobs-1",
+    "url": "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
     "terms": [
-      "공시정보",
-      "디앤디파마텍",
-      "2026"
+      "jobs",
+      "first_published",
+      "updated_at",
+      "absolute_url"
     ]
   },
   {
-    "id": "20270101-olix-dart",
-    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900251",
+    "id": "20270101-jobs-2",
+    "url": "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
     "terms": [
-      "올릭스",
-      "370,000",
-      "전환우선주",
-      "2026-12-29"
+      "jobs",
+      "first_published",
+      "updated_at",
+      "absolute_url"
+    ]
+  },
+  {
+    "id": "20270101-jobs-3",
+    "url": "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
+    "terms": [
+      "jobs",
+      "first_published",
+      "updated_at",
+      "absolute_url"
+    ]
+  },
+  {
+    "id": "20270101-jobs-4",
+    "url": "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
+    "terms": [
+      "jobs",
+      "first_published",
+      "updated_at",
+      "absolute_url"
+    ]
+  },
+  {
+    "id": "20270101-jobs-5",
+    "url": "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
+    "terms": [
+      "jobs",
+      "first_published",
+      "updated_at",
+      "absolute_url"
+    ]
+  },
+  {
+    "id": "20270101-jobs-6",
+    "url": "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs",
+    "terms": [
+      "jobs",
+      "first_published",
+      "updated_at",
+      "absolute_url"
     ]
   }
 ]

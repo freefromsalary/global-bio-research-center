@@ -3,10 +3,19 @@ import { chromium } from 'playwright';
 import {readFileSync} from 'node:fs';
 const checks=JSON.parse(readFileSync('review/official.json'));
 const hosts=new Set(["www.nhsa.gov.cn","news.hbtv.com.cn","www2.xinhuanet.com","ionis.com","anavex.com","oscotec.com","curocellbtx.com","www.pfizerclinicaltrials.com","www.madrigalpharma.com","www.celltrion.com","www1.hkexnews.hk","ddpharmatech.com","www.en.sbpgroup.com","www.boehringer-ingelheim.com","ir.cytokinetics.com","careers.astrazeneca.com","jobs.sanofi.com","pfizer.wd1.myworkdayjobs.com","rctportal.mhlw.go.jp","www.jnj.com","www.blackstone.com","www.businesswire.com","www.abbvieclinicaltrials.com","euclinicaltrials.eu","careers.lilly.com","www.epo.org","job-boards.greenhouse.io","www.sec.gov","www.kelun-biotech.com","en.kintor.com.cn","www.hkexnews.hk","asia.tools.euroland.com","cfi.net.cn","www.kintor.com.cn","static.cninfo.com.cn","www.inventisbio.com","stock.cfi.cn","cn.investing.com","www.yuhan.co.kr","arrowheadpharma.com","altimmune.com","altimmune.applicantpro.com","www.uu.nl","jobs.csiro.au","werkenbij.amsterdamumc.org","www.prnewswire.com","www.gilead.com","ascopubs.org","rss.globenewswire.com","investors.adaptivebiotech.com","ir.harmonybiosciences.com","careers.abbvie.com","jobs.smartrecruiters.com","opportunities.alnylam.com","recruiting.ultipro.com","gilead.wd1.myworkdayjobs.com","vrtx.wd501.myworkdayjobs.com","www.careers.jnj.com","t.me","dart.fss.or.kr","www.olixpharma.com","www.linkedin.com","www.gsk-studyregister.com","en.yaopharma.com","www.gsk.com","www.pfizer.com","madrigalpharma.wd501.myworkdayjobs.com","careers.gene.com","careers.loreal.com","roche.wd3.myworkdayjobs.com","www.mhlw.go.jp","investor.lilly.com","www.tga.gov.au","data.epo.org","www.kipris.or.kr","register.epo.org","investors.gilead.com","www.anzctr.org.au","anzctr.org.au","clinicaltrials.gov","pubmed.ncbi.nlm.nih.gov","kind.krx.co.kr","ddpharmatech.com","careers.regeneron.com","www.novonordisk.com","www.ddpharmatech.com","news.abbvie.com","ir.madrigalpharma.com",'www.oakhillbio.com','jobs.boehringer-ingelheim.com','www.chugai-pharm.co.jp','www.rohto.co.jp','www.globenewswire.com']);
+const jobLists=new Set([
+  "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+  "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
+  "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+  "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
+  "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
+  "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
+  "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs"
+]);
 const browser=await chromium.launch({channel:'chrome',headless:true,chromiumSandbox:true});
 try {
  for(const {id,url,terms} of checks.slice(0,8)){
-  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)&&url!=='https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs'&&url!=='https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs'&&!hosts.has(new URL(url).host)&&url!=='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
+  if(!/^[a-zA-Z0-9-]+$/.test(id)||(!["https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs/5446165008","https://boards-api.greenhouse.io/v1/boards/k18inc/jobs/5507430008","https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs/5490688008"].includes(url)&&!jobLists.has(url)&&!hosts.has(new URL(url).host)&&url!=='https://cdn.pfizer.com/pfizercom/PFE-Key-Ongoing-Clinical-Trials.pdf')||!url.startsWith('https://')||!terms.length) throw Error('Invalid review case');
   const page=await browser.newPage({serviceWorkers:'block'});
   await page.route('**/*',route=>{
    const req=route.request(),u=new URL(req.url());
@@ -44,7 +53,7 @@ try {
       const dates=text.match(/(?:\d{1,2}\s+December\s+2026|December\s+\d{1,2},?\s+2026)/gi)||[];
       result+=' dates='+[...new Set(dates.map(t=>t.replace(/\s+/g,' ')))].slice(0,6).join('|');
     }
-    if(url==='https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs'||url==='https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs'||url==='https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs'){
+    if(jobLists.has(url)){
       const {jobs}=await res.json();
       for(const job of jobs){
         if(!/^\d{8,13}$/.test(String(job.id)))continue;
