@@ -58,7 +58,7 @@
   "report_date": "2027-01-02",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2027-01-02T15:01:29Z",
+  "updated_at": "2027-01-02T15:12:00Z",
   "window": {
     "start": "2027-01-01T23:00:00.000Z",
     "end": "2027-01-02T07:00:00.000Z"
@@ -946,6 +946,57 @@
       "section": "news",
       "status": "partial",
       "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
+    },
+    {
+      "section": "news",
+      "source": "우한 허위안바이오 재조합 알부민 급여",
+      "url": "https://www.oryzogen.com/view/456.html",
+      "query": "\"水稻源重组人白蛋白\" \"417\" 医保 武汉 2027年1月2日 site:gov.cn OR site:cjn.cn | \"奥福民\" 医保 2027年1月1日 site:oryzogen.com OR site:tjh.com.cn OR site:whuh.com | \"禾元生物\" \"医保\" \"2027年1月1日\" site:sse.com.cn OR site:cninfo.com.cn | 武汉 \"615元\" \"417元\" 白蛋白 2027年 长江日报 数字报 1月2日 | site:nhsa.gov.cn \"水稻源\" 重组人白蛋白 2026 目录 医保 奥福民 | site:oryzogen.com 武汉禾元生物 医保目录 白蛋白 纳入 2026 | \"武汉造的这款药可刷医保了\" site:hbtv.com.cn OR site:news.hubeidaily.net OR site:whnews.cn | \"奥福民\" \"417\" 湖北 2027年1月1日 site:hbtv.com.cn OR site:news.cn OR site:cnr.cn OR site:people.com.cn | \"今天起可以刷医保\" \"615元\" 长江云新闻 白蛋白 2027年 1月1日 | \"水稻源重组人白蛋白\" \"2027-01-02\" site:wh.gov.cn OR site:hb.chinanews.com.cn OR site:cjrb.cjn.cn OR site:hubei.gov.cn",
+      "checks": [
+        {
+          "url": "https://www.oryzogen.com/view/456.html",
+          "terms": [
+            "禾元生物",
+            "奥福民",
+            "2027年1月1日",
+            "肝硬化"
+          ],
+          "id": "20270102-oryz0",
+          "job_id": 165111933615,
+          "evidence": "20270102-oryz0 matched 4 2027-01-02T15:11:14.684Z",
+          "checked_at": "2027-01-02T15:11:14.684Z"
+        },
+        {
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225672365.PDF",
+          "terms": [
+            "禾元生物",
+            "肝硬化低白蛋白血症",
+            "2027年1月1日",
+            "2028年12月31日"
+          ],
+          "id": "20270102-oryz1",
+          "job_id": 165111933615,
+          "evidence": "20270102-oryz1 navigation failed 2027-01-02T15:11:15.925Z",
+          "checked_at": "2027-01-02T15:11:15.925Z"
+        },
+        {
+          "url": "https://pc.hgdaily.com.cn/p/529230.html",
+          "terms": [
+            "2027-01-02",
+            "615元",
+            "417元",
+            "白蛋白"
+          ],
+          "id": "20270102-oryz2",
+          "job_id": 165111933615,
+          "evidence": "20270102-oryz2 timeout 2027-01-02T15:11:34.018Z",
+          "checked_at": "2027-01-02T15:11:34.018Z"
+        }
+      ],
+      "checked_at": "2027-01-02T15:11:34.018Z",
+      "status": "partial",
+      "reason": "회사 공지에서 간경변 관련 저알부민혈증 치료제의 1월 1일 급여 시행을 대조했습니다. 공지는 11월 26일자입니다. 1월 2일 우한시가 보도한 가격은 회사 공지만으로 확인되지 않았고 별도 공시 PDF와 지역 매체는 서버에서 각각 문서 로딩 실패와 시간 초과가 발생했습니다. 이전 공지를 신규 뉴스로 올리지 않았습니다.",
+      "next_action": "후베이성 약품 조달 공고에서 급여 가격을 대조하고 다른 기업의 연초 실적·계약·공시를 우선 점검"
     }
   ],
   "section_status": {

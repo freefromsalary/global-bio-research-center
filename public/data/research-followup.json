@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T15:01:29Z",
+  "updated_at": "2027-01-02T15:12:00Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -15558,7 +15558,7 @@
       "query": "biotech pharmaceutical drug approval acquisition clinical trial January 1 2027 after:2026-12-31 before:2027-01-03 | 生物制药 2027年1月1日 新药 获批 临床 2027年1月2日 after:2026-12-31 | biotech clinical results phase obesity cardiovascular ophthalmology kidney after:2026-12-31 before:2027-01-03 | site:globenewswire.com biotech OR pharma after:2026-12-31 before:2027-01-03 | site:prnewswire.com pharmaceutical \"Jan 1, 2027\" approval biotech | site:businesswire.com biotech January 1 2027 after:2026-12-31 before:2027-01-03 | pharma biotech licensing deal January 2 2027 japan korea india after:2026-12-31 before:2027-01-03 | site:cms.gov January 1 2027 negotiated prices Ozempic Wegovy effective Medicare 15 drugs | site:nhsa.gov.cn 2027年1月1日 新版 医保药品目录 执行 2026年 | site:gov.uk medicines 1 January 2027 pharmaceutical regulations pricing | site:ema.europa.eu \"1 January 2027\" clinical trials regulations | site:gov.cn \"2027年1月1日\" 创新药 医保 2026 12月 | \"2027年1月2日\" 生物医药 获批 新药 上市 抗体 | \"January 2, 2027\" pharma biopharma India news drug trial approval Jan 2 2027 | \"2027-01-02\" 医保 首方 新药 1月2日 医院 开出 | \"2027年1月2日\" 首张处方 创新药 医保 首单 新华网 | \"2027-01-01\"  首方 医保 创新药 眼科 医院 下午 1月1日 新华网 | \"2027.01.02\" 바이오 신약 제약 임상 허가 계약 보도 | \"Jan 1, 2027\" \"FDA\" biotech news January 1 2027 GLP-1 medicare | \"January 1, 2027\" effective Novo Medicare announcement site:novonordisk-us.com OR site:cms.gov GLP-1 list price | \"玛仕度肽\" \"2027-01-01\" 医保 首批处方 新华网 site:news.cn OR site:xinhuanet.com | \"埃诺格鲁肽\" \"2027-01-01\" 医保 首批处方 先为达 | \"玛仕度肽\" \"2027-01-02\" 医保 处方 信达生物 | site:innoventbio.com 玛仕度肽 2027 医保 | site:scilex.com OR site:sciwind.com 埃诺格鲁肽 医保 2027 | site:nhsa.gov.cn 玛仕度肽 埃诺格鲁肽 2026年 医保 2型糖尿病 | \"我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方\" 2027 新华网 | \"2027-01-02\" \"医保\" 首批 处方 降糖 新药 site:news.cn OR site:people.com.cn OR site:youth.cn | \"2027-01-02\" 医保 新药 开出 首批 处方 1月2日 新药 site:cnr.cn OR site:chinanews.com.cn OR site:news.cn | \"2027-01-02\" 医保 抗癌 处方 浙江 首批 患者 价格 医院 | \"2027年1月2日\" 药品 获批 处方 首批 site:gov.cn | \"292255.9\" \"98594.7\" site:cctv.com 2027 1月2日 | \"2027-01-02\" \"292255.9\" 重庆 央视 个人负担 | site:pfizer.com.cn 先维盈 埃诺格鲁肽 辉瑞 医保 | site:nhsa.gov.cn \"埃诺格鲁肽\" 辉瑞 先维盈 ecnoglutide | site:scirwind.com OR site:sciwindbio.com Pfizer ecnoglutide China rights | site:news.cctv.com/2027/01/02 医保 药品 1月2日 药品 处方 治疗 | site:news.cn/20270102 首批 药 处方 2027年1月2日 医保 | site:news.youth.cn \"2027-01-02\" 医保 药品 医疗 | \"2027-01-02\" 首批 医保 \"白蛋白\" 武汉 1月2日 处方 | site:gov.cn 2027-01-02 医保 首批 药品 处方 医院 1月2日 新药",
       "goal": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:11:34.018Z",
       "attempted_routes": [
         "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
         "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
@@ -15566,11 +15566,15 @@
         "https://www.wuhan.gov.cn/sy/whyw/202701/t20270102_2906093.shtml",
         "https://www.hunantoday.cn/news/xhn/202701/34674603.html",
         "https://news.cctv.com/2027/01/02/ARTITgSRFaNBz6LqE6gxC9A7270102.shtml",
-        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html"
+        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+        "https://www.oryzogen.com/view/456.html",
+        "https://static.cninfo.com.cn/finalpage/2026-11-16/1225672365.PDF",
+        "https://pc.hgdaily.com.cn/p/529230.html"
       ],
-      "evidence": "신규 처방과 비용 정산을 구분했습니다. 우한시 알부민 가격 자료는 서버에서 접근이 제한돼 보류했습니다. 기업별 IR·컨콜 전수 대조는 미완료입니다.",
-      "next_action": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
-      "next_retry_at": "2027-01-02T15:07:12.000Z"
+      "evidence": "신규 처방과 비용 정산을 구분했습니다. 우한시 알부민 가격 자료는 서버에서 접근이 제한돼 보류했습니다. 기업별 IR·컨콜 전수 대조는 미완료입니다. 회사 공지에서 간경변 관련 저알부민혈증 치료제의 1월 1일 급여 시행을 대조했습니다. 공지는 11월 26일자입니다. 1월 2일 우한시가 보도한 가격은 회사 공지만으로 확인되지 않았고 별도 공시 PDF와 지역 매체는 서버에서 각각 문서 로딩 실패와 시간 초과가 발생했습니다. 이전 공지를 신규 뉴스로 올리지 않았습니다. 서버 165111933615",
+      "next_action": "후베이성 약품 조달 공고에서 급여 가격을 대조하고 다른 기업의 연초 실적·계약·공시를 우선 점검",
+      "next_retry_at": "2027-01-02T16:12:00.000Z",
+      "last_query": "\"水稻源重组人白蛋白\" \"417\" 医保 武汉 2027年1月2日 site:gov.cn OR site:cjn.cn | \"奥福民\" 医保 2027年1月1日 site:oryzogen.com OR site:tjh.com.cn OR site:whuh.com | \"禾元生物\" \"医保\" \"2027年1月1日\" site:sse.com.cn OR site:cninfo.com.cn | 武汉 \"615元\" \"417元\" 白蛋白 2027年 长江日报 数字报 1月2日 | site:nhsa.gov.cn \"水稻源\" 重组人白蛋白 2026 目录 医保 奥福民 | site:oryzogen.com 武汉禾元生物 医保目录 白蛋白 纳入 2026 | \"武汉造的这款药可刷医保了\" site:hbtv.com.cn OR site:news.hubeidaily.net OR site:whnews.cn | \"奥福民\" \"417\" 湖北 2027年1月1日 site:hbtv.com.cn OR site:news.cn OR site:cnr.cn OR site:people.com.cn | \"今天起可以刷医保\" \"615元\" 长江云新闻 白蛋白 2027年 1月1日 | \"水稻源重组人白蛋白\" \"2027-01-02\" site:wh.gov.cn OR site:hb.chinanews.com.cn OR site:cjrb.cjn.cn OR site:hubei.gov.cn"
     },
     {
       "id": "2027-01-02-PM-follow-1",
@@ -15673,7 +15677,7 @@
       "query": "biotech pharmaceutical drug approval acquisition clinical trial January 1 2027 after:2026-12-31 before:2027-01-03 | 生物制药 2027年1月1日 新药 获批 临床 2027年1月2日 after:2026-12-31 | biotech clinical results phase obesity cardiovascular ophthalmology kidney after:2026-12-31 before:2027-01-03 | site:globenewswire.com biotech OR pharma after:2026-12-31 before:2027-01-03 | site:prnewswire.com pharmaceutical \"Jan 1, 2027\" approval biotech | site:businesswire.com biotech January 1 2027 after:2026-12-31 before:2027-01-03 | pharma biotech licensing deal January 2 2027 japan korea india after:2026-12-31 before:2027-01-03 | site:cms.gov January 1 2027 negotiated prices Ozempic Wegovy effective Medicare 15 drugs | site:nhsa.gov.cn 2027年1月1日 新版 医保药品目录 执行 2026年 | site:gov.uk medicines 1 January 2027 pharmaceutical regulations pricing | site:ema.europa.eu \"1 January 2027\" clinical trials regulations | site:gov.cn \"2027年1月1日\" 创新药 医保 2026 12月 | \"2027年1月2日\" 生物医药 获批 新药 上市 抗体 | \"January 2, 2027\" pharma biopharma India news drug trial approval Jan 2 2027 | \"2027-01-02\" 医保 首方 新药 1月2日 医院 开出 | \"2027年1月2日\" 首张处方 创新药 医保 首单 新华网 | \"2027-01-01\"  首方 医保 创新药 眼科 医院 下午 1月1日 新华网 | \"2027.01.02\" 바이오 신약 제약 임상 허가 계약 보도 | \"Jan 1, 2027\" \"FDA\" biotech news January 1 2027 GLP-1 medicare | \"January 1, 2027\" effective Novo Medicare announcement site:novonordisk-us.com OR site:cms.gov GLP-1 list price | \"玛仕度肽\" \"2027-01-01\" 医保 首批处方 新华网 site:news.cn OR site:xinhuanet.com | \"埃诺格鲁肽\" \"2027-01-01\" 医保 首批处方 先为达 | \"玛仕度肽\" \"2027-01-02\" 医保 处方 信达生物 | site:innoventbio.com 玛仕度肽 2027 医保 | site:scilex.com OR site:sciwind.com 埃诺格鲁肽 医保 2027 | site:nhsa.gov.cn 玛仕度肽 埃诺格鲁肽 2026年 医保 2型糖尿病 | \"我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方\" 2027 新华网 | \"2027-01-02\" \"医保\" 首批 处方 降糖 新药 site:news.cn OR site:people.com.cn OR site:youth.cn | \"2027-01-02\" 医保 新药 开出 首批 处方 1月2日 新药 site:cnr.cn OR site:chinanews.com.cn OR site:news.cn | \"2027-01-02\" 医保 抗癌 处方 浙江 首批 患者 价格 医院 | \"2027年1月2日\" 药品 获批 处方 首批 site:gov.cn | \"292255.9\" \"98594.7\" site:cctv.com 2027 1月2日 | \"2027-01-02\" \"292255.9\" 重庆 央视 个人负担 | site:pfizer.com.cn 先维盈 埃诺格鲁肽 辉瑞 医保 | site:nhsa.gov.cn \"埃诺格鲁肽\" 辉瑞 先维盈 ecnoglutide | site:scirwind.com OR site:sciwindbio.com Pfizer ecnoglutide China rights | site:news.cctv.com/2027/01/02 医保 药品 1月2日 药品 处方 治疗 | site:news.cn/20270102 首批 药 处方 2027年1月2日 医保 | site:news.youth.cn \"2027-01-02\" 医保 药品 医疗 | \"2027-01-02\" 首批 医保 \"白蛋白\" 武汉 1月2日 处方 | site:gov.cn 2027-01-02 医保 首批 药品 处方 医院 1月2日 新药",
       "goal": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:11:34.018Z",
       "attempted_routes": [
         "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
         "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
@@ -15681,11 +15685,15 @@
         "https://www.wuhan.gov.cn/sy/whyw/202701/t20270102_2906093.shtml",
         "https://www.hunantoday.cn/news/xhn/202701/34674603.html",
         "https://news.cctv.com/2027/01/02/ARTITgSRFaNBz6LqE6gxC9A7270102.shtml",
-        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html"
+        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+        "https://www.oryzogen.com/view/456.html",
+        "https://static.cninfo.com.cn/finalpage/2026-11-16/1225672365.PDF",
+        "https://pc.hgdaily.com.cn/p/529230.html"
       ],
-      "evidence": "신규 처방과 비용 정산을 구분했습니다. 우한시 알부민 가격 자료는 서버에서 접근이 제한돼 보류했습니다. 기업별 IR·컨콜 전수 대조는 미완료입니다.",
-      "next_action": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
-      "next_retry_at": "2027-01-02T15:07:12.000Z"
+      "evidence": "신규 처방과 비용 정산을 구분했습니다. 우한시 알부민 가격 자료는 서버에서 접근이 제한돼 보류했습니다. 기업별 IR·컨콜 전수 대조는 미완료입니다. 회사 공지에서 간경변 관련 저알부민혈증 치료제의 1월 1일 급여 시행을 대조했습니다. 공지는 11월 26일자입니다. 1월 2일 우한시가 보도한 가격은 회사 공지만으로 확인되지 않았고 별도 공시 PDF와 지역 매체는 서버에서 각각 문서 로딩 실패와 시간 초과가 발생했습니다. 이전 공지를 신규 뉴스로 올리지 않았습니다. 서버 165111933615",
+      "next_action": "후베이성 약품 조달 공고에서 급여 가격을 대조하고 다른 기업의 연초 실적·계약·공시를 우선 점검",
+      "next_retry_at": "2027-01-02T16:12:00.000Z",
+      "last_query": "\"水稻源重组人白蛋白\" \"417\" 医保 武汉 2027年1月2日 site:gov.cn OR site:cjn.cn | \"奥福民\" 医保 2027年1月1日 site:oryzogen.com OR site:tjh.com.cn OR site:whuh.com | \"禾元生物\" \"医保\" \"2027年1月1日\" site:sse.com.cn OR site:cninfo.com.cn | 武汉 \"615元\" \"417元\" 白蛋白 2027年 长江日报 数字报 1月2日 | site:nhsa.gov.cn \"水稻源\" 重组人白蛋白 2026 目录 医保 奥福民 | site:oryzogen.com 武汉禾元生物 医保目录 白蛋白 纳入 2026 | \"武汉造的这款药可刷医保了\" site:hbtv.com.cn OR site:news.hubeidaily.net OR site:whnews.cn | \"奥福民\" \"417\" 湖北 2027年1月1日 site:hbtv.com.cn OR site:news.cn OR site:cnr.cn OR site:people.com.cn | \"今天起可以刷医保\" \"615元\" 长江云新闻 白蛋白 2027年 1月1日 | \"水稻源重组人白蛋白\" \"2027-01-02\" site:wh.gov.cn OR site:hb.chinanews.com.cn OR site:cjrb.cjn.cn OR site:hubei.gov.cn"
     },
     {
       "id": "2027-01-02-AM-follow-1",
