@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T14:57:12Z",
+  "updated_at": "2027-01-02T15:01:29Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -15004,7 +15004,7 @@
       "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:38:53.639Z",
+      "last_attempt_at": "2027-01-02T15:01:03.948Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://www.epo.org/en/searching-for-patents/legal/bulletin",
@@ -15014,12 +15014,16 @@
         "https://dart.fss.or.kr/html/search/SearchCompanyIR3_M.html?textCrpNM=%EC%98%AC%EB%A6%AD%EC%8A%A4",
         "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900251",
         "https://www.olixpharma.com/ir/public_info.php",
-        "https://www.ddpharmatech.com/m52.php"
+        "https://www.ddpharmatech.com/m52.php",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138"
       ],
-      "evidence": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다. 올릭스 공식 공시 목록의 1월 1일 21시 42분 기준 최신 자료는 12월 29일 임상 정정 2건과 증권 발행결과입니다. DART 개별 공시에서 전환우선주 37만 주를 대조해 과거 자료로 제외했습니다. 디앤디파마텍 공시 목록은 날짜를 불러오지 못했습니다. KIND·KIPRIS는 검색 화면만 확인했습니다. DART 기업별 검색 결과와 EPO 권리 변동은 미확인입니다. 서버 164595364544·164596201418",
-      "next_action": "디앤디파마텍 공식 공지와 개별 DART 접수번호를 대조하고 KIPRIS 출원인별 공보·EPO 권리 변동을 확인",
-      "next_retry_at": "2027-01-01T15:39:12.000Z",
-      "last_query": "\"디앤디파마텍\" 2026.12.31 공시 347850 after:2026-12-29 before:2027-01-02 | \"올릭스\" 226950 2026.12.31 공시 after:2026-12-29 before:2027-01-02 | site:kind.krx.co.kr 2026.12.31 디앤디파마텍 올릭스 주요사항보고서 | site:dart.fss.or.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.31 | site:kipris.or.kr \"디앤디파마텍\" OR \"올릭스\" 유씨엔2 특허 2026 | site:data.epo.org \"30.12.2026\" OLIX Pharmaceuticals OR \"D&D PHARMATECH\" | site:epo.org European Patent Bulletin 2026 53 30 December 2026 pdf 2653 | site:epo.org European Patent Bulletin 2026 52 23 december 2026 pdf | site:kipris.or.kr 특허 검색 특허실용신안 KIPRIS | site:dart.fss.or.kr 회사별검색 기업공시검색 전자공시시스템 | site:kind.krx.co.kr 상장법인 공시 상세검색 | \"20261229900251\" 올릭스 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:olixpharma.com | 올릭스 405억 370000주 전환우선주 2026년 12월 29일 공시 올릭스 12월 29일 납입 | site:kind.krx.co.kr \"올릭스\" 2026.12.29 \"증권발행결과\" | site:ddpharmatech.com 공시정보 전자공시 투자정보 공시 디앤디파마텍"
+      "evidence": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다. 올릭스 공식 공시 목록의 1월 1일 21시 42분 기준 최신 자료는 12월 29일 임상 정정 2건과 증권 발행결과입니다. DART 개별 공시에서 전환우선주 37만 주를 대조해 과거 자료로 제외했습니다. 디앤디파마텍 공시 목록은 날짜를 불러오지 못했습니다. KIND·KIPRIS는 검색 화면만 확인했습니다. DART 기업별 검색 결과와 EPO 권리 변동은 미확인입니다. 서버 164595364544·164596201418 회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다. 서버 165108174188",
+      "next_action": "KIPRIS·EPO 개별 출원번호와 권리 상태 대조 및 KIND 최근 공시 확인",
+      "next_retry_at": "2027-01-02T16:01:29.000Z",
+      "last_query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시"
     },
     {
       "id": "2027-01-01-AM-follow-1",
@@ -15231,7 +15235,7 @@
       "query": "after:2026-12-30 before:2027-01-02 \"디앤디파마텍\" DD18 DD01 UCN2 OR 올릭스 OLX702A site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:kipris.or.kr",
       "verification_goal": "해당 회차 신규·후속 및 기존 기록 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-01T14:38:53.639Z",
+      "last_attempt_at": "2027-01-02T15:01:03.948Z",
       "attempted_routes": [
         "공개 웹 검색",
         "https://www.epo.org/en/searching-for-patents/legal/bulletin",
@@ -15241,12 +15245,16 @@
         "https://dart.fss.or.kr/html/search/SearchCompanyIR3_M.html?textCrpNM=%EC%98%AC%EB%A6%AD%EC%8A%A4",
         "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900251",
         "https://www.olixpharma.com/ir/public_info.php",
-        "https://www.ddpharmatech.com/m52.php"
+        "https://www.ddpharmatech.com/m52.php",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138"
       ],
-      "evidence": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다. 올릭스 공식 공시 목록의 1월 1일 21시 42분 기준 최신 자료는 12월 29일 임상 정정 2건과 증권 발행결과입니다. DART 개별 공시에서 전환우선주 37만 주를 대조해 과거 자료로 제외했습니다. 디앤디파마텍 공시 목록은 날짜를 불러오지 못했습니다. KIND·KIPRIS는 검색 화면만 확인했습니다. DART 기업별 검색 결과와 EPO 권리 변동은 미확인입니다. 서버 164595364544·164596201418",
-      "next_action": "디앤디파마텍 공식 공지와 개별 DART 접수번호를 대조하고 KIPRIS 출원인별 공보·EPO 권리 변동을 확인",
-      "next_retry_at": "2027-01-01T15:39:12.000Z",
-      "last_query": "\"디앤디파마텍\" 2026.12.31 공시 347850 after:2026-12-29 before:2027-01-02 | \"올릭스\" 226950 2026.12.31 공시 after:2026-12-29 before:2027-01-02 | site:kind.krx.co.kr 2026.12.31 디앤디파마텍 올릭스 주요사항보고서 | site:dart.fss.or.kr \"올릭스\" OR \"디앤디파마텍\" 2026.12.31 | site:kipris.or.kr \"디앤디파마텍\" OR \"올릭스\" 유씨엔2 특허 2026 | site:data.epo.org \"30.12.2026\" OLIX Pharmaceuticals OR \"D&D PHARMATECH\" | site:epo.org European Patent Bulletin 2026 53 30 December 2026 pdf 2653 | site:epo.org European Patent Bulletin 2026 52 23 december 2026 pdf | site:kipris.or.kr 특허 검색 특허실용신안 KIPRIS | site:dart.fss.or.kr 회사별검색 기업공시검색 전자공시시스템 | site:kind.krx.co.kr 상장법인 공시 상세검색 | \"20261229900251\" 올릭스 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:olixpharma.com | 올릭스 405억 370000주 전환우선주 2026년 12월 29일 공시 올릭스 12월 29일 납입 | site:kind.krx.co.kr \"올릭스\" 2026.12.29 \"증권발행결과\" | site:ddpharmatech.com 공시정보 전자공시 투자정보 공시 디앤디파마텍"
+      "evidence": "검색 결과만으로 개별 공시·특허 권리 변동을 확정할 수 없습니다. 올릭스 공식 공시 목록의 1월 1일 21시 42분 기준 최신 자료는 12월 29일 임상 정정 2건과 증권 발행결과입니다. DART 개별 공시에서 전환우선주 37만 주를 대조해 과거 자료로 제외했습니다. 디앤디파마텍 공시 목록은 날짜를 불러오지 못했습니다. KIND·KIPRIS는 검색 화면만 확인했습니다. DART 기업별 검색 결과와 EPO 권리 변동은 미확인입니다. 서버 164595364544·164596201418 회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다. 서버 165108174188",
+      "next_action": "KIPRIS·EPO 개별 출원번호와 권리 상태 대조 및 KIND 최근 공시 확인",
+      "next_retry_at": "2027-01-02T16:01:29.000Z",
+      "last_query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시"
     },
     {
       "id": "2027-01-01-PM-follow-1",
@@ -15638,18 +15646,23 @@
       "query": "site:kipris.or.kr OR site:kind.krx.co.kr OR site:dart.fss.or.kr 올릭스 디앤디파마텍 after:2026-12-31 / DD18 OLX702A",
       "goal": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:01:03.948Z",
       "attempted_routes": [
         "https://www.kipris.or.kr/khome/main.do",
         "https://kind.krx.co.kr/",
         "https://dart.fss.or.kr/",
         "https://register.epo.org/",
         "https://www.google.com/search?q=DD18+OLX702A+2027",
-        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+        "https://www.linkedin.com/company/olix-pharmaceuticals/",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138"
       ],
-      "evidence": "키프리스 검색 화면을 확인했습니다. KIND·DART·EPO·Google·LinkedIn 직접 조회와 출원인별 권리 변동은 미확인입니다. 일반 웹 검색을 병행했습니다.",
-      "next_action": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
-      "next_retry_at": "2027-01-02T15:47:12.000Z"
+      "evidence": "키프리스 검색 화면을 확인했습니다. KIND·DART·EPO·Google·LinkedIn 직접 조회와 출원인별 권리 변동은 미확인입니다. 일반 웹 검색을 병행했습니다. 회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다. 서버 165108174188",
+      "next_action": "KIPRIS·EPO 개별 출원번호와 권리 상태 대조 및 KIND 최근 공시 확인",
+      "next_retry_at": "2027-01-02T16:01:29.000Z",
+      "last_query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시"
     },
     {
       "id": "2027-01-02-AM-follow-0",
@@ -15748,18 +15761,23 @@
       "query": "site:kipris.or.kr OR site:kind.krx.co.kr OR site:dart.fss.or.kr 올릭스 디앤디파마텍 after:2026-12-31 / DD18 OLX702A",
       "goal": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:01:03.948Z",
       "attempted_routes": [
         "https://www.kipris.or.kr/khome/main.do",
         "https://kind.krx.co.kr/",
         "https://dart.fss.or.kr/",
         "https://register.epo.org/",
         "https://www.google.com/search?q=DD18+OLX702A+2027",
-        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+        "https://www.linkedin.com/company/olix-pharmaceuticals/",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+        "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138"
       ],
-      "evidence": "키프리스 검색 화면을 확인했습니다. KIND·DART·EPO·Google·LinkedIn 직접 조회와 출원인별 권리 변동은 미확인입니다. 일반 웹 검색을 병행했습니다.",
-      "next_action": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
-      "next_retry_at": "2027-01-02T15:47:12.000Z"
+      "evidence": "키프리스 검색 화면을 확인했습니다. KIND·DART·EPO·Google·LinkedIn 직접 조회와 출원인별 권리 변동은 미확인입니다. 일반 웹 검색을 병행했습니다. 회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다. 서버 165108174188",
+      "next_action": "KIPRIS·EPO 개별 출원번호와 권리 상태 대조 및 KIND 최근 공시 확인",
+      "next_retry_at": "2027-01-02T16:01:29.000Z",
+      "last_query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시"
     }
   ],
   "completed_evidence": [

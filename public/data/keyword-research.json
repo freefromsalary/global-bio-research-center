@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T14:57:12Z",
+  "updated_at": "2027-01-02T15:01:29Z",
   "status": "partial",
   "items": [
     {
@@ -14233,6 +14233,66 @@
         "https://www.linkedin.com/company/olix-pharmaceuticals/"
       ],
       "period": "2027-01-02 AM / PM"
+    },
+    {
+      "source": "디앤디파마텍 전자공고·금융감독원 공시",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+      "query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시",
+      "checks": [
+        {
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+          "id": "20270102-dart0",
+          "terms": [
+            "디앤디파마텍",
+            "제13기 정기주주총회",
+            "2026.12.15"
+          ],
+          "job_id": 165108174188,
+          "evidence": "20270102-dart0 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:00:44.680Z",
+          "checked_at": "2027-01-02T15:00:44.680Z"
+        },
+        {
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+          "id": "20270102-dart1",
+          "terms": [
+            "디앤디파마텍",
+            "위임장 용지",
+            "2026.03.03"
+          ],
+          "job_id": 165108174188,
+          "evidence": "20270102-dart1 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[],\"empty\":false} 2027-01-02T15:00:48.517Z",
+          "checked_at": "2027-01-02T15:00:48.517Z"
+        },
+        {
+          "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+          "id": "20270102-dart2",
+          "terms": [
+            "지알파",
+            "2026.11.12"
+          ],
+          "job_id": 165108174188,
+          "evidence": "20270102-dart2 matched 2 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-02T15:00:52.428Z",
+          "checked_at": "2027-01-02T15:00:52.428Z"
+        },
+        {
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+          "id": "20270102-dart3",
+          "terms": [
+            "디앤디파마텍",
+            "제13기",
+            "2026-12-31",
+            "권리주주확정"
+          ],
+          "job_id": 165108174188,
+          "evidence": "20270102-dart3 matched 4 frame=20261215901138 doc=11705883 checks=1111 codes= publicSearch={\"fields\":[\"searchWord\",\"family\",\"att\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:01:03.948Z",
+          "checked_at": "2027-01-02T15:01:03.948Z"
+        }
+      ],
+      "checked_at": "2027-01-02T15:01:03.948Z",
+      "section": "news",
+      "status": "partial",
+      "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다.",
+      "period": "2027-01-01 AM ~ 2027-01-02 PM"
     }
   ],
   "sessions": [
@@ -32800,7 +32860,7 @@
       "report_date": "2027-01-01",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-01T15:58:25Z",
+      "updated_at": "2027-01-02T15:01:29Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -33874,6 +33934,65 @@
             "https://pfizer.wd1.myworkdayjobs.com/en-US/pfizercareers/job/United-States---New-York---New-York-City/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
             "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1"
           ]
+        },
+        {
+          "source": "디앤디파마텍 전자공고·금융감독원 공시",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+          "query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시",
+          "checks": [
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+              "id": "20270102-dart0",
+              "terms": [
+                "디앤디파마텍",
+                "제13기 정기주주총회",
+                "2026.12.15"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart0 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:00:44.680Z",
+              "checked_at": "2027-01-02T15:00:44.680Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+              "id": "20270102-dart1",
+              "terms": [
+                "디앤디파마텍",
+                "위임장 용지",
+                "2026.03.03"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart1 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[],\"empty\":false} 2027-01-02T15:00:48.517Z",
+              "checked_at": "2027-01-02T15:00:48.517Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+              "id": "20270102-dart2",
+              "terms": [
+                "지알파",
+                "2026.11.12"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart2 matched 2 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-02T15:00:52.428Z",
+              "checked_at": "2027-01-02T15:00:52.428Z"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+              "id": "20270102-dart3",
+              "terms": [
+                "디앤디파마텍",
+                "제13기",
+                "2026-12-31",
+                "권리주주확정"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart3 matched 4 frame=20261215901138 doc=11705883 checks=1111 codes= publicSearch={\"fields\":[\"searchWord\",\"family\",\"att\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:01:03.948Z",
+              "checked_at": "2027-01-02T15:01:03.948Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:01:03.948Z",
+          "section": "news",
+          "status": "partial",
+          "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
         }
       ],
       "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
@@ -33882,7 +34001,7 @@
       "report_date": "2027-01-01",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-01T15:58:25Z",
+      "updated_at": "2027-01-02T15:01:29Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -34956,6 +35075,65 @@
             "https://pfizer.wd1.myworkdayjobs.com/en-US/pfizercareers/job/United-States---New-York---New-York-City/Director--Obesity-Lifecycle-Management--Global-Commercial-Development_4968563-1",
             "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Brand-Marketing-Lead--Obesity-ICO_4969714-1"
           ]
+        },
+        {
+          "source": "디앤디파마텍 전자공고·금융감독원 공시",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+          "query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시",
+          "checks": [
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+              "id": "20270102-dart0",
+              "terms": [
+                "디앤디파마텍",
+                "제13기 정기주주총회",
+                "2026.12.15"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart0 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:00:44.680Z",
+              "checked_at": "2027-01-02T15:00:44.680Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+              "id": "20270102-dart1",
+              "terms": [
+                "디앤디파마텍",
+                "위임장 용지",
+                "2026.03.03"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart1 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[],\"empty\":false} 2027-01-02T15:00:48.517Z",
+              "checked_at": "2027-01-02T15:00:48.517Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+              "id": "20270102-dart2",
+              "terms": [
+                "지알파",
+                "2026.11.12"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart2 matched 2 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-02T15:00:52.428Z",
+              "checked_at": "2027-01-02T15:00:52.428Z"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+              "id": "20270102-dart3",
+              "terms": [
+                "디앤디파마텍",
+                "제13기",
+                "2026-12-31",
+                "권리주주확정"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart3 matched 4 frame=20261215901138 doc=11705883 checks=1111 codes= publicSearch={\"fields\":[\"searchWord\",\"family\",\"att\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:01:03.948Z",
+              "checked_at": "2027-01-02T15:01:03.948Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:01:03.948Z",
+          "section": "news",
+          "status": "partial",
+          "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
         }
       ],
       "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
@@ -34964,7 +35142,7 @@
       "report_date": "2027-01-02",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-02T14:57:12Z",
+      "updated_at": "2027-01-02T15:01:29Z",
       "coverage": [
         {
           "section": "news",
@@ -35328,6 +35506,65 @@
             "https://www.google.com/search?q=DD18+OLX702A+2027",
             "https://www.linkedin.com/company/olix-pharmaceuticals/"
           ]
+        },
+        {
+          "source": "디앤디파마텍 전자공고·금융감독원 공시",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+          "query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시",
+          "checks": [
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+              "id": "20270102-dart0",
+              "terms": [
+                "디앤디파마텍",
+                "제13기 정기주주총회",
+                "2026.12.15"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart0 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:00:44.680Z",
+              "checked_at": "2027-01-02T15:00:44.680Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+              "id": "20270102-dart1",
+              "terms": [
+                "디앤디파마텍",
+                "위임장 용지",
+                "2026.03.03"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart1 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[],\"empty\":false} 2027-01-02T15:00:48.517Z",
+              "checked_at": "2027-01-02T15:00:48.517Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+              "id": "20270102-dart2",
+              "terms": [
+                "지알파",
+                "2026.11.12"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart2 matched 2 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-02T15:00:52.428Z",
+              "checked_at": "2027-01-02T15:00:52.428Z"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+              "id": "20270102-dart3",
+              "terms": [
+                "디앤디파마텍",
+                "제13기",
+                "2026-12-31",
+                "권리주주확정"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart3 matched 4 frame=20261215901138 doc=11705883 checks=1111 codes= publicSearch={\"fields\":[\"searchWord\",\"family\",\"att\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:01:03.948Z",
+              "checked_at": "2027-01-02T15:01:03.948Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:01:03.948Z",
+          "section": "news",
+          "status": "partial",
+          "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
         }
       ],
       "summary": "마즈두타이드 처방은 글로벌 뉴스에서 다뤘습니다. 관심 기업의 추가 변경 여부는 확인 중입니다."
@@ -35336,7 +35573,7 @@
       "report_date": "2027-01-02",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-02T14:57:12Z",
+      "updated_at": "2027-01-02T15:01:29Z",
       "coverage": [
         {
           "section": "news",
@@ -35700,6 +35937,65 @@
             "https://www.google.com/search?q=DD18+OLX702A+2027",
             "https://www.linkedin.com/company/olix-pharmaceuticals/"
           ]
+        },
+        {
+          "source": "디앤디파마텍 전자공고·금융감독원 공시",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+          "query": "디앤디파마텍 \"2026.12.15\" 기준일 주주명부 공시 DART 347850 | 디앤디파마텍 주주명부폐쇄기간 또는 기준일 설정 347850 2026.12.15 site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:stock.pstatic.net | 디앤디파마텍 347850 2026년 12월 30일 공시 20261215 기준일 주주총회 전자공시",
+          "checks": [
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+              "id": "20270102-dart0",
+              "terms": [
+                "디앤디파마텍",
+                "제13기 정기주주총회",
+                "2026.12.15"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart0 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:00:44.680Z",
+              "checked_at": "2027-01-02T15:00:44.680Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+              "id": "20270102-dart1",
+              "terms": [
+                "디앤디파마텍",
+                "위임장 용지",
+                "2026.03.03"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart1 matched 3 publicSearch={\"fields\":[\"searchSelect\",\"keyword\"],\"dates\":[],\"empty\":false} 2027-01-02T15:00:48.517Z",
+              "checked_at": "2027-01-02T15:00:48.517Z"
+            },
+            {
+              "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+              "id": "20270102-dart2",
+              "terms": [
+                "지알파",
+                "2026.11.12"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart2 matched 2 publicSearch={\"fields\":[],\"dates\":[],\"empty\":false} 2027-01-02T15:00:52.428Z",
+              "checked_at": "2027-01-02T15:00:52.428Z"
+            },
+            {
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+              "id": "20270102-dart3",
+              "terms": [
+                "디앤디파마텍",
+                "제13기",
+                "2026-12-31",
+                "권리주주확정"
+              ],
+              "job_id": 165108174188,
+              "evidence": "20270102-dart3 matched 4 frame=20261215901138 doc=11705883 checks=1111 codes= publicSearch={\"fields\":[\"searchWord\",\"family\",\"att\"],\"dates\":[\"2026.12.15\"],\"empty\":false} 2027-01-02T15:01:03.948Z",
+              "checked_at": "2027-01-02T15:01:03.948Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:01:03.948Z",
+          "section": "news",
+          "status": "partial",
+          "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
         }
       ],
       "summary": "화이자 중국의 에크노글루타이드 당뇨병 급여 처방 1건 반영. 등록처·특허 등은 추가 확인 중입니다."
