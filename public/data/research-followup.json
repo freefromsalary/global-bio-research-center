@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T15:21:25Z",
+  "updated_at": "2027-01-02T15:31:55Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -15625,7 +15625,7 @@
       "query": "site:linkedin.com/jobs biotech obesity scientist research organoid after:2026-12-31 | site:x.com DD01 OR OLX702A OR berobenatide after:2026-12-31 | skin hair follicle biologie cutanée technicien recherche emploi after:2026-12-31",
       "goal": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:31:30.109Z",
       "attempted_routes": [
         "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
         "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
@@ -15633,11 +15633,17 @@
         "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
         "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
         "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
-        "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs"
+        "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs",
+        "https://careers.teoxane.com/job/Gen%C3%A8ve-Biological-Technician-1203/1381368255/",
+        "https://www.bio-techne.com/about/careers",
+        "https://careers.teoxane.com/?locale=en_US",
+        "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/DE---Remote/Field-Applications-Scientist_JR102318",
+        "https://biotechne.wd5.myworkdayjobs.com/Biotechne"
       ],
-      "evidence": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다.",
-      "next_action": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
-      "next_retry_at": "2027-01-02T15:27:12.000Z"
+      "evidence": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다. 테옥산 제네바 공고 1381368255는 피부 조직과 세포 배양 모델을 활용한 히알루론산 필러 평가 직무입니다. 기존 119개 회차에 없지만 공식 표시일이 12월 17일이라 1월 신규에서 제외했습니다. 바이오테크네 공식 홈페이지에서 Workday 연결은 확인했으나 서버에서 요청 제한이 발생했습니다. 독일 직무 JR102318을 네덜란드 오가노이드 직무와 동일시하지 않았습니다. 서버 165119438443",
+      "next_action": "네덜란드 오가노이드 연구지원 직무의 공고 번호 확인 및 로레알·다른 기업의 개별 공고 대조",
+      "next_retry_at": "2027-01-02T16:31:55.000Z",
+      "last_query": "Teoxane biological technician geneva site:teoxane.com OR site:jobs.teoxane.com | Bio-Techne \"Field Scientist\" Organoids Amsterdam site:myworkdayjobs.com OR site:bio-techne.com | site:careers.loreal.com \"clonogénicité\" biologie peau Aulnay | site:bio-techne.com careers job openings bio-techne Workday | site:teoxane.com careers open positions Geneva careers | site:myworkdayjobs.com Bio-techne Organoids stem cells Netherlands jobs | \"Field Scientist\" \"Organoids\" Bio-Techne \"JR\" Netherlands Field Scientist Bio-Techne Stem Cell | site:biotechne.wd5.myworkdayjobs.com \"organoids\" \"Field Scientist\" | site:careers.teoxane.com laboratoire biologie explants peau 2027"
     },
     {
       "id": "2027-01-02-PM-follow-3",
@@ -15752,7 +15758,7 @@
       "query": "site:linkedin.com/jobs biotech obesity scientist research organoid after:2026-12-31 | site:x.com DD01 OR OLX702A OR berobenatide after:2026-12-31 | skin hair follicle biologie cutanée technicien recherche emploi after:2026-12-31",
       "goal": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:31:30.109Z",
       "attempted_routes": [
         "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
         "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
@@ -15760,11 +15766,17 @@
         "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
         "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
         "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
-        "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs"
+        "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs",
+        "https://careers.teoxane.com/job/Gen%C3%A8ve-Biological-Technician-1203/1381368255/",
+        "https://www.bio-techne.com/about/careers",
+        "https://careers.teoxane.com/?locale=en_US",
+        "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/DE---Remote/Field-Applications-Scientist_JR102318",
+        "https://biotechne.wd5.myworkdayjobs.com/Biotechne"
       ],
-      "evidence": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다.",
-      "next_action": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
-      "next_retry_at": "2027-01-02T15:27:12.000Z"
+      "evidence": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다. 테옥산 제네바 공고 1381368255는 피부 조직과 세포 배양 모델을 활용한 히알루론산 필러 평가 직무입니다. 기존 119개 회차에 없지만 공식 표시일이 12월 17일이라 1월 신규에서 제외했습니다. 바이오테크네 공식 홈페이지에서 Workday 연결은 확인했으나 서버에서 요청 제한이 발생했습니다. 독일 직무 JR102318을 네덜란드 오가노이드 직무와 동일시하지 않았습니다. 서버 165119438443",
+      "next_action": "네덜란드 오가노이드 연구지원 직무의 공고 번호 확인 및 로레알·다른 기업의 개별 공고 대조",
+      "next_retry_at": "2027-01-02T16:31:55.000Z",
+      "last_query": "Teoxane biological technician geneva site:teoxane.com OR site:jobs.teoxane.com | Bio-Techne \"Field Scientist\" Organoids Amsterdam site:myworkdayjobs.com OR site:bio-techne.com | site:careers.loreal.com \"clonogénicité\" biologie peau Aulnay | site:bio-techne.com careers job openings bio-techne Workday | site:teoxane.com careers open positions Geneva careers | site:myworkdayjobs.com Bio-techne Organoids stem cells Netherlands jobs | \"Field Scientist\" \"Organoids\" Bio-Techne \"JR\" Netherlands Field Scientist Bio-Techne Stem Cell | site:biotechne.wd5.myworkdayjobs.com \"organoids\" \"Field Scientist\" | site:careers.teoxane.com laboratoire biologie explants peau 2027"
     },
     {
       "id": "2027-01-02-AM-follow-3",

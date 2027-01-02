@@ -494,6 +494,26 @@
       "mode": "web_review",
       "enabled": false,
       "reason": "공식 게시판·개별 공고·최초 게시 시각을 격리 브라우저로 대조"
+    },
+    {
+      "company": "Teoxane",
+      "url": "https://careers.teoxane.com/?locale=en_US",
+      "job_search_url": "https://careers.teoxane.com/?locale=en_US",
+      "name": "Teoxane 공식 채용 · 피부 생물학·조직 모델",
+      "section": "social",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 웹 검토 대상. 개별 공고·게시일·기존 수록 여부 확인 후 선별하며 서버 자동 수집은 미연결."
+    },
+    {
+      "company": "Bio-Techne",
+      "url": "https://www.bio-techne.com/about/careers",
+      "job_search_url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne",
+      "name": "Bio-Techne 공식 채용 · 오가노이드·줄기세포",
+      "section": "social",
+      "mode": "web_review",
+      "enabled": false,
+      "reason": "공식 웹 검토 대상. 개별 공고·게시일·기존 수록 여부 확인 후 선별하며 서버 자동 수집은 미연결."
     }
   ]
 }

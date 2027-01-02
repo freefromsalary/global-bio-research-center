@@ -117,7 +117,7 @@
   "report_date": "2027-01-02",
   "slot": "AM",
   "status": "partial",
-  "updated_at": "2027-01-02T15:21:25Z",
+  "updated_at": "2027-01-02T15:31:55Z",
   "window": {
     "start": "2027-01-01T07:00:00.000Z",
     "end": "2027-01-01T23:00:00.000Z"
@@ -1155,6 +1155,74 @@
       ],
       "reason": "WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다.",
       "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회"
+    },
+    {
+      "source": "테옥산·바이오테크네 연구직 공식 채용",
+      "url": "https://careers.teoxane.com/?locale=en_US",
+      "section": "social",
+      "status": "partial",
+      "query": "Teoxane biological technician geneva site:teoxane.com OR site:jobs.teoxane.com | Bio-Techne \"Field Scientist\" Organoids Amsterdam site:myworkdayjobs.com OR site:bio-techne.com | site:careers.loreal.com \"clonogénicité\" biologie peau Aulnay | site:bio-techne.com careers job openings bio-techne Workday | site:teoxane.com careers open positions Geneva careers | site:myworkdayjobs.com Bio-techne Organoids stem cells Netherlands jobs | \"Field Scientist\" \"Organoids\" Bio-Techne \"JR\" Netherlands Field Scientist Bio-Techne Stem Cell | site:biotechne.wd5.myworkdayjobs.com \"organoids\" \"Field Scientist\" | site:careers.teoxane.com laboratoire biologie explants peau 2027",
+      "checks": [
+        {
+          "url": "https://careers.teoxane.com/job/Gen%C3%A8ve-Biological-Technician-1203/1381368255/",
+          "terms": [
+            "Teoxane",
+            "Biological Technician",
+            "Dec 17, 2026",
+            "explants de peau humaine"
+          ],
+          "id": "20270102-teo0",
+          "job_id": 165119438443,
+          "evidence": "20270102-teo0 matched 4 reports=119 first=none 2027-01-02T15:31:26.551Z",
+          "checked_at": "2027-01-02T15:31:26.551Z"
+        },
+        {
+          "url": "https://www.bio-techne.com/about/careers",
+          "terms": [
+            "Bio-Techne",
+            "Search and Apply"
+          ],
+          "id": "20270102-teo1",
+          "job_id": 165119438443,
+          "evidence": "20270102-teo1 navigation failed 2027-01-02T15:31:26.892Z",
+          "checked_at": "2027-01-02T15:31:26.892Z"
+        },
+        {
+          "url": "https://careers.teoxane.com/?locale=en_US",
+          "terms": [
+            "Teoxane",
+            "hyaluronic acid"
+          ],
+          "id": "20270102-teo2",
+          "job_id": 165119438443,
+          "evidence": "20270102-teo2 matched 2 2027-01-02T15:31:29.407Z",
+          "checked_at": "2027-01-02T15:31:29.407Z"
+        },
+        {
+          "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/DE---Remote/Field-Applications-Scientist_JR102318",
+          "terms": [
+            "JR102318",
+            "Field Applications Scientist"
+          ],
+          "id": "20270102-teo3",
+          "job_id": 165119438443,
+          "evidence": "20270102-teo3 HTTP 429 reports=119 first=none 2027-01-02T15:31:29.876Z",
+          "checked_at": "2027-01-02T15:31:29.876Z"
+        },
+        {
+          "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne",
+          "terms": [
+            "Bio-Techne"
+          ],
+          "id": "20270102-teo4",
+          "job_id": 165119438443,
+          "evidence": "20270102-teo4 HTTP 429 2027-01-02T15:31:30.109Z",
+          "checked_at": "2027-01-02T15:31:30.109Z"
+        }
+      ],
+      "checked_at": "2027-01-02T15:31:30.109Z",
+      "reason": "테옥산 제네바 공고 1381368255는 피부 조직과 세포 배양 모델을 활용한 히알루론산 필러 평가 직무입니다. 기존 119개 회차에 없지만 공식 표시일이 12월 17일이라 1월 신규에서 제외했습니다. 바이오테크네 공식 홈페이지에서 Workday 연결은 확인했으나 서버에서 요청 제한이 발생했습니다. 독일 직무 JR102318을 네덜란드 오가노이드 직무와 동일시하지 않았습니다.",
+      "next_action": "네덜란드 오가노이드 연구지원 직무의 공고 번호 확인 및 로레알·다른 기업의 개별 공고 대조"
     }
   ],
   "section_status": {
