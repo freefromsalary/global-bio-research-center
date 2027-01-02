@@ -1,58 +1,43 @@
 [
   {
-    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+    "url": "https://careers.teoxane.com/job/Gen%C3%A8ve-Biological-Technician-1203/1381368255/",
     "terms": [
-      "NCT07792954",
-      "C6491018"
+      "Teoxane",
+      "Biological Technician",
+      "Dec 17, 2026",
+      "explants de peau humaine"
     ],
-    "id": "20270102-who0"
+    "id": "20270102-teo0"
   },
   {
-    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+    "url": "https://www.bio-techne.com/about/careers",
     "terms": [
-      "NCT07874633",
-      "C6491029"
+      "Bio-Techne",
+      "Search and Apply"
     ],
-    "id": "20270102-who1"
+    "id": "20270102-teo1"
   },
   {
-    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+    "url": "https://careers.teoxane.com/?locale=en_US",
     "terms": [
-      "CTR20263227",
-      "C6491018"
+      "Teoxane",
+      "hyaluronic acid"
     ],
-    "id": "20270102-who2"
+    "id": "20270102-teo2"
   },
   {
-    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+    "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/DE---Remote/Field-Applications-Scientist_JR102318",
     "terms": [
-      "CTR20263721",
-      "C6491029"
+      "JR102318",
+      "Field Applications Scientist"
     ],
-    "id": "20270102-who3"
+    "id": "20270102-teo3"
   },
   {
-    "url": "https://trialsearch.who.int/",
+    "url": "https://biotechne.wd5.myworkdayjobs.com/Biotechne",
     "terms": [
-      "Chinese Clinical Trial Registry, last data file imported on 14 December 2026",
-      "ClinicalTrials.gov, last data file imported on 14 December 2026"
+      "Bio-Techne"
     ],
-    "id": "20270102-who4"
-  },
-  {
-    "url": "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
-    "terms": [
-      "Chinese Clinical Trial Registry (ChiCTR)",
-      "Primary registries"
-    ],
-    "id": "20270102-who5"
-  },
-  {
-    "url": "https://clinicaltrials.gov/api/v2/version",
-    "terms": [
-      "2026-12-29",
-      "dataTimestamp"
-    ],
-    "id": "20270102-who6"
+    "id": "20270102-teo4"
   }
 ]
