@@ -1,66 +1,38 @@
 [
   {
-    "url": "https://www.ddpharmatech.com/en/m22.php",
+    "url": "https://www.ddpharmatech.com/board/board.php?bo_table=fin",
+    "id": "20270102-dart0",
     "terms": [
-      "Zabopegdutide",
-      "DD01",
-      "MASH"
-    ],
-    "id": "20270102-kw0"
+      "디앤디파마텍",
+      "제13기 정기주주총회",
+      "2026.12.15"
+    ]
   },
   {
-    "url": "https://www.olixpharma.com/ir/public_info.php",
+    "url": "https://www.ddpharmatech.com/board/board.php?bo_table=notice",
+    "id": "20270102-dart1",
     "terms": [
-      "올릭스",
-      "공시정보"
-    ],
-    "id": "20270102-kw1"
+      "디앤디파마텍",
+      "위임장 용지",
+      "2026.03.03"
+    ]
   },
   {
-    "url": "https://www.pfizer.com/science/drug-product-pipeline",
+    "url": "https://www.ddpharmatech.com/board/board.php?bo_table=press",
+    "id": "20270102-dart2",
     "terms": [
-      "Explore the Product Pipeline",
-      "Pfizer"
-    ],
-    "id": "20270102-kw2"
+      "지알파",
+      "2026.11.12"
+    ]
   },
   {
-    "url": "https://www.madrigalpharma.com/pipeline/",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901138",
+    "id": "20270102-dart3",
     "terms": [
-      "MASH",
-      "Resmetirom"
-    ],
-    "id": "20270102-kw3"
-  },
-  {
-    "url": "https://www.chinadrugtrials.org.cn/",
-    "terms": [
-      "药物临床试验登记与信息公示平台"
-    ],
-    "id": "20270102-kw7"
-  },
-  {
-    "url": "https://www.gilead.com/science/pipeline",
-    "terms": [
-      "Gilead",
-      "Pipeline"
-    ],
-    "id": "20270102-kw11"
-  },
-  {
-    "url": "https://www.gsk.com/en-gb/innovation/pipeline/",
-    "terms": [
-      "GSK",
-      "Pipeline",
-      "28 October 2026"
-    ],
-    "id": "20270102-kw12"
-  },
-  {
-    "url": "https://www.kipris.or.kr/khome/main.do",
-    "terms": [
-      "KIPRIS"
-    ],
-    "id": "20270102-kw4"
+      "디앤디파마텍",
+      "제13기",
+      "2026-12-31",
+      "권리주주확정"
+    ]
   }
 ]
