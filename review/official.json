@@ -1,32 +1,58 @@
 [
   {
-    "url": "https://www.oryzogen.com/view/456.html",
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
     "terms": [
-      "禾元生物",
-      "奥福民",
-      "2027年1月1日",
-      "肝硬化"
+      "NCT07792954",
+      "C6491018"
     ],
-    "id": "20270102-oryz0"
+    "id": "20270102-who0"
   },
   {
-    "url": "https://static.cninfo.com.cn/finalpage/2026-11-16/1225672365.PDF",
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
     "terms": [
-      "禾元生物",
-      "肝硬化低白蛋白血症",
-      "2027年1月1日",
-      "2028年12月31日"
+      "NCT07874633",
+      "C6491029"
     ],
-    "id": "20270102-oryz1"
+    "id": "20270102-who1"
   },
   {
-    "url": "https://pc.hgdaily.com.cn/p/529230.html",
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
     "terms": [
-      "2027-01-02",
-      "615元",
-      "417元",
-      "白蛋白"
+      "CTR20263227",
+      "C6491018"
     ],
-    "id": "20270102-oryz2"
+    "id": "20270102-who2"
+  },
+  {
+    "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+    "terms": [
+      "CTR20263721",
+      "C6491029"
+    ],
+    "id": "20270102-who3"
+  },
+  {
+    "url": "https://trialsearch.who.int/",
+    "terms": [
+      "Chinese Clinical Trial Registry, last data file imported on 14 December 2026",
+      "ClinicalTrials.gov, last data file imported on 14 December 2026"
+    ],
+    "id": "20270102-who4"
+  },
+  {
+    "url": "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+    "terms": [
+      "Chinese Clinical Trial Registry (ChiCTR)",
+      "Primary registries"
+    ],
+    "id": "20270102-who5"
+  },
+  {
+    "url": "https://clinicaltrials.gov/api/v2/version",
+    "terms": [
+      "2026-12-29",
+      "dataTimestamp"
+    ],
+    "id": "20270102-who6"
   }
 ]
