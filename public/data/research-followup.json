@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:58:25Z",
+  "updated_at": "2027-01-02T14:57:12Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -15540,6 +15540,226 @@
       "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
       "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
       "next_retry_at": "2027-01-01T16:06:52.000Z"
+    },
+    {
+      "id": "2027-01-02-PM-follow-0",
+      "report_date": "2027-01-02",
+      "slot": "PM",
+      "source": "국제 제약·바이오 보도와 중국 급여 원문",
+      "url": "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
+      "query": "biotech pharmaceutical drug approval acquisition clinical trial January 1 2027 after:2026-12-31 before:2027-01-03 | 生物制药 2027年1月1日 新药 获批 临床 2027年1月2日 after:2026-12-31 | biotech clinical results phase obesity cardiovascular ophthalmology kidney after:2026-12-31 before:2027-01-03 | site:globenewswire.com biotech OR pharma after:2026-12-31 before:2027-01-03 | site:prnewswire.com pharmaceutical \"Jan 1, 2027\" approval biotech | site:businesswire.com biotech January 1 2027 after:2026-12-31 before:2027-01-03 | pharma biotech licensing deal January 2 2027 japan korea india after:2026-12-31 before:2027-01-03 | site:cms.gov January 1 2027 negotiated prices Ozempic Wegovy effective Medicare 15 drugs | site:nhsa.gov.cn 2027年1月1日 新版 医保药品目录 执行 2026年 | site:gov.uk medicines 1 January 2027 pharmaceutical regulations pricing | site:ema.europa.eu \"1 January 2027\" clinical trials regulations | site:gov.cn \"2027年1月1日\" 创新药 医保 2026 12月 | \"2027年1月2日\" 生物医药 获批 新药 上市 抗体 | \"January 2, 2027\" pharma biopharma India news drug trial approval Jan 2 2027 | \"2027-01-02\" 医保 首方 新药 1月2日 医院 开出 | \"2027年1月2日\" 首张处方 创新药 医保 首单 新华网 | \"2027-01-01\"  首方 医保 创新药 眼科 医院 下午 1月1日 新华网 | \"2027.01.02\" 바이오 신약 제약 임상 허가 계약 보도 | \"Jan 1, 2027\" \"FDA\" biotech news January 1 2027 GLP-1 medicare | \"January 1, 2027\" effective Novo Medicare announcement site:novonordisk-us.com OR site:cms.gov GLP-1 list price | \"玛仕度肽\" \"2027-01-01\" 医保 首批处方 新华网 site:news.cn OR site:xinhuanet.com | \"埃诺格鲁肽\" \"2027-01-01\" 医保 首批处方 先为达 | \"玛仕度肽\" \"2027-01-02\" 医保 处方 信达生物 | site:innoventbio.com 玛仕度肽 2027 医保 | site:scilex.com OR site:sciwind.com 埃诺格鲁肽 医保 2027 | site:nhsa.gov.cn 玛仕度肽 埃诺格鲁肽 2026年 医保 2型糖尿病 | \"我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方\" 2027 新华网 | \"2027-01-02\" \"医保\" 首批 处方 降糖 新药 site:news.cn OR site:people.com.cn OR site:youth.cn | \"2027-01-02\" 医保 新药 开出 首批 处方 1月2日 新药 site:cnr.cn OR site:chinanews.com.cn OR site:news.cn | \"2027-01-02\" 医保 抗癌 处方 浙江 首批 患者 价格 医院 | \"2027年1月2日\" 药品 获批 处方 首批 site:gov.cn | \"292255.9\" \"98594.7\" site:cctv.com 2027 1月2日 | \"2027-01-02\" \"292255.9\" 重庆 央视 个人负担 | site:pfizer.com.cn 先维盈 埃诺格鲁肽 辉瑞 医保 | site:nhsa.gov.cn \"埃诺格鲁肽\" 辉瑞 先维盈 ecnoglutide | site:scirwind.com OR site:sciwindbio.com Pfizer ecnoglutide China rights | site:news.cctv.com/2027/01/02 医保 药品 1月2日 药品 处方 治疗 | site:news.cn/20270102 首批 药 处方 2027年1月2日 医保 | site:news.youth.cn \"2027-01-02\" 医保 药品 医疗 | \"2027-01-02\" 首批 医保 \"白蛋白\" 武汉 1月2日 处方 | site:gov.cn 2027-01-02 医保 首批 药品 处方 医院 1月2日 新药",
+      "goal": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
+        "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
+        "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+        "https://www.wuhan.gov.cn/sy/whyw/202701/t20270102_2906093.shtml",
+        "https://www.hunantoday.cn/news/xhn/202701/34674603.html",
+        "https://news.cctv.com/2027/01/02/ARTITgSRFaNBz6LqE6gxC9A7270102.shtml",
+        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html"
+      ],
+      "evidence": "신규 처방과 비용 정산을 구분했습니다. 우한시 알부민 가격 자료는 서버에서 접근이 제한돼 보류했습니다. 기업별 IR·컨콜 전수 대조는 미완료입니다.",
+      "next_action": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
+      "next_retry_at": "2027-01-02T15:07:12.000Z"
+    },
+    {
+      "id": "2027-01-02-PM-follow-1",
+      "report_date": "2027-01-02",
+      "slot": "PM",
+      "source": "미국·중국 임상등록처",
+      "url": "https://clinicaltrials.gov/api/v2/version",
+      "query": "site:clinicaltrials.gov OLX702A DD01 obesity after:2026-12-31 / dataTimestamp / CTR20263227 CTR20263721",
+      "goal": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/api/v2/version",
+        "https://www.chinadrugtrials.org.cn/"
+      ],
+      "evidence": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다.",
+      "next_action": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
+      "next_retry_at": "2027-01-02T15:17:12.000Z"
+    },
+    {
+      "id": "2027-01-02-PM-follow-2",
+      "report_date": "2027-01-02",
+      "slot": "PM",
+      "source": "공식 채용과 공개 소셜",
+      "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+      "query": "site:linkedin.com/jobs biotech obesity scientist research organoid after:2026-12-31 | site:x.com DD01 OR OLX702A OR berobenatide after:2026-12-31 | skin hair follicle biologie cutanée technicien recherche emploi after:2026-12-31",
+      "goal": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs"
+      ],
+      "evidence": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다.",
+      "next_action": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
+      "next_retry_at": "2027-01-02T15:27:12.000Z"
+    },
+    {
+      "id": "2027-01-02-PM-follow-3",
+      "report_date": "2027-01-02",
+      "slot": "PM",
+      "source": "관심 자산 및 기업 파이프라인",
+      "url": "https://www.ddpharmatech.com/en/m22.php",
+      "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" UCN2 D&D Pharmatech after:2026-12-31 | 올릭스 OLX702A OLX10212 OLX72021 디앤디파마텍 공시 after:2026-12-31 | Pfizer obesity oral YP05002 berobenatide Metsera news after:2026-12-31 | Gilead GSK AbbVie Madrigal MASH deal partnership after:2026-12-31",
+      "goal": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://www.ddpharmatech.com/en/m22.php",
+        "https://www.olixpharma.com/ir/public_info.php",
+        "https://www.pfizer.com/science/drug-product-pipeline",
+        "https://www.madrigalpharma.com/pipeline/",
+        "https://www.gilead.com/science/pipeline",
+        "https://www.gsk.com/en-gb/innovation/pipeline/",
+        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+        "https://www.abbvie.com/science/our-pipeline.html"
+      ],
+      "evidence": "화이자의 중국 판매 범위는 사이윈드에서 대조했습니다. 올릭스·마드리갈·길리어드·GSK 페이지 확인은 개별 변경 검증과 구분합니다. 디앤디파마텍은 서버 시간 초과, 화이자 파이프라인은 접근 제한, 애브비 페이지는 미확인입니다.",
+      "next_action": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
+      "next_retry_at": "2027-01-02T15:37:12.000Z"
+    },
+    {
+      "id": "2027-01-02-PM-follow-4",
+      "report_date": "2027-01-02",
+      "slot": "PM",
+      "source": "공시·특허·검색 보완",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "query": "site:kipris.or.kr OR site:kind.krx.co.kr OR site:dart.fss.or.kr 올릭스 디앤디파마텍 after:2026-12-31 / DD18 OLX702A",
+      "goal": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://www.kipris.or.kr/khome/main.do",
+        "https://kind.krx.co.kr/",
+        "https://dart.fss.or.kr/",
+        "https://register.epo.org/",
+        "https://www.google.com/search?q=DD18+OLX702A+2027",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ],
+      "evidence": "키프리스 검색 화면을 확인했습니다. KIND·DART·EPO·Google·LinkedIn 직접 조회와 출원인별 권리 변동은 미확인입니다. 일반 웹 검색을 병행했습니다.",
+      "next_action": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
+      "next_retry_at": "2027-01-02T15:47:12.000Z"
+    },
+    {
+      "id": "2027-01-02-AM-follow-0",
+      "report_date": "2027-01-02",
+      "slot": "AM",
+      "source": "국제 제약·바이오 보도와 중국 급여 원문",
+      "url": "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
+      "query": "biotech pharmaceutical drug approval acquisition clinical trial January 1 2027 after:2026-12-31 before:2027-01-03 | 生物制药 2027年1月1日 新药 获批 临床 2027年1月2日 after:2026-12-31 | biotech clinical results phase obesity cardiovascular ophthalmology kidney after:2026-12-31 before:2027-01-03 | site:globenewswire.com biotech OR pharma after:2026-12-31 before:2027-01-03 | site:prnewswire.com pharmaceutical \"Jan 1, 2027\" approval biotech | site:businesswire.com biotech January 1 2027 after:2026-12-31 before:2027-01-03 | pharma biotech licensing deal January 2 2027 japan korea india after:2026-12-31 before:2027-01-03 | site:cms.gov January 1 2027 negotiated prices Ozempic Wegovy effective Medicare 15 drugs | site:nhsa.gov.cn 2027年1月1日 新版 医保药品目录 执行 2026年 | site:gov.uk medicines 1 January 2027 pharmaceutical regulations pricing | site:ema.europa.eu \"1 January 2027\" clinical trials regulations | site:gov.cn \"2027年1月1日\" 创新药 医保 2026 12月 | \"2027年1月2日\" 生物医药 获批 新药 上市 抗体 | \"January 2, 2027\" pharma biopharma India news drug trial approval Jan 2 2027 | \"2027-01-02\" 医保 首方 新药 1月2日 医院 开出 | \"2027年1月2日\" 首张处方 创新药 医保 首单 新华网 | \"2027-01-01\"  首方 医保 创新药 眼科 医院 下午 1月1日 新华网 | \"2027.01.02\" 바이오 신약 제약 임상 허가 계약 보도 | \"Jan 1, 2027\" \"FDA\" biotech news January 1 2027 GLP-1 medicare | \"January 1, 2027\" effective Novo Medicare announcement site:novonordisk-us.com OR site:cms.gov GLP-1 list price | \"玛仕度肽\" \"2027-01-01\" 医保 首批处方 新华网 site:news.cn OR site:xinhuanet.com | \"埃诺格鲁肽\" \"2027-01-01\" 医保 首批处方 先为达 | \"玛仕度肽\" \"2027-01-02\" 医保 处方 信达生物 | site:innoventbio.com 玛仕度肽 2027 医保 | site:scilex.com OR site:sciwind.com 埃诺格鲁肽 医保 2027 | site:nhsa.gov.cn 玛仕度肽 埃诺格鲁肽 2026年 医保 2型糖尿病 | \"我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方\" 2027 新华网 | \"2027-01-02\" \"医保\" 首批 处方 降糖 新药 site:news.cn OR site:people.com.cn OR site:youth.cn | \"2027-01-02\" 医保 新药 开出 首批 处方 1月2日 新药 site:cnr.cn OR site:chinanews.com.cn OR site:news.cn | \"2027-01-02\" 医保 抗癌 处方 浙江 首批 患者 价格 医院 | \"2027年1月2日\" 药品 获批 处方 首批 site:gov.cn | \"292255.9\" \"98594.7\" site:cctv.com 2027 1月2日 | \"2027-01-02\" \"292255.9\" 重庆 央视 个人负担 | site:pfizer.com.cn 先维盈 埃诺格鲁肽 辉瑞 医保 | site:nhsa.gov.cn \"埃诺格鲁肽\" 辉瑞 先维盈 ecnoglutide | site:scirwind.com OR site:sciwindbio.com Pfizer ecnoglutide China rights | site:news.cctv.com/2027/01/02 医保 药品 1月2日 药品 处方 治疗 | site:news.cn/20270102 首批 药 处方 2027年1月2日 医保 | site:news.youth.cn \"2027-01-02\" 医保 药品 医疗 | \"2027-01-02\" 首批 医保 \"白蛋白\" 武汉 1月2日 处方 | site:gov.cn 2027-01-02 医保 首批 药品 处方 医院 1月2日 新药",
+      "goal": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
+        "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
+        "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+        "https://www.wuhan.gov.cn/sy/whyw/202701/t20270102_2906093.shtml",
+        "https://www.hunantoday.cn/news/xhn/202701/34674603.html",
+        "https://news.cctv.com/2027/01/02/ARTITgSRFaNBz6LqE6gxC9A7270102.shtml",
+        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html"
+      ],
+      "evidence": "신규 처방과 비용 정산을 구분했습니다. 우한시 알부민 가격 자료는 서버에서 접근이 제한돼 보류했습니다. 기업별 IR·컨콜 전수 대조는 미완료입니다.",
+      "next_action": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
+      "next_retry_at": "2027-01-02T15:07:12.000Z"
+    },
+    {
+      "id": "2027-01-02-AM-follow-1",
+      "report_date": "2027-01-02",
+      "slot": "AM",
+      "source": "미국·중국 임상등록처",
+      "url": "https://clinicaltrials.gov/api/v2/version",
+      "query": "site:clinicaltrials.gov OLX702A DD01 obesity after:2026-12-31 / dataTimestamp / CTR20263227 CTR20263721",
+      "goal": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://clinicaltrials.gov/api/v2/version",
+        "https://www.chinadrugtrials.org.cn/"
+      ],
+      "evidence": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다.",
+      "next_action": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
+      "next_retry_at": "2027-01-02T15:17:12.000Z"
+    },
+    {
+      "id": "2027-01-02-AM-follow-2",
+      "report_date": "2027-01-02",
+      "slot": "AM",
+      "source": "공식 채용과 공개 소셜",
+      "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+      "query": "site:linkedin.com/jobs biotech obesity scientist research organoid after:2026-12-31 | site:x.com DD01 OR OLX702A OR berobenatide after:2026-12-31 | skin hair follicle biologie cutanée technicien recherche emploi after:2026-12-31",
+      "goal": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
+        "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs"
+      ],
+      "evidence": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다.",
+      "next_action": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
+      "next_retry_at": "2027-01-02T15:27:12.000Z"
+    },
+    {
+      "id": "2027-01-02-AM-follow-3",
+      "report_date": "2027-01-02",
+      "slot": "AM",
+      "source": "관심 자산 및 기업 파이프라인",
+      "url": "https://www.ddpharmatech.com/en/m22.php",
+      "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" UCN2 D&D Pharmatech after:2026-12-31 | 올릭스 OLX702A OLX10212 OLX72021 디앤디파마텍 공시 after:2026-12-31 | Pfizer obesity oral YP05002 berobenatide Metsera news after:2026-12-31 | Gilead GSK AbbVie Madrigal MASH deal partnership after:2026-12-31",
+      "goal": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://www.ddpharmatech.com/en/m22.php",
+        "https://www.olixpharma.com/ir/public_info.php",
+        "https://www.pfizer.com/science/drug-product-pipeline",
+        "https://www.madrigalpharma.com/pipeline/",
+        "https://www.gilead.com/science/pipeline",
+        "https://www.gsk.com/en-gb/innovation/pipeline/",
+        "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+        "https://www.abbvie.com/science/our-pipeline.html"
+      ],
+      "evidence": "화이자의 중국 판매 범위는 사이윈드에서 대조했습니다. 올릭스·마드리갈·길리어드·GSK 페이지 확인은 개별 변경 검증과 구분합니다. 디앤디파마텍은 서버 시간 초과, 화이자 파이프라인은 접근 제한, 애브비 페이지는 미확인입니다.",
+      "next_action": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
+      "next_retry_at": "2027-01-02T15:37:12.000Z"
+    },
+    {
+      "id": "2027-01-02-AM-follow-4",
+      "report_date": "2027-01-02",
+      "slot": "AM",
+      "source": "공시·특허·검색 보완",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "query": "site:kipris.or.kr OR site:kind.krx.co.kr OR site:dart.fss.or.kr 올릭스 디앤디파마텍 after:2026-12-31 / DD18 OLX702A",
+      "goal": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
+      "status": "partial",
+      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://www.kipris.or.kr/khome/main.do",
+        "https://kind.krx.co.kr/",
+        "https://dart.fss.or.kr/",
+        "https://register.epo.org/",
+        "https://www.google.com/search?q=DD18+OLX702A+2027",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ],
+      "evidence": "키프리스 검색 화면을 확인했습니다. KIND·DART·EPO·Google·LinkedIn 직접 조회와 출원인별 권리 변동은 미확인입니다. 일반 웹 검색을 병행했습니다.",
+      "next_action": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
+      "next_retry_at": "2027-01-02T15:47:12.000Z"
     }
   ],
   "completed_evidence": [

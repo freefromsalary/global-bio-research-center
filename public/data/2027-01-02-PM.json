@@ -1,11 +1,64 @@
 {
-  "items": [],
+  "items": [
+    {
+      "id": "20270102-mazdu",
+      "event_key": "mazdu:cn:20270101:reimbursed-treatment",
+      "content_hash": "fnv1a:2b99e6fb",
+      "report_date": "2027-01-02",
+      "slot": "PM",
+      "section": "news",
+      "kind": "company_news",
+      "title": "이노벤트 마즈두타이드, 베이징대 인민병원에서 급여 적용 후 처방",
+      "company": "이노벤트 바이오로직스 (Innovent, 信达生物)",
+      "drug": "마즈두타이드 (mazdutide, 玛仕度肽)",
+      "highlight": "중국에서 이중 작용제 마즈두타이드의 성인 제2형 당뇨병 급여 처방 사례가 나왔다.",
+      "summary": "[사실] 신화망 기사를 실은 신후난은 1월 1일 베이징대 인민병원에서 GCG·GLP-1 이중 작용제 마즈두타이드가 처방됐다고 2일 보도했다. 급여 목록에 포함된 적응증은 성인 제2형 당뇨병이다. [해석] 에크노글루타이드와 같은 병원에서 당뇨병 치료 선택지가 늘었다. 체중 감량 목적의 급여나 시장점유율 변화는 확인되지 않았다. [시점] 1월 1일 발생, 원문 게재 시각 기준으로 배정해 2일 밤 보완했다.",
+      "published_at": "2027-01-02T00:57:40Z",
+      "collected_at": "2027-01-02T14:57:12Z",
+      "tags": [
+        "제2형 당뇨병",
+        "GLP-1",
+        "GCG",
+        "중국",
+        "급여"
+      ],
+      "nct": null,
+      "infographic": null,
+      "sources": [
+        {
+          "label": "신후난 · 신화망 보도 게재 시각",
+          "url": "https://www.hunantoday.cn/news/xhn/202701/34674603.html"
+        },
+        {
+          "label": "중국 국가의료보장국 · 시행일",
+          "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html"
+        }
+      ],
+      "editorial_review": {
+        "status": "reviewed",
+        "method": "browser",
+        "job_id": 165105756315,
+        "reviewed_at": "2027-01-02T14:54:10.305Z",
+        "checks": [
+          "20270102-pm1",
+          "20270102-ev1"
+        ]
+      },
+      "research": {
+        "topics": [
+          "대사"
+        ],
+        "category": "산업 뉴스",
+        "priority": 45
+      }
+    }
+  ],
   "display_mode": "research",
   "schema_version": 1,
   "report_date": "2027-01-02",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2027-01-02T14:12:33.394Z",
+  "updated_at": "2027-01-02T14:57:12Z",
   "window": {
     "start": "2027-01-01T23:00:00.000Z",
     "end": "2027-01-02T07:00:00.000Z"
@@ -471,17 +524,380 @@
       "status": "not_configured",
       "section": "social",
       "reason": "공식 게시판·개별 공고·최초 게시 시각을 격리 브라우저로 대조"
+    },
+    {
+      "section": "news",
+      "source": "국제 제약·바이오 보도와 중국 급여 원문",
+      "url": "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
+      "query": "biotech pharmaceutical drug approval acquisition clinical trial January 1 2027 after:2026-12-31 before:2027-01-03 | 生物制药 2027年1月1日 新药 获批 临床 2027年1月2日 after:2026-12-31 | biotech clinical results phase obesity cardiovascular ophthalmology kidney after:2026-12-31 before:2027-01-03 | site:globenewswire.com biotech OR pharma after:2026-12-31 before:2027-01-03 | site:prnewswire.com pharmaceutical \"Jan 1, 2027\" approval biotech | site:businesswire.com biotech January 1 2027 after:2026-12-31 before:2027-01-03 | pharma biotech licensing deal January 2 2027 japan korea india after:2026-12-31 before:2027-01-03 | site:cms.gov January 1 2027 negotiated prices Ozempic Wegovy effective Medicare 15 drugs | site:nhsa.gov.cn 2027年1月1日 新版 医保药品目录 执行 2026年 | site:gov.uk medicines 1 January 2027 pharmaceutical regulations pricing | site:ema.europa.eu \"1 January 2027\" clinical trials regulations | site:gov.cn \"2027年1月1日\" 创新药 医保 2026 12月 | \"2027年1月2日\" 生物医药 获批 新药 上市 抗体 | \"January 2, 2027\" pharma biopharma India news drug trial approval Jan 2 2027 | \"2027-01-02\" 医保 首方 新药 1月2日 医院 开出 | \"2027年1月2日\" 首张处方 创新药 医保 首单 新华网 | \"2027-01-01\"  首方 医保 创新药 眼科 医院 下午 1月1日 新华网 | \"2027.01.02\" 바이오 신약 제약 임상 허가 계약 보도 | \"Jan 1, 2027\" \"FDA\" biotech news January 1 2027 GLP-1 medicare | \"January 1, 2027\" effective Novo Medicare announcement site:novonordisk-us.com OR site:cms.gov GLP-1 list price | \"玛仕度肽\" \"2027-01-01\" 医保 首批处方 新华网 site:news.cn OR site:xinhuanet.com | \"埃诺格鲁肽\" \"2027-01-01\" 医保 首批处方 先为达 | \"玛仕度肽\" \"2027-01-02\" 医保 处方 信达生物 | site:innoventbio.com 玛仕度肽 2027 医保 | site:scilex.com OR site:sciwind.com 埃诺格鲁肽 医保 2027 | site:nhsa.gov.cn 玛仕度肽 埃诺格鲁肽 2026年 医保 2型糖尿病 | \"我国减重降糖原研药玛仕度肽开出纳入国家医保目录后新处方\" 2027 新华网 | \"2027-01-02\" \"医保\" 首批 处方 降糖 新药 site:news.cn OR site:people.com.cn OR site:youth.cn | \"2027-01-02\" 医保 新药 开出 首批 处方 1月2日 新药 site:cnr.cn OR site:chinanews.com.cn OR site:news.cn | \"2027-01-02\" 医保 抗癌 处方 浙江 首批 患者 价格 医院 | \"2027年1月2日\" 药品 获批 处方 首批 site:gov.cn | \"292255.9\" \"98594.7\" site:cctv.com 2027 1月2日 | \"2027-01-02\" \"292255.9\" 重庆 央视 个人负担 | site:pfizer.com.cn 先维盈 埃诺格鲁肽 辉瑞 医保 | site:nhsa.gov.cn \"埃诺格鲁肽\" 辉瑞 先维盈 ecnoglutide | site:scirwind.com OR site:sciwindbio.com Pfizer ecnoglutide China rights | site:news.cctv.com/2027/01/02 医保 药品 1月2日 药品 处方 治疗 | site:news.cn/20270102 首批 药 处方 2027年1月2日 医保 | site:news.youth.cn \"2027-01-02\" 医保 药品 医疗 | \"2027-01-02\" 首批 医保 \"白蛋白\" 武汉 1月2日 处方 | site:gov.cn 2027-01-02 医保 首批 药品 处方 医院 1月2日 新药",
+      "checks": [
+        {
+          "url": "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
+          "terms": [
+            "辉瑞",
+            "埃诺格鲁肽",
+            "2027-01-01 16:58",
+            "成人2型糖尿病",
+            "北京大学人民医院"
+          ],
+          "id": "20270102-ev0",
+          "job_id": 165105148808,
+          "evidence": "20270102-ev0 matched 5 2027-01-02T14:51:59.254Z",
+          "checked_at": "2027-01-02T14:51:59.254Z"
+        },
+        {
+          "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
+          "terms": [
+            "2027年1月1日",
+            "新版药品目录"
+          ],
+          "id": "20270102-ev1",
+          "job_id": 165105148808,
+          "evidence": "20270102-ev1 matched 2 2027-01-02T14:52:02.331Z",
+          "checked_at": "2027-01-02T14:52:02.331Z"
+        },
+        {
+          "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+          "terms": [
+            "2027-01-02 07:09",
+            "重庆大学附属肿瘤医院",
+            "292255.9",
+            "98594.7",
+            "瑞基奥仑赛"
+          ],
+          "id": "20270102-ev2",
+          "job_id": 165105148808,
+          "evidence": "20270102-ev2 missing required evidence terms=01111 state=unconfirmed 2027-01-02T14:52:10.463Z",
+          "checked_at": "2027-01-02T14:52:10.463Z"
+        },
+        {
+          "url": "https://www.wuhan.gov.cn/sy/whyw/202701/t20270102_2906093.shtml",
+          "terms": [
+            "2027-01-02",
+            "禾元生物",
+            "615元",
+            "417元"
+          ],
+          "id": "20270102-pm0",
+          "job_id": 165105756315,
+          "evidence": "20270102-pm0 HTTP 403 2027-01-02T14:54:07.666Z",
+          "checked_at": "2027-01-02T14:54:07.666Z"
+        },
+        {
+          "url": "https://www.hunantoday.cn/news/xhn/202701/34674603.html",
+          "terms": [
+            "2027-01-02",
+            "玛仕度肽",
+            "信达生物",
+            "北京大学人民医院"
+          ],
+          "id": "20270102-pm1",
+          "job_id": 165105756315,
+          "evidence": "20270102-pm1 matched 4 2027-01-02T14:54:10.305Z",
+          "checked_at": "2027-01-02T14:54:10.305Z"
+        },
+        {
+          "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+          "terms": [
+            "2027年01月02日",
+            "重庆大学附属肿瘤医院",
+            "292255.9",
+            "98594.7",
+            "瑞基奥仑赛"
+          ],
+          "id": "20270102-pm2",
+          "job_id": 165105756315,
+          "evidence": "20270102-pm2 matched 5 2027-01-02T14:54:11.263Z",
+          "checked_at": "2027-01-02T14:54:11.263Z"
+        },
+        {
+          "url": "https://news.cctv.com/2027/01/02/ARTITgSRFaNBz6LqE6gxC9A7270102.shtml",
+          "terms": [
+            "2027年01月02日",
+            "06:27:27",
+            "医保报销"
+          ],
+          "id": "20270102-pm3",
+          "job_id": 165105756315,
+          "evidence": "20270102-pm3 matched 3 2027-01-02T14:54:12.156Z",
+          "checked_at": "2027-01-02T14:54:12.156Z"
+        },
+        {
+          "url": "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+          "terms": [
+            "Pfizer China",
+            "February 24, 2026",
+            "Ecnoglutide",
+            "exclusive commercialization rights"
+          ],
+          "id": "20270102-pm4",
+          "job_id": 165105756315,
+          "evidence": "20270102-pm4 matched 4 2027-01-02T14:54:13.244Z",
+          "checked_at": "2027-01-02T14:54:13.244Z"
+        }
+      ],
+      "reason": "신규 처방과 비용 정산을 구분했습니다. 우한시 알부민 가격 자료는 서버에서 접근이 제한돼 보류했습니다. 기업별 IR·컨콜 전수 대조는 미완료입니다.",
+      "next_action": "우한시 보도의 병원·기업 원문 및 개별 기업 IR 대조",
+      "status": "partial",
+      "checked_at": "2027-01-02T14:57:12Z"
+    },
+    {
+      "section": "clinical",
+      "source": "미국·중국 임상등록처",
+      "url": "https://clinicaltrials.gov/api/v2/version",
+      "query": "site:clinicaltrials.gov OLX702A DD01 obesity after:2026-12-31 / dataTimestamp / CTR20263227 CTR20263721",
+      "checks": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/version",
+          "terms": [
+            "dataTimestamp",
+            "2026-12-29"
+          ],
+          "id": "20270102-ev3",
+          "job_id": 165105148808,
+          "evidence": "20270102-ev3 matched 2 dataTimestamp=2026-12-29T10:00:05 2027-01-02T14:52:10.774Z",
+          "checked_at": "2027-01-02T14:52:10.774Z"
+        },
+        {
+          "url": "https://www.chinadrugtrials.org.cn/",
+          "terms": [
+            "药物临床试验登记与信息公示平台"
+          ],
+          "id": "20270102-kw7",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw7 HTTP 200 2027-01-02T14:56:11.161Z",
+          "checked_at": "2027-01-02T14:56:11.161Z"
+        }
+      ],
+      "reason": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다.",
+      "next_action": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
+      "status": "partial",
+      "checked_at": "2027-01-02T14:57:12Z"
+    },
+    {
+      "section": "social",
+      "source": "공식 채용과 공개 소셜",
+      "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+      "query": "site:linkedin.com/jobs biotech obesity scientist research organoid after:2026-12-31 | site:x.com DD01 OR OLX702A OR berobenatide after:2026-12-31 | skin hair follicle biologie cutanée technicien recherche emploi after:2026-12-31",
+      "checks": [
+        {
+          "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
+          "id": "20270102-jb0",
+          "terms": [
+            "jobs",
+            "updated_at"
+          ],
+          "job_id": 165106125745,
+          "evidence": "20270102-jb0 matched 2 2027-01-02T14:54:41.974Z",
+          "checked_at": "2027-01-02T14:54:41.974Z"
+        },
+        {
+          "url": "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
+          "id": "20270102-jb1",
+          "terms": [
+            "jobs",
+            "updated_at"
+          ],
+          "job_id": 165106125745,
+          "evidence": "20270102-jb1 matched 2 2027-01-02T14:54:42.227Z",
+          "checked_at": "2027-01-02T14:54:42.227Z"
+        },
+        {
+          "url": "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
+          "id": "20270102-jb2",
+          "terms": [
+            "jobs",
+            "updated_at"
+          ],
+          "job_id": 165106125745,
+          "evidence": "20270102-jb2 matched 2 2027-01-02T14:54:42.485Z",
+          "checked_at": "2027-01-02T14:54:42.485Z"
+        },
+        {
+          "url": "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
+          "id": "20270102-jb3",
+          "terms": [
+            "jobs",
+            "updated_at"
+          ],
+          "job_id": 165106125745,
+          "evidence": "20270102-jb3 matched 2 2027-01-02T14:54:42.695Z",
+          "checked_at": "2027-01-02T14:54:42.695Z"
+        },
+        {
+          "url": "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
+          "id": "20270102-jb4",
+          "terms": [
+            "jobs",
+            "updated_at"
+          ],
+          "job_id": 165106125745,
+          "evidence": "20270102-jb4 matched 2 2027-01-02T14:54:42.920Z",
+          "checked_at": "2027-01-02T14:54:42.920Z"
+        },
+        {
+          "url": "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
+          "id": "20270102-jb5",
+          "terms": [
+            "jobs",
+            "updated_at"
+          ],
+          "job_id": 165106125745,
+          "evidence": "20270102-jb5 matched 2 2027-01-02T14:54:43.150Z",
+          "checked_at": "2027-01-02T14:54:43.150Z"
+        },
+        {
+          "url": "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs",
+          "id": "20270102-jb6",
+          "terms": [
+            "jobs",
+            "updated_at"
+          ],
+          "job_id": 165106125745,
+          "evidence": "20270102-jb6 matched 2 2027-01-02T14:54:43.377Z",
+          "checked_at": "2027-01-02T14:54:43.377Z"
+        }
+      ],
+      "reason": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다.",
+      "next_action": "로레알·테옥산·바이오테크네 및 다른 기업의 개별 공고 번호와 게시일 검증",
+      "status": "partial",
+      "checked_at": "2027-01-02T14:57:12Z"
+    },
+    {
+      "section": "news",
+      "source": "관심 자산 및 기업 파이프라인",
+      "url": "https://www.ddpharmatech.com/en/m22.php",
+      "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" UCN2 D&D Pharmatech after:2026-12-31 | 올릭스 OLX702A OLX10212 OLX72021 디앤디파마텍 공시 after:2026-12-31 | Pfizer obesity oral YP05002 berobenatide Metsera news after:2026-12-31 | Gilead GSK AbbVie Madrigal MASH deal partnership after:2026-12-31",
+      "checks": [
+        {
+          "url": "https://www.ddpharmatech.com/en/m22.php",
+          "terms": [
+            "Zabopegdutide",
+            "DD01",
+            "MASH"
+          ],
+          "id": "20270102-kw0",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw0 timeout 2027-01-02T14:56:02.709Z",
+          "checked_at": "2027-01-02T14:56:02.709Z"
+        },
+        {
+          "url": "https://www.olixpharma.com/ir/public_info.php",
+          "terms": [
+            "올릭스",
+            "공시정보"
+          ],
+          "id": "20270102-kw1",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw1 matched 2 2027-01-02T14:56:05.638Z",
+          "checked_at": "2027-01-02T14:56:05.638Z"
+        },
+        {
+          "url": "https://www.pfizer.com/science/drug-product-pipeline",
+          "terms": [
+            "Explore the Product Pipeline",
+            "Pfizer"
+          ],
+          "id": "20270102-kw2",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw2 HTTP 403 2027-01-02T14:56:06.126Z",
+          "checked_at": "2027-01-02T14:56:06.126Z"
+        },
+        {
+          "url": "https://www.madrigalpharma.com/pipeline/",
+          "terms": [
+            "MASH",
+            "Resmetirom"
+          ],
+          "id": "20270102-kw3",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw3 matched 2 2027-01-02T14:56:06.630Z",
+          "checked_at": "2027-01-02T14:56:06.630Z"
+        },
+        {
+          "url": "https://www.gilead.com/science/pipeline",
+          "terms": [
+            "Gilead",
+            "Pipeline"
+          ],
+          "id": "20270102-kw11",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw11 matched 2 2027-01-02T14:56:12.063Z",
+          "checked_at": "2027-01-02T14:56:12.063Z"
+        },
+        {
+          "url": "https://www.gsk.com/en-gb/innovation/pipeline/",
+          "terms": [
+            "GSK",
+            "Pipeline",
+            "28 October 2026"
+          ],
+          "id": "20270102-kw12",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw12 matched 3 2027-01-02T14:56:13.287Z",
+          "checked_at": "2027-01-02T14:56:13.287Z"
+        },
+        {
+          "url": "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+          "terms": [
+            "Pfizer China",
+            "February 24, 2026",
+            "Ecnoglutide",
+            "exclusive commercialization rights"
+          ],
+          "id": "20270102-pm4",
+          "job_id": 165105756315,
+          "evidence": "20270102-pm4 matched 4 2027-01-02T14:54:13.244Z",
+          "checked_at": "2027-01-02T14:54:13.244Z"
+        }
+      ],
+      "reason": "화이자의 중국 판매 범위는 사이윈드에서 대조했습니다. 올릭스·마드리갈·길리어드·GSK 페이지 확인은 개별 변경 검증과 구분합니다. 디앤디파마텍은 서버 시간 초과, 화이자 파이프라인은 접근 제한, 애브비 페이지는 미확인입니다.",
+      "next_action": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
+      "status": "partial",
+      "checked_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://www.abbvie.com/science/our-pipeline.html"
+      ]
+    },
+    {
+      "section": "news",
+      "source": "공시·특허·검색 보완",
+      "url": "https://www.kipris.or.kr/khome/main.do",
+      "query": "site:kipris.or.kr OR site:kind.krx.co.kr OR site:dart.fss.or.kr 올릭스 디앤디파마텍 after:2026-12-31 / DD18 OLX702A",
+      "checks": [
+        {
+          "url": "https://www.kipris.or.kr/khome/main.do",
+          "terms": [
+            "KIPRIS"
+          ],
+          "id": "20270102-kw4",
+          "job_id": 165106438846,
+          "evidence": "20270102-kw4 matched 1 publicSearch={\"fields\":[\"loginId\",\"sd01_g01_cond01\",\"sd01_g02_category_01\",\"sd01_g02_text_01\",\"sd01_g02_cond_01\",\"sd01_g03_category_01\",\"sd01_g03_text_01\",\"sd01_g03_cond_01\",\"sd01_g05_text_01\",\"sd01_g05_cond_01\",\"sd01_g04_category_01\",\"sd01_g04_text_01\"],\"dates\":[\"2026-12-31\",\"2026-12-21\",\"2026-12-17\"],\"empty\":false} 2027-01-02T14:56:22.963Z",
+          "checked_at": "2027-01-02T14:56:22.963Z"
+        }
+      ],
+      "reason": "키프리스 검색 화면을 확인했습니다. KIND·DART·EPO·Google·LinkedIn 직접 조회와 출원인별 권리 변동은 미확인입니다. 일반 웹 검색을 병행했습니다.",
+      "next_action": "회사 전자공고, KIND·DART 개별 접수번호, KIPRIS·EPO 공보와 권리 상태 대조",
+      "status": "partial",
+      "checked_at": "2027-01-02T14:57:12Z",
+      "attempted_routes": [
+        "https://kind.krx.co.kr/",
+        "https://dart.fss.or.kr/",
+        "https://register.epo.org/",
+        "https://www.google.com/search?q=DD18+OLX702A+2027",
+        "https://www.linkedin.com/company/olix-pharmaceuticals/"
+      ]
     }
   ],
   "section_status": {
     "news": {
-      "message": "기업 공식 발표·배포 피드와 일반 웹 검색을 함께 확인합니다. 피드 수집 항목은 한국어 편집 검토 전 자료일 수 있습니다."
+      "message": "원문 검토 후 급여 관련 보도 1건을 반영했습니다. 다른 출처는 추가 확인 중입니다."
     },
     "clinical": {
-      "message": "최초 공개일 또는 이전 스냅샷과의 실제 필드 차이가 확인된 항목만 신규·변경 후보입니다. CTIS·WHO·국가별 등록처 전수 검증은 별도이며 출처별 상태를 확인하세요."
+      "message": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다."
     },
     "social": {
-      "message": "공식 채용의 현재 공고와 해당 시간대 신규 공고는 다릅니다. 최초 게시일을 확인하지 못한 공고는 현재 공고로 표시하며, X·LinkedIn 검증 미완료는 관련 소식 없음이 아닙니다."
+      "message": "앨나일람·애로우헤드·매니폴드바이오·슈퍼루미널·K18·시티테라퓨틱스·뉴트라폴의 공개 공고 193건 중 대상 기간 최초 게시 건은 없었습니다. 수정된 과거 공고는 제외했습니다. 나머지 회사와 공개 소셜은 부분 확인입니다."
     }
   }
 }
