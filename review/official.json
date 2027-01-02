@@ -1,40 +1,52 @@
 [
   {
-    "url": "https://news.youth.cn/jk/202701/t20270101_17043971.htm",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202701/t20270102_2906093.shtml",
     "terms": [
-      "辉瑞",
-      "埃诺格鲁肽",
-      "2027-01-01 16:58",
-      "成人2型糖尿病",
-      "北京大学人民医院"
+      "2027-01-02",
+      "禾元生物",
+      "615元",
+      "417元"
     ],
-    "id": "20270102-ev0"
+    "id": "20270102-pm0"
   },
   {
-    "url": "https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html",
+    "url": "https://www.hunantoday.cn/news/xhn/202701/34674603.html",
     "terms": [
-      "2027年1月1日",
-      "新版药品目录"
+      "2027-01-02",
+      "玛仕度肽",
+      "信达生物",
+      "北京大学人民医院"
     ],
-    "id": "20270102-ev1"
+    "id": "20270102-pm1"
   },
   {
     "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
     "terms": [
-      "2027-01-02 07:09",
+      "2027年01月02日",
       "重庆大学附属肿瘤医院",
       "292255.9",
       "98594.7",
       "瑞基奥仑赛"
     ],
-    "id": "20270102-ev2"
+    "id": "20270102-pm2"
   },
   {
-    "url": "https://clinicaltrials.gov/api/v2/version",
+    "url": "https://news.cctv.com/2027/01/02/ARTITgSRFaNBz6LqE6gxC9A7270102.shtml",
     "terms": [
-      "dataTimestamp",
-      "2026-12-29"
+      "2027年01月02日",
+      "06:27:27",
+      "医保报销"
     ],
-    "id": "20270102-ev3"
+    "id": "20270102-pm3"
+  },
+  {
+    "url": "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+    "terms": [
+      "Pfizer China",
+      "February 24, 2026",
+      "Ecnoglutide",
+      "exclusive commercialization rights"
+    ],
+    "id": "20270102-pm4"
   }
 ]
