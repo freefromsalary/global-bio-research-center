@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T15:01:29Z",
+  "updated_at": "2027-01-02T15:21:25Z",
   "status": "partial",
   "items": [
     {
@@ -14292,6 +14292,106 @@
       "section": "news",
       "status": "partial",
       "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다.",
+      "period": "2027-01-01 AM ~ 2027-01-02 PM"
+    },
+    {
+      "section": "clinical",
+      "source": "WHO ICTRP·중국 의약품 등록처·ClinicalTrials.gov",
+      "url": "https://trialsearch.who.int/",
+      "query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer",
+      "checks": [
+        {
+          "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+          "terms": [
+            "NCT07792954",
+            "C6491018"
+          ],
+          "id": "20270102-who0",
+          "job_id": 165115624697,
+          "evidence": "20270102-who0 matched 2 2027-01-02T15:20:38.734Z",
+          "checked_at": "2027-01-02T15:20:38.734Z"
+        },
+        {
+          "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+          "terms": [
+            "NCT07874633",
+            "C6491029"
+          ],
+          "id": "20270102-who1",
+          "job_id": 165115624697,
+          "evidence": "20270102-who1 matched 2 2027-01-02T15:20:41.181Z",
+          "checked_at": "2027-01-02T15:20:41.181Z"
+        },
+        {
+          "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+          "terms": [
+            "CTR20263227",
+            "C6491018"
+          ],
+          "id": "20270102-who2",
+          "job_id": 165115624697,
+          "evidence": "20270102-who2 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:49.649Z",
+          "checked_at": "2027-01-02T15:20:49.649Z"
+        },
+        {
+          "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+          "terms": [
+            "CTR20263721",
+            "C6491029"
+          ],
+          "id": "20270102-who3",
+          "job_id": 165115624697,
+          "evidence": "20270102-who3 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:58.078Z",
+          "checked_at": "2027-01-02T15:20:58.078Z"
+        },
+        {
+          "url": "https://trialsearch.who.int/",
+          "terms": [
+            "Chinese Clinical Trial Registry, last data file imported on 14 December 2026",
+            "ClinicalTrials.gov, last data file imported on 14 December 2026"
+          ],
+          "id": "20270102-who4",
+          "job_id": 165115624697,
+          "evidence": "20270102-who4 matched 2 2027-01-02T15:20:59.871Z",
+          "checked_at": "2027-01-02T15:20:59.871Z"
+        },
+        {
+          "url": "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+          "terms": [
+            "Chinese Clinical Trial Registry (ChiCTR)",
+            "Primary registries"
+          ],
+          "id": "20270102-who5",
+          "job_id": 165115624697,
+          "evidence": "20270102-who5 HTTP 200 2027-01-02T15:21:00.836Z",
+          "checked_at": "2027-01-02T15:21:00.836Z"
+        },
+        {
+          "url": "https://clinicaltrials.gov/api/v2/version",
+          "terms": [
+            "2026-12-29",
+            "dataTimestamp"
+          ],
+          "id": "20270102-who6",
+          "job_id": 165115624697,
+          "evidence": "20270102-who6 matched 2 dataTimestamp=2026-12-29T10:00:05 2027-01-02T15:21:01.154Z",
+          "checked_at": "2027-01-02T15:21:01.154Z"
+        }
+      ],
+      "checked_at": "2027-01-02T15:21:01.154Z",
+      "status": "partial",
+      "attempted_routes": [
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+        "https://www.chinadrugtrials.org.cn/",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+        "https://trialsearch.who.int/",
+        "https://www.who.int/clinical-trials-registry-platform/network/primary-registries"
+      ],
+      "reason": "WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다.",
+      "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회",
       "period": "2027-01-01 AM ~ 2027-01-02 PM"
     }
   ],
@@ -32860,7 +32960,7 @@
       "report_date": "2027-01-01",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-02T15:01:29Z",
+      "updated_at": "2027-01-02T15:21:25Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -33993,6 +34093,105 @@
           "section": "news",
           "status": "partial",
           "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
+        },
+        {
+          "section": "clinical",
+          "source": "WHO ICTRP·중국 의약품 등록처·ClinicalTrials.gov",
+          "url": "https://trialsearch.who.int/",
+          "query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer",
+          "checks": [
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+              "terms": [
+                "NCT07792954",
+                "C6491018"
+              ],
+              "id": "20270102-who0",
+              "job_id": 165115624697,
+              "evidence": "20270102-who0 matched 2 2027-01-02T15:20:38.734Z",
+              "checked_at": "2027-01-02T15:20:38.734Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+              "terms": [
+                "NCT07874633",
+                "C6491029"
+              ],
+              "id": "20270102-who1",
+              "job_id": 165115624697,
+              "evidence": "20270102-who1 matched 2 2027-01-02T15:20:41.181Z",
+              "checked_at": "2027-01-02T15:20:41.181Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+              "terms": [
+                "CTR20263227",
+                "C6491018"
+              ],
+              "id": "20270102-who2",
+              "job_id": 165115624697,
+              "evidence": "20270102-who2 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:49.649Z",
+              "checked_at": "2027-01-02T15:20:49.649Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+              "terms": [
+                "CTR20263721",
+                "C6491029"
+              ],
+              "id": "20270102-who3",
+              "job_id": 165115624697,
+              "evidence": "20270102-who3 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:58.078Z",
+              "checked_at": "2027-01-02T15:20:58.078Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/",
+              "terms": [
+                "Chinese Clinical Trial Registry, last data file imported on 14 December 2026",
+                "ClinicalTrials.gov, last data file imported on 14 December 2026"
+              ],
+              "id": "20270102-who4",
+              "job_id": 165115624697,
+              "evidence": "20270102-who4 matched 2 2027-01-02T15:20:59.871Z",
+              "checked_at": "2027-01-02T15:20:59.871Z"
+            },
+            {
+              "url": "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+              "terms": [
+                "Chinese Clinical Trial Registry (ChiCTR)",
+                "Primary registries"
+              ],
+              "id": "20270102-who5",
+              "job_id": 165115624697,
+              "evidence": "20270102-who5 HTTP 200 2027-01-02T15:21:00.836Z",
+              "checked_at": "2027-01-02T15:21:00.836Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "2026-12-29",
+                "dataTimestamp"
+              ],
+              "id": "20270102-who6",
+              "job_id": 165115624697,
+              "evidence": "20270102-who6 matched 2 dataTimestamp=2026-12-29T10:00:05 2027-01-02T15:21:01.154Z",
+              "checked_at": "2027-01-02T15:21:01.154Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:21:01.154Z",
+          "status": "partial",
+          "attempted_routes": [
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+            "https://www.chinadrugtrials.org.cn/",
+            "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+            "https://trialsearch.who.int/",
+            "https://www.who.int/clinical-trials-registry-platform/network/primary-registries"
+          ],
+          "reason": "WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다.",
+          "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회"
         }
       ],
       "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
@@ -34001,7 +34200,7 @@
       "report_date": "2027-01-01",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-02T15:01:29Z",
+      "updated_at": "2027-01-02T15:21:25Z",
       "coverage": [
         {
           "source": "KIND·DART·KIPRIS 검색",
@@ -35134,6 +35333,105 @@
           "section": "news",
           "status": "partial",
           "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
+        },
+        {
+          "section": "clinical",
+          "source": "WHO ICTRP·중국 의약품 등록처·ClinicalTrials.gov",
+          "url": "https://trialsearch.who.int/",
+          "query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer",
+          "checks": [
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+              "terms": [
+                "NCT07792954",
+                "C6491018"
+              ],
+              "id": "20270102-who0",
+              "job_id": 165115624697,
+              "evidence": "20270102-who0 matched 2 2027-01-02T15:20:38.734Z",
+              "checked_at": "2027-01-02T15:20:38.734Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+              "terms": [
+                "NCT07874633",
+                "C6491029"
+              ],
+              "id": "20270102-who1",
+              "job_id": 165115624697,
+              "evidence": "20270102-who1 matched 2 2027-01-02T15:20:41.181Z",
+              "checked_at": "2027-01-02T15:20:41.181Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+              "terms": [
+                "CTR20263227",
+                "C6491018"
+              ],
+              "id": "20270102-who2",
+              "job_id": 165115624697,
+              "evidence": "20270102-who2 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:49.649Z",
+              "checked_at": "2027-01-02T15:20:49.649Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+              "terms": [
+                "CTR20263721",
+                "C6491029"
+              ],
+              "id": "20270102-who3",
+              "job_id": 165115624697,
+              "evidence": "20270102-who3 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:58.078Z",
+              "checked_at": "2027-01-02T15:20:58.078Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/",
+              "terms": [
+                "Chinese Clinical Trial Registry, last data file imported on 14 December 2026",
+                "ClinicalTrials.gov, last data file imported on 14 December 2026"
+              ],
+              "id": "20270102-who4",
+              "job_id": 165115624697,
+              "evidence": "20270102-who4 matched 2 2027-01-02T15:20:59.871Z",
+              "checked_at": "2027-01-02T15:20:59.871Z"
+            },
+            {
+              "url": "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+              "terms": [
+                "Chinese Clinical Trial Registry (ChiCTR)",
+                "Primary registries"
+              ],
+              "id": "20270102-who5",
+              "job_id": 165115624697,
+              "evidence": "20270102-who5 HTTP 200 2027-01-02T15:21:00.836Z",
+              "checked_at": "2027-01-02T15:21:00.836Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "2026-12-29",
+                "dataTimestamp"
+              ],
+              "id": "20270102-who6",
+              "job_id": 165115624697,
+              "evidence": "20270102-who6 matched 2 dataTimestamp=2026-12-29T10:00:05 2027-01-02T15:21:01.154Z",
+              "checked_at": "2027-01-02T15:21:01.154Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:21:01.154Z",
+          "status": "partial",
+          "attempted_routes": [
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+            "https://www.chinadrugtrials.org.cn/",
+            "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+            "https://trialsearch.who.int/",
+            "https://www.who.int/clinical-trials-registry-platform/network/primary-registries"
+          ],
+          "reason": "WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다.",
+          "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회"
         }
       ],
       "summary": "DD01 기존 자료를 확인했습니다. 공시·임상·특허와 소셜 원문 대조가 남아 있어 신규 건수를 확정하지 않았습니다. 올릭스 공식 페이지의 4개 코드는 기존 목록과 일치합니다. 관심 임상 8건의 최종 갱신일은 모두 조사 구간보다 앞섭니다. 마드리갈 행사 예고와 기존 인수·협력 발표를 신규 계약에서 제외했습니다. 올릭스 공시 목록에서 12월 29일 이후 게시물은 확인되지 않았습니다. 공식 채널 게시물 4건은 모두 조사 구간 이전에 게시됐습니다. 미국 임상등록처의 데이터 기준일이 12월 29일이어서 이후 공개분은 미확인입니다."
@@ -35142,7 +35440,7 @@
       "report_date": "2027-01-02",
       "slot": "PM",
       "status": "partial",
-      "updated_at": "2027-01-02T15:01:29Z",
+      "updated_at": "2027-01-02T15:21:25Z",
       "coverage": [
         {
           "section": "news",
@@ -35565,6 +35863,105 @@
           "section": "news",
           "status": "partial",
           "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
+        },
+        {
+          "section": "clinical",
+          "source": "WHO ICTRP·중국 의약품 등록처·ClinicalTrials.gov",
+          "url": "https://trialsearch.who.int/",
+          "query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer",
+          "checks": [
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+              "terms": [
+                "NCT07792954",
+                "C6491018"
+              ],
+              "id": "20270102-who0",
+              "job_id": 165115624697,
+              "evidence": "20270102-who0 matched 2 2027-01-02T15:20:38.734Z",
+              "checked_at": "2027-01-02T15:20:38.734Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+              "terms": [
+                "NCT07874633",
+                "C6491029"
+              ],
+              "id": "20270102-who1",
+              "job_id": 165115624697,
+              "evidence": "20270102-who1 matched 2 2027-01-02T15:20:41.181Z",
+              "checked_at": "2027-01-02T15:20:41.181Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+              "terms": [
+                "CTR20263227",
+                "C6491018"
+              ],
+              "id": "20270102-who2",
+              "job_id": 165115624697,
+              "evidence": "20270102-who2 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:49.649Z",
+              "checked_at": "2027-01-02T15:20:49.649Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+              "terms": [
+                "CTR20263721",
+                "C6491029"
+              ],
+              "id": "20270102-who3",
+              "job_id": 165115624697,
+              "evidence": "20270102-who3 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:58.078Z",
+              "checked_at": "2027-01-02T15:20:58.078Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/",
+              "terms": [
+                "Chinese Clinical Trial Registry, last data file imported on 14 December 2026",
+                "ClinicalTrials.gov, last data file imported on 14 December 2026"
+              ],
+              "id": "20270102-who4",
+              "job_id": 165115624697,
+              "evidence": "20270102-who4 matched 2 2027-01-02T15:20:59.871Z",
+              "checked_at": "2027-01-02T15:20:59.871Z"
+            },
+            {
+              "url": "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+              "terms": [
+                "Chinese Clinical Trial Registry (ChiCTR)",
+                "Primary registries"
+              ],
+              "id": "20270102-who5",
+              "job_id": 165115624697,
+              "evidence": "20270102-who5 HTTP 200 2027-01-02T15:21:00.836Z",
+              "checked_at": "2027-01-02T15:21:00.836Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "2026-12-29",
+                "dataTimestamp"
+              ],
+              "id": "20270102-who6",
+              "job_id": 165115624697,
+              "evidence": "20270102-who6 matched 2 dataTimestamp=2026-12-29T10:00:05 2027-01-02T15:21:01.154Z",
+              "checked_at": "2027-01-02T15:21:01.154Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:21:01.154Z",
+          "status": "partial",
+          "attempted_routes": [
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+            "https://www.chinadrugtrials.org.cn/",
+            "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+            "https://trialsearch.who.int/",
+            "https://www.who.int/clinical-trials-registry-platform/network/primary-registries"
+          ],
+          "reason": "WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다.",
+          "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회"
         }
       ],
       "summary": "마즈두타이드 처방은 글로벌 뉴스에서 다뤘습니다. 관심 기업의 추가 변경 여부는 확인 중입니다."
@@ -35573,7 +35970,7 @@
       "report_date": "2027-01-02",
       "slot": "AM",
       "status": "partial",
-      "updated_at": "2027-01-02T15:01:29Z",
+      "updated_at": "2027-01-02T15:21:25Z",
       "coverage": [
         {
           "section": "news",
@@ -35996,6 +36393,105 @@
           "section": "news",
           "status": "partial",
           "reason": "회사 전자공고 목록과 DART 접수번호 20261215901138의 본문을 대조했습니다. 12월 31일은 제13기 정기주총 의결권 주주 확정 기준일이며 공시일은 12월 15일입니다. 개발·판권 변동으로 집계하지 않았습니다. 회사 목록에서 연결된 공개 웹 사본은 제12기 공고여서 근거에서 제외했습니다. 개별 공시 대조로 전체 공시와 특허 검색을 대신하지 않습니다."
+        },
+        {
+          "section": "clinical",
+          "source": "WHO ICTRP·중국 의약품 등록처·ClinicalTrials.gov",
+          "url": "https://trialsearch.who.int/",
+          "query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer",
+          "checks": [
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+              "terms": [
+                "NCT07792954",
+                "C6491018"
+              ],
+              "id": "20270102-who0",
+              "job_id": 165115624697,
+              "evidence": "20270102-who0 matched 2 2027-01-02T15:20:38.734Z",
+              "checked_at": "2027-01-02T15:20:38.734Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+              "terms": [
+                "NCT07874633",
+                "C6491029"
+              ],
+              "id": "20270102-who1",
+              "job_id": 165115624697,
+              "evidence": "20270102-who1 matched 2 2027-01-02T15:20:41.181Z",
+              "checked_at": "2027-01-02T15:20:41.181Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+              "terms": [
+                "CTR20263227",
+                "C6491018"
+              ],
+              "id": "20270102-who2",
+              "job_id": 165115624697,
+              "evidence": "20270102-who2 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:49.649Z",
+              "checked_at": "2027-01-02T15:20:49.649Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+              "terms": [
+                "CTR20263721",
+                "C6491029"
+              ],
+              "id": "20270102-who3",
+              "job_id": 165115624697,
+              "evidence": "20270102-who3 missing required evidence terms=00 state=unconfirmed 2027-01-02T15:20:58.078Z",
+              "checked_at": "2027-01-02T15:20:58.078Z"
+            },
+            {
+              "url": "https://trialsearch.who.int/",
+              "terms": [
+                "Chinese Clinical Trial Registry, last data file imported on 14 December 2026",
+                "ClinicalTrials.gov, last data file imported on 14 December 2026"
+              ],
+              "id": "20270102-who4",
+              "job_id": 165115624697,
+              "evidence": "20270102-who4 matched 2 2027-01-02T15:20:59.871Z",
+              "checked_at": "2027-01-02T15:20:59.871Z"
+            },
+            {
+              "url": "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+              "terms": [
+                "Chinese Clinical Trial Registry (ChiCTR)",
+                "Primary registries"
+              ],
+              "id": "20270102-who5",
+              "job_id": 165115624697,
+              "evidence": "20270102-who5 HTTP 200 2027-01-02T15:21:00.836Z",
+              "checked_at": "2027-01-02T15:21:00.836Z"
+            },
+            {
+              "url": "https://clinicaltrials.gov/api/v2/version",
+              "terms": [
+                "2026-12-29",
+                "dataTimestamp"
+              ],
+              "id": "20270102-who6",
+              "job_id": 165115624697,
+              "evidence": "20270102-who6 matched 2 dataTimestamp=2026-12-29T10:00:05 2027-01-02T15:21:01.154Z",
+              "checked_at": "2027-01-02T15:21:01.154Z"
+            }
+          ],
+          "checked_at": "2027-01-02T15:21:01.154Z",
+          "status": "partial",
+          "attempted_routes": [
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+            "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+            "https://www.chinadrugtrials.org.cn/",
+            "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+            "https://trialsearch.who.int/",
+            "https://www.who.int/clinical-trials-registry-platform/network/primary-registries"
+          ],
+          "reason": "WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다.",
+          "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회"
         }
       ],
       "summary": "화이자 중국의 에크노글루타이드 당뇨병 급여 처방 1건 반영. 등록처·특허 등은 추가 확인 중입니다."

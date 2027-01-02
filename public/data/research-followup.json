@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T15:12:00Z",
+  "updated_at": "2027-01-02T15:21:25Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -15472,13 +15472,20 @@
         "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
         "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
         "https://www.chinadrugtrials.org.cn/",
-        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+        "https://trialsearch.who.int/",
+        "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+        "https://clinicaltrials.gov/api/v2/version"
       ],
-      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
-      "last_attempt_at": "2027-01-01T15:06:25.377Z",
-      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
-      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
-      "next_retry_at": "2027-01-01T16:06:52.000Z"
+      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074 WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다. 서버 165115624697",
+      "last_attempt_at": "2027-01-02T15:21:01.154Z",
+      "last_query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer",
+      "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회",
+      "next_retry_at": "2027-01-02T16:21:25.000Z"
     },
     {
       "id": "2027-01-01-AM-cn-cde",
@@ -15495,13 +15502,20 @@
         "https://clinicaltrials.gov/api/v2/studies/NCT07792954",
         "https://clinicaltrials.gov/api/v2/studies/NCT07874633",
         "https://www.chinadrugtrials.org.cn/",
-        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y"
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+        "https://trialsearch.who.int/",
+        "https://www.who.int/clinical-trials-registry-platform/network/primary-registries",
+        "https://clinicaltrials.gov/api/v2/version"
       ],
-      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074",
-      "last_attempt_at": "2027-01-01T15:06:25.377Z",
-      "last_query": "site:chinadrugtrials.org.cn 辉瑞 PF-08653944 肥胖 C6491029 | site:chinadrugtrials.org.cn 超重 肥胖 贝罗 辉瑞 PF-08653944 C6491018 | \"C6491029\" 中国 临床试验 CTR 辉瑞 肥胖 berobenatide | \"C6491018\" 中国 辉瑞 肥胖 试验 CTR PF-08653944 | site:pfizerclinicaltrials.com China NCT07792954 NCT07874633 obesity | site:clinicaltrials.gov NCT07874633 China berobenatide | \"CTR20263721\" site:chinadrugtrials.org.cn OR site:cde.org.cn OR site:pfizer.com.cn | \"PF-08653944\" 每周一次 中国 CTR 登记号 辉瑞 trial.medpath.com | \"CTR20263721\" site:who.int OR site:clinicaltrials.gov OR site:pfizerclinicaltrials.com",
-      "next_action": "중국 공식 등록처와 WHO ICTRP에서 C6491018·C6491029 및 미확정 후보 CTR20263227·CTR20263721을 독립 대조",
-      "next_retry_at": "2027-01-01T16:06:52.000Z"
+      "evidence": " 화이자 원문과 미국 등록처에서 베로베나타이드 중국 시험 2건을 확인했습니다. C6491018은 목표 300명, C6491029는 432명입니다. 각각 12월 11일과 29일 기준자료 대비 모집 상태·목표 인원·단계·일차 평가변수와 평가 시점이 같습니다. 중국 공식 검색 화면은 본문이 표시되지 않아 현지 등록번호·변경일은 미확인입니다. 서버 164606019074 WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다. 서버 165115624697",
+      "last_attempt_at": "2027-01-02T15:21:01.154Z",
+      "last_query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer",
+      "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회",
+      "next_retry_at": "2027-01-02T16:21:25.000Z"
     },
     {
       "id": "2026-12-31-PM-cn-cde",
@@ -15585,14 +15599,22 @@
       "query": "site:clinicaltrials.gov OLX702A DD01 obesity after:2026-12-31 / dataTimestamp / CTR20263227 CTR20263721",
       "goal": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:21:01.154Z",
       "attempted_routes": [
         "https://clinicaltrials.gov/api/v2/version",
-        "https://www.chinadrugtrials.org.cn/"
+        "https://www.chinadrugtrials.org.cn/",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+        "https://trialsearch.who.int/",
+        "https://www.who.int/clinical-trials-registry-platform/network/primary-registries"
       ],
-      "evidence": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다.",
-      "next_action": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
-      "next_retry_at": "2027-01-02T15:17:12.000Z"
+      "evidence": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다. WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다. 서버 165115624697",
+      "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회",
+      "next_retry_at": "2027-01-02T16:21:25.000Z",
+      "last_query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer"
     },
     {
       "id": "2027-01-02-PM-follow-2",
@@ -15704,14 +15726,22 @@
       "query": "site:clinicaltrials.gov OLX702A DD01 obesity after:2026-12-31 / dataTimestamp / CTR20263227 CTR20263721",
       "goal": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:21:01.154Z",
       "attempted_routes": [
         "https://clinicaltrials.gov/api/v2/version",
-        "https://www.chinadrugtrials.org.cn/"
+        "https://www.chinadrugtrials.org.cn/",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07792954",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=NCT07874633",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263227",
+        "https://trialsearch.who.int/Trial2.aspx?TrialID=CTR20263721",
+        "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?pro=y",
+        "https://trialsearch.who.int/",
+        "https://www.who.int/clinical-trials-registry-platform/network/primary-registries"
       ],
-      "evidence": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다.",
-      "next_action": "최신 반영일 및 최초 공개·결과·기준자료 차이 대조, 중국 등록처와 WHO 교차 확인",
-      "next_retry_at": "2027-01-02T15:17:12.000Z"
+      "evidence": "미국 자료 기준일이 12월 29일로 표시됐습니다. 중국 등록처 개별 기록은 미확인입니다. 급여 처방은 신규 임상에서 제외했습니다. WHO에서 NCT07792954와 C6491018, NCT07874633과 C6491029의 대응을 서버로 대조했습니다. WHO의 ChiCTR·미국 등록처 자료 수신일은 12월 14일이며 미국 API 기준일은 12월 29일입니다. 두 시험의 신규 공개를 뜻하지 않습니다. 중국 의약품 등록처 검색 본문이 비어 있고 WHO에서도 CTR20263227·CTR20263721 연결 근거가 부족합니다. ChiCTR와 중국 의약품 등록처는 별개입니다. 서버 165115624697",
+      "next_action": "중국 시험기관 공고·화이자 중국 공식 모집문에서 계획서 번호와 CTR 번호의 동시 표기를 확인하고 미국 자료 갱신 후 첫 공개일 재조회",
+      "next_retry_at": "2027-01-02T16:21:25.000Z",
+      "last_query": "\"C6491018\" OR \"C6491029\" site:trialsearch.who.int | \"CTR20263227\" OR \"CTR20263721\" site:chinadrugtrials.org.cn OR site:trialsearch.who.int OR site:pfizer.com.cn | \"C6491018\" \"CTR\" 辉瑞 方案 注册 临床 | \"C6491029\" \"CTR\" 辉瑞 申办者 临床 试验 | \"C6491029\" OR \"C6491018\" site:clinicaltrials.gov China Pfizer"
     },
     {
       "id": "2027-01-02-AM-follow-2",
