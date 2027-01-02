@@ -1,58 +1,66 @@
 [
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/alnylampharmaceuticals/jobs",
-    "id": "20270102-jb0",
+    "url": "https://www.ddpharmatech.com/en/m22.php",
     "terms": [
-      "jobs",
-      "updated_at"
-    ]
+      "Zabopegdutide",
+      "DD01",
+      "MASH"
+    ],
+    "id": "20270102-kw0"
   },
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/arrowheadpharmacareers/jobs",
-    "id": "20270102-jb1",
+    "url": "https://www.olixpharma.com/ir/public_info.php",
     "terms": [
-      "jobs",
-      "updated_at"
-    ]
+      "올릭스",
+      "공시정보"
+    ],
+    "id": "20270102-kw1"
   },
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/manifoldbio/jobs",
-    "id": "20270102-jb2",
+    "url": "https://www.pfizer.com/science/drug-product-pipeline",
     "terms": [
-      "jobs",
-      "updated_at"
-    ]
+      "Explore the Product Pipeline",
+      "Pfizer"
+    ],
+    "id": "20270102-kw2"
   },
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/superluminalrx/jobs",
-    "id": "20270102-jb3",
+    "url": "https://www.madrigalpharma.com/pipeline/",
     "terms": [
-      "jobs",
-      "updated_at"
-    ]
+      "MASH",
+      "Resmetirom"
+    ],
+    "id": "20270102-kw3"
   },
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/k18inc/jobs",
-    "id": "20270102-jb4",
+    "url": "https://www.chinadrugtrials.org.cn/",
     "terms": [
-      "jobs",
-      "updated_at"
-    ]
+      "药物临床试验登记与信息公示平台"
+    ],
+    "id": "20270102-kw7"
   },
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/citytherapeutics/jobs",
-    "id": "20270102-jb5",
+    "url": "https://www.gilead.com/science/pipeline",
     "terms": [
-      "jobs",
-      "updated_at"
-    ]
+      "Gilead",
+      "Pipeline"
+    ],
+    "id": "20270102-kw11"
   },
   {
-    "url": "https://boards-api.greenhouse.io/v1/boards/nutrafol/jobs",
-    "id": "20270102-jb6",
+    "url": "https://www.gsk.com/en-gb/innovation/pipeline/",
     "terms": [
-      "jobs",
-      "updated_at"
-    ]
+      "GSK",
+      "Pipeline",
+      "28 October 2026"
+    ],
+    "id": "20270102-kw12"
+  },
+  {
+    "url": "https://www.kipris.or.kr/khome/main.do",
+    "terms": [
+      "KIPRIS"
+    ],
+    "id": "20270102-kw4"
   }
 ]
