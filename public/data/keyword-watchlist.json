@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:11:49Z",
+  "updated_at": "2027-01-02T15:41:51Z",
   "note": "동의어는 검색용 별칭이며 같은 회사의 모든 코드가 동일 자산이라는 뜻은 아닙니다. 파이프라인 단계·권리 관계는 개별 원문으로 검증합니다.",
   "sources": [
     {
@@ -240,7 +240,7 @@
     {
       "id": "pfizer",
       "name": "화이자 · 비만/경구 자산",
-      "description": "코드·인수 자산 또는 화이자+비만 맥락을 탐색. 중단·과거 자산도 이력으로 구분",
+      "description": "코드·인수 자산 또는 화이자+비만 맥락을 탐색. 중단·과거 자산도 이력으로 구분 XW003은 중국 본토 주사제이며 경구제 XW004는 화이자 자산으로 분류하지 않습니다.",
       "aliases": [
         "berobenatide",
         "베로베나타이드",
@@ -298,7 +298,9 @@
         "NCT07881757",
         "SOLIS-1",
         "C6491018",
-        "C6491029"
+        "C6491029",
+        "XW003",
+        "先维盈"
       ],
       "companies": [
         "Pfizer",
@@ -400,6 +402,14 @@
         {
           "url": "https://www.pfizerclinicaltrials.com/find-a-trial/nct07874633-obesity-trial",
           "label": "화이자 중국 베로베나타이드 · C6491029 · NCT07874633"
+        },
+        {
+          "label": "사이윈드 · 주사제 XW003과 경구제 XW004 구분",
+          "url": "https://www.sciwindbio.com/portal/index/pipeline/category_id/3.html"
+        },
+        {
+          "label": "사이윈드 · 중국 주사제 상품명",
+          "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/141/category_id/news.html"
         }
       ]
     },

@@ -58,7 +58,7 @@
   "report_date": "2027-01-02",
   "slot": "PM",
   "status": "partial",
-  "updated_at": "2027-01-02T15:31:55Z",
+  "updated_at": "2027-01-02T15:41:51Z",
   "window": {
     "start": "2027-01-01T23:00:00.000Z",
     "end": "2027-01-02T07:00:00.000Z"
@@ -1164,6 +1164,101 @@
       "checked_at": "2027-01-02T15:31:30.109Z",
       "reason": "테옥산 제네바 공고 1381368255는 피부 조직과 세포 배양 모델을 활용한 히알루론산 필러 평가 직무입니다. 기존 119개 회차에 없지만 공식 표시일이 12월 17일이라 1월 신규에서 제외했습니다. 바이오테크네 공식 홈페이지에서 Workday 연결은 확인했으나 서버에서 요청 제한이 발생했습니다. 독일 직무 JR102318을 네덜란드 오가노이드 직무와 동일시하지 않았습니다.",
       "next_action": "네덜란드 오가노이드 연구지원 직무의 공고 번호 확인 및 로레알·다른 기업의 개별 공고 대조"
+    },
+    {
+      "section": "news",
+      "source": "사이윈드 주사제·경구제 구분과 디앤디파마텍 발표일",
+      "url": "https://www.sciwindbio.com/portal/index/pipeline/category_id/3.html",
+      "query": "site:sciwindbio.com \"XW003\" \"injection\" China Pfizer first approval ecnoglutide | site:sciwind.com.cn \"先维盈\" \"埃诺格鲁肽注射液\" 辉瑞 | site:sciwindbio.com \"XW004\" oral ecnoglutide GLP-1 China | site:ddpharmatech.com DD18 DD01 2027 2026년 12월 신약 | site:olixpharma.com OLX702A OLX72021 신규 연구 2026년 12월 올릭스",
+      "checks": [
+        {
+          "url": "https://www.sciwindbio.com/portal/index/pipeline/category_id/3.html",
+          "terms": [
+            "XW003, Ecnoglutide Injection",
+            "XW004 (Oral Ecnoglutide)"
+          ],
+          "id": "20270102-xw4",
+          "job_id": 165123097995,
+          "evidence": "20270102-xw4 missing required evidence terms=01 state=unconfirmed 2027-01-02T15:40:39.864Z",
+          "checked_at": "2027-01-02T15:40:39.864Z"
+        },
+        {
+          "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/141/category_id/news.html",
+          "terms": [
+            "2026年5月31日",
+            "先维盈",
+            "埃诺格鲁肽注射液"
+          ],
+          "id": "20270102-xw2",
+          "job_id": 165123097995,
+          "evidence": "20270102-xw2 matched 3 2027-01-02T15:40:41.860Z",
+          "checked_at": "2027-01-02T15:40:41.860Z"
+        },
+        {
+          "url": "https://www.sciwind.com.cn/portal/index/newsdetail/id/135/category_id/5.html",
+          "terms": [
+            "2026年3月6日",
+            "先维盈",
+            "埃诺格鲁肽注射液"
+          ],
+          "id": "20270102-xw3",
+          "job_id": 165123097995,
+          "evidence": "20270102-xw3 matched 3 2027-01-02T15:40:43.217Z",
+          "checked_at": "2027-01-02T15:40:43.217Z"
+        },
+        {
+          "url": "https://ddpharmatech.com/board/board.php?bo_table=press&idx=102",
+          "terms": [
+            "2026.08.21",
+            "자보페그두타이드",
+            "CSR"
+          ],
+          "id": "20270102-xw7",
+          "job_id": 165123097995,
+          "evidence": "20270102-xw7 matched 3 2027-01-02T15:40:45.065Z",
+          "checked_at": "2027-01-02T15:40:45.065Z"
+        },
+        {
+          "url": "https://www.sciwindbio.com/portal/index/pipeline/category_id/3.html",
+          "terms": [
+            "Ecnoglutide Injection (XW003)",
+            "XW004 (Oral Ecnoglutide)"
+          ],
+          "id": "20270102-form0",
+          "job_id": 165123399944,
+          "evidence": "20270102-form0 matched 2 2027-01-02T15:41:21.382Z",
+          "checked_at": "2027-01-02T15:41:21.382Z"
+        },
+        {
+          "url": "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
+          "terms": [
+            "Ecnoglutide (XW003)",
+            "Pfizer China",
+            "Ecnoglutide injection",
+            "exclusive commercialization rights",
+            "Mainland China"
+          ],
+          "id": "20270102-form1",
+          "job_id": 165123399944,
+          "evidence": "20270102-form1 matched 5 2027-01-02T15:41:22.081Z",
+          "checked_at": "2027-01-02T15:41:22.081Z"
+        },
+        {
+          "url": "https://www.sciwindbio.com/portal/index/newsdetail/id/122/category_id/5.html",
+          "terms": [
+            "ecnoglutide (XW003)",
+            "Ecnoglutide injection"
+          ],
+          "id": "20270102-form2",
+          "job_id": 165123399944,
+          "evidence": "20270102-form2 matched 2 2027-01-02T15:41:22.746Z",
+          "checked_at": "2027-01-02T15:41:22.746Z"
+        }
+      ],
+      "checked_at": "2027-01-02T15:41:22.746Z",
+      "status": "partial",
+      "reason": "사이윈드 파이프라인과 중국어 발표에서 주사제 XW003 및 중국 상품명 先维盈을 대조했습니다. 화이자의 중국 본토 독점 판매권은 주사제에 해당합니다. 경구제 XW004는 별도로 구분했습니다. 디앤디파마텍 DD01 최종보고서 수령 공지는 2026년 8월 21일이므로 재게시하지 않았습니다.",
+      "next_action": "올릭스·디앤디파마텍 연말 후속 발표 및 MASH 관련 파트너 자료에서 실질 변경 확인"
     }
   ],
   "section_status": {

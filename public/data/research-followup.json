@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T15:31:55Z",
+  "updated_at": "2027-01-02T15:41:51Z",
   "operation": {
     "timezone": "Asia/Seoul",
     "slots": [
@@ -15654,7 +15654,7 @@
       "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" UCN2 D&D Pharmatech after:2026-12-31 | 올릭스 OLX702A OLX10212 OLX72021 디앤디파마텍 공시 after:2026-12-31 | Pfizer obesity oral YP05002 berobenatide Metsera news after:2026-12-31 | Gilead GSK AbbVie Madrigal MASH deal partnership after:2026-12-31",
       "goal": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:41:22.746Z",
       "attempted_routes": [
         "https://www.ddpharmatech.com/en/m22.php",
         "https://www.olixpharma.com/ir/public_info.php",
@@ -15663,11 +15663,17 @@
         "https://www.gilead.com/science/pipeline",
         "https://www.gsk.com/en-gb/innovation/pipeline/",
         "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
-        "https://www.abbvie.com/science/our-pipeline.html"
+        "https://www.abbvie.com/science/our-pipeline.html",
+        "https://www.sciwindbio.com/portal/index/pipeline/category_id/3.html",
+        "https://www.sciwind.com.cn/portal/index/newsdetail/id/141/category_id/news.html",
+        "https://www.sciwind.com.cn/portal/index/newsdetail/id/135/category_id/5.html",
+        "https://ddpharmatech.com/board/board.php?bo_table=press&idx=102",
+        "https://www.sciwindbio.com/portal/index/newsdetail/id/122/category_id/5.html"
       ],
-      "evidence": "화이자의 중국 판매 범위는 사이윈드에서 대조했습니다. 올릭스·마드리갈·길리어드·GSK 페이지 확인은 개별 변경 검증과 구분합니다. 디앤디파마텍은 서버 시간 초과, 화이자 파이프라인은 접근 제한, 애브비 페이지는 미확인입니다.",
-      "next_action": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
-      "next_retry_at": "2027-01-02T15:37:12.000Z"
+      "evidence": "화이자의 중국 판매 범위는 사이윈드에서 대조했습니다. 올릭스·마드리갈·길리어드·GSK 페이지 확인은 개별 변경 검증과 구분합니다. 디앤디파마텍은 서버 시간 초과, 화이자 파이프라인은 접근 제한, 애브비 페이지는 미확인입니다. 사이윈드 파이프라인과 중국어 발표에서 주사제 XW003 및 중국 상품명 先维盈을 대조했습니다. 화이자의 중국 본토 독점 판매권은 주사제에 해당합니다. 경구제 XW004는 별도로 구분했습니다. 디앤디파마텍 DD01 최종보고서 수령 공지는 2026년 8월 21일이므로 재게시하지 않았습니다. 서버 165123097995·165123399944",
+      "next_action": "올릭스·디앤디파마텍 연말 후속 발표 및 MASH 관련 파트너 자료에서 실질 변경 확인",
+      "next_retry_at": "2027-01-02T16:41:51.000Z",
+      "last_query": "site:sciwindbio.com \"XW003\" \"injection\" China Pfizer first approval ecnoglutide | site:sciwind.com.cn \"先维盈\" \"埃诺格鲁肽注射液\" 辉瑞 | site:sciwindbio.com \"XW004\" oral ecnoglutide GLP-1 China | site:ddpharmatech.com DD18 DD01 2027 2026년 12월 신약 | site:olixpharma.com OLX702A OLX72021 신규 연구 2026년 12월 올릭스"
     },
     {
       "id": "2027-01-02-PM-follow-4",
@@ -15787,7 +15793,7 @@
       "query": "\"DD01\" OR \"zabopegdutide\" OR \"DD18\" UCN2 D&D Pharmatech after:2026-12-31 | 올릭스 OLX702A OLX10212 OLX72021 디앤디파마텍 공시 after:2026-12-31 | Pfizer obesity oral YP05002 berobenatide Metsera news after:2026-12-31 | Gilead GSK AbbVie Madrigal MASH deal partnership after:2026-12-31",
       "goal": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
       "status": "partial",
-      "last_attempt_at": "2027-01-02T14:57:12Z",
+      "last_attempt_at": "2027-01-02T15:41:22.746Z",
       "attempted_routes": [
         "https://www.ddpharmatech.com/en/m22.php",
         "https://www.olixpharma.com/ir/public_info.php",
@@ -15796,11 +15802,17 @@
         "https://www.gilead.com/science/pipeline",
         "https://www.gsk.com/en-gb/innovation/pipeline/",
         "https://www.sciwindbio.com/portal/index/cooperation_detail/id/124.html",
-        "https://www.abbvie.com/science/our-pipeline.html"
+        "https://www.abbvie.com/science/our-pipeline.html",
+        "https://www.sciwindbio.com/portal/index/pipeline/category_id/3.html",
+        "https://www.sciwind.com.cn/portal/index/newsdetail/id/141/category_id/news.html",
+        "https://www.sciwind.com.cn/portal/index/newsdetail/id/135/category_id/5.html",
+        "https://ddpharmatech.com/board/board.php?bo_table=press&idx=102",
+        "https://www.sciwindbio.com/portal/index/newsdetail/id/122/category_id/5.html"
       ],
-      "evidence": "화이자의 중국 판매 범위는 사이윈드에서 대조했습니다. 올릭스·마드리갈·길리어드·GSK 페이지 확인은 개별 변경 검증과 구분합니다. 디앤디파마텍은 서버 시간 초과, 화이자 파이프라인은 접근 제한, 애브비 페이지는 미확인입니다.",
-      "next_action": "DD18·DD01, OLX 코드 및 비만·MASH 계약의 날짜별 공식 발표 대조",
-      "next_retry_at": "2027-01-02T15:37:12.000Z"
+      "evidence": "화이자의 중국 판매 범위는 사이윈드에서 대조했습니다. 올릭스·마드리갈·길리어드·GSK 페이지 확인은 개별 변경 검증과 구분합니다. 디앤디파마텍은 서버 시간 초과, 화이자 파이프라인은 접근 제한, 애브비 페이지는 미확인입니다. 사이윈드 파이프라인과 중국어 발표에서 주사제 XW003 및 중국 상품명 先维盈을 대조했습니다. 화이자의 중국 본토 독점 판매권은 주사제에 해당합니다. 경구제 XW004는 별도로 구분했습니다. 디앤디파마텍 DD01 최종보고서 수령 공지는 2026년 8월 21일이므로 재게시하지 않았습니다. 서버 165123097995·165123399944",
+      "next_action": "올릭스·디앤디파마텍 연말 후속 발표 및 MASH 관련 파트너 자료에서 실질 변경 확인",
+      "next_retry_at": "2027-01-02T16:41:51.000Z",
+      "last_query": "site:sciwindbio.com \"XW003\" \"injection\" China Pfizer first approval ecnoglutide | site:sciwind.com.cn \"先维盈\" \"埃诺格鲁肽注射液\" 辉瑞 | site:sciwindbio.com \"XW004\" oral ecnoglutide GLP-1 China | site:ddpharmatech.com DD18 DD01 2027 2026년 12월 신약 | site:olixpharma.com OLX702A OLX72021 신규 연구 2026년 12월 올릭스"
     },
     {
       "id": "2027-01-02-AM-follow-4",
